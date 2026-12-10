@@ -10,6 +10,7 @@
       {{- if $posts }}
       {{- if eq .Params.doc_id "ritvvij-parrikh-intro" }}
       <h2>Blogs</h2>
+      {{- partial "blog-cards.html" . }}
       {{- end }}
       {{- range $posts.GroupByDate "2006" }}
       <h3>{{ .Key }}</h3>
