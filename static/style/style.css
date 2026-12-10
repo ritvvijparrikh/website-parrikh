@@ -1784,3 +1784,15 @@ a.doc-toc-item.is-active:visited {
 .essay-page .doc-cards {
   grid-template-columns: 1fr;
 }
+
+/* Vasu page: single-column editorial flow without box/grid chrome */
+#vasu-doc .doc-cards {
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+#vasu-doc .doc-card {
+  border: none;
+  padding-top: 0;
+  background: transparent;
+}
