@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exploration: Spend Now To Improve In Next Retraining | Techno-nomics | Parrikh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="./../../style/style.css">
+  <script src="./../../scripts/collapsible-headings.js" defer></script>
+</head>
+<body>
+  <div class="header">
+    <div class="navigation">
+      <div id="navigation-left">
+        <a href="./../../index.html"><b>Parrikh</b></a> / <a href="./index.html">Techno-nomics</a> /
+      </div>
+    </div>
+  </div>
+
+  <div class="wrapper">
+    <div class="container">
+      <div class="doc-sticky-header">
+        <h1 class="doc-title-h1">
+          <button type="button" class="doc-toc-trigger" id="doc-toc-trigger" aria-expanded="false" aria-controls="doc-toc-overlay">
+            <span class="doc-toc-icon" aria-hidden="true">&#9776;</span>
+            <span>Exploration: Spend Now To Improve In Next Retraining</span>
+          </button>
+        </h1>
+        <nav class="doc-scroll-crumb" id="doc-scroll-crumb" aria-label="Current section"></nav>
+      </div>
+
+      <section class="doc-section" id="blog-post">
+        <p class="doc-lead">Published July 18, 2026 in <a href="./index.html">Techno-nomics</a>.</p>
+        <figure class="doc-figure">
+          <img src="./assets/exploration-spend-now-to-improve-in-next-retraining/cover.png" alt="Exploration: Spend Now To Improve In Next Retraining">
+        </figure>
+
+<p>Earlier I argued that the feedback loop, not the model, is the compounding asset. But a perfectly closed loop can still starve. If the model only ever learns from what it already shows, the loop compounds a shrinking world. This piece is about the line item that keeps the world from shrinking: exploration.</p>
+
+<p><strong>Why it matters:</strong> Without exploration, popularity bias rises, new launches underperform, and eventually the marginal utility of consuming the same thing drops and customers churn.</p>
+
+<p><strong>Go back to the two restaurants from the feedback loop piece.</strong> The second one, the good one, watches what comes back to the kitchen and adjusts tomorrow's menu. Now ask: how does that restaurant ever learn that its regulars would love a dish it has never put on the menu? Watching plates only grades dishes that got served. To learn anything about the dish that was never cooked, the chef has to occasionally serve something nobody ordered, and accept that some of those plates come back untouched. That untouched plate is not a waste. It is the price of the information.</p>
+
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://www.linkedin.com/pulse/always-close-feedback-loop-machine-learning-ritvvij-parrikh-zhwvc" target="_blank" rel="noopener">Always Close The &#x27;Feedback&#x27; Loop in Machine Learning</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+
+<blockquote><strong>Exploration</strong> is serving items the model would not have shown, so the feedback loop learns something new.</blockquote>
+
+<p><strong>Watch a production system do this.</strong> When you upload a new creative, Google UAC puts it into the 'Learning Phase' and explores it aggressively while uncertainty is high. As clicks and conversions accumulate, uncertainty shrinks, and the creative is either exploited or dialed back.</p>
+
+<p>Notice the commercial architecture, though: you, the advertiser, are paying for impressions during the learning phase. Google put its exploration cost on someone else's P&amp;L. Most of us do not have that option, which is why the rest of this piece is about paying for your own.</p>
+
+<hr>
+
+<h2>When (and when not) to explore</h2>
+
+<p>The best way to explore is to spend real impressions in production. It is costly, but the model learns from data the exploit policy would never generate, escaping the degenerate feedback loop where it only ever sees what it already ranked highly. This is on-policy learning: learning from interaction with the environment rather than from a fixed dataset.</p>
+
+<p>The method applies only when three conditions hold together:</p>
+
+<ul>
+  <li>The average cost of a wrong impression is smaller than value of the information gained.</li>
+  <li>The volume of impressions is vast, so the aggregate cost of exploration is predictable.</li>
+  <li>The downside (worst case) is bounded. No single event triggers fat tail (all gains lost).</li>
+</ul>
+
+<p>Drop any one and the logic collapses:</p>
+
+<ul>
+  <li>High volume + unbounded downside = casino and you’ll hit a fat tail eventually</li>
+  <li>Low error cost + low volume = verdicts never resolve in time.</li>
+  <li>Bounded downside + high error cost = a slow bleed.</li>
+</ul>
+
+<p>Explore freely where all three conditions hold: recommender feeds, ad networks, creative rotation. The method cannot be safely applied where any term fails: fraud detection (unbounded downside, rare positives), high-LTV churn (one wrong call is a multi-year loss), loyalist conversion (expensive mistakes on a small population), and dynamic paywalling (high per-user error cost, thin volume).</p>
+
+<p><strong>Use A/B when</strong> the decision is a one-shot price or design change. Use exploration when fresh users or items keep arriving and their clickstream has not entered the feedback loop.</p>
+
+<hr>
+
+<h2>How to measure exploration</h2>
+
+<p>Treat exploration the way finance treats R&amp;D: spending today to generate an asset, in this case labeled data for a future retrain. It belongs in that mental bucket, not in the performance-drag bucket. The accounting has three layers:</p>
+
+<ul>
+  <li><strong>Cost per explore impression</strong> = (CTR_exploit − CTR_explore) × value per click</li>
+  <li><strong>Capital Allocation =</strong> set exploration to a fixed percentage of impressions.</li>
+  <li><strong>Returns =</strong> if your recommender's primary target is CTR or watch time, do not grade exploration on that metric. That is a game rigged to lose. Exploration is graded on what it discovers: time-to-first-reliable-signal for new items, improvement in catalog coverage, tail impression share, the rate at which explored items graduate into the exploit pool, and downstream, the retention of users and suppliers the head-only model was starving.</li>
+</ul>
+
+<p>For advanced setups, you can run staged expansion of exploration, where audience size grows 10x per stage but cost scales only if the item clears each gate. More on this below.</p>
+
+<hr>
+
+<h2>Methods</h2>
+
+<p>The math behind each method is table stakes; any bandits survey covers it. The Machine Learning operator decision is routing: matching the method to the surface's latency, cold-start pressure, and your team's debugging tolerance. That mapping is what this section is for.</p>
+
+<h3>Uniform Randomness</h3>
+
+<p><strong>Epsilon-greedy</strong> holds a fixed exploration slice (say, 10%) and fills it purely at random. It never learns to explore smarter, and that stupidity is its one production virtue: it is the only method on this list immune to the degenerate endpoint at the bottom of this piece. Run it as your permanent control slice, not your main policy. For the main budget, prefer uncertainty-weighted spending. Same budget, better information yield, easier meeting.</p>
+
+<h3>Uncertainty Weighted Techniques</h3>
+
+<p>Leadership wants to increase exposure of items that the recommender is down-ranking? Then use <strong>Boltzmann/Softmax.</strong> It grows exposure proportional to the recommender's score, thus reducing junk. Two limits: it handles cold-start poorly, since exposure follows the model's existing score and a brand-new item has no history to earn one, and within the set it still favors the higher-scored items.</p>
+
+<figure class="doc-figure">
+  <img src="./assets/exploration-spend-now-to-improve-in-next-retraining/img-01.png" alt="Article content">
+</figure>
+
+<h3>Techniques That Handle Cold-Start</h3>
+
+<p>For real-time surfaces like push notifications, drive targeted exploration using <strong>Upper Confidence Bound (UCB)</strong>, combining the recommendation score with a dynamic uncertainty bonus that is largest when an item has little clickstream history and shrinks automatically as impressions accumulate. The limit: it isn't suitable for daily batch pipelines, since the uncertainty bonus needs impression counts updated in near real time.</p>
+
+<figure class="doc-figure">
+  <img src="./assets/exploration-spend-now-to-improve-in-next-retraining/img-02.png" alt="Article content">
+</figure>
+
+<p>For set-and-forget slots with simple item-level CTR tracking, <strong>Thompson Sampling</strong> drives automated exploration. Each item carries a CTR estimate with an uncertainty range around it. New items have wide ranges, so they get shown; as data narrows the range, the guesses converge to true CTR and exploration fades on its own. The trade-off: it is difficult to debug. When an incident review asks 'why did the model show this item,' the honest answer is 'a draw from a distribution,' which satisfies no postmortem and no stakeholder.</p>
+
+<figure class="doc-figure">
+  <img src="./assets/exploration-spend-now-to-improve-in-next-retraining/img-03.png" alt="Article content">
+</figure>
+
+<p>To systematically drive super app feature adoption, gate exposure via <strong>staged lookalike funnels</strong> to control infrastructure costs. First, test with 100 random users against a pre-declared click threshold. Clear it, and you expand to 1,000 lookalikes of the clickers, then 10,000 lookalikes of the next batch. Declare the thresholds before the test runs; a threshold set after seeing the data is not a gate, it is a justification. Costs scale only if the feature passes the stage gate. The trade-off: high engineering complexity.</p>
+
+<figure class="doc-figure">
+  <img src="./assets/exploration-spend-now-to-improve-in-next-retraining/img-04.png" alt="Article content">
+</figure>
+
+<h3>Explicit Signal</h3>
+
+<p>Alternatively, ask users directly, via follows. It helps cold-start, but decay the declared preference as behavioral evidence accumulates.</p>
+
+<blockquote>A two-month-old follow should not outvote last week's sessions.</blockquote>
+
+<hr>
+
+<h2>Optimizing Exploration Cost</h2>
+
+<p>Optimization means how to extract more information per impression spent. Here are five levers, roughly in order of ROI.</p>
+
+<ol>
+  <li>Cold-start doesn't mean zero knowledge. Content embeddings, category CTR history, author track record, etc. give a new item a starting estimate before impression one.</li>
+  <li>Show exploration only to high-tolerance segments: heavy users, long sessions, users whose retention doesn't move on one bad impression.</li>
+  <li>Set a minimum impression floor per explored item before any verdict counts. Below the floor, a kill decision is noise wearing a dashboard.</li>
+  <li>Gate expensive features behind staged lookalike funnels (above), so exploration cost scales only with evidence.</li>
+  <li>Track verdicts on clusters, not items. If 5 items from one author/topic cluster fail, the 6th needs a smaller probe.</li>
+</ol>
+
+<blockquote>Every lever here has a degenerate endpoint where you only explore items that look like past winners, on users who forgive anything, in slots nobody sees. That's exploitation wearing exploration's badge.</blockquote>
+
+<p>Keep a small, truly random slice as the control group that tells you what the optimized system is missing.</p>
+
+<hr>
+
+<h2>Conclusion</h2>
+
+<p>A model that never shows anything unranked never learns anything new. The previous piece established that the loop, not the weights, is the compounding asset. This piece adds the constraint: the loop compounds whatever territory it covers, and coverage is bought, not free.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

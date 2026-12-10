@@ -1,0 +1,35 @@
+baseURL = "https://parrikh.com/"
+locale = "en-us"
+title = "Parrikh"
+uglyURLs = true
+enableRobotsTXT = true
+
+[params]
+  author = "Ritvvij Parrikh"
+  description = "Agent-first writings, projects, and technical documentation by Ritvvij Parrikh."
+  noindex = false
+
+[security]
+  allowContent = ["^text/html$"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[mediaTypes]
+  [mediaTypes."text/plain"]
+    suffixes = ["txt"]
+
+[outputFormats]
+  [outputFormats.LLMS]
+    mediaType = "text/plain"
+    baseName = "llms"
+    isPlainText = true
+    notAlternative = true
+  [outputFormats.LLMSFULL]
+    mediaType = "text/plain"
+    baseName = "llms-full"
+    isPlainText = true
+    notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "LLMS", "LLMSFULL"]

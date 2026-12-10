@@ -1,0 +1,102 @@
+{{- $title := .Title -}}
+{{- if not .IsHome -}}
+  {{- if and .Parent (not .Parent.IsHome) -}}
+    {{- $title = printf "%s | %s | %s" .Title .Parent.LinkTitle .Site.Title -}}
+  {{- else -}}
+    {{- $title = printf "%s | %s" .Title .Site.Title -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc := .Description | default .Site.Params.description -}}
+{{- $canonical := .Permalink -}}
+{{- $ogType := "website" -}}
+{{- if eq .Params.schema_type "BlogPosting" }}{{ $ogType = "article" }}{{ end -}}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+{{- if .Site.Params.noindex }}
+<meta name="robots" content="noindex, nofollow, noarchive">
+{{- else }}
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+{{- end }}
+<link rel="canonical" href="{{ $canonical }}">
+
+<!-- Open Graph (SEO / Social) -->
+<meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ $ogType }}">
+<meta property="og:url" content="{{ $canonical }}">
+{{- with .Params.image }}
+<meta property="og:image" content="{{ . | absURL }}">
+{{- end }}
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+{{- with .Params.image }}
+<meta name="twitter:image" content="{{ . | absURL }}">
+{{- end }}
+
+<!-- Feeds & GEO (AI Agent Discovery) -->
+{{- with .Site.Home.OutputFormats.Get "RSS" }}
+<link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }} RSS" href="{{ .Permalink }}">
+{{- end }}
+{{- with .Site.Home.OutputFormats.Get "LLMS" }}
+<link rel="alternate" type="text/plain" title="LLMs.txt (AI Agent Index)" href="{{ .Permalink }}">
+{{- end }}
+{{- with .Site.Home.OutputFormats.Get "LLMSFULL" }}
+<link rel="alternate" type="text/plain" title="LLMs Full Text (AI Agent Corpus)" href="{{ .Permalink }}">
+{{- end }}
+
+<!-- AEO: JSON-LD Structured Data -->
+{{- $author := dict "@type" "Person" "name" .Site.Params.author "url" (.Site.BaseURL) -}}
+{{- $graph := slice -}}
+{{- if .IsHome -}}
+  {{- $graph = $graph | append (dict
+    "@type" "WebSite"
+    "name" .Site.Title
+    "url" .Site.BaseURL
+    "description" $desc
+    "author" $author
+  ) -}}
+{{- else -}}
+  {{- $schemaType := .Params.schema_type | default "WebPage" -}}
+  {{- $pageSchema := dict
+    "@type" $schemaType
+    "name" .Title
+    "headline" .Title
+    "description" $desc
+    "url" $canonical
+    "author" $author
+    "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
+  -}}
+  {{- if not .Date.IsZero -}}
+    {{- $pageSchema = merge $pageSchema (dict "datePublished" (.Date.Format "2006-01-02")) -}}
+  {{- end -}}
+  {{- with .Params.image -}}
+    {{- $pageSchema = merge $pageSchema (dict "image" (. | absURL)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append $pageSchema -}}
+
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" .Site.Title "item" .Site.BaseURL) -}}
+  {{- $pos := 2 -}}
+  {{- if and .Parent (not .Parent.IsHome) -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Parent.LinkTitle "item" .Parent.Permalink) -}}
+    {{- $pos = add $pos 1 -}}
+  {{- end -}}
+  {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" $canonical) -}}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
+{{- with .Params.faqs -}}
+  {{- $qas := slice -}}
+  {{- range . -}}
+    {{- $qas = $qas | append (dict
+      "@type" "Question"
+      "name" .q
+      "acceptedAnswer" (dict "@type" "Answer" "text" .a)
+    ) -}}
+  {{- end -}}
+  {{- $graph = $graph | append (dict "@type" "FAQPage" "mainEntity" $qas) -}}
+{{- end -}}
+{{- $ld := dict "@context" "https://schema.org" "@graph" $graph -}}
+<script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>

@@ -1,0 +1,23 @@
+{{ define "main" }}
+<article>
+  <div class="doc-sticky-header">
+    <h1 class="doc-title-h1">
+      {{- if .Params.collapsible }}
+      <button type="button" class="doc-toc-trigger" id="doc-toc-trigger" aria-expanded="false" aria-controls="doc-toc-overlay">
+        <span class="doc-toc-icon" aria-hidden="true">&#9776;</span>
+        <span>{{ .Params.heading | default .Title }}</span>
+      </button>
+      {{- else }}
+      <span>{{ .Params.heading | default .Title }}</span>
+      {{- end }}
+    </h1>
+    {{- if .Params.collapsible }}
+    <nav class="doc-scroll-crumb" id="doc-scroll-crumb" aria-label="Current section"></nav>
+    {{- end }}
+  </div>
+
+  <section class="doc-section" id="{{ .Params.doc_id | default "doc-content" }}">
+    {{ .Content }}
+  </section>
+</article>
+{{ end }}

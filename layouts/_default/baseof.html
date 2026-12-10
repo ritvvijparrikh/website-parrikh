@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {{- partial "seo.html" . }}
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="/style/style.css">
+  {{- if .Params.read_n_cut_demo }}
+  <link rel="stylesheet" type="text/css" href="/style/read-n-cut-demo.css">
+  {{- end }}
+  {{- if .Params.collapsible }}
+  <script src="/scripts/collapsible-headings.js" defer></script>
+  {{- end }}
+  {{- if .Params.read_n_cut_demo }}
+  <script src="/scripts/read-n-cut-demo.js" defer></script>
+  {{- end }}
+</head>
+<body>
+  {{- partial "audience-notice.html" . }}
+  {{- if not .IsHome }}
+  <header class="header">
+    <nav class="navigation" aria-label="Breadcrumb">
+      <div id="navigation-left">
+        <a href="/index.html"><b>Parrikh</b></a> /
+        {{- if and .Parent (not .Parent.IsHome) }}
+        <a href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a> /
+        {{- end }}
+      </div>
+    </nav>
+  </header>
+  {{- end }}
+
+  <main class="wrapper">
+    <div class="container">
+      {{- block "main" . }}{{- end }}
+    </div>
+  </main>
+</body>
+</html>

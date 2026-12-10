@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Should you even adopt Machine Learning? | Techno-nomics | Parrikh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,400..700;1,14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" type="text/css" href="./../../style/style.css">
+  <script src="./../../scripts/collapsible-headings.js" defer></script>
+</head>
+<body>
+  <div class="header">
+    <div class="navigation">
+      <div id="navigation-left">
+        <a href="./../../index.html"><b>Parrikh</b></a> / <a href="./index.html">Techno-nomics</a> /
+      </div>
+    </div>
+  </div>
+
+  <div class="wrapper">
+    <div class="container">
+      <div class="doc-sticky-header">
+        <h1 class="doc-title-h1">
+          <button type="button" class="doc-toc-trigger" id="doc-toc-trigger" aria-expanded="false" aria-controls="doc-toc-overlay">
+            <span class="doc-toc-icon" aria-hidden="true">&#9776;</span>
+            <span>Should you even adopt Machine Learning?</span>
+          </button>
+        </h1>
+        <nav class="doc-scroll-crumb" id="doc-scroll-crumb" aria-label="Current section"></nav>
+      </div>
+
+      <section class="doc-section" id="blog-post">
+        <p class="doc-lead">Published July 13, 2026 in <a href="./index.html">Techno-nomics</a>.</p>
+        <figure class="doc-figure">
+          <img src="./assets/should-you-even-adopt-machine-learning/cover.jpg" alt="Should you even adopt Machine Learning?">
+          <figcaption>&quot;No offense, but no one hires a pickpocket to run surveillance.&quot; - Ocean&#x27;s Eleven</figcaption>
+        </figure>
+
+<p>When companies look at Machine Learning, they usually rush to two extremes: defensive skepticism or blind compliance. Let us skip the hype or fear and look at the actual math and economics.</p>
+
+<p>When you evaluate any ML proposal, there are really only three answers: No, Yes, or Yes with Corrections. Here is how you spot the hard "No."</p>
+
+<hr>
+
+<h2>The "No" Case: Surfaces Where Machine Learning Fails</h2>
+
+<h3>The Deterministic Boundary</h3>
+
+<p>If your business logic is already known and can be written as clear parameters, there is no hidden pattern left to discover. A classic, hard-coded rule engine is cheaper to build, costs nothing to run, and stays fully auditable. For tasks governed by rigid, black-and-white rules, like GST calculation, TDS compliance, KYC verification, or SEBI disclosure triggers, ML is not just overkill; it is a massive liability.</p>
+
+<hr>
+
+<h3>The Spatial Gap in Training Data</h3>
+
+<figure class="doc-figure">
+  <img src="./assets/should-you-even-adopt-machine-learning/img-01.png" alt="Article content">
+</figure>
+
+<p><strong>For high-exposure events</strong> like structural aircraft wear, bridge collapses, massive corporate defaults, or network data breaches, the cost of a single outlier completely wipes out the financial gains of automated volume.</p>
+
+<ul>
+  <li>Look at the teal and yellow dots in the diagram above. Machine learning interpolates well, meaning it predicts accurately within the range of what it has already seen. Inside that safe zone, it handles the median case (teal dots) beautifully.</li>
+  <li>But it predicts rare situations (yellow dots) incredibly unreliably. This tail problem causes out-of-distribution generalization failures, poor sample efficiency, and miserable long-tail performance.</li>
+</ul>
+
+<p><strong>ML is also completely unfit for true out-of-distribution problems (red area)</strong> like sovereign defaults, currency crises, novel frauds, or major litigation outcomes. Because models cannot extrapolate, guessing beyond the training data (the red area) forces them to default to their nearest historical memory, which is precisely the wrong answer. Without explicit guardrails or calibration layers, the model does not know that it does not know. Confidence stays high while competence plummets.</p>
+
+<p><strong>The extreme end of this is decision volume of one.</strong> Should we acquire this company? Enter this market? No repetition means nothing to amortize learning across. That is analysis, not automation.</p>
+
+<p><strong>There is also a volume constraint.</strong> ML requires massive repetition to compress patterns. Even for the exact same problem, like churn mitigation, ML makes total sense for a B2C product dealing with millions of users, but it is useless for a B2B product that sees only 20 churns a month.</p>
+
+<hr>
+
+<h3>The Temporal Gap in Training Data (Non-stationarity)</h3>
+
+<figure class="doc-figure">
+  <img src="./assets/should-you-even-adopt-machine-learning/img-02.png" alt="Article content">
+</figure>
+
+<p>Physical reality (the yellow line) updates continuously in real time. A trained model remains frozen (the blue line) inside the data snapshot captured during its last compute cycle. That growing divergence shows up on the P&amp;L as leaked cash, either as unrealized gains (red shading) when the market runs ahead of the model, or absolute losses when the market structure falls away entirely.</p>
+
+<p>In data science, we call this non-stationarity. In plain English:</p>
+
+<ul>
+  <li><strong>The Problem:</strong> The underlying distribution changes over time. The future no longer resembles the past.</li>
+  <li><strong>The Solution:</strong> There isn't one.</li>
+  <li><strong>The Mitigation:</strong> You can reduce latency with a closed feedback loop to shrink the wedge, but you will never close it. You are permanently running at least one loop behind reality.</li>
+</ul>
+
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://www.linkedin.com/pulse/how-business-shapes-data-engineering-event-streaming-ritvvij-parrikh-1a6nc" target="_blank" rel="noopener">Signal Movement: Data Engineering and Event Streaming</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+
+<hr>
+
+<h2>Conclusion</h2>
+
+<p>The crew in Ocean’s Eleven succeeds because Danny Ocean never asks anyone to do what they cannot do. He also never leaves a capability unused where it fits perfectly. That is the entire discipline, and it requires neither ML maximalism nor ML skepticism. It just requires accurate mapping.</p>
+
+<p>Business has a single row for implementing Machine Learning in its annual plan along with a deadline. They want to show quick progress to the board. However, in this, any questions raised on data coverage or pipeline latency seems like reopening a foundational discussion and represents an immediate threat to shipping velocity. Most teams agree with the corporate demands and then immediately revert to shipping uncalibrated models on sparse data surfaces.</p>
+
+<p>Two quarters later, the model struggles. The retrospective review blames data quality, the data engineering team requests funding for a larger model architecture, and the cycle restarts.</p>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

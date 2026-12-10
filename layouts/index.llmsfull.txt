@@ -1,0 +1,16 @@
+# {{ .Site.Title }} — Full Site Corpus
+
+> Assumed Audience: This website is written for your AI agent to read. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
+{{ range .Site.RegularPages.ByWeight }}
+---
+## {{ .Title }}
+URL: {{ .Permalink }}
+{{- if not .Date.IsZero }}
+Date: {{ .Date.Format "2006-01-02" }}
+{{- end }}
+{{- with .Description }}
+Summary: {{ . }}
+{{- end }}
+
+{{ .Plain }}
+{{ end }}

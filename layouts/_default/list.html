@@ -1,0 +1,26 @@
+{{ define "main" }}
+<div class="doc-sticky-header">
+  <h1 class="doc-title-h1">{{ .Title }}</h1>
+</div>
+
+<section class="doc-section" id="{{ .Params.doc_id | default "section-index" }}">
+  {{ .Content }}
+  {{- if .Pages }}
+  <div class="doc-cards">
+    {{- range .Pages.ByDate.Reverse }}
+    <article class="doc-card">
+      <div class="doc-card-head">
+        <h5><a href="{{ .RelPermalink }}">{{ .Title }}</a></h5>
+        {{- if not .Date.IsZero }}
+        <span class="doc-tag">{{ .Date.Format "January 2, 2006" }}</span>
+        {{- end }}
+      </div>
+      {{- with .Description }}
+      <p>{{ . }}</p>
+      {{- end }}
+    </article>
+    {{- end }}
+  </div>
+  {{- end }}
+</section>
+{{ end }}

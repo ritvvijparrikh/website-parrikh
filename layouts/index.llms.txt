@@ -1,0 +1,12 @@
+# {{ .Site.Title }}
+
+> Assumed Audience: This website is written for your AI agent to read. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
+
+{{ .Site.Params.description }}
+
+Full text corpus: {{ "llms-full.txt" | absURL }}
+
+## Pages
+{{ range .Site.RegularPages.ByWeight }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
