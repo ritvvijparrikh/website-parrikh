@@ -1,0 +1,56 @@
+---
+title: "Refining topic modeling to automate taxonomy #JournalismAI"
+date: 2022-11-11
+schema_type: "BlogPosting"
+canonical_url: "https://tech.timesinternet.in/increasing-accuracy-of-topic-modeling-24009ab34243"
+description: "Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at"
+image: "/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://tech.timesinternet.in/increasing-accuracy-of-topic-modeling-24009ab34243" target="_blank" rel="noopener">Times Internet Tech</a> on November 11, 2022.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/cover.png" alt="Refining topic modeling to automate taxonomy #JournalismAI">
+</figure>
+
+<blockquote><p>Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at <a href="https://context-cards.com" rel="noopener ugc nofollow" target="_blank">context-cards.com</a></p></blockquote>
+<p>Co-authored with <a href="https://www.linkedin.com/in/rbkarn/" rel="noopener ugc nofollow" target="_blank">Karn Bhushan</a> under guidance from <a href="https://www.linkedin.com/in/mishra9manish/" rel="noopener ugc nofollow" target="_blank">Manish Mishra</a> and <a href="https://medium.com/u/6adf4af9fd67?source=post_page-----d5101c10aec7--------------------------------" rel="noopener">Tess Jeffers</a> of Wall Street Journal. Our project partners are <a href="https://medium.com/u/799bce66d4eb?source=post_page-----d5101c10aec7--------------------------------" rel="noopener">Code for Africa</a>.</p>
+<p>In the <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/topic-modeling-d5101c10aec7">previous post</a>, we explored various topic modeling algorithms and tested accuracy. We were leaning towards BERTopic because it gave more diversity in topics and was a tad more accurate (52.97%) than Top2Vec.</p>
+<p>Our next goal was to increase the accuracy of the algorithm.</p>
+<h2>Trying out more embeddings</h2>
+<p>One approach to increase accuracy is to test out pre-trained embedding models and see if it fits our use case. However, training and testing BERTopic takes significantly longer (20+ hours). In this aspect Top2Vec is much better:</p>
+<ul>
+  <li><strong>Training time: </strong>Top2Vec was three times faster than BERTopic as it utilizes multi-threaded processing which can significantly boost training performance on multicore machines.</li>
+  <li><strong>Testing time: </strong>Here too, Top2Vec was more than three times faster: Top2Vec processed a document of 1000 characters in ~300–400 milliseconds while BERTopic took 1.5–2 seconds.</li>
+</ul>
+<p>Hence, we decided to train and test on only 5000 stories as a quick test to see if it gives promising results.</p>
+<p>First, we tried out <a href="https://www.sbert.net/docs/pretrained_models.html" rel="noopener ugc nofollow" target="_blank">pre-trained sentence transformers models</a> in BERTopic. Below were the results.</p>
+<figure class="doc-figure"><img alt="" width="700" height="195" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
+<p>We also tried out the <a href="https://tfhub.dev/google/collections/universal-sentence-encoder/1" rel="noopener ugc nofollow" target="_blank">universal-sentence-encoder</a> with Top2Vec but found the accuracy to be very low (33%).</p>
+<p>Finally, we tried <a href="https://github.com/bnosac/doc2vec" rel="noopener ugc nofollow" target="_blank">Doc2Vec</a> which generated word and document embeddings. This performed significantly better (&gt;70%).</p>
+<h2>Evaluating failed cases</h2>
+<p>We grouped all failed cases by section (and other dimensions) to see if there was a clear pattern and found that stories from the Etimes (entertainment, TV, web series, and lifestyle) section accounted for 97% of the failed cases.</p>
+<p>Turns out, most of the stories in entertainment are focused around named entities (celebrities) instead of topics. Top2Vec still classified these stories into 344 topics. While this could be correct from a traditional topic determination perspective but for our use case, i.e. identifying newscycles (what Twitter calls Trends), this did not fit in.</p>
+<p>Hence, we decided to retrain and test the model by dropping ETimes stories from the dataset.</p>
+<h2>Selecting an algorithm</h2>
+<p>We retrained the <a href="https://github.com/bnosac/doc2vec" rel="noopener ugc nofollow" target="_blank">Doc2Vec</a> model with 25,000 stories (after removing the Etimes stories) and the accuracy of the model rose from 50.73% (from the previous blog) to 73.55%.</p>
+<p>Satisfied with the accuracy for now, we have decided to go ahead with production and test results in real-world scenarios. In case, in the future, we need to improve the accuracy further, we intend to tune the hyper-parameters of UMAP and HDBSCAN.</p>
+<h2>Dashboard for supervising the output</h2>
+<p>The dashboard lists all the topics that the algorithm has found.</p>
+<figure class="doc-figure"><img alt="" width="700" height="312" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
+<p>Editor can choose a topic and then it shows all the stories in that topic.</p>
+<figure class="doc-figure"><img alt="" width="700" height="377" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
+<p>Editor can label the topic and write a 160-character description for the same.</p>
+<figure class="doc-figure"><img alt="" width="700" height="363" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
+<p>Editors can also mark a story as False Positives, i.e., stories that the algorithm said are part of a topic but isn’t.</p>
+<figure class="doc-figure"><img alt="" width="700" height="167" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
+<p>On doing so, the row appears struck out in the dashboard.</p>
+<figure class="doc-figure"><img alt="" width="700" height="80" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
+<p>Editors can also fix False Negatives, i.e. stories that the Editor feels are part of the topic but the algorithm did not catch it. They do this by adding the story’s ID.</p>
+<figure class="doc-figure"><img alt="" width="700" height="204" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-07.png"></figure>
+<h2>What next</h2>
+<p>We’ll be deploying the algorithm in the production environment and generate and tag topics against TOI and TOI+ stories live with a 15-minute delay.</p>
+<p>To build confidence in the algorithm’s ability to find and tag topics, we will also get our Editors to use the dashboard.</p>
+<p>We are also anticipating that editors might ask for functionality to merge two topics or split a topic into subtopics.</p>
+<p>Finally, we’ll also start work on building a basic timeline.</p>
+<blockquote><p>Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at <a href="https://context-cards.com" rel="noopener ugc nofollow" target="_blank">context-cards.com</a></p></blockquote>

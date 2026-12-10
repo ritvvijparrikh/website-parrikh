@@ -11,7 +11,8 @@
   {{- if .Params.read_n_cut_demo }}
   <link rel="stylesheet" type="text/css" href="/style/read-n-cut-demo.css">
   {{- end }}
-  {{- if .Params.collapsible }}
+  {{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
+  {{- if and .Params.collapsible (not $isEssay) }}
   <script src="/scripts/collapsible-headings.js" defer></script>
   {{- end }}
   {{- if .Params.read_n_cut_demo }}
@@ -24,9 +25,17 @@
   <header class="header">
     <nav class="navigation" aria-label="Breadcrumb">
       <div id="navigation-left">
-        <a href="/"><b>Parrikh</b></a> /
-        {{- if and .Parent (not .Parent.IsHome) }}
-        <a href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a> /
+        {{- if .Params.breadcrumbs }}
+          <a href="/"><b>Home</b></a>
+          {{- range .Params.breadcrumbs }} / <a href="{{ .url }}">{{ .title }}</a>{{- end }} /
+        {{- else }}
+          {{- range .Ancestors.Reverse }}
+            {{- if .IsHome }}
+              <a href="/"><b>Home</b></a> /
+            {{- else }}
+              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> /
+            {{- end }}
+          {{- end }}
         {{- end }}
       </div>
     </nav>

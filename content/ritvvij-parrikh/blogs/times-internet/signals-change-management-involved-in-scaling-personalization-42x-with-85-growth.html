@@ -1,0 +1,113 @@
+---
+title: "Signals: Change management involved in scaling personalization 42x with 85% growth in CTR"
+date: 2023-03-31
+schema_type: "BlogPosting"
+canonical_url: "https://tech.timesinternet.in/change-management-4eb1e4bc4e60"
+description: "In the previous blog, we introduced the Signals personalization product. So far, we had implemented Signals on TOI Plus, which is a startup product within..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://tech.timesinternet.in/change-management-4eb1e4bc4e60" target="_blank" rel="noopener">Times Internet Tech</a> on March 31, 2023.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/cover.png" alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR">
+</figure>
+
+<p>Co-authored with <a href="https://medium.com/u/3614878a25ac?source=post_page---user_mention--4eb1e4bc4e60------------------------------------------" rel="noopener" target="_blank">Ashish Jaiswal</a>, <a href="https://www.linkedin.com/in/mishra9manish/" rel="noopener ugc nofollow" target="_blank">Manish Mishra</a>, <a href="https://www.linkedin.com/in/fanendra-nath-tripathi-2b783715/" rel="noopener ugc nofollow" target="_blank">Fanendra Tripathi</a>, and <a href="https://www.linkedin.com/in/prafulla-gupta-a75415a/" rel="noopener ugc nofollow" target="_blank">Prafulla Gupta</a>.</p>
+<p>In the <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/signals-1-a74eeaaa7fad">previous blog</a>, we introduced the Signals personalization product. So far, we had implemented Signals on <a href="http://timesofindia.indiatimes.com/toi-plus" rel="noopener ugc nofollow" target="_blank">TOI Plus</a>, which is a startup product within TOI. After demonstrating an increase in CTR (click through rate), our next goal was to onboard various stakeholders to further scale personalization.</p>
+<p>The leaders at Times Internet are managing an already successful product. Times Internet (TIL) is currently ranked number one in Comscore’s news category in India, with a 28-month average monthly active user (MAU) of 355 million from September 2020 to December 2022. According to Comscore, the number two in the same category would need to grow by 74% to catch up with Times Internet.</p>
+<p>Personalization could help to further widen this gap. However, rolling out personalization is a disruptive change that challenges the status quo, and hence resistance to change is natural. In this blog, we will discuss how we worked to alleviate the concerns and fears of each stakeholder while proving that the upside was worth the change.</p>
+<h2>Proving the business case</h2>
+<p>The easiest way to onboard stakeholders is to demonstrate a significant increase in outcomes that could move the needle in the upcoming financial year’s annual operating plan (AOP) without significantly increasing costs.</p>
+<h3>Desirable: Worthy alternative to consider</h3>
+<p>Most new growth options would require substantial new investment. In contrast, personalization can increase the number of pageviews per session, and consequently impressions and revenue, without acquiring new users.</p>
+<h3>Feasible: We can provide immediate growth on the most valuable cohort</h3>
+<p>The team rushed to prove substantial CTR growth by rolling out to the most valuable cohort of users before April 1, 2023 (start of the next financial year 23–24): all users on TOI’s website (the biggest segment) consuming hard news (which has a higher eCPM than entertainment) in article format (the most ad-dense template).</p>
+<p>This entailed scaling up by a factor of 42. On this cohort, we achieved a CTR growth of approximately 85%.</p>
+<p>Here’s how we calculated the growth:</p>
+<ul>
+  <li>There are three components to CTR: real estate, algorithmic feed, and the design of the widget. We had to prove growth on the algorithmic feed component.</li>
+  <li>The CTR of the widget when a default algorithm is served provides a baseline for the real estate component of the widget’s CTR potential.</li>
+  <li>The CTR of the same widget when the personalization algorithm is served demonstrates the uplift that the algorithm provides, above and beyond the real estate component of the widget’s CTR.</li>
+</ul>
+<figure class="doc-figure"><img alt="" width="700" height="207" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-01.png"></figure>
+<h3>Viable: There is sufficient room to grow the outcome (pageviews)</h3>
+<p>There is immense scope to increase CTR:</p>
+<ul>
+  <li>We’ve still not re-ranked personalization with a CTR maximization algorithm.</li>
+  <li>We’ve still not added similar stories to the feed.</li>
+  <li>We’ve still not removed low shelf-life stories and added long shelf-life stories from the model.</li>
+  <li>We’ve still not personalized by single-sign on.</li>
+  <li>Additionally, data quality and tracking issues persist. Fixing those itself would reduce unrealized pageviews. More on this later.</li>
+</ul>
+<p>There is immense scope to increase coverage by adding personalization to more templates (articles, videos, live blogs, photo stories, etc.), products (ETimes, Gadgets Now, etc.), channels (push notifications, newsletters), and platforms (mobile apps and AMP).</p>
+<h3>It won’t burn a hole in our pockets</h3>
+<p>We were extremely aware that news media doesn’t have a high ARPU (average revenue per user), i.e., news products have high users but low revenue per user. It was important that we balance infrastructure costs and accuracy of the AI models. Hence:</p>
+<ul>
+  <li>The collaborative filtering model uses only two data points: user ID and story ID, and no other story or user-level information.</li>
+  <li>TOI actively uses Google Analytics. Yet, we retooled from the ground up to warehouse our clickstream data internally.</li>
+  <li>To reduce server costs, most media stacks serve pre-prepared web pages to millions of daily users from a CDN. Hence, the personalization algorithms retrain with new clickstream history only once every 30 minutes. Between these times, all API calls are cached.</li>
+  <li>Even though we are personalizing for everyone right now, we built in the ability within the architecture to personalize only for certain segments of the audience.</li>
+</ul>
+<h3>It won’t negatively impact existing major channels</h3>
+<p>Search engines are a major source of traffic for news websites in India, and SEO has become increasingly sophisticated over the years. Therefore, it was important for us to implement personalization in a way that did not negatively impact web vitals. Hence, we server-side render a default feed that is SEO-friendly and then replace the stories on client-side with a personalized feed.</p>
+<figure class="doc-figure"><img alt="" width="700" height="393" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-02.png"><figcaption><em>Reuters Institute 2022 Digital News Report</em></figcaption></figure>
+<h2>Beyond technology: Owning the outcome</h2>
+<p>The data pipeline powering personalization is vast and fragile, and any technical failure in any part of the pipeline will directly and immediately impact the business outcome. Decoupling the two wasn’t feasible.</p>
+<figure class="doc-figure"><img alt="" width="700" height="532" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-03.png"><figcaption>Data Pipelines can be FRAGILE</figcaption></figure>
+<p>For example:</p>
+<p>1- Bugs in the front-end code were counting failure as success, which incorrectly inflated the denominator of personalization CTR.</p>
+<p>2- A bug in the front-end resulted in a drastic rise in the default percentage (yellow area), causing a drop in CTR and thus an increase in unrealized business potential.</p>
+<figure class="doc-figure"><img alt="" width="700" height="173" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-04.png"><figcaption>What our mornings look like</figcaption></figure>
+<p>3- A data pipeline broke, resulting in an increase in the number of buggy algorithms being served. Luckily, even in this buggy scenario, the CTR of the originally intended algorithm (red line) is still higher than the other incorrect algorithm, which further validates our original choices.</p>
+<figure class="doc-figure"><img alt="" width="700" height="127" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-05.png"></figure>
+<p>Therefore, we decided to own the business outcome and abstract away the technical nuance from other teams, irrespective of the channel and sub-product.</p>
+<h2>Minimizing impact on other stakeholders</h2>
+<p>To onboard various stakeholders, we ensured Signals handled nuances that they care about.</p>
+<h3>Product</h3>
+<p>TOI consists of many sub-products. We knew that we would have to support multiple AI models - each optimizing for a different metric that each of the sub-products cared about. Hence, from day 0, we launched with three AI models:</p>
+<ul>
+  <li>The first was to recommend TOI content to non-subscribers (toiRecirculation1).</li>
+  <li>The second was to recommend TOI+ content to non-subscribers to drive conversions (plusConversion1).</li>
+  <li>The final was to recommend TOI+ content to subscribers to drive retention (plusRetention2).</li>
+</ul>
+<p>Over the years, each of the product managers has baked in business rules that they’ve painstakingly discovered. We couldn’t add these heuristics to the AI models, albeit the models won’t self-learn. Hence we added a business logic layer on top of the AI models. For example, this layer right now mixes and serves different models in unique ratios to different audiences to optimize CTR.</p>
+<p>Finally, we built detailed live-updating dashboards for each product manager so they can transparently track the impact on their respective domains. We initially built dashboards in Streamlit but eventually decided to adopt Metabase because:</p>
+<ul>
+  <li>It is more elegant and seems less intimidating.</li>
+  <li>Each of the sub-queries has been recorded as Snippets (human-readable pseudocode), allowing for transparent review of SQL queries powering the dashboards.</li>
+</ul>
+<h3>Design</h3>
+<p>On the UX front, personalization did not add to the visual or cognitive clutter of audiences:</p>
+<ul>
+  <li>We decided not to build a ‘Follow’ button because followership (explicit signals) needs to be cold-started. Additionally, the user might not know everything that we offer and hence might not follow the right topics or authors.</li>
+  <li>We also did away with providing multiple widgets (fragmented choice) and focused on providing one widget with stories that had the highest probability of clicking. Eventually, the goal is to do away with all non-SEO and non-revenue widgets.</li>
+</ul>
+<p>From a UI perspective, we take ownership of all front-end components where the personalization algorithm is served. Given that, we do not encourage building custom UI designs for components that do the same job.</p>
+<ul>
+  <li>However, if we collectively decide that custom designs are required, then the architecture of each of the components supports skinning, i.e., custom UI on the same component.</li>
+</ul>
+<h3>Editorial</h3>
+<p>Today, the onus of setting the homepage is with the editorial team. In principle, the personalization algorithm automates a part of editorial judgment. Instead of going after the homepage, we started with personalizing a small widget at the bottom of the article show page - typically a neglected area.</p>
+<p>Once we prove CTR and maturity of the algorithm, we’ll ask for space in areas that editorial teams actively maintain.</p>
+<h2>Outcome</h2>
+<p>With over few hundred thousand impressions daily, below is the performance of Signals:</p>
+<ul>
+  <li>For Logged out non-subscribers, personalization sustains a CTR of 2.11% on TOI content and 7.71% on TOI+ content.</li>
+  <li>For Logged in non-subscribers, personalization sustains a CTR of 2.49% on TOI content and 7.39% on TOI+ content.</li>
+  <li>For Subscribers, personalization sustains a CTR of 2.97% on TOI content and 9.73% on TOI+ content.</li>
+</ul>
+<p>And before we sign off, the customary hiring plug - We have openings for data scientists (AI/ML). DM open <a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank">@ritvvijparrikh</a>.</p>
+<p><strong>Credits:</strong></p>
+<ul>
+  <li><strong>Algorithm:</strong> Karn Bhushan, Manish Mishra, Tushar Prasad</li>
+  <li><strong>Backend For Frontend:</strong> Afzal Lakdawala, Harsh Goyal</li>
+  <li><strong>Data systems:</strong> Anshul Shrivastava, Gautam Tyagi, Prafulla Gupta, Praveen Singh</li>
+  <li><strong>Frontend:</strong> Akash Ingole, Sanjeev Kotnala, Shaleen Jain, Ronak Bhandari</li>
+  <li><strong>Middleware: </strong>Fanendra Tripathi, Kulbhushan Pandey, Praveen Singh, Shrikant Pachauri</li>
+  <li><strong>Product Analytics: </strong>Vivek Phuloria</li>
+  <li><strong>Product Owner: </strong>Manish Raghav</li>
+  <li><strong>Product Manager: </strong>Ritvvij Parrikh</li>
+  <li><strong>Program Management:</strong> Areeba Falak, Sachin Gupta</li>
+  <li><strong>Quality Control:</strong> Amit Monga, Archit Sharma, Ishita Rawat, Neha Singhal</li>
+</ul>

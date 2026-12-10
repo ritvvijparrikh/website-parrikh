@@ -1,0 +1,110 @@
+---
+title: "Evals to Improve Consistency in LLM-based Classification"
+date: 2025-10-28
+schema_type: "BlogPosting"
+canonical_url: "https://www.linkedin.com/pulse/evals-improve-consistency-llm-based-classification-timesinternet-9gnwc/"
+description: "LLMs are powerful but inherently non-deterministic. Their variability can introduce engineering and product risks. In sensitive areas like news..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/evals-improve-consistency-llm-based-classification-timesinternet-9gnwc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on October 28, 2025.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/cover.png" alt="Evals to Improve Consistency in LLM-based Classification">
+</figure>
+
+<p><strong>Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a></p>
+<p><strong>Co-Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a></p>
+<p>LLMs are powerful but inherently non-deterministic. Their variability can introduce engineering and product risks. In sensitive areas like news distribution or editorial judgement, even small inconsistencies can affect user trust and brand reputation.</p>
+<p>This post explains how we improved consistency in one of our key systems - the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/"><strong>Editorial Judgement Agent</strong></a> - by building a systematic evaluation framework that strengthens editorial decision-making.</p>
+<hr>
+<h2>Problem</h2>
+<p>As a team, we have been building Machine Learning models for over 3 years now. However, using LLMs in production almost feels like writing fragile rule engines. Here’s why:</p>
+<p><strong>How to converge? </strong>Unlike in ML, there is no native convergence loop - no loss function, no backpropagation, no built-in feedback loop - so improvement requires external scaffolding.</p>
+<p><strong>How to bring in reproducibility?</strong> Outputs from LLMs keep varying. Output of the same prompt in the same (minor version) model can vary across runs. Behind the scenes, the LLM provider can do minor upgrades within the same major model. For example, foundation model providers roll out several minor upgrades to specific models. Switching across major versions? The risk increases.</p>
+<p><strong>How to optimize across iterations?</strong> Iteration of the prompts is inevitable. As requirements evolve or as editors cover new niches, we might have to expand the prompt to handle more scenarios. However, there is a tendency of prompt writers to overfit to narrow test data. Changes might break regression scenarios. Finally, small prompt changes cascade globally, breaking prior assumptions like brittle glue code.</p>
+<p><strong>How to maintain it?</strong> As the prompt grows, it becomes harder and harder to debug, reason, or refactor. Finally, fixes are fragile. You patch one issue, and some other regression scenarios break.</p>
+<h3>Why it matters</h3>
+<p>In editorial contexts, inconsistent model behaviour can lead to systematic errors that are difficult to trace. The <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/"><strong>Editorial Judgement Agent</strong></a> underpins several downstream systems - from algorithmic feeds to push notifications - where precision and transparency are essential. Ensuring auditability and traceability helps maintain editorial consistency and user trust.</p>
+<hr>
+<h2>A quick note on Evals</h2>
+<p>Evals defines systematic estimation of application quality. The goal isn’t to be deterministic but to be systematic in continuously improving. There are three parts to building evals:</p>
+<ul>
+  <li><strong>Labeled dataset</strong>: Evals require domain knowledge and taste. This is requirements-writing as much as QC. It forces clarity on what “acceptable” means.</li>
+  <li><strong>Iteration Loop: </strong>Once an eval fails, we have to look at the output from LLMs, notice what feels off, and then make changes to the prompt or system to fix it.</li>
+  <li><strong>Measurements:</strong> Without measurement, iteration is blind. Evals give a trend of whether product quality is improving.</li>
+</ul>
+<hr>
+<h2>Evals for Editorial Judgement Agent</h2>
+<h3>Decomposition for Auditability</h3>
+<p>We broke the monolith prompt into more than sixteen discrete, observable variables. Each variable is independently testable and auditable, which localizes failure, reduces variance, and keeps reasoning legible. It also made the prompt maintainable and cheaper to evolve.</p>
+<h3>Avoiding Combinatorial Explosion</h3>
+<p>These sixteen variables are stitched together into a sequential pipeline. This creates hierarchical epistemic layering: higher-variance variables rest on auditable primitive variables rather than opaque end-to-end inference.</p>
+<p>Image below shows how each variable’s prompt is dependent on other variables.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-01.png" loading="lazy" alt="Article content">
+</figure>
+<h3>Class Design for Control</h3>
+<p>We recognize that news and journalism use cases, especially cultural and political, are subjective in nature. Accuracy cannot be measured only in accuracy terms. Hence, each of the valid values has three checks:</p>
+<p>The eval checks each of the 16 variables for:</p>
+<ul>
+  <li>“Accurate” for exact matches. For the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/">Editorial Judgement Agent</a>, accurate values represent the editor’s choice.</li>
+  <li>“Acceptable” for near-matches. For the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/">Editorial Judgement Agent</a>, these values are editorially okay and give a slightly less than desirable judgement.</li>
+  <li>“Not acceptable” for failures. For the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/">Editorial Judgement Agent</a>, these values are absolutely unacceptable.</li>
+</ul>
+<p>This decision influenced our class design. Class design was engineered to minimize ambiguity and enforce control over LLM outputs:</p>
+<ul>
+  <li>All classes were mutually exclusive and collectively exhaustive to prevent overlap or omission.</li>
+  <li>Edge cases were handled through manual override rules and conflict-resolution logic, avoiding reliance on probabilistic inference.</li>
+  <li>Classification followed either a “best fit” strategy or sequential matching, stopping at the first valid match to reduce noise.</li>
+  <li>All class names were in snake_case to eliminate string-matching errors during post-processing.</li>
+  <li>Class names were semantically grouped to allow fuzzy rule logic - for example, using prefixes like “yes_1”, “yes_2”, “yes_3” enabled partial matches while retaining intent.</li>
+  <li>To ensure the LLM returns only one of the approved valid values, we enforce tool calls using enums.</li>
+</ul>
+<h3>Maintaining Deterministic FallBacks Outside of LLM</h3>
+<p>The final decision on whether a story appears in a feed is made through deterministic logic implemented outside the LLM. These checks aggregate multiple model signals but keep editorial authority with human editors.</p>
+<h3>Measures for each variable and each valid value</h3>
+<p>Based on the nature of the classification variable, each one has a different accuracy and acceptable benchmark.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-02.png" loading="lazy" alt="Article content">
+</figure>
+<p>Each variable has 2-30 different valid values. We generate an accuracy, acceptable, and not acceptable score per valid value. This tells us what we need to improve on.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-03.png" loading="lazy" alt="Article content">
+</figure>
+<h3>Debugging and Traceability</h3>
+<p>To accelerate correction cycles, each variable produces structured reasoning traces. Editors can review these traces to see where the model inferred or skipped logic. Cross-variable correlations help identify hidden dependencies - for example, when changes in one classification disproportionately affect another. This leads to targeted refactors rather than blind prompt iteration.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-04.png" loading="lazy" alt="Article content">
+</figure>
+<h3>Measuring Precision</h3>
+<p>We need to measure how stable the predicted output is across multiple LLM calls.</p>
+<p><strong>Why it matters:</strong> This happens because the output of LLM models are not deterministic intrinsically. Additionally, if our instructions are vague/contradictory, it might interpret it differently across 2 iterations, hence creating a divergence in the output. The model also becomes less deterministic as we increase the temperature of the model.</p>
+<p>Here’s how:</p>
+<ul>
+  <li><strong>Flip rate:</strong> % of outputs that change across reruns.</li>
+  <li><strong>Flip rate acceptable:</strong> % of outputs drifting beyond acceptable thresholds.</li>
+  <li><strong>Temperature sweeps:</strong> Identify stability vs. accuracy sweet spots.</li>
+</ul>
+<p>By quantifying stability, we reduce the product risk of drift across environments or model upgrades.</p>
+<h3>Coverage of labeled data</h3>
+<p>But building labeled datasets is costly (editor time + API runs). The product question is: how much is enough?</p>
+<p>Data scientists can guide how many examples are required to estimate accuracy with the desired confidence. But instinctively, the labeled dataset must cover as many editorial use cases as possible. Additionally, as we discover edge cases, we add more labeled datasets.</p>
+<h3>Decision we make based on evals</h3>
+<p>Evals give us clarity to make product decisions, such as:</p>
+<ul>
+  <li><strong>Removing unreliable valid values</strong> that can’t hit acceptable thresholds.</li>
+  <li><strong>Splitting classes</strong> until edge cases are reliably caught.</li>
+</ul>
+<hr>
+<h2>How output from Editorial Judgement Agent became an eval for ‘Algorithmic Distribution’</h2>
+<p>The real test of this system is not in isolation, but in how it powers downstream. Output from the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/"><strong>Editorial Judgement Agent</strong></a> now acts as the eval for <strong>Algorithmic Distribution </strong>- if the feed being predicted right now broadly has a good mix of immediacy and editorial relevance.</p>
+<hr>
+<h2>What next</h2>
+<p>We are continuing to evolve this system, migrating from LangChain to DSPy and GEPA to further improve stability and consistency across models - while keeping human judgement firmly at the center.</p>
+<hr>
+<h2>Credits</h2>
+<ul>
+  <li><strong>Data Science:</strong> <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="https://www.linkedin.com/in/ravindra-kumar-747198146/">Ravindra Kumar,</a> <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></li>
+  <li><strong>Editorial: </strong><a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a></li>
+</ul>

@@ -1,0 +1,80 @@
+---
+title: "How Journalist Developers can scale"
+date: 2021-10-06
+schema_type: "BlogPosting"
+canonical_url: "https://next.timesofindia.com/newscard-cli-70b30c3a7dd7"
+description: "In this blogpost, we will discuss how Newscards solve its fourth goal, i.e., solving for"
+image: "/ritvvij-parrikh/blogs/times-internet/assets/how-journalist-developers-can-scale/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://next.timesofindia.com/newscard-cli-70b30c3a7dd7" target="_blank" rel="noopener">TOI Next (Times Internet)</a> on October 6, 2021.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/how-journalist-developers-can-scale/cover.png" alt="How Journalist Developers can scale">
+</figure>
+
+<p>Co-authored with <a href="https://medium.com/u/ff49a2427803?source=post_page---user_mention--70b30c3a7dd7------------------------------------------" rel="noopener" target="_blank">Durga Raghunath</a>.</p>
+<p>In this blogpost, we will discuss how Newscards solve its fourth goal, i.e., solving for speed.</p>
+<p><strong>Fast-moving consumer good:</strong> Daily news is a fast-moving user experience. If publishers do not serve the news in a timely fashion, its value (relevance, discovery, timeliness) is lost. The news must be told now, not 12 or 24 hours later.</p>
+<p><strong>Digital news is as much reliant on code as reporting.</strong> Unfortunately, the news cycle demands a faster turnaround time than what typical traditional software development cycle provides for. Unfortunately, the software development cycle which often takes time to ship, test and deploy across more than 10 browsers and the immediacy of the news cycle (days) do not always match.</p>
+<p><strong>Cross-functional teams:</strong> A common fix across newsrooms is to build cross-functional teams of journalists, developers, designers, data engineers, and data scientists, to work on fast-updating news product experiences. However, this is a people-centric intervention and thus not a systemic change.</p>
+<p>Most content management systems are highly scalable systems optimized to churn out web pages. However, they do not have an App Store or SDK that makes it easy for developers to write editorial apps and go live with them quickly and with a low learning curve. Hence, most interactives that developers build tend to remain as one-off side-projects. These projects give a sense of modernization but do not address structural issues. Eventually, these projects and its know-how remain restricted to a few producers while not impacting the newsroom at large.</p>
+<p>At Times of India, we wanted to address these structural issues on the supply side.</p>
+<ul>
+  <li><strong>Inspiration:</strong> We took inspiration from iOS. Engineers and computer scientists at Apple build the iOS platform and app developers build apps for well-defined, long-tail use cases. Connecting the two is iOS’s App Store and the Swift SDK.</li>
+  <li><strong>Treat stories as apps.</strong> We decided to build a corps of Journalist Developers (app developers), story-tellers who can code interactive stories (apps) that can seamlessly injected into the Content Management System (iOS).</li>
+  <li><strong>Journalist-developers:</strong> They are storytellers who have enough empathy to deeply understand the subjects of journalism. They are skilled at data analysis. And most importantly, know enough scripting - Javascript or Python - to ship digital stories.</li>
+  <li><strong>Connecting the two would be Newscard’s App Store and SDK.</strong> Journalist developers can use the SDK to write editorial apps (called newscards) and publish them inside page-based CMS-driven websites.</li>
+  <li>The NewscardCMS does not replace our page-based, headless CMS but supplements it. The NewscardCMS operates on the edges and is useful for mobile-first content formats and full-page interactive stories.</li>
+</ul>
+<p>In this post, we will focus on how we are thinking about the SDK that the NewscardCMS exposes and how it improves the speed of development.</p>
+<h2>Choice of programming languages</h2>
+<p>We choose the languages that journalist developers tend to learn - Javascript and Python.</p>
+<p>Our editorial apps are essentially modified versions of React Components. The CMS itself is built in Django, MariaDB, and heavily uses Celery for background jobs. Finally, most of our data scraping and analysis happens in Python.</p>
+<h2>Convention over Configuration</h2>
+<p>We did not build the NewscardCMS for developers who want extreme control and flexibility. Instead, we made it for journalist developers to ship digital stories near the news cycle speeds.</p>
+<p>We borrowed heavily from David Heinemeier Hansson’s thoughts on how he built <a href="https://rubyonrails.org/doctrine/" rel="noopener ugc nofollow" target="_blank">Ruby on Rails</a>, a programming framework that is optimized for developer happiness.</p>
+<p>Hence, we defined thoughtful constraints (conventions) to reduce the number of engineering decisions that journalist-developers need to take when building new editorial apps.</p>
+<h2>Define constraints to drop the cost of design</h2>
+<p>All editorial apps are black-boxes into two categories - <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/mobile-first-widgets-in-news-product-eed46ea11ec">Newscards</a> and NewscardHDs - with predefined APIs, interactions, sizes, design language, etc.</p>
+<p>Let’s take the example of Newscards. As explained in the previous post, Newscards have defined sizes, elements, elements inside the card, and interactions.</p>
+<figure class="doc-figure"><img alt="" width="700" height="440" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/how-journalist-developers-can-scale/img-01.png"><figcaption>Skeleton structure of a Newscard</figcaption></figure>
+<p>The journalist developer has a well-defined space to tell their content or data for every editorial use case.</p>
+<figure class="doc-figure"><img alt="" width="700" height="344" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/how-journalist-developers-can-scale/img-02.png"><figcaption>Purpose-driven content.</figcaption></figure>
+<h2>Drop cost of development</h2>
+<h3>newscard-cli</h3>
+<p>The newscard-cli (command-line interface) scaffolds most of the boiler-plate code required to implement the card, thereby writing 10–20% of the code. The scaffolding also ensures the consistency of code across developers.</p>
+<h3>Library of components</h3>
+<p>Like <a href="https://bit.dev/" rel="noopener ugc nofollow" target="_blank">bit.dev</a>, we maintain a library of modular, reusable components like new audio players and navigation components. As the library of components builds up, reusability increases.</p>
+<h3>Library of Schema</h3>
+<p>Every editorial app has a well-defined data schema of its own, similar to <a href="https://schema.org/" rel="noopener ugc nofollow" target="_blank">schema.org</a>’s vocabulary. Some editorial apps can look different but share their schema.</p>
+<h3>Versioning</h3>
+<p>There is a tight coupling maintained between the schema versions, components versions, and editorial app versions. Only one version of an editorial app (newscard template) is supported at any time. If two versions need to be maintained, the new editorial app must be a new app altogether.</p>
+<h2>Drop learning curve of CI/CD</h2>
+<p>In the late 2000s, when <a href="https://www.heroku.com/" rel="noopener ugc nofollow" target="_blank">Heroku.com platform-as-a-service</a> launched, it was an eye-opener. It allowed any developer without knowledge of DevOps to host applications. The newscard-cli takes ample inspiration from Heroku.</p>
+<p>Before using the newscard-cli, it asks developers to identify themselves by signing in using their Times Internet SSO. Once inside the system, it abstracts complexity related to versioning, environment control, and publishing.</p>
+<ul>
+  <li>Packages to Verdaccio as NPM modules</li>
+  <li>Files to AWS S3 after minification</li>
+  <li>Newscards are hosted on StorybookJS for design QC</li>
+  <li>NewscardCMS manage dependency tracking</li>
+</ul>
+<p>Developers can only publish to the staging environment. Only after the editorial apps review team reviews the code, do cards get published to the production environment.</p>
+<h2>Drop cost of support</h2>
+<p>We do not expose NewscardCMS servers and their databases to the Times of India’s massive traffic. Instead, everything gets converted into static files (HTML, JSON, XML, or Javascript files) and is served from AWS S3.</p>
+<h2>Implicit Documentation</h2>
+<p>When coding at near news-cycle speeds, it becomes impossible to document. Hence, the system is developed in a way that as you code, you document.</p>
+<ul>
+  <li>Ownership: Which journalist developers have developed a solution is openly published in the NewscardCMS</li>
+  <li>Data Model: Every card’s data model has a Schema (XSD of sorts)</li>
+  <li>Version compatibility between schema and the react code is maintained</li>
+  <li>Version compatibility between card code and the components it uses is maintained</li>
+  <li>In the future, a version change can trigger appropriate regression testing requests</li>
+  <li>State of background jobs are published on Google Chat</li>
+</ul>
+<h2>Results so far</h2>
+<p>At every stage of the process, we introduce 10–20% efficiency hoping that the cumulative benefits enable more journalists to code and fast.</p>
+<p>We delivered the first proof of concept newscard in February. But it took until May for the first newscard to go live. Then in June, two more newscards went live. Once the CLI started working, we were able to add 14 more for Olympics, Cricket, and General News in July.</p>
+<figure class="doc-figure"><img alt="" width="600" height="400" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/how-journalist-developers-can-scale/img-03.png"><figcaption>Speeding up development.</figcaption></figure>
+<p>With time, we intend to open up the system, but more on this later.</p>
+<p><em>We’d love to hear from you if you think there are better ways to speed up development of editorial product within newsrooms or if you have suggestions for Newscards. Send me a message on Twitter: </em><a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank"><em>@ritvvijparrikh</em></a></p>

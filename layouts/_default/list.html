@@ -1,29 +1,35 @@
 {{ define "main" }}
-<div class="doc-sticky-header">
-  <h1 class="doc-title-h1">{{ .Title }}</h1>
-</div>
+<h1 class="blog-title-h1">{{ .Title }}</h1>
 
 <section class="doc-section" id="{{ .Params.doc_id | default "section-index" }}">
   {{ .Content }}
   {{- if or (eq .Params.doc_id "ritvvij-parrikh-intro") (eq .Params.doc_id "blogs-index") }}
     {{- $blogsSection := site.GetPage "/ritvvij-parrikh/blogs" }}
     {{- if $blogsSection }}
-      {{- $posts := $blogsSection.RegularPagesRecursive.ByDate.Reverse }}
+      {{- $posts := $blogsSection.RegularPagesRecursive }}
       {{- if $posts }}
+      {{- if eq .Params.doc_id "ritvvij-parrikh-intro" }}
       <h2>Blogs</h2>
+      {{- end }}
+      {{- range $posts.GroupByDate "2006" }}
+      <h3>{{ .Key }}</h3>
       <ul class="blog-list">
-        {{- range $posts }}
-        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{- range .Pages.ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <a class="blog-pill" href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a></li>
         {{- end }}
       </ul>
       {{- end }}
+      {{- end }}
     {{- end }}
   {{- else if .Pages }}
-  <ul class="blog-list">
-    {{- range .Pages.ByDate.Reverse }}
-    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- range .Pages.GroupByDate "2006" }}
+    <h3>{{ .Key }}</h3>
+    <ul class="blog-list">
+      {{- range .Pages.ByDate.Reverse }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
     {{- end }}
-  </ul>
   {{- end }}
 </section>
 {{ end }}

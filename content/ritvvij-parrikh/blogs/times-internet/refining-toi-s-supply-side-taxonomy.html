@@ -1,0 +1,103 @@
+---
+title: "Refining TOI’s supply-side taxonomy"
+date: 2022-10-07
+schema_type: "BlogPosting"
+canonical_url: "https://next.timesofindia.com/taxonomy-2d3a002a737c"
+description: "Sometimes, to achieve X you need to do Y and the outcomes of Y are not immediately visible. Rebuilding TOI’s taxonomy was one such infrastructural project..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://next.timesofindia.com/taxonomy-2d3a002a737c" target="_blank" rel="noopener">TOI Next (Times Internet)</a> on October 7, 2022.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/cover.png" alt="Refining TOI’s supply-side taxonomy">
+</figure>
+
+<p>Co-authored with <a href="https://medium.com/u/4b8d95b2f59f?source=post_page---user_mention--2d3a002a737c------------------------------------------" rel="noopener" target="_blank">Rohit Saran</a> and Niharika Bisaria</p>
+<p>Sometimes, to achieve X you need to do Y and the outcomes of Y are not immediately visible. Rebuilding TOI’s taxonomy was one such infrastructural project for us.</p>
+<p><strong>What is it anyway:</strong> Taxonomy is the science of naming, describing and classifying objects into a hierarchical relationship. All of us first experienced it in school science books - animals are split into vertebrates and invertebrates. Taxonomies in news products help audiences discover stories with the least amount of clicks.</p>
+<h2>Need</h2>
+<p><strong>The Times of India website is governed by sections </strong> - India, World, Education, Mumbai, Sports, etc. These immovable pillars are a carry forward from the print era and reflect how the newsroom is structured internally. Some other news products additionally tried organizing around named entity tags - people, places, organizations, things.</p>
+<p><strong>However, no one wakes up in the morning and plans to read World news.</strong> Instead, online, audiences organize around and follow interests, obsessions, trends and news cycles like Taliban’s takeover of Kabul and its implications on human rights. Moreover:</p>
+<ul>
+  <li>There is no written standard operating procedure (SOP) of what makes a story an explainer versus opinion. And hence, the decision on how to classify stories varies.</li>
+  <li>Sometimes, for tactical gains, after an election concluded, decisions were taken to file election-related stories in the India or Politics section instead of the Elections section.</li>
+</ul>
+<p>Due to this it is often difficult to know where to look for a particular story.</p>
+<p><strong>Immediately, our audiences struggle to find relevant content. </strong>We first discovered this problem when we were <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/in-apr-2021-we-redid-our-covid-19-coverage-2763884d824f">redoing the Covid-19 coverage in April 2021</a>. A content audit of the website revealed that beyond hard news on Coronavirus, TOI website already had the following content but it was all siloed in its individual sections:</p>
+<ul>
+  <li>Coronabytes - a newsletter on Coronavirus that was read by over a million subscribers.</li>
+  <li>A daily podcast on the Covid-19 situation.</li>
+  <li>A daily LiveBlog that kept audiences up-to-date about the situation on the ground.</li>
+  <li>Etimes had a rich collection of explainers on Covid-19 prevention and treatment.</li>
+  <li>TOI Plus had over 100 nuanced pieces, most useful among them were Q&amp;A with doctors.</li>
+  <li>The data team had built rich dashboards that tracked spread of the virus.</li>
+</ul>
+<p>While we had a rich set of information on Covid-19, discovery by audiences was not easy because the content was scattered across.</p>
+<p><strong>Strategically, AI is inevitable. </strong>However, recommendation and personalization algorithms require clean datasets like taxonomy as features for model building. A clear cut taxonomy would ensure a clean database, because if the input data had errors, then that would propagate into the AI’s output.</p>
+<p>Hence, we embarked on a project to correct TOI’s taxonomy.</p>
+<h2>Must we reinvent the wheel?</h2>
+<p>Our first hunch was to implement either <a href="https://iptc.org/standards/media-topics/" rel="noopener ugc nofollow" target="_blank">IPTC</a> or <a href="https://www.iab.com/guidelines/content-taxonomy/" rel="noopener ugc nofollow" target="_blank">IAB</a> taxonomies. Infact, Times Internet’s ad-tech product Columbia already had algorithms auto-classifying content by the IAB taxonomy. Yet, we decided against using IPTC and IAB at this time and adopt an intermediate solution for two reasons:</p>
+<ul>
+  <li><strong>Supply-side constraint: </strong>IPTC and IAB are very broad taxonomies and cover everything under the sun. They are great for social networks and marketplaces - Twitter, YouTube, Facebook, Amazon - that are not constrained by supply-side. Unlike them, TOI produces its own content. Hence, if our audiences like content on a very niche topic like ‘environmental damage in wetlands’ it is not necessarily that we would have the reporters/journalists/experts to provide the same.</li>
+  <li><strong>Editorial judgment: </strong>The other challenge that we faced in adopting an existing technology like IPTC was that this taxonomy takes or forces us to take certain editorial judgment calls. For example if there was a story on unrest in a border-region, we would under the IPTC taxonomy be forced to classify it as a demonstration, protest, rebellion or armed insurrection. These nuanced judgments are best left for editorials and opinion pieces instead of being classified at taxonomy-level.</li>
+</ul>
+<h2>Criteria</h2>
+<p>Below are some decisions we took before starting the discovery process.</p>
+<p><strong>Start from the End: </strong>TOI Plus, our subscription product, was the startup in the group. It was new and the future in many ways. Hence, we wanted to work backwards from it.</p>
+<p><strong>Content Journey: </strong>The Editorial Team should get clear signals on when a story should scale up into a cluster, a cluster into a microsite/landing page, and finally into a section. Previously, in the blogpost <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/newscards-usecases-1e4d95c75cce#b1ca">Editors can mix-n-match Newscards for different use cases</a> we showed use of clusters.</p>
+<figure class="doc-figure"><img alt="" width="700" height="319" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/img-01.png"><figcaption><em>Credits: As of May 21, 2022, we have a cluster running on data stories related to NFHS data.</em></figcaption></figure>
+<p><strong>Backward Compatibility: </strong>We wanted to minimize the disruption among the editorial teams and the website, yet build a slow ramp up to the goal. Hence, the new taxonomy should map back to the existing taxonomy used in TOI, Etimes, and our Sports Section. This would allow us to build user journeys across the two taxonomies.</p>
+<p><strong>Extendible: </strong>The taxonomy is a hierarchical tree so that if new sub-topics need to be created then the taxonomy governance team can choose to add them.</p>
+<p><strong>Tagging SOP:</strong> Until an AI classification model took over, the desk would have to tag. Hence, it was important that the rules for tagging be deterministic enough to take us down to at least level two (or three) of the tree.</p>
+<p><strong>Editorial Leads/SPOCs:</strong> To aid with the commissioning decisions, SPOCs were assigned to various topics/levels within the taxonomy.</p>
+<h2>Discovering the taxonomy</h2>
+<p>We always knew that discovering a new taxonomy should be editorial-led and product-supported. Hence, to lead this effort we hired a senior editor supported by 2–3 people. The goal was to encode her judgment as training data for an AI/ML algorithm.</p>
+<p>Over the next 3–4 months, they iteratively narrow down to a hierarchical taxonomy from the content already published over the years using methods similar to Grounded Theory.</p>
+<p>Below are some broad rules we adopted along the way:</p>
+<p><strong>Iterative: </strong>Like with any grounded theory-like method, we went through multiple rounds of refining the taxonomy. Our aim was to make our taxonomy agnostic of individual interpretations and biases. We discussed within the product and edit teams, revised our rules again and again and finally created the logic for each taxonomy topic.</p>
+<p><strong>Focus on audience segments: </strong>Each topic in the taxonomy ought to have a narrow audience segment. For example should a story on the impact of covid on mental health go to a section on covid or should it go into a section on mental health? Everytime we reached such a point, we asked ourselves a subsequent question - Would most audiences interested in mental health read this story or would most audiences interested in Covid read this story?</p>
+<p><strong>Easy first: </strong>Some stories are easy to classify, for example business, personal finance, etc. We completed these topics first and then moved to the more nuanced ones like secularism, democracy, etc.</p>
+<p>Often a <strong>particular topic would become too big</strong>! For instance, we realized we had innumerable stories about the economy. So we further broke it down into sub-topics like budget, expenditure, revenue, reforms, FDI, etc. Conversely, if <strong>a particular topic would be too shallow right now</strong> - not covered in depth or there was no intent to cover it in depth - then we would not create a new sub-topic for it.</p>
+<p><strong>Knowing when to stop</strong>: It was possible to take even deeper dives and keep on creating newer taxonomies as the themes that stories covered were manifold. However, once we were satisfied that we had covered a reasonably large layer of topics we decided to stop.</p>
+<h3>Constant Feedback Cycle</h3>
+<p>We also did rounds of checks with the TOI Plus editors who were allocated as SPOCs to parts of the taxonomy. The SPOCs evaluated the taxonomy logic and helped us to create <strong>bundles</strong> which we plugged in at the bottom of articles to provide the reader with active links for related stories. (We will talk about this in a separate blog.)</p>
+<p>Along with the Denmark team, we had multiple rounds of consultation with our News Editor and Cities Editor to narrow down to a tagging UX that was least inconvenient - no memorization by the desk and least amount of clicks.</p>
+<h2>Outcome</h2>
+<p>The final taxonomy tree has 242 subtopics (nodes) spread across a depth of 4 and width of 98.</p>
+<p><strong>Discovery of new topics: </strong>Over the years, we have covered stories in beats that we had not formally recognized as a beat. For example, we recognized that we had over 100 deeply-researched stories on the Internet. The topic covered stories on BigTech, Internet and Culture, Privacy, Regulation, Security, etc. This was different from our Cryptocurrency or Web 3.0 section.</p>
+<p><strong>Recognizing overlaps: </strong>Almost 10% of our coverage overlapped with Etimes yet these TOI Plus stories were not filed in the right sections.</p>
+<p><strong>Deeper understanding of topic performance: </strong>When mixed with <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/editorial-analytics-9565305ef42">our story rating algorithm</a>, we realized which topics do well. At a very high-level, stories related to South Asia do twice as well as stories related to the rest of the world, including China. This gives us signals to hire new writers. We’re integrating the taxonomy with Signals - our editorial analytics dashboard.</p>
+<figure class="doc-figure"><img alt="" width="700" height="606" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/img-02.png"><figcaption><em>Credits: Screenshots from the Signals Editorial Analytics platform. More on this later.</em></figcaption></figure>
+<h2>Audience-facing rollout</h2>
+<p><strong>Showcase diversity of topics: </strong>On a typical day, ~80% of TOI+ stories would be tagged in the India section. Since the rollout of the taxonomy, our audiences are able to see the diversity of topics that the TOI+ edit team covers stories on.</p>
+<figure class="doc-figure"><img alt="" width="700" height="319" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/img-03.png"><figcaption>Before and After the taxonomy</figcaption></figure>
+<p><strong>Replace section pages with taxonomy pages: </strong>Each Level 1 topic in the taxonomy tree gets a landing page of their own. For example, in the topic - “India and Constitution”, we cover subtopics like:</p>
+<ul>
+  <li>Democratic</li>
+  <li>Fraternity</li>
+  <li>Liberty</li>
+  <li>Federalism</li>
+  <li>Justice</li>
+  <li>Equality</li>
+  <li>Secularism</li>
+</ul>
+<figure class="doc-figure"><img alt="" width="700" height="675" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/img-04.png"></figure>
+<p><strong>Recommendation algorithms: </strong>We were already <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/editorial-analytics-9565305ef42">rating TOI+ stories</a> for editorial analytics. When combined with the taxonomy, it gave us an early recommendation algorithm that we plugged at the bottom of TOI+. This widget has 107% higher CTR than the earlier widget that was doing the same job to be done.</p>
+<figure class="doc-figure"><img alt="" width="700" height="287" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-toi-s-supply-side-taxonomy/img-05.png"></figure>
+<h2>What next</h2>
+<p><strong>Personalization: </strong>This project lays the foundation for introducing the ‘Follow’ button.</p>
+<p><strong>AI/ML: </strong>While we are tagging articles manually right now, the eventual goal is for AI to suggest and auto-tag stories. For this, we are <a href="https://tech.timesinternet.in/topic-modeling-d5101c10aec7" rel="noopener ugc nofollow">exploring topic modeling algorithms like Top2Vec and BERTopic. More on this later.</a></p>
+<p><strong>Hiring Alert:</strong> We continue to expand our journey into building a sophisticated editorial analytics system for subscription news products. We have openings for data scientists (AI/ML), product managers for data science (deep knowledge of designing instrumentation around AI/ML), and Big Data data engineers. DM open <a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank">@ritvvijparrikh</a>.</p>
+<p><strong>Contributors (alphabetical order)</strong></p>
+<ul>
+  <li>Dashboarding: Ronak Bhandari.</li>
+  <li>Denmark CMS Integration: Ashish Kumar Sinha, Dhiraj Dhingra, Gyan Prakash, Nishant Sinha, Prateek Verma, Sandeep Gupta.</li>
+  <li>Editorial Guidance: Anshu Tandon, Arun George, Biju Mathew, Brinda Vasudevan, Indrajeet Rai, Jairaj Singh, Pankaj Upadhyaya, Rakesh Rai</li>
+  <li>Engineering: Afzal Lakdawala.</li>
+  <li>Frontend: Shaleen Jain, Sanjeev Kotnala, Akash Ingole</li>
+  <li>Machine Learning: Karn Bhushan, Dharmendra Mahajani, Manish Mishra.</li>
+  <li>Product: Ritvvij Parrikh.</li>
+  <li>Taxonomy Editor: Niharika Bisaria.</li>
+  <li>Taxonomy Operations: Areeba Falak, Shuja Asrar.</li>
+</ul>

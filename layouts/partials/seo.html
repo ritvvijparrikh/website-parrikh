@@ -7,7 +7,7 @@
   {{- end -}}
 {{- end -}}
 {{- $desc := .Description | default .Site.Params.description -}}
-{{- $canonical := .Permalink -}}
+{{- $canonical := .Params.canonical_url | default .Permalink -}}
 {{- $ogType := "website" -}}
 {{- if eq .Params.schema_type "BlogPosting" }}{{ $ogType = "article" }}{{ end -}}
 <title>{{ $title }}</title>
@@ -78,10 +78,12 @@
   {{- end -}}
   {{- $graph = $graph | append $pageSchema -}}
 
-  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" .Site.Title "item" .Site.BaseURL) -}}
-  {{- $pos := 2 -}}
-  {{- if and .Parent (not .Parent.IsHome) -}}
-    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Parent.LinkTitle "item" .Parent.Permalink) -}}
+  {{- $crumbs := slice -}}
+  {{- $pos := 1 -}}
+  {{- range .Ancestors.Reverse -}}
+    {{- $name := .LinkTitle -}}
+    {{- if .IsHome }}{{ $name = "Home" }}{{ end -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" $name "item" .Permalink) -}}
     {{- $pos = add $pos 1 -}}
   {{- end -}}
   {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" $canonical) -}}

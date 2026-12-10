@@ -1,0 +1,105 @@
+---
+title: "Last year TOI turned up the notch on data. Here’s how"
+date: 2022-05-10
+schema_type: "BlogPosting"
+canonical_url: "https://next.timesofindia.com/data-journalism-strategy-ad3d021df367"
+description: "A year ago, we embarked on a project to increase the quantity and quality of data across"
+image: "/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://next.timesofindia.com/data-journalism-strategy-ad3d021df367" target="_blank" rel="noopener">TOI Next (Times Internet)</a> on May 10, 2022.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/cover.png" alt="Last year TOI turned up the notch on data. Here’s how">
+</figure>
+
+<p>Co-authored with <a href="https://medium.com/u/4b8d95b2f59f?source=post_page---user_mention--ad3d021df367------------------------------------------" rel="noopener" target="_blank">Rohit Saran</a>.</p>
+<p>A year ago, we embarked on a project to increase the quantity and quality of data across TOI.com.</p>
+<p><strong>The big picture: </strong>Good editorial products have novelty, evidence, speed to market, and user experience. A common component connecting all four attributes is data.</p>
+<ul>
+  <li>Insights from data can provide novelty.</li>
+  <li>Data, along with reporting and quotes, can give evidence.</li>
+  <li>With the right technology in place, we could quickly churn out the data as context for live news events.</li>
+  <li>Finally, data visualization allows for packaging data into fun and engaging experiences for the audience.</li>
+</ul>
+<p><strong>Flashback: </strong>It wasn’t that The Times of India website was without data so far. Back in 2017, we had built many interactive dashboards for elections, pollution, etc., across the website under the name DataHub. Back then, other newsrooms had just started experimenting with such experiences. And these DataHub pages consistently were the top pages on election days.</p>
+<p><strong>Limited audience interest now: </strong>The desk also loved using the DataHub. It provided them with a quick way to find an insight, take a screengrab, and put in a story. But over time, innovation on DataHub had stopped and with it traffic on these pages had dropped. Our audiences did not engage with interfaces that required them to slice/dice. Additionally, these pages lacked SEO authority as they were primarily client-side rendered pages.</p>
+<figure class="doc-figure"><img alt="" width="700" height="362" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-01.png"></figure>
+<p>From the onset we were clear that the change had to newsroom-wide. We did not want to build small side-projects. Hence, we <strong>eliminated</strong> few options.</p>
+<ul>
+  <li>We could not hire 3-4 expert data journalists and leave them to operate in a corner.</li>
+  <li>We could not mass-hire as there just isn’t enough supply.</li>
+  <li>We could not mass-train quickly because numeracy is a complicated skill.</li>
+  <li>We could not mass-build because this isn’t a data engineering (volume and velocity) problem, but an insight-as-a-service (variety and discovery) problem.</li>
+</ul>
+<p><strong>Where should we begin? </strong>From a product perspective, data journalism isn’t a monolith. At a high-level, there are four forms:</p>
+<ol>
+  <li><strong>Data-as-a-service:</strong> Scrape, clean, and warehouse various datasets that editorial would require and make it available to them when they need it.</li>
+  <li><strong>Charts-as-a-service: </strong>Mass-create charts for existing desk teams as pre-content to plug into everyday stories.</li>
+  <li><strong>Insights-as-a-service: </strong>Pair journalists and data science programmers to auto mass-generate insights from data.</li>
+  <li><strong>Visual Stories: </strong>Hire a specialist team of data journalists and visual storytellers to produce a few stunning stories a week or month.</li>
+</ol>
+<figure class="doc-figure"><img alt="" width="700" height="386" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-02.png"></figure>
+<p>Data-as-a-service has low immediate audience-impact because editorial still needs to plan to work on those stories.</p>
+<p>In comparison, charts-as-a-service is better from product perspective because it not only provides editorial with ready pre-content but can also be exposed to audiences.</p>
+<p>There is a strong attraction in the journalism community towards visual storytelling because it creatively explains complex issues. However, it takes quite a significant effort and skill to produce these.</p>
+<p>Finally, Insights-as-a-service is a very powerful offering. It not only provides editorial with pre-content but also with signals/notifications. It can also be extended to auto generate text and stories for audiences. However, implementing auto-analysis with data science or AI/ML and then generating engaging stories is much harder.</p>
+<h2>Implementing option 1: Data-as-a-service</h2>
+<p>Our first design decision was that we would formally warehouse any data we would scrape or download in a Civic Data Warehouse. Warehousing ensures that all data connect with each other and get collected there for future story opportunities.</p>
+<p>There are many data-as-a-service suppliers in the market. Hence, scrapped the data ourselves only in situations when we couldn’t purchase it.</p>
+<h2>Evaluating option 4: Visual Stories</h2>
+<p>We did not have any data to prove if our audiences would like interactive stories. Instead of trying data visualization, we expanded the goal to mix-media stories that could use data, audio, video, and photo, along with text.</p>
+<p><strong>Test launch 1: </strong>Hence in March 2021, at the peak of the farmer’s protest, we created a simple mix-media interactive called <a href="https://timesofindia.indiatimes.com/city/delhi/indias-longest-farmer-protest/articleshow/81385834.cms" rel="noopener ugc nofollow" target="_blank">Talking Photos</a> to showcase the protest sites. Three photographers took 1,500 pictures across three protest sites over 15 days. They recorded real-time audio at each shoot. We edited and ‘storified’ the photos and processed four hours of audio into the 12 minutes finally used.</p>
+<figure class="doc-figure"><img alt="" width="700" height="398" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-03.png"></figure>
+<p><strong>CMS troubles: </strong>Once the story was ready, we realized that there was no meaningful way to inject interactive stories in our page-based CMS. Many publishers host their interactive stories on subdomains to navigate around this problem. Hosting interactive stories on a subdomain was not the right product decision for us as it would take our audiences away from the platform.</p>
+<p><strong>Test launch 2: </strong>By August 2021, we figured out how to make interactives work with our CMS and launched two new stories <a href="https://timesofindia.indiatimes.com/india/what-was-on-nehrus-mind-on-the-eve-of-indias-independence/articleshow/85322167.cms" rel="noopener ugc nofollow" target="_blank">(Story 1</a> <a href="https://timesofindia.indiatimes.com/india/reliving-15th-august-1947/articleshow/85323663.cms" rel="noopener ugc nofollow" target="_blank">Story 2)</a> in TOI Plus, our subscription product. These stories came just in time for India’s Independence Day news cycle.</p>
+<figure class="doc-figure"><img alt="" width="700" height="399" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-04.png"></figure>
+<p><strong>Initial success: </strong>Both stories appear in the top 10 conversion-worthy stories of 2021. It was clear that option three would have worked for TOI Plus, our subscription product.</p>
+<p>We decided to double down on such mix-media stories. Hence, this project was shifted to the technically-savvy Denmark team that builds/runs our industrial-scale inhouse CMS. In the coming weeks and months, we’ll launch new immersive formats in TOI Plus.</p>
+<h2>Building option 2: Charts-as-a-service</h2>
+<p>The goal of this option was to mass-produce charts and make them available to the newsroom so that many more on the desk can use them to substantiate their everyday stories.</p>
+<p><strong>Reduce the need for design skills. </strong>By now, we had already built the <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/mobile-first-widgets-in-news-product-eed46ea11ec">NewscardCMS</a>. We mass-generated and inserted newscards across section pages as discovery elements for our stories.</p>
+<figure class="doc-figure"><img alt="" width="700" height="149" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-05.png"></figure>
+<p><strong>Why Datawrapper: </strong>Earlier, timesofindia.com was using HighCharts. Instead of reinventing the wheel, we invested in <a href="https://www.datawrapper.de/" rel="noopener ugc nofollow" target="_blank">Datawrapper</a>. Datawrapper is built by journalists (<a href="https://medium.com/u/a1e8e3286608?source=post_page---user_mention--ad3d021df367------------------------------------------" rel="noopener" target="_blank">Mirko Lorenz</a>) for journalists and handles the finer nuances that come up with charting. This also allowed the desk to duplicate a chart mass-produced by algorithm and annotate it for a story. Finally, the exports from Datawrapper work seamlessly for print newspapers. Each Datawrapper chart created also gets stored as a <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/mobile-first-widgets-in-news-product-eed46ea11ec">Newscard</a>.</p>
+<p><strong>Numeracy. </strong>The one thing that no technology can replace is basic numeracy within the newsroom. It involved asking the right questions from data and blending it with the story they are trying to convey - among journalists. Luckily the team already had it.</p>
+<p><strong>Algorithms: </strong>With the raw material in place, our algorithms mass-created charts for various use cases - pollution, elections, Coronavirus, economy. For example, in anticipation of the UP Elections, the system has pre-generated 1000s of charts for online and print teams.</p>
+<figure class="doc-figure"><img alt="" width="700" height="529" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-06.png"></figure>
+<h3>Use #1: Improve everyday stories</h3>
+<p>The desk would then find the correct chart relevant to their story and then plug it in, thereby increasing data usage in everyday stories and LiveBlogs.</p>
+<h3>Use #2: New Habit-Based Properties</h3>
+<p>Meanwhile, we started reusing these charts in <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/newspapers-funny-page-5adb24cdcb2d">Start Your Day With</a> - our daily active user increasing property discussed in an earlier blog post.</p>
+<figure class="doc-figure"><img alt="" width="700" height="328" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-07.png"></figure>
+<h3>Use #3: Replacing DataHub with Factsheets</h3>
+<p>By now, the <a rel="noopener ugc nofollow" href="https://next.timesofindia.com/newscards-usecases-1e4d95c75cce">Lego effect</a> had started kicking in.</p>
+<ul>
+  <li>Newscards and Datawrapper Charts became individual modular pieces of content.</li>
+  <li>A collection of Newscards and Datawrapper Charts became Bundles.</li>
+</ul>
+<p>So when we started designing the Factsheet template as a replacement for DataHub, we doubled down on the lego-effect. Factsheets are a collection of Bundles.</p>
+<figure class="doc-figure"><img alt="" width="700" height="422" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-08.png"><figcaption>Scaling modular architecture</figcaption></figure>
+<h3>Use #4: Why now. So What.</h3>
+<p><strong>So what: </strong>Most content in a paper of record like ours is about reporting events. But often, these stories and LiveBlog updates do not elaborate on the larger context in which the event is placed in.</p>
+<p><strong>Why now: </strong>Conversely, evergreen content like deep explainers, timelines, and data dives can explain the context well but do not necessarily get properly replugged whenever a new related event occurs.</p>
+<p>Often from a news product perspective, the audience journey moves audiences from fresh news events to opinions and explainers and vice versa. Hence, we deeply integrated Factsheets into our Liveblogs as tabs.</p>
+<figure class="doc-figure"><img alt="" width="700" height="422" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/last-year-toi-turned-up-the-notch-on-data-here-s-how/img-09.png"><figcaption>Content Journey between fast-moving, low shelf-life content (LiveBlog) and slow-moving, high shelf-life context (Factsheet).</figcaption></figure>
+<p>Case Study: You can see how we use each of these elements in redoing our Covid-19 coverage.</p>
+<a rel="noopener ugc nofollow" href="https://next.timesofindia.com/in-apr-2021-we-redid-our-covid-19-coverage-2763884d824f?source=post_page-----ad3d021df367------------------------------------------" target="_blank">
+  <h2>In Apr 2021, we redid our Covid-19 Coverage.</h2>
+  <h3>How the Times of India changed its Covid-19 reporting, coverage, and website after the deadly second wave</h3>
+  <p>next.timesofindia.com</p>
+</a>
+<h2>Impact</h2>
+<p>The increase in general availability of charts helped the desk use charts in LiveBlogs, articles, and deep data dives in TOI Plus.</p>
+<p>The Factsheets also saw a jump in usage compared to DataHub. For example, the pollution factsheets went live around Diwali day (early November). From then to January 20, pollution pages have seen a jump of 111.4% in users and 56% in page views compared to the same period last year.</p>
+<p><strong>So what’s next?</strong> We’ll be moving to option 3 in the coming months.</p>
+<p><strong>Hiring Alert:</strong> We are expanding our data journalism team. We have openings for data scrapping engineers, data engineers, data journalists, and editorial product manager. DM open <a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank">@ritvvijparrikh</a>.</p>
+<p><strong>Contributors (alphabetical order)</strong></p>
+<ul>
+  <li><strong>Data: </strong>Atul Thakur, Indrajeet Rai, Pravin Kumar, Shankar Raghuraman, Sarju Kaul, Shuja Asrar.</li>
+  <li><strong>Design: </strong>Rajesh Angra, Shobhit Siwach.</li>
+  <li><strong>Editorial Operations:</strong> Anshu Tandon, Areeba Falak, Devyani Mohan, Shuja Asrar.</li>
+  <li><strong>Product:</strong> Dhiraj Dhingra, Nishant Sinha, Ritvvij Parrikh.</li>
+  <li><strong>Software (Charts/Cards): </strong>Afzal Lakdawala, Arunmozhi Periasamy, Karn Bhushan.</li>
+  <li><strong>Software (Factsheets): </strong>Abhay Singh, Anuj Katoch, Neeraj Upadhyay.</li>
+  <li><strong>Software (Visual Stories): </strong>Ashish Kumar Sinha, Ronak Bhandari, Varun Verma.</li>
+</ul>

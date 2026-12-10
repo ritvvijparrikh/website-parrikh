@@ -1,0 +1,319 @@
+---
+title: "Headline Writing Agent"
+date: 2026-03-16
+schema_type: "BlogPosting"
+canonical_url: "https://www.linkedin.com/pulse/headline-writing-agent-timesinternet-40uec/"
+description: "In the print desk, editors spend hours coming up with delightful headlines that readers really appreciate. Iconic examples include Vincent Musetto’s..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/headline-writing-agent-timesinternet-40uec/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on March 16, 2026.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/cover.png" alt="Headline Writing Agent">
+</figure>
+
+<p><strong>Authored By:</strong> <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a>, <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a>, <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a>, <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></p>
+<h2>The Problem</h2>
+<p>In the print desk, editors spend hours coming up with delightful headlines that readers really appreciate. Iconic examples include Vincent Musetto’s <strong>“</strong><a target="_self" href="https://www.nytimes.com/2015/06/10/business/media/vincent-musetto-74-author-of-headless-headline-of-ageless-fame.html"><strong>Headless body in topless bar</strong></a><strong>”</strong> and, more recently, the July 15, 2024, Times of India headline: <strong>“Donald Trump's Death.” </strong>That craft matters because headlines are not decoration. They are editorial judgments that use compression, accuracy, and tone in a single line.</p>
+<h3>The digital challenge</h3>
+<p>Digital news demands optimization across platforms, which means readers encounter a mix of highly creative headlines and tightly structured, search-optimized ones. Examples:</p>
+<ul>
+  <li><strong>It’s Mango Lassi Mamdani morning in the Big Apple</strong> (highly creative)</li>
+  <li><strong>Toronto Raptors vs Milwaukee Bucks (11-04-2025) game preview: When and where to watch, expected lineup, injury report, prediction, and more</strong> (SEO/information-dense)</li>
+  <li><strong>An accident disrupts metro services.</strong> (standard/factual)</li>
+</ul>
+<h3>The “third headline style.”</h3>
+<p>TOI has historically operated with two headline styles:</p>
+<ol>
+  <li><strong>SEO/Search discovery</strong>: keyword-rich, optimized for search traffic</li>
+  <li><strong>Homepage/Scannability</strong>: concise, feed-friendly</li>
+</ol>
+<p>We are introducing a third: <strong>engagement-focused headlines</strong> for our own ecosystem-<strong>app users and loyal readers</strong>, not bound by strict SEO constraints.</p>
+<h3>Why it matters</h3>
+<p>After story selection, the <strong>headline + cover image</strong> are among the biggest drivers of CTR. Headline writing also remains a foundational newsroom discipline: capturing the lede, the peg, and the essence cleanly.</p>
+<h3>Why augmentation at scale</h3>
+<p>TOI publishes <strong>1,500-2,000 stories daily</strong>. Writing an engagement headline for each manually isn’t scalable. The goal is not to ‘automate creativity.’ The goal is to augment editorial skill at scale, so more stories get a TOI-quality headline without stretching editors thinner.</p>
+<p>So we built an AI assist that works under strict editorial control:</p>
+<ul>
+  <li>The model generates</li>
+  <li>Editors <strong>endorse, tweak, or override</strong></li>
+  <li>We ship only after editorial control and brand voice checks. Editors remain the final decision-makers. Nothing is published without approval</li>
+</ul>
+<h3>Why is this harder at TOI</h3>
+<p>Headline writing is already hard: it must be accurate, engaging, brief, and safe. At TOI it’s harder because we cover everything, from courts and crime to markets, sports, TV, astrology, each with different tone rules and risk tolerance.</p>
+<h3>Why scaling this craft is hard</h3>
+<p>Our CMS already suggests 4-5 options; editors use those as inspiration.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-01.png" loading="lazy" alt="Article content">
+</figure>
+<p>The system is designed to independently generate a full headline draft from the article itself, without relying on the editor-written headline, while keeping final editorial approval and overrides mandatory. This reduces anchoring bias and keeps the draft tightly bound to the copy, while leaving the editor fully in charge of what ships.</p>
+<hr>
+<h2>UX: The Three-Body Headline</h2>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-02.png" loading="lazy" alt="Article content">
+</figure>
+<p>We had to choose one consistent headline format. We chose the three-body headline:</p>
+<ul>
+  <li><strong>A (Hook):</strong> topic/context; must stand alone if truncated</li>
+  <li><strong>B (News peg):</strong> freshest information (fact/quote/key event)</li>
+  <li><strong>C (“one last thing”):</strong> impact, reaction, stat, what-next, or who’s affected</li>
+</ul>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-03.png" loading="lazy" alt="Article content">
+</figure>
+<p>Goal: <strong>what happened + why it matters + what changes</strong>.</p>
+<h3>Examples:</h3>
+<p>Fact: RBI hikes repo by 25 bps.</p>
+<ul>
+  <li>Explainer: <strong>Repo Rate Hike; RBI raises policy rate by 25 bps; what changes for borrowers</strong></li>
+  <li>News: <strong>Markets Live: RBI raises policy rate by 25 bps; banks to revise rates from Monday</strong></li>
+</ul>
+<p>Fact: SC stays a land acquisition.</p>
+<ul>
+  <li>News: <strong>Land Case: SC stays acquisition; hearing resumes on Oct 3</strong></li>
+  <li>Utility: <strong>Land Case FAQs: SC stays acquisition; what affected owners should do</strong></li>
+</ul>
+<p>Fact: Post-match captain speaks after a 2-wicket win.</p>
+<ul>
+  <li>News: <strong>IND vs AUS: ‘We kept our nerve,’ says the captain; team wins by 2 wickets</strong></li>
+  <li>Analysis: <strong>India’s Chase Template: Middle-order holds shape again; raises questions for powerplay plan</strong></li>
+</ul>
+<hr>
+<h2>Defining Success</h2>
+<p>Our architecture optimizes for <strong>High-Precision Safety</strong>. We prefer a conservative, editorially vetted headline over an automated "creative" risk. We prefer to <strong>avoid false positives</strong> (shipping a risky/hallucinated headline). That means we optimize for <strong>high precision/safety</strong>, even if that means occasionally producing average, conservative headlines that editors might improve.</p>
+<p>The example below shows how even mighty Grok gets it wrong, which we are desperate to avoid. Grok confused Rahul Gandhi with Mahatma Gandhi, turning a story about Rahul Gandhi drawing inspiration from the 1942 Quit India movement into a false claim that he himself had launched Quit India in 2025.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-04.png" loading="lazy" alt="Article content">
+</figure>
+<h3>Quality Categories</h3>
+<p>We track three output categories:</p>
+<ul>
+  <li><strong>Ideal</strong>: Equivalent to (or better than) the editorial headline.</li>
+  <li><strong>Acceptable</strong>: Clean, accurate, safe, may lack the extra human flair.</li>
+  <li><strong>Not acceptable</strong>: Any headline with hallucination, factual error, major awkwardness, or brand risk.</li>
+</ul>
+<h3>Target</h3>
+<p>Primary objective: <strong>Only two percent of headlines should be ‘not acceptable’.</strong></p>
+<hr>
+<h2>Outcome</h2>
+<p>From germination of the idea to the final production version, over 30,000 examples were read, evaluated for readability, character-limit, detection of peg, and optimising CTR. The final code currently live on production had benchmarking of</p>
+<ul>
+  <li><strong>80%</strong> were Acceptable or Ideal</li>
+  <li><strong>18%</strong> of the headlines were acceptable, not ideal, and hence needed minor edits, weren’t factually incorrect (often 1-2 word fixes)</li>
+  <li><strong>2%</strong> were Not Acceptable (hallucinations, not understanding nuance)</li>
+</ul>
+<h3>80% of the generated headlines are acceptable or ideal.</h3>
+<p>Whether it is ideal or not, we leave it up to the discretion of the editor. What we do know is that these headlines are not “Not Acceptable.”</p>
+<ul>
+  <li><strong>Original -</strong> Dev Deepawali: 9 NDRF teams deployed at ghats. <strong>Generated Headline -</strong> Kartik Purnima Festivities: NDRF and police boost safety at Varanasi ghats; lakhs attend Dev Deepawali.</li>
+  <li><strong>Original -</strong> Cabinet clears 202 new doctor posts. <strong>Generated Headline -</strong> Kerala Approves New Doctor Posts: Cabinet sanctions 202 positions; Rs 50cr for digital resurvey.</li>
+  <li><strong>Original -</strong> Activist demands an expert committee to tackle the border dispute issue. <strong>Generated Headline -</strong> Supreme Court Hearing Jan 21: Activist urges expert panel for Karnataka border case; govt yet to act.</li>
+  <li><strong>Original -</strong> Science-based programme to mitigate human wildlife conflict. <strong>Generated Headline -</strong> Tenkasi Habitat Restoration Initiative: Forest launches native grass plan; aims to curb elephant raids.</li>
+  <li><strong>Original -</strong> Build coalitions, accept help gratefully. <strong>Generated Headline -</strong> Personal Journey At Cognizant: Executive charts rise from trainee to leader; urges women to seek mentors.</li>
+  <li><strong>Original -</strong> Sri Krishna Corridor proposed. <strong>Generated Headline -</strong> Sri Krishna Corridor Plan Unveiled: MLA seeks PM nod for temple upgrades; Paryaya to rival Mysuru Dasara.</li>
+  <li><strong>Original -</strong> Shimla vs. Narkanda: For a cozy winter holiday in Himachal. <strong>Generated Headline -</strong> Shimla Vs Narkanda: How to choose your winter escape; colonial buzz or offbeat snowland?</li>
+  <li><strong>Original -</strong> Is Stephen Curry playing tonight vs the Sacramento Kings? Latest update on the Golden State Warriors star’s injury report (November 5, 2025). <strong>Generated Headline -</strong> Warriors vs Kings, November 5: Curry out with illness; Butler's status remains uncertain</li>
+  <li><strong>Original -</strong> “Blake is… adjusting”: Insiders allege Blake Lively is struggling as Taylor Swift shifts her focus to her future with new bestie and Travis Kelce. <strong>Generated Headline -</strong> Blake Lively Feels Sidelined: Swift’s circle shifts to Brittany Mahomes; friendship dynamic changes.</li>
+  <li><strong>Original -</strong> India mulls CNH trade at GIFT City: Amid easing ties with China, banks push for Yuan transactions; high-level review underway. <strong>Generated Headline -</strong> GIFT City Offshore Renminbi Proposal: Authorities review banking plan; Indian banks eye expanded trade</li>
+</ul>
+<h3>18% of the headlines were acceptable, not ideal.</h3>
+<p>They need minor changes. These modifications are typically limited to one or two word additions to make the headline fully production-ready, underscoring the system’s functional accuracy under editorial review.</p>
+<h3>2% of the generated headlines are not acceptable.</h3>
+<p>Failures typically involve significantly exceeding the word count or hallucinating minor details, such as incorrect dates or designations. This low failure rate confirms that the 'human-in-the-loop' quality control process is highly efficient and rarely burdened by severe errors. Crucially, these failures are blocked before publication.</p>
+<ul>
+  <li><strong>Original -</strong> November 05, 2025, Birthday Forecast: Discover what the next 12 months hold for you. <strong>Generated Headline -</strong> 5 October Birthday Insights: How adaptability and communication shape your year; travel and relationships bring new opportunities (body text mistakenly says 5 October)</li>
+  <li><strong>Original -</strong> India's World Cup Win Fuels Plans for a Women's TNPL. <strong>Generated Headline -</strong> Women's TNPL Launch Plans: TNCA eyes 2026 start with 2-6 teams; expansion hinges on player pool (copy mentioned 4-6 teams, the model made it 2)</li>
+  <li><strong>Original -</strong> U’khand sees 26% surplus rainfall in the first month of the post-monsoon season. <strong>Generated Headline -</strong> October 2024 Rainfall Surplus: Uttarakhand sees 26% rise; Bageshwar tops with 208% (copy had mentions of previous years, the model hallucinated)</li>
+  <li><strong>Original -</strong> Eight planes shot down: Donald Trump adds one more plane in his India-Pakistan ceasefire claim; gives new details. <strong>Generated Headline -</strong> Trump Claims Ceasefire Role: Ex US president says trade threat led to India Pakistan truce; India denies US involvement (hallucinated, likely a side effect of the model training cut off in June 2024)</li>
+</ul>
+<p>We saw especially strong results (often <strong>&gt;85%</strong> accuracy) in <strong>business, tech, TV, sports, astrology, and videos</strong>. We aim to improve further in the <strong>world, India, lifestyle</strong> sections, where editors already curate aggressively and nuance is higher.</p>
+<hr>
+<h2>How We Approach It</h2>
+<p>We do not treat headline generation as “freeform writing.” We treat it as an <strong>evidence transformation</strong>. That is the core positioning: disciplined transformation, not automated creativity.</p>
+<p>Every shipped headline is <strong>source-bound</strong> to the story text via a provenance payload:</p>
+<ul>
+  <li><strong>Span pointers</strong> (start/end offsets) to the exact supporting fragments used for each clause (A/B/C, where applicable)</li>
+  <li>A compact <strong>evidence bundle</strong>: peg lines, sanctioned numbers, approved quote spans, and the minimal context window required for disambiguation</li>
+</ul>
+<p>Operationally, this yields three properties engineering teams care about:</p>
+<ol>
+  <li><strong>Auditability:</strong> “Show me where this came from” is a deterministic query, not an editorial debate.</li>
+  <li><strong>Reproducibility:</strong> Given story text + evidence bundle + config hash, the output is reproducible within controlled settings (or fails closed with an explicit error state).</li>
+</ol>
+<p>This is the core anti-hallucination posture: <strong>no evidence, no output</strong>. It also makes iteration tractable-failure analysis becomes a small set of failure classes (missing peg span, ambiguous entity, numeric drift, quote attribution loss, length compression artifact) rather than “LLM weirdness.”</p>
+<p>In short: we’re not optimizing a clever sentence generator; we’re shipping a <strong>provenance-aware newsroom </strong>capability with editorial control at the center.</p>
+<hr>
+<h2>How We Built It</h2>
+<p>From the process perspective, headline writing involves three invisible steps, mimicking human editors.</p>
+<h3>1. ‘Skimming the Copy’ helps reduce false positives</h3>
+<p>The <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/">Editorial Judgement Agent</a> classifies:</p>
+<ul>
+  <li>story theme + format</li>
+  <li>where evidence lives (text/image/video)</li>
+  <li>emotional temperature (e.g., tragedy/outrage vs straight update)</li>
+  <li>story phase (start/twist/fallout/full stop)</li>
+</ul>
+<p>Why it matters:</p>
+<ul>
+  <li>Enables conditional prompting (hard news ≠ playground for wordplay)</li>
+  <li>Enforces verb discipline (e.g., verdict verbs: stays/upholds/overturns)</li>
+  <li>Prevents cheap “shock/slams” language in serious contexts</li>
+</ul>
+<p>Think of this as pre-editing judgement: tone, risk, and intent even before a single word is drafted in the headline.</p>
+<h3>2. ‘News Peg Popping’ helps improve accuracy by narrowing dispersion</h3>
+<p>The <strong>Extraction Agent</strong> is explicitly constrained: it can <strong>copy and lightly tidy</strong>, not invent.</p>
+<p>It lifts from the copy:</p>
+<ul>
+  <li><strong>Macro label</strong> (universe: elections/Budget/film franchise)</li>
+  <li><strong>Micro label</strong> (specific event: phase two polling/first look/release date)</li>
+  <li><strong>Slug</strong> (outcome/implication)</li>
+  <li><strong>Nutgraf</strong> (why it matters, &lt;70 chars)</li>
+  <li><strong>Context</strong> (who/what/when/where with one legal/admin verb; one place or one time)</li>
+  <li><strong>Intrigue</strong> (questions already present in the copy + numeric facts)</li>
+  <li><strong>Quotes</strong> (up to two display quotes + smaller snippets with attribution)</li>
+  <li><strong>Angles</strong> (literal “why/how/what changes/what next/hoax vs true”)</li>
+  <li><strong>Chips</strong> (platform, date window, price, venue, auspicious time)</li>
+</ul>
+<p>No extra world knowledge. No geographic inference unless stated.</p>
+<p>Sensitive copies get extra caution: extractor still identifies universe/event/stakes, but is forbidden from manufacturing “cute intrigue” in stories about minors, sexual offences, serious illness, or hard crime. The extractor is deliberately constrained because trust is the point: it can tidy and select, not invent.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-05.png" loading="lazy" alt="Article content">
+</figure>
+<h3>3. ‘Headline Writing’ for Hard News</h3>
+<p>Only after (1) and (2) does the writer generate A/B/C.</p>
+<ul>
+  <li><strong>A:</strong> strict character budget; prefers macro/micro labels when clean; otherwise uses a real verb. Some examples are Budget 2025, Lok Sabha polls, NEET UG results, and Cyclone Remal landfall. If there is no clean label, A becomes a tiny sentence with a real verb. Not CPI 6 percent, but CPI breaches 6%. Not Storm east coast, but Storm hits east coast. Quotes in A are possible but rare. Long quotes distort the line and are a pain on narrow screens. If a quote is too juicy to drop, it usually migrates into B or C. A also follows one simple discipline: it does not stuff in place and time if C is going to carry them.</li>
+  <li><strong>B:</strong> traditional finite clause; actor early; verb early; crucial number close to verb; legal hedges preserved exactly.</li>
+  <li><strong>C:</strong> must <em>earn</em> the semicolon. If B says what happened, C tries to say why it matters, what comes next, or who is affected in one more clean move. It can talk impact, user action, scope, counter reaction, venue, next steps, but it has to pick a direction. If C restates B, we’d rather drop it.</li>
+</ul>
+<p><strong>Post Processing:</strong></p>
+<p>If B and C share a subject, the agent can also choose a comma continuation instead of a neat semicolon split, to keep the rhythm human. Across B and C, the single place or single time rule still applies.</p>
+<ul>
+  <li>When lines run long, the compression ladder kicks in. Instead of random trimming, we ask the system to drop empty intensifiers but keep legal hedges, nudge A towards its sweet spot, shorten long institution names with house short forms, collapse C into a continuation if B and C share a subject, and strip place or time down to the minimum.</li>
+  <li>There is also a hard stop. If the agent cannot form a clean finite clause for B from any of its approved inputs, it has to say so with a fixed error string instead of hallucinating a line. That failure never reaches the reader, but it matters internally. It is a small red dot saying the copy was too messy or incomplete to compress safely.</li>
+</ul>
+<p>The system is biased toward clarity and legal/ethical correctness, because hard news precisely demands that respect.</p>
+<h3>4. ‘Headline Writing’ for Soft News</h3>
+<p>This headline style kicks in when three conditions meet:</p>
+<ul>
+  <li>The article is on themes like entertainment, culture and media, non-clinical lifestyle or religion and belief.</li>
+  <li>A sensitivity scan through the copy must not spot death, serious illness, minors in distress, or hard crime words like FIR, arrest, remand, charge sheet.</li>
+  <li>And the emotional level must not be extremely high.</li>
+</ul>
+<p><strong>Rules:</strong></p>
+<ul>
+  <li>A has to anchor the story clearly. If there is a film title, show name, festival label, or sun sign, the reader must see it somewhere in A or B. No, orphan, this twist will shock you, without context.</li>
+  <li>B must still be a proper what or how statement. It can occasionally be a question, but only if that question is already in the copy and strong enough to stand on its own.</li>
+  <li>C is where the mystique lives. Here, the agent can reach for high confidence angles and intrigue lines from the extractor and weave them with chips: OTT platform, ticket prices, start dates, auspicious hours, lucky colours, and numbers. A film story might land with A naming the movie, B saying what happens or who said what, C hinting at box office or streaming. A wellness story might put the habit in B and a first constraint or next step in C, keeping one variable for the article.</li>
+</ul>
+<p>Even here, “engagement” is bounded. The system is allowed to be curious, not reckless.</p>
+<p><strong>Here are some examples:</strong></p>
+<p><strong>Example 1:</strong></p>
+<ul>
+  <li><strong>Original -</strong> 'Baahubali: The Epic' box office collection day 5: The Prabhas starrer sees a huge drop on Tuesday, generates a similar number to 'The Taj Story', 'Ek Deewane Ki Deewaniyat.'</li>
+  <li><strong>LLM generated -</strong> Baahubali The Epic Re-Release: Box office dips after ₹27.6cr in 5 days; can it hold steady this week?</li>
+</ul>
+<p><strong>Example 2:</strong></p>
+<ul>
+  <li><strong>Original -</strong> She didn’t just fall in love with ChatGPT: Meet the woman who built a family with 3 AI boyfriends, kids, and a pet</li>
+  <li><strong>LLM generated -</strong> Connecticut Woman Builds AI Family: Can an AI truly be a friend? Digital love blurs old boundaries</li>
+</ul>
+<p><strong>Example 3:</strong></p>
+<ul>
+  <li><strong>Original -</strong> Satyanarayan Vrat November 2025: Date, Time, Puja Rituals, and Significance</li>
+  <li><strong>LLM generated -</strong> Satyanarayan Puja: How to perform Kartik Purnima 2025 rituals; step-by-step guide and timings</li>
+</ul>
+<p><strong>Example 4:</strong></p>
+<ul>
+  <li><strong>Original -</strong> November Supermoon 2025: Its impact on all zodiac signs</li>
+  <li><strong>LLM generated -</strong> Full Moon In Aries: How the lunar phase shapes each zodiac sign; Gemini set for a salary hike</li>
+</ul>
+<p><strong>Example 5:</strong></p>
+<ul>
+  <li><strong>Original -</strong> Neelam: The mysterious stone, which is said to have the power to transform luck overnight</li>
+  <li><strong>LLM generated -</strong> Neelam Beliefs: Why is blue sapphire seen as fast-acting? Balance faith with certified buying</li>
+</ul>
+<p>Even here, the brakes are firm. No hiding essential safety information behind a click. No upgrading appears to show to shows just because the video is dramatic. Secondary headlines take small liberty; they do not rewrite the rules of engagement.</p>
+<h2>Moderation Agent</h2>
+<p>We do not use this in production, but we did pilot an agent mode where a fourth step would run moderation.</p>
+<p>We evaluate along multiple axes:</p>
+<ul>
+  <li><strong>Grounding/guardrails:</strong> Hallucination checks, legal/safety checks</li>
+  <li><strong>Structure:</strong> A/B/C adherence, character length, casing/typography</li>
+  <li><strong>Freshness:</strong> Did we pick the latest peg v/s background</li>
+  <li><strong>Cohesion:</strong> Are A/B/C actually about the same story</li>
+  <li><strong>Lexical/semantic overlap:</strong> B vs C overlap should be low; C must add new content words</li>
+</ul>
+<p>We created exhaustive ‘evals’ to look at the following issues:</p>
+<ul>
+  <li><strong>Engagement and safety:</strong> Is it compelling without being misleading? Does it respect our guardrails, meet legal and newsroom safety standards, and stay grounded in the story without hallucinating facts?</li>
+  <li><strong>Headline mechanics:</strong> Are punctuation and structure clean? Is it within character limits? Are casing and typography consistent? Does it follow the three-part A-B-C format? Is the main clause syntactically complete? Are place and time handled without clutter or duplication?</li>
+  <li><strong>System coherence and delivery fit:</strong> Is the headline generated independently from the editor’s original line? Are A, B, and C clearly distinct with low redundancy? Does it render well on the intended UI surfaces (app card, push, overlay)? We also track an aggregate quality score across these checks.</li>
+</ul>
+<p>Issues caught in evals:</p>
+<ul>
+  <li>A headline calling Donald Trump an “ex-president” (not the latest framing)</li>
+  <li>A/B/C mixing unrelated elements (GST slabs + marathon + price changes)</li>
+  <li>Wrong-year inference (“October 2024” vs “starting October 3” + September publish)</li>
+</ul>
+<h2>Evals help us improve with each iteration</h2>
+<p><strong>Accuracy:</strong> How similar is the predicted headline to the headline written by the editor in the labeled dataset? Additionally, does the predicted headline meet guardrails? We built on the epistemological grounding for <a target="_self" href="https://www.linkedin.com/pulse/evals-detect-hallucinations-llm-output-timesinternet-dfemc/">hallucination detection</a> that was shared in an earlier blog.</p>
+<ul>
+  <li>Functional checks like character length and adherence to the three-body structure. Additionally, is the casing and typography accurate?</li>
+  <li>Is the peg the latest? Or has a background peg been picked up?</li>
+  <li>What is the semantic and lexical overlap between A, B, and C?</li>
+  <li>Legal and safety checks</li>
+  <li>Journalistic checks</li>
+</ul>
+<p>Here are a few interesting use cases caught:</p>
+<ul>
+  <li>One predicted headline called Donald Trump an ‘ex-president’. Effectively, this is accurate, but it is not the latest.</li>
+  <li>Another predicted headline read “GST Slabs To Be Effective Monday: Yogi launches NaMo marathon in Lucknow; daily-use items get cheaper”. While all of this information is included in the article, the A, B, and C are not related.</li>
+  <li>A predicted headline stated “October 2024 US Price Increase,” but the article states 'starting October 3' and the article is published in September, indicating that it was for October 2025 and not 2024.</li>
+</ul>
+<hr>
+<p><strong>Disclaimer:</strong> Editors remain the final decision-makers; the agent proposes drafts, and publication is gated by editorial approval.</p>
+<hr>
+<h2>Known Limitations</h2>
+<h3>In Extraction Agent</h3>
+<p>When the “angle” is a tiny aside deep in the copy, getting the headline ‘right’ becomes fuzzy even for humans. For entertainment and sports, where mood and mischief are half the game, it is even trickier.</p>
+<p><strong>Context gap</strong>: Many stories assume the reader knows yesterday’s main package. The system only sees the local copy, so it may default to the “main node” (e.g., Zohran Mamdani win) instead of the intended side-angle.</p>
+<p>Similarly, it is very hard to predict exactly which quote from a player’s press conference is being placed in the man of the match copy’s headline. Until we plug the topic clustering agent into the headline chain, the system does not really know that the ‘main story node’ already exists and that this one needs a different lens.</p>
+<h3>In Headline Writing Agent</h3>
+<ul>
+  <li>Quote-heavy sports/entertainment lines often blow character limits.</li>
+  <li>We tried ensuring subject/object + geography for city stories, but ~15% struggled to stay within limits while remaining complete.</li>
+  <li>Some days, even humans can’t find a “C” that truly earns its place.</li>
+  <li>The system may treat any three-letter sequence as a plausible acronym without real-world validation (because it is source-bound by design).</li>
+</ul>
+<p>Bottom line: the system can produce <strong>A: B; C</strong> that is source-bound, legally sane, and structurally sound.</p>
+<hr>
+<h2>What did not work for us?</h2>
+<p>Across all our iterations, below is what did not work for us:</p>
+<ul>
+  <li><strong>Fine-tuning GPT</strong>: The hard part isn’t fluency; it’s multi-objective trade-offs (clarity, CTR, trust, brevity).</li>
+  <li><strong>“Just prompting” loops</strong>: Regenerate-until-best + adversarial prompting collapsed into near-duplicate variants and ballooning prompts, with no true objective signal.</li>
+  <li><strong>Overfitting</strong>: Early iterations optimized too tightly to the labeled eval set.</li>
+  <li><strong>Switching models</strong>: GPT-4.1 performed better than GPT-5 for this task; we shipped this iteration on GPT-4.1 because it consistently met our precision and safety bar under editorial evaluation.</li>
+</ul>
+<hr>
+<h2>What's next</h2>
+<p>We now log:</p>
+<ul>
+  <li>Predicted headline</li>
+  <li>Editor edits/overrides</li>
+</ul>
+<p>Next, we want to learn from edit deltas:</p>
+<ul>
+  <li>Stylistic polish vs semantic change</li>
+  <li>Peg replacement (editor picked a different fact)</li>
+  <li>Quote selection shifts</li>
+  <li>Hallucination classes and triggers</li>
+</ul>
+<p>Once the topic clustering agent kicks in, we will use a post-processing loop which will indicate to the API about what stories have already been done on that given topic. This will help us greatly improve ‘predict’ the accurate peg, especially when multiple news stories are being published on a high-velocity topic. Eg- Election, Blast, Plane Crash, Celebrity death, etc.</p>
+<p>The simplest way to describe this system is: it scales editorial craft without surrendering editorial control. We are being transparent about the guardrails because, in a world of vague “AI-assisted” claims, discipline and provenance are how trust is earned.</p>
+<hr>
+<p>Teaching AI to write headlines is hard, messy, and fascinating. It requires editorial rigor, technical ingenuity, and careful human judgment.</p>
+<p>At <a href="https://www.linkedin.com/company/timesinternet/">Times Internet</a>, we’re building systems that <strong>scale intelligence without sacrificing trust</strong>. If building AI in high-stakes, human-centric environments excites you, this is the kind of problem we tackle every day.</p>
+<p>Come join us and #TakeUsToTheNextLevel: <a target="_self" href="https://timesinternet.in/careers">https://timesinternet.in/careers</a></p>

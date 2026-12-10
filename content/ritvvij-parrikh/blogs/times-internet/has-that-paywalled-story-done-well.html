@@ -1,0 +1,82 @@
+---
+title: "Has that paywalled story done well?"
+date: 2022-05-10
+schema_type: "BlogPosting"
+canonical_url: "https://next.timesofindia.com/editorial-analytics-9565305ef42"
+description: "Has that story done well? Can it do better? Are there topics people prefer to read more than others? Should we commission more stories on those topics?..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://next.timesofindia.com/editorial-analytics-9565305ef42" target="_blank" rel="noopener">TOI Next (Times Internet)</a> on May 10, 2022.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/cover.png" alt="Has that paywalled story done well?">
+</figure>
+
+<p>Co-authored with <a href="https://medium.com/u/4b8d95b2f59f?source=post_page---user_mention--9565305ef42------------------------------------------" rel="noopener" target="_blank">Rohit Saran</a></p>
+<p><em>Has that story done well? Can it do better? Are there topics people prefer to read more than others? Should we commission more stories on those topics? Will those do well? </em>These and more are the common questions that we receive from our Editorial Teams.</p>
+<p>Answering these questions for TOI, our advertisement-led news product, is pretty straightforward. It mostly boiled down to one metric - Pageviews. But, this wasn’t the case with TOI Plus - our subscription news product.</p>
+<p>Hence, a few months ago, we started work on <strong>Signals</strong> - an editorial analytics and recommendations solution for TOI Plus. In this post, we discussed how we built our first method to track story performance for paywalled stories.</p>
+<h2>Complication #1 - Dealing with noisy data</h2>
+<p>Traffic to a news site varies greatly based on what’s in the news cycle. The variation increases if there are marketing or audience engagement campaigns. Given that, how to benchmark if a particular story in a given news cycle is performing well or bad?</p>
+<p>For example, 50k users on a story in a peak news cycle would be less but during a lull season, 50k users would be a stellar outlier story.</p>
+<figure class="doc-figure"><img alt="" width="700" height="475" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-01.png"><figcaption>Chart simulates the noise that is commonly observed.</figcaption></figure>
+<p><strong>To reduce this noise</strong>, we calculate a 14-day moving average, which we consider as a typical newscycle period. We get a relatively stable line to base our calculation.</p>
+<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-02.png"></figure>
+<h2>Complication #2 - Rating performance within noisy data</h2>
+<p>Once we have this, we calculate standard deviation.</p>
+<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-03.png"></figure>
+<p>And then compute high threshold as moving average plus standard deviation and low threshold as moving average minus standard deviation.</p>
+<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-04.png"></figure>
+<p><strong>Rating: </strong>Each story’s performance is compared against the last 14-days averages from the story’s publish date. Finally, we can categorize traffic to each story into three clear buckets:</p>
+<ul>
+  <li>High: If the story’s traffic is above the high threshold</li>
+  <li>Medium: If the story’s traffic is between the high and low threshold i.e. the yellow area</li>
+  <li>Low: If the story’s traffic is below the low threshold i.e. the red area</li>
+</ul>
+<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-05.png"></figure>
+<h2>Complication #3 - Making diverse metrics comparable</h2>
+<p>Typically, there are three major metric groups in a subscription news product.</p>
+<ul>
+  <li><strong>Interest:</strong> Are audiences interested in the topic? To evaluate interest, we fetch Users from Google Analytics on a particular story who are non-subscribers. This is regarded as top of funnel traffic.</li>
+  <li><strong>Conversion:</strong> Once interested, are audiences buying subscriptions after seeing the story behind the paywall? For conversion, we rely on different SKUs (micropayments, annual subscriptions) bought from that story’s page.</li>
+  <li><strong>Retention:</strong> Once interested, are subscribers reading or engaging with the story? Finally, for retention we look at users who have read the story and the number of comments.</li>
+</ul>
+<p>However, subscriptions might be a three digit number while top of the funnel traffic might be a six-digit number. Hence, we normalized the moving average as percentile scores, that is ranked between 1 to 100.</p>
+<p>This made all of these diverse metrics comparable.</p>
+<h2>Complication #4 - Future proofing the communication to editorial</h2>
+<p>Today, we are tracking retention with two metrics - reads and comments. Tomorrow, we can easily add more metrics like scroll depth, average time on page, and shares. While we do this, it is important that we make the communication to the editorial team future proof.</p>
+<p>Hence, we abstracted these metrics into three composite metrics, one each for, interest, conversion, and retention.</p>
+<ul>
+  <li>Interest Performance is exactly the same as top of funnel score.</li>
+  <li>Conversion Performance is a weighted average of all the SKU purchases.</li>
+  <li>Retention Performance is a weighted average of reads and comments.</li>
+</ul>
+<h2>Complication #5 - Connecting story performance back to business goals</h2>
+<p>Going back to our original goal, we want to reduce everything down to only two actions - converting non-subscribers and retaining subscribers.</p>
+<p>Hence, Net Conversion Score is a composite measure of Conversion Performance and Interest Performance.</p>
+<figure class="doc-figure"><img alt="" width="700" height="232" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-06.png"></figure>
+<p>Similarly, Net Retention Score is a composite measure of Retention Performance and Interest Performance.</p>
+<figure class="doc-figure"><img alt="" width="700" height="234" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-07.png"></figure>
+<h2>Impact</h2>
+<h3>Operational Use</h3>
+<p><strong>Feedback Loop: </strong>The Signals dashboard daily tells the editorial team which of their recently published stories did well.</p>
+<p><strong>Replugging Efforts: </strong>We are extracting four-hour updates from Google Analytics and strive to give editorial regularly feedback on their replugging decisions. For example, the editorial team made a <a href="https://timesofindia.indiatimes.com/videos/toi-original/have-you-heard-of-the-queen-who-jumped-to-her-death-from-the-qutub-minar-75-years-ago/videoshow/89438464.cms" rel="noopener ugc nofollow" target="_blank">video</a> of an <a href="https://timesofindia.indiatimes.com/india/75-years-ago-a-queen-jumped-to-her-death-from-qutub-minar/articleshow/88065392.cms" rel="noopener ugc nofollow" target="_blank">evergreen TOI Plus story</a>. Within a day, the algorithm picked up the spike in performance of the story.</p>
+<figure class="doc-figure"><img alt="" width="700" height="324" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-08.png"></figure>
+<h3>Strategic</h3>
+<p><strong>What to do more or less: </strong>With this, we know which topics, authors, style of writing is most conversion-worthy and which are retention-worthy.</p>
+<p><strong>Clarity about our audience behavior: </strong>We also came to know that the topics that convert aren’t the topics that people read after purchasing the subscription.</p>
+<figure class="doc-figure"><img alt="" width="700" height="706" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-09.png"></figure>
+<p>Similarly, there is no correlation between stories that convert well and stories that receive a lot of engagement via comments.</p>
+<figure class="doc-figure"><img alt="" width="700" height="704" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-10.png"></figure>
+<p><strong>Hiring Alert:</strong> We continue to expand our journey into building a sophisticated editorial analytics system for subscription news products. We are have openings for data scientists (AI/ML), product managers for data science (deep knowledge of designing instrumentation around AI/ML), and Big Data data engineers. DM open <a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank">@ritvvijparrikh</a>.</p>
+<p><strong>Contributors (alphabetical order)</strong></p>
+<ul>
+  <li><strong>Algorithm:</strong> Karn Bhushan, Ritvvij Parrikh.</li>
+  <li><strong>Design:</strong> Shobhit Siwach and Rajesh Angra.</li>
+  <li><strong>Dashboard:</strong> Ronak Bhandari.</li>
+  <li><strong>Data Warehouse: </strong>Afzal Lakdawala, Gyan Mittal, Gyan Prakash.</li>
+  <li><strong>Google Analytics:</strong> Pankhuri Gupta, Radhika Shukla, Shivani Taya.</li>
+  <li><strong>Operations: </strong>Areeba Falak, Niharika Bisaria, Shuja Asrar.</li>
+  <li><strong>Product: </strong>Ritvvij Parrikh.</li>
+</ul>

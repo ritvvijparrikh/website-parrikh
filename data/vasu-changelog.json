@@ -1,0 +1,248 @@
+{
+  "generated_from": "git",
+  "days": [
+    {
+      "date": "2026-12-10",
+      "entries": [
+        "Launched a dedicated Shorts workspace with a live vertical clip player, one-click regeneration, and 9:16 single-clip export.",
+        "Added inline editorial comments with highlighted transcript passages, hover popovers, and waveform markers.",
+        "Introduced automated B-roll suggestions with blue waveform highlights and cleaner timeline labels.",
+        "Improved cut quality, profanity bleep cards, and transcript editing stability on discontiguous selections."
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "entries": [
+        "Added Audio Auto-Fix spans with clear titles and visual timeline bands.",
+        "Moved to a unified single-timeline preview for faster, smoother playback across edits.",
+        "Improved trailer generation workflow, intro/outro handoffs, and lower-third timing during bookends."
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "entries": [
+        "Expanded Show Packaging export and added a People directory to manage speakers and guests across a project.",
+        "Unified playback and waveform sync across all four episode regions: trailer, intro, main episode, and outro.",
+        "Renamed Pre-roll and End-roll to Intro and Outro and polished the Style Guide and trailer controls."
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "entries": [
+        "Introduced Show Packaging and Style Guide controls with a more responsive video player layout.",
+        "Simplified trailer clip reordering with dedicated move-up and move-down buttons.",
+        "Added word counts to the cut breakdown view and smoothed trailer-to-episode playback handoffs."
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "entries": [
+        "Launched Cold-Open Podcast Trailers with a cinematic live preview overlay, background audio bed, and seamless export splicing.",
+        "Improved playback responsiveness and overall editor stability."
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "entries": [
+        "Added a Command-hold keyboard shortcut overlay scoped to the active screen or modal.",
+        "Added ambient night-mode background transitions and instant project rename updates.",
+        "Simplified navigation bars, delete actions, and waveform dock sizing across screen modes."
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "entries": [
+        "Redesigned Job Details into a clean, selectable processing log with live plain-English progress updates.",
+        "Refreshed the Read & Cut help modal, progress bar, and navigation layout.",
+        "Added a confirmation prompt for deeper fluff reduction and simplified the About Vasu window."
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "entries": [
+        "Added a more aggressive fluff-reduction option for tighter edits.",
+        "Accelerated long-video transcription and audio stem separation with live progress updates."
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "entries": [
+        "Added inline and right-click chapter editing directly inside the transcript.",
+        "Consolidated speaker assignment into the main Read & Cut workspace for fewer screen switches.",
+        "Streamlined spelling fixes and chapter edits with instant Return-key save and dismiss."
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "entries": [
+        "Refreshed the entire app with a cleaner single-column layout, frosted-glass cards, and rotating editorial backgrounds.",
+        "Overhauled onboarding and editor copy specifically for writers.",
+        "Redesigned Export and Apply popovers and added Escape-key dismissal across all modals."
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "entries": [
+        "Added live progress feedback during video export preparation.",
+        "Improved transcript navigation, strikethrough display, and automatic refresh when background jobs finish."
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "entries": [
+        "Added non-destructive timeline export to Final Cut Pro, Premiere Pro, and OpenTimelineIO, alongside built-in video export presets.",
+        "Added J/K/L keyboard shuttle playback and a zoomable waveform timeline.",
+        "Optimized transcript scrolling and click menus for long-form videos."
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "entries": [
+        "Improved suggestion menu interactions on click and right-click, with cleaner outside-click dismissal.",
+        "Made completed job history persist reliably when reopening a project."
+      ]
+    },
+    {
+      "date": "2026-11-27",
+      "entries": [
+        "Launched the Memory workspace so Vasu visibly tracks and displays what it learns from your editing taste.",
+        "Added one-click speaker reallocation for a single paragraph or across an entire video.",
+        "Pinned the cut-reduction summary bar above the transcript and added an About Vasu screen."
+      ]
+    },
+    {
+      "date": "2026-11-26",
+      "entries": [
+        "Separated development and production sign-in flows and improved account session reliability."
+      ]
+    },
+    {
+      "date": "2026-11-25",
+      "entries": [
+        "Added Cut More and Cut Less steering controls so you can dial in how aggressively Vasu trims your footage.",
+        "Added a smooth loading shimmer when opening a video and unified transcript token styling."
+      ]
+    },
+    {
+      "date": "2026-11-24",
+      "entries": [
+        "Sped up audio extraction, transcription, audio stem separation, and copy-editing passes.",
+        "Improved trusted sign-in reliability and automatic transcript refreshes when processing completes."
+      ]
+    },
+    {
+      "date": "2026-11-23",
+      "entries": [
+        "Added live file copy progress with Escape-key cancellation.",
+        "Improved stability and clarity when handling declined edit suggestions."
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "entries": [
+        "Synced cloud transcripts with silence and speech review cards so edits stay consistent across sessions.",
+        "Smoothed video playback startup while opening a session."
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "entries": [
+        "Positioned the waveform timeline beside the transcript with left-aligned chapter headings and a scrolling header.",
+        "Stabilized transcript layout so words stay anchored while scrolling through long recordings."
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "entries": [
+        "Added a live cut-reduction readout directly below the video player.",
+        "Made transcript playback, dragging, and scrolling smoother without rebuilding the page while the playhead moves."
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "entries": [
+        "Enabled manual word cuts and inline spelling corrections directly inside the transcript.",
+        "Added dimmed strikethrough styling for accepted cuts and quick access to Job Details while analysis runs."
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "entries": [
+        "Enabled cloud-based transcription and transcript analysis for faster processing of long recordings, including mixed English and Hindi speech.",
+        "Added a filled waveform display with a zoom slider."
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "entries": [
+        "Unified reading and audio cleanup suggestions into a single review workflow.",
+        "Added cloud project and video catalog sync with persistent sign-in across launches."
+      ]
+    },
+    {
+      "date": "2026-11-16",
+      "entries": [
+        "Added whole-video fluff suggestions and independent elapsed-time tracking for background jobs.",
+        "Saved complete cleaned audio and video recordings from audio cleanup passes."
+      ]
+    },
+    {
+      "date": "2026-11-15",
+      "entries": [
+        "Added ProRes 422 HQ video export for high-quality rough cuts.",
+        "Organized audio review into dedicated Mixed, Music, and Voice columns with highlighted active-line tracking."
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "entries": [
+        "Launched the audio cleanup review page alongside the main transcript editor.",
+        "Enabled video playback while analysis is still in progress and refined empty-state layouts."
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "entries": [
+        "Added a live processing log beside suggestions and enabled speaker labeling directly from suggestion cards.",
+        "Sped up audio stem separation by running it concurrently during mix preparation."
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "entries": [
+        "Added color-coded silence, music, and non-speech markers directly in the transcript.",
+        "Improved pointer-following transcript selection and single-stem audio preview."
+      ]
+    },
+    {
+      "date": "2026-11-11",
+      "entries": [
+        "Streamlined first-time onboarding with clearer setup checks and signed-in profile display."
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "entries": [
+        "Added automatic chapter titles, pause and dead-air suggestions, filler detection, and speaker-overlap cards."
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "entries": [
+        "Introduced the core Read & Cut workspace with transcript cleanup, wavy suggestion marks, keyboard controls, and video duration headers."
+      ]
+    },
+    {
+      "date": "2026-11-07",
+      "entries": [
+        "Improved speaker identification accuracy and added per-job status and performance tracking."
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "entries": [
+        "Established the initial Vasu workspace with onboarding, project folders, speaker identification, and overlap detection."
+      ]
+    }
+  ]
+}

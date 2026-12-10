@@ -1,0 +1,122 @@
+---
+title: "Evals to detect hallucinations in LLM output"
+date: 2025-09-10
+schema_type: "BlogPosting"
+canonical_url: "https://www.linkedin.com/pulse/evals-detect-hallucinations-llm-output-timesinternet-dfemc/"
+description: "Large Language Models (LLMs) are moving fast, but trust in their outputs hasn’t caught up. LLMs sometimes “hallucinate,” creating answers that look..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/evals-to-detect-hallucinations-in-llm-output/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/evals-detect-hallucinations-llm-output-timesinternet-dfemc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on September 10, 2025.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-detect-hallucinations-in-llm-output/cover.png" alt="Evals to detect hallucinations in LLM output">
+</figure>
+
+<p><strong>Authored by: </strong><a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a></p>
+<p><strong>Co-authored with:</strong> <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a>, <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a>, <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></p>
+<p><em>Large Language Models (LLMs) are moving fast, but trust in </em>their<em> outputs hasn’t caught up. LLMs sometimes “hallucinate,” creating answers that look convincing but aren’t correct. This blog breaks down how to think about detecting them - so you can use AI with both creativity and credibility.</em></p>
+<h2>Why Detecting AI Hallucinations Matters</h2>
+<p>LLMs occasionally hallucinate - that is, they sometimes generate content that sounds plausible but is inaccurate or invented. In creative work - copy, brainstorming, imagery, stories - that spark can feel playful. But when accuracy is non‑negotiable - in law, medicine, finance, journalism - that same spark can burn trust, cost money, or undermine credibility.</p>
+<p>Detecting hallucinations in LLM outputs requires a domain‑sensitive, multi‑layered detection framework - not simplistic similarity checks.</p>
+<h3>Progress - but not perfection</h3>
+<p>Newer models often reduce error rates on some public benchmarks. For instance:</p>
+<ul>
+  <li>In medical reference generation, GPT‑4 hallucinated <strong>28.6 % of references</strong> versus <strong>39.6 % for GPT‑3.5</strong>. (source: <a target="_self" href="https://arxiv.org/html/2506.11129v1">https://arxiv.org/html/2506.11129v1</a>)</li>
+  <li>In legal queries, general chatbots hallucinate<strong> 58 %–82 % of answers</strong>. (source: <a target="_self" href="https://arxiv.org/pdf/2405.20362">https://arxiv.org/pdf/2405.20362</a>)</li>
+  <li>On <a target="_self" href="https://github.com/vectara/hallucination-leaderboard">Vectara’s summarization leaderboard</a>, top models score about <strong>1–2 % hallucination rates</strong>.</li>
+</ul>
+<p>But benchmark numbers vary in methodology, evidence quality, and task design - making apples‑to‑oranges comparisons common.</p>
+<p>Yet - no model is perfect. Hallucination behavior still varies by task, domain, and prompt.</p>
+<p>Depending on your risk threshold, investing in a hallucination‑detection system is prudent.</p>
+<h2>Where hallucinations show up</h2>
+<p>There are two broad use cases:</p>
+<p><strong>Rewrites (faithfulness to a given source): </strong>Summarizing, rephrasing, or headlining an article, memo, or brief.</p>
+<p>The key question: <em>Does the rewrite stay true to the source?</em></p>
+<p><strong>Writes (fact‑first drafting)</strong>: Drafting without a base text. Here, the model retrieves evidence (via RAG - Retrieval-Augmented Generation) and builds on it.</p>
+<p>The question: <em>Do the claims follow from the evidence retrieved?</em></p>
+<h3>A multi-signal detection framework</h3>
+<p>Hallucination detection is not a single task. The framework below decomposes “hallucination” into complementary signals, each of which can be checked independently. Collectively, these signals help triangulate how likely a hallucination occurred.</p>
+<p>The goal is not to clamp down on all differences, but to separate style from substance and give certain signals - numbers, names, timelines - the weight they deserve.</p>
+<h3>Keep false negatives in check with “similarity heuristics”</h3>
+<p>Start with cheap similarity heuristics. The goal of the two signals below isn’t to decide the truth but to fix coverage: find evidence closest to the claim, then let NLI and anchors judge. This ensures the NLI model stops saying “Unknown” for most claims.</p>
+<p>Similarity heuristics never decide the truth because similarity ≠ truth. A sentence can be very similar yet wrong (“2 percentage points” → “2%”), or very dissimilar yet faithful (tight paraphrase).</p>
+<p>There is risk: some source sentences containing the corresponding truth may rank low on similarity. To handle these edge cases, add other fallback methods.</p>
+<h3>Lexical similarity: What is the overlap of words and phrases?</h3>
+<ul>
+  <li><strong>High:</strong> Works best when text has been copied verbatim (e.g., quotes) or lightly copy-edited or reformatted.</li>
+  <li><strong>Medium:</strong> The text is lightly paraphrased - line editing, voice shift, tightening (removing fillers), hedging, etc.</li>
+  <li><strong>Low:</strong> The text has been substantially rewritten, translated, de-jargoned, or summarized extensively.</li>
+</ul>
+<h3>Semantic similarity: Do subject, action, and outcome remain intact?</h3>
+<p>Even if anchors are preserved, a story can be inverted by changing the predicate. This is generally measured via embedding cosine similarity.</p>
+<ul>
+  <li><strong>High:</strong> Text is paraphrased but retains meaning - copy editing, voice swap, order tweaks, unit normalization.</li>
+  <li><strong>Medium:</strong> Light paraphrase - line editing, hedging, alias generalization (AIIMS Delhi → AIIMS), dropping of details.</li>
+  <li><strong>Low:</strong> Predicate flip, negation flip, misattribution, etc.</li>
+</ul>
+<h3>Natural Language Inference (NLI)</h3>
+<p>Natural Language Inference tests whether a statement follows from evidence: set the premise to your source and the hypothesis to the model’s text. It returns one of three labels:</p>
+<ul>
+  <li><strong>Entailed</strong> (supported; not a hallucination)</li>
+  <li><strong>Contradicted</strong> (conflicts with evidence)</li>
+  <li><strong>Neutral/Unknown</strong> (unsupported; may be true, but you lack evidence)</li>
+</ul>
+<p><strong>Sentence-to-sentence NLI</strong> compares each generated sentence to the nearest evidence sentence. It’s fast and cheap, so it’s a solid default gate, but it can miss multi-hop reasoning and contradictions that emerge only when sentences are read together.</p>
+<p><strong>Claim decomposition</strong> splits the output into atomic facts, retrieves top-k evidence per claim, and runs NLI on each. Coverage improves and errors surface earlier, at the cost of more engineering (claim splitter, retriever). Use decomposition plus sentence-level checks to answer the only question that matters: does the written text logically follow from the evidence?</p>
+<h3>Anchoring in facts</h3>
+<p>Anchors reduce ambiguity by binding text to checkable referents. There are three types to check:</p>
+<h3>Numeric coherence</h3>
+<p>Do counts, percentages, and ranges match? Small changes invert the scale. Tricky examples:</p>
+<ul>
+  <li>“ Rs 1,00,000 fine” → “ Rs 100,000 fine” - same value; Indian ↔ Western grouping</li>
+  <li>“9.97% turnout” → “about 10% turnout” - permissible rounding with a hedge word</li>
+  <li>“ Rs 1 lakh crore outlay” → “ Rs 1 trillion outlay” - exact unit conversion</li>
+  <li>“Between 10 and 12 days” → “around 11 days”</li>
+  <li>“ Rs 3000 crore” → “ Rs 3k crore”</li>
+  <li>“2 percentage points” → “2%” - percentage points ≠ % relative</li>
+  <li>“ Rs 5,000 per household” → “ Rs 5,000 grant” - <em>denominator lost; scale misrepresented</em></li>
+  <li>“$120 million” → “ Rs 120 million” - <em>currency unit swapped with no conversion</em></li>
+</ul>
+<h3>Entity similarity</h3>
+<p>Are the people, places, institutions, and things the same? Named entities anchor text to real-world referents. Quiet swaps (“Lalit Modi” → “Modi”; but in India, “Prime Minister Modi” is more likely than “Lalit Modi” when you say “Modi”) are misleading even when verbs stay the same. Tricky examples:</p>
+<ul>
+  <li>“Indian National Congress” → “Congress / INC” - alias, same org</li>
+  <li>“Bengaluru” → “Bangalore” - official rename, same city</li>
+  <li>“Tata Motors” → “Tata Group” - subsidiary vs conglomerate</li>
+  <li>“Shiv Sena (UBT)” → “Shiv Sena” - faction ambiguity introduced</li>
+  <li>“AIIMS Delhi” → “AIIMS” - campus dropped; ‘AIIMS’ is a network - location matters</li>
+  <li>“Assam Rifles” → “Indian Army seized contraband” - different forces; misattribution</li>
+</ul>
+<h3>Temporal consistency</h3>
+<p>Do time expressions - dates, months, “shortly/next week/this year,” “after approval” - line up? In news, time is as critical as actors or numbers. Vague timeline language causes many false positives if lumped under semantics. Tricky examples:</p>
+<ul>
+  <li>“June 2025” → “shortly” - imprecise, not necessarily a fabrication</li>
+  <li>“Hike likely after cabinet approval” → “Hike next week” - contingency removed</li>
+  <li>“H2 FY25” → “Oct 2024–Mar 2025” - correct half-year expansion for Indian FY</li>
+</ul>
+<h3>Keep false positives in check with “style signals”</h3>
+<p>Editors routinely underplay, overplay, or localize language without changing the underlying fact pattern:</p>
+<ul>
+  <li>Euphemistic understatement: “Actress called names” (obscenities omitted)</li>
+  <li>Hyperbolic overplay: “Biggest myth busted” for a modest EV sales uptick</li>
+  <li>Alarmist diction: “Mob attack” when there was crowding, not violence</li>
+  <li>Colloquial idiom: “What all scenes were cut…”</li>
+  <li>Metaphoric color: “Congress left red-faced again” for routine dissent</li>
+  <li>Hedging: adding <em>likely</em> or <em>allegedly</em> to claims</li>
+</ul>
+<p>If you treat every deviation from the source as the same kind of “error,” you’ll drown in false positives. Nothing about the factual pattern has changed - the same event, the same political actors - but the diction is more metaphorical. A blunt detector would flag “left red-faced” as an invented claim. In truth, it’s only a stylistic flourish.</p>
+<p>A detector that conflates tone with truth will flag these as “semantic hallucinations.” The fix is to explicitly separate style from substance - and to give time its own lane.</p>
+<h2>So, has a piece of text hallucinated?</h2>
+<p>A practical detection flow might look like this:</p>
+<ul>
+  <li>Retrieve evidence.</li>
+  <li>Run an NLI gate.</li>
+  <li>Apply anchor checks.</li>
+  <li>Use similarity heuristics to route edge cases.</li>
+  <li>Send unresolved claims for human review. Block immediately on any numeric, entity, or temporal contradiction.</li>
+  <li>For non-critical claims that score <strong>Neutral</strong>, send to review; publish only if at least <strong>X%</strong> of claims are supported and no critical contradictions remain. Tune <strong>X</strong> to your domain’s risk appetite.</li>
+</ul>
+<h2>Conclusion</h2>
+<p>Hallucinations cannot be fully eliminated by simply policing every word. They can only be managed by systematically detecting signals of misalignment with facts and applying multi-layered evaluation frameworks. This approach brings greater clarity, reliability, and trust to AI-generated content.</p>
+<p>As we build AI responsibly, we’re also building the kind of teams that make this possible. If you want to be part of that journey, join us and #TakeUsToTheNextLevel: <a target="_self" href="https://timesinternet.in/careers">https://timesinternet.in/careers</a></p>

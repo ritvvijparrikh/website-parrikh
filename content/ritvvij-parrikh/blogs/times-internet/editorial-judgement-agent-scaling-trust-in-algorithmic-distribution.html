@@ -1,0 +1,136 @@
+---
+title: "Editorial Judgement Agent: Scaling Trust in Algorithmic Distribution"
+date: 2025-09-30
+schema_type: "BlogPosting"
+canonical_url: "https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/"
+description: "When scaling algorithmic distribution for mainstream news, it is safer to miss a good story than to amplify an inappropriate one. Traditional ML is not..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on September 30, 2025.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/cover.png" alt="Editorial Judgement Agent: Scaling Trust in Algorithmic Distribution">
+</figure>
+
+<p><strong>Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a></p>
+<p><strong>Co-Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a></p>
+<p>When scaling algorithmic distribution for mainstream news, it is safer to miss a good story than to amplify an inappropriate one. Traditional ML is not built for this trade-off. With this release, our <strong>Editorial Judgement Agent</strong> cuts down on false positives while ensuring human editorial oversight remains central.</p>
+<p><strong>Why it matters: </strong>When news distribution is automated, the risks are not symmetric.</p>
+<ul>
+  <li>If the model is biased towards false positives, then it will amplify stories that may not need to be played up, which can permanently damage user trust and cause immediate churn.</li>
+  <li>In contrast, a model biased towards false negatives will sometimes skip showing worthwhile stories. This creates a quieter cost: users may seek information elsewhere, but if trust remains intact, recovery is possible.</li>
+</ul>
+<p>At <em>The Times of India</em>, the downside of too many false negatives is partly contained because editors still ensure that the most important stories are manually distributed. Automation complements, but does not replace, editorial judgment.</p>
+<p><strong>Translated into system goals</strong>: We group stories into three categories:</p>
+<ul>
+  <li><strong>A: Must-see stories</strong> that are essential for an informed reader.</li>
+  <li><strong>B: Acceptable filler</strong> that sustains engagement when A is scarce.</li>
+  <li><strong>C: Stories that must not be played up</strong> (lacks relevance or importance)</li>
+</ul>
+<p>The system is designed to maximize exposure to A, minimize exposure to C, and maintain an adequate baseline of B so that the feed remains fresh.</p>
+<p><strong>Nuance</strong>: Which story is A, B, and C varies by user cohorts and interface. For example, readers in the Indian diaspora need geographic calibration, and push notifications require stricter judgment than the feed because of their immediacy.</p>
+<hr>
+<h2>Outcomes</h2>
+<p>We evaluated the release across three dimensions: trust, CTR, and volatility.</p>
+<p><strong>Trust: </strong>From months-long qualitative audits with editorial teams, this release resulted in a drastic drop in the distribution of stories that were not editorially aligned.</p>
+<p><strong>CTR: </strong>In the app feed, algorithmic distribution CTR takes over manual editorial distribution, which had plateaued at 100%. By removing false positives, this release kick-started a new S-curve where we were able to grow CTR uptake from 100% to 200% on average.</p>
+<p><strong>Volatility: </strong>In the app feed, algorithmically distributed CTR has drastically lower volatility. This ensures that the feed is interesting even on days with a dull newscycle.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-01.png" loading="lazy" alt="Article content">
+</figure>
+<p>Given the increase in trust, for the first time, we were able to <strong>fully automate all push notifications in the mobile apps with editors retaining oversight on critical or sensitive alerts.</strong> This frees up the team responsible for manual push notifications to focus on other critical tasks.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-02.png" loading="lazy" alt="Article content">
+</figure>
+<hr>
+<h2>Design</h2>
+<p>We defined clear operating constraints:</p>
+<ul>
+  <li><strong>Explainability</strong>: Black-box models optimized for precision/recall miss edge cases and shifting norms. Without explainability, accountability vanishes.</li>
+  <li><strong>Time-bound: </strong>The job at hand is to ‘encode’ editorial judgement into an algorithm. Some nuance may be lost, but the algorithm preserves enough to be practically useful while always allowing editorial override.</li>
+  <li><strong>Cost envelope</strong>: Full-archive topic modeling was too expensive, so classification runs one story at a time, within latency limits.</li>
+  <li><strong>Latency SLO: </strong>The system processes stories within a fraction of a second, ensuring that policy checks don’t slow the news experience.</li>
+</ul>
+<hr>
+<h2>Class Design</h2>
+<p>Human editorial judgment blends explicit rules, style conventions, audience signals, and tacit heuristics acquired through experience and feedback. Post-hoc explanations compress this process, making the rationale appear opaque or arbitrary. Because so much of the know-how is implicit and underspecified, progress in algorithmic editorial judgement has been limited.</p>
+<p>In this release, we use LLMs to extract ideas directly.</p>
+<p>But isn’t it as simple as asking an LLM to judge? No. LLMs can summarize. But LLM summaries are lossy, collapsing editorial nuance to the bare news event.</p>
+<h3>Context</h3>
+<p><strong>1. News Peg:</strong> Multiple articles can stem from the same event -“War breaks out between two countries.” Each article has a unique peg - international reaction, market movement, diplomatic fallout. Editorial judgment starts by isolating that peg.</p>
+<h3>Taxonomy that is not just a tag in CMS, but also instructs</h3>
+<p>For this exercise, we did not rely on the categories, sub-categories, or tags taxonomy in the CMS. These tend to be incorrectly tagged due to workflow or organizational structure constraints. Instead, we infer these ourselves.</p>
+<p><strong>2. Format: </strong>Format encapsulates writing style and intent. An ‘incident’ is a factual log; an ‘analysis’ is an explanation.</p>
+<p><strong>3. Category: </strong>Some topics are newsy. Others are light or adjacent. Some are serious. All cannot be treated alike. Hence, we assign each article to a high-level category; deeper tags add little value for this use case.</p>
+<p><strong>4. Sub Category: </strong>If we need granularity beyond the category, we sub-tag. Example: within “War,” we distinguish between active combat and diplomatic maneuvering.</p>
+<h3>Story Importance</h3>
+<p><strong>5. Subject Importance: </strong>A Prime Minister speaking carries more weight than a local celebrity.</p>
+<p><strong>6. Object Importance: </strong>A Prime Minister announcing demonetization is more important than encouraging citizens to exercise.</p>
+<h3>Tone</h3>
+<p><strong>7. Level of Emotion: </strong>Is the story emotionally charged or neutral?</p>
+<h3>Geographical Targeting</h3>
+<p><strong>8. Geographical Relevance: </strong>We serve readers in India and the Indian diaspora. Geographic targeting is therefore critical.</p>
+<ul>
+  <li>Stories that have no geographical relevance</li>
+  <li>Stories that are so important that they are globally important. Within stories of global importance, too, are they from a country of special significance to our audiences?</li>
+  <li>Stories that are only relevant for specific macro-regions. For example, North America, Western Europe, GCC, etc.</li>
+  <li>Stories that are relevant across India. Stories that are relevant for sub-regions (e.g., NorthEast India) within India, for the entire state, or a specific city.</li>
+</ul>
+<p><strong>Examples</strong>: If India plays England in a Test series in the UK, its relevance is national. A tsunami in Japan is globally relevant, but minor updates (like evacuation orders) may be downgraded to regional.</p>
+<h3>Content Lifecycle Management (Temporal Targeting)</h3>
+<p>News cycles differ by topic. Some rise steadily and fall sharply (elections); others spike rapidly and decay slowly (humanitarian crisis abroad).</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-03.png" loading="lazy" alt="Article content">
+</figure>
+<p><strong>Why it matters: </strong>Timing errors have consequences: a push alert about a player missing a game is useless after kickoff; stale alerts can mislead during crises.</p>
+<p><strong>Constraint: </strong>Most clickstream-driven systems react slowly - minutes to hours - because of processing latency.</p>
+<p><strong>Factors: </strong>There are three factors to consider:</p>
+<ul>
+  <li>By when will the information in the story become stale?</li>
+  <li>How quickly will this information become common knowledge?</li>
+  <li>By when will the information lose relevance?</li>
+</ul>
+<p><strong>9. Type of Momentum: </strong>How fast-moving is the story? An active war has high momentum. Momentum prevents out-of-sequence alerts.</p>
+<p><strong>10. Shelf Life: </strong>Combining these variables, we infer short or long shelf life and compute a dynamic decay rate. Shelf life retires the stale before it misleads.</p>
+<h3>Manual Override as Fallback</h3>
+<p>Sometimes, in highly sensitive situations - such as the unfolding death of a high-profile public figure or final electoral result in a closely fought constituency - the editorial team may choose not to distribute stories until details are confirmed. For these cases, we’ve provided a filter in the CMS that removes the story from the algorithm.</p>
+<h3>Evals</h3>
+<p>We’ve invested in labeled datasets and scaffolding to evaluate the performance of LLM-based classification so we can iterate on the prompt in the future. We’ll discuss more about this in a future blog.</p>
+<hr>
+<h2>The Algorithmic Tango: ML meets LLM</h2>
+<p>Combining Machine Learning and LLM is powerful but tricky. Machine Learning is narrow, optimized on one target. LLM is broad, predicting language with varying degrees of rationale.</p>
+<p>The personalization ML model itself was left unchanged; all adjustments occur before and after it. In this release, we have added guardrails / hard-filters after the personalization ML model.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-04.png" loading="lazy" alt="Article content">
+</figure>
+<p>Every 30 minutes when the model re-trains, the following stories are removed after collaborative filtering:</p>
+<ul>
+  <li><strong>Irrelevant Stories:</strong> As a national paper with pan-India presence and multiple editions, The Times of India covers many local stories that are not relevant to mainstream audiences. Editorial teams also publish high-intent search pieces (to target traffic from search engines) that serve searchers well but are ill-suited for casual feed discovery.</li>
+  <li><strong>Niche Stories: The internet is organized around obsessions - topics that a few loyal readers love and the majority ignore. To grow, general news products must cover these niche topics. As we increase our first-party data, our personalization model will surface niche interests reliably.</strong></li>
+  <li><strong>High search-intent Stories: </strong>These stories are best served by the search interface and can feel odd if seen in feed</li>
+  <li><strong>Stories lacking public-interest framing:</strong> Finally, we remove stories that lack counterpoints.</li>
+  <li><strong>Stale stories:</strong> We remove stories that don’t merit distribution relative to their publish time: short-lived (about 4 hours), medium-lived (around 8 hours), or evergreen (up to 100 hours).</li>
+  <li><strong>Lightly packed stories </strong>are removed.</li>
+</ul>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-05.png" loading="lazy" alt="Article content">
+</figure>
+<p>The choice of which filter to use is personalized to each user. Hence, during inference, the following stories are removed:</p>
+<ul>
+  <li><strong>Geographical targeting:</strong> Based on where the user lives, stories change. A reader in North America sees a mix of North America–specific, India-national, global, and agnostic stories. A reader in Gujarat sees Gujarat-specific, India-national, global, and agnostic stories.</li>
+</ul>
+<hr>
+<h2>What Next</h2>
+<p>The Editorial Judgement Agent is an infrastructural investment, and it allows us to algorithmically distribute without compromising trust. This also lays the foundation for editorially sophisticated tasks like headline writing.</p>
+<p>Finally, while this release addressed what the user should and should not see, in a future release, we intend to tackle the same aspect from the personalization perspective - what the user wants to see based on their interests.</p>
+<hr>
+<p>We’re still early in this journey.</p>
+<p>If you’re an ML data scientist excited by the challenge of building AI that serves public trust at scale - Come join us and #TakeUsTotheNextLevel: <a target="_self" href="https://timesinternet.in/careers">https://timesinternet.in/careers</a>.</p>
+<hr>
+<h2>Credits</h2>
+<ul>
+  <li><strong>Analytics</strong>: <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a></li>
+  <li><strong>Backend</strong>: <a target="_self" href="https://www.linkedin.com/in/kulbhushan-pandey-76659654/">Kulbhushan Pandey</a>, Saurabh Goel, <a target="_self" href="https://www.linkedin.com/in/shrikant-pachauri/">Shrikant Pachauri</a></li>
+  <li><strong>Data Science</strong>: <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="https://www.linkedin.com/in/ravindra-kumar-747198146/">Ravindra Kumar</a>, <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></li>
+</ul>

@@ -1,8 +1,13 @@
 {{ define "main" }}
-<article>
+{{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
+{{- $useCollapsible := and .Params.collapsible (not $isEssay) }}
+<article{{ if $isEssay }} class="essay-page"{{ end }}>
+  {{- if not $useCollapsible }}
+  <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
+  {{- else }}
   <div class="doc-sticky-header">
     <h1 class="doc-title-h1">
-      {{- if .Params.collapsible }}
+      {{- if $useCollapsible }}
       <button type="button" class="doc-toc-trigger" id="doc-toc-trigger" aria-expanded="false" aria-controls="doc-toc-overlay">
         <span class="doc-toc-icon" aria-hidden="true">&#9776;</span>
         <span>{{ .Params.heading | default .Title }}</span>
@@ -11,10 +16,11 @@
       <span>{{ .Params.heading | default .Title }}</span>
       {{- end }}
     </h1>
-    {{- if .Params.collapsible }}
+    {{- if $useCollapsible }}
     <nav class="doc-scroll-crumb" id="doc-scroll-crumb" aria-label="Current section"></nav>
     {{- end }}
   </div>
+  {{- end }}
 
   <section class="doc-section" id="{{ .Params.doc_id | default "doc-content" }}">
     {{ .Content }}

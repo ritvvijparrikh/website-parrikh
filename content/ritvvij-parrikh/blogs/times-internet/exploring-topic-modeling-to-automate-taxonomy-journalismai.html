@@ -1,0 +1,166 @@
+---
+title: "Exploring topic modeling to automate taxonomy #JournalismAI"
+date: 2022-10-18
+schema_type: "BlogPosting"
+canonical_url: "https://tech.timesinternet.in/topic-modeling-d5101c10aec7"
+description: "Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at"
+image: "/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/cover.png"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://tech.timesinternet.in/topic-modeling-d5101c10aec7" target="_blank" rel="noopener">Times Internet Tech</a> on October 18, 2022.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/cover.png" alt="Exploring topic modeling to automate taxonomy #JournalismAI">
+</figure>
+
+<blockquote><p>Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at <a href="https://context-cards.com" rel="noopener ugc nofollow" target="_blank">context-cards.com</a></p></blockquote>
+<p>Co-authored with <a href="https://www.linkedin.com/in/rbkarn/" rel="noopener ugc nofollow" target="_blank">Karn Bhushan</a> under guidance from <a href="https://www.linkedin.com/in/mishra9manish/" rel="noopener ugc nofollow" target="_blank">Manish Mishra</a> and <a href="https://medium.com/u/6adf4af9fd67?source=post_page---user_mention--d5101c10aec7------------------------------------------" rel="noopener" target="_blank">Tess Jeffers</a> of Wall Street Journal. Our project partners are <a href="https://medium.com/u/799bce66d4eb?source=post_page---user_mention--d5101c10aec7------------------------------------------" rel="noopener" target="_blank">Code for Africa</a>.</p>
+<p><a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/context-newscards-6d57e6677847">In the previous blogpost on #JournalismAI</a>, we discussed the three algorithms we need to work on. These included Named entity recognition, topic modeling, and summarization.</p>
+<p>We also discussed taxonomies and the need for topic modeling in <a href="https://next.timesofindia.com/taxonomy-2d3a002a737c" rel="noopener ugc nofollow">another blog</a>.</p>
+<p>In this blog post, we explore topic modeling on the TOI archive.</p>
+<h2>Use case</h2>
+<p>While a business news platform is structured around sectors, companies, holdings, and other such structured entities. In contrast, a general news platform like TOI is structured around interests. To detect newscycle, we need to use topic modeling algorithms that discover the abstract “topics” that occur in a document.</p>
+<p><strong>Criteria. </strong>For our use case, the algorithm needs to:</p>
+<ul>
+  <li><strong>Be dynamic:</strong> One cannot have a fixed set of topics because news cycles keep evolving with time. News requires a dynamic model that can accept new stories as and when a newscycle event is updated.</li>
+  <li><strong>Be hierarchical:</strong> News taxonomies are hierarchical (tree structure) and hence we would also prefer to have backward compatibility with our existing taxonomy.</li>
+  <li><strong>Support feedback from humans:</strong> Labeling and feedback from humans should be possible for the explainability of the model.</li>
+</ul>
+<p><strong>Hard problem. </strong>However, generally, topic modeling is used to classify documents against a static list of topics. Let’s look at three instances of how this algorithm performs on Twitter.com</p>
+<p>1) A tweet on the acquisition of News Product Kinzen by Spotify is classified under Backstage.</p>
+<figure class="doc-figure"><img alt="" width="700" height="672" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
+<p>2) A tweet on <a href="https://en.wikipedia.org/wiki/Winklevoss_twins" rel="noopener ugc nofollow" target="_blank">Winklevoss twins</a> is classified under the topic Horoscope possibly because their company is called Gemini.</p>
+<figure class="doc-figure"><img alt="" width="700" height="276" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
+<p>3) Here’s a tweet on the need for star cricketers to go back to domestic cricket when they are out of form. Even though the tweet mentions five cricketers, the Twitter algorithm classified it as only under one cricketer.</p>
+<figure class="doc-figure"><img alt="" width="700" height="212" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
+<p>4) Finally, here’s a tweet that reports on a news article where a dog mauled down an old lady. Twitter classified it under Fitness.</p>
+<figure class="doc-figure"><img alt="" width="700" height="431" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
+<p>As you can see, in each of the three examples, the topic modeling algorithm chooses a topic that isn’t what a human would have chosen.</p>
+<p><strong>Applications. </strong>Apart from <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/context-newscards-6d57e6677847">automating timelines</a>, a functioning topic modeling algorithm can help with following product use cases.</p>
+<ul>
+  <li>Today, we manually create clusters/<strong>bundles</strong> of related stories on a specific topic that is in the news right now. These bundles are posted on the homepage. We elaborate on this as use case 3 in the blogpost - <a href="https://next.timesofindia.com/newscards-usecases-1e4d95c75cce" rel="noopener ugc nofollow">Editors can mix-n-match Newscards for different use cases</a>. This can be near-automated with a functioning topic modeling algorithm.</li>
+  <li>Today, we have <strong>recommendation widgets</strong> inside of every article that guides the user to choose what should be read next. The accuracy of this recommendation algorithm can be further improved with a topic modeling algorithm that finds more granular topics.</li>
+  <li>If a user reads an article, then we can run a <strong>retargeting campaign</strong> and send out push notifications that include the next related article published on the topic.</li>
+  <li>Finally, when combined with our <a href="https://next.timesofindia.com/editorial-analytics-9565305ef42" rel="noopener ugc nofollow">Editorial Analytics software</a>, it can guide editors on what to cover next.</li>
+</ul>
+<h2>Preparation</h2>
+<p><strong>Guidance from mentors. </strong>The JournalismAI team were kind enough to introduce us to two experts. One from The Wall Street Journal and the other from Full Fact. The expert mentors shared some key takeaways on topic modeling:</p>
+<ul>
+  <li>There are many open-source topic modeling algorithms: These include <a href="https://en.wikipedia.org/wiki/Latent_Dirichlet_allocation" rel="noopener ugc nofollow" target="_blank">Latent Dirichlet Allocation (LDA)</a>, <a href="https://en.wikipedia.org/wiki/Non-negative_matrix_factorization" rel="noopener ugc nofollow" target="_blank">Non-negative Matrix Factorization (NMF)</a>, <a href="https://arxiv.org/abs/2203.05794" rel="noopener ugc nofollow" target="_blank">BERTopic</a>, <a href="https://github.com/ddangelov/Top2Vec" rel="noopener ugc nofollow" target="_blank">Top2Vec</a>, etc.</li>
+  <li>Latent Dirichlet Allocation (LDA) has been the most commonly used algorithm for topic modeling but it faces some serious challenges like sensitivity to stemming and lemmatization and requires a fixed dictionary of topics.</li>
+</ul>
+<p><strong>Data for training. </strong>We trained on 70,730 articles from the TOI archive from January 1, 2021 to 22nd September, 2022.</p>
+<p><strong>Data for testing. </strong>Turns out, for the last many years, TOI Editors have been manually tagging related articles in our CMS. For example, for this article, <a href="https://timesofindia.indiatimes.com/city/kolkata/kolkata-dont-touch-me-you-are-a-woman-bjps-suvendu-adhikari-tells-female-cop-during-protest-march/articleshow/94179545.cms" rel="noopener ugc nofollow" target="_blank">Kolkata: Don’t touch me, you are a woman, BJP’s Suvendu Adhikari tells female cop during protest march</a>, the team has tagged a READ ALSO article. We pulled out this information from our CMS and organized it into structured information.</p>
+<figure class="doc-figure"><img alt="" width="700" height="551" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
+<h2>Literature review</h2>
+<p>We are exploring two methods: Top2Vec and BERTopic.</p>
+<h3>Understanding Top2Vec</h3>
+<p>While <a href="https://github.com/ddangelov/Top2Vec" rel="noopener ugc nofollow" target="_blank">Top2Vec</a> satisfies our use case, to increase its accuracy we need:</p>
+<ul>
+  <li><strong>Large training datasets. </strong>Generally, the accuracy of Top2Vec is higher if the training dataset is large.</li>
+  <li><strong>Yet avoid breadth.</strong> The training dataset should be restricted to a few categories instead of the entire news archive.</li>
+  <li><strong>Unique nomenclature: </strong>Each category should have its own unique vocabulary.</li>
+</ul>
+<p>We pass the set of articles (documents) that we want to the topic model to Top2Vec. Internally, this is how Top2Vec works:</p>
+<ul>
+  <li><strong>Encoding. </strong>First, it will generate embedding vectors for each of the articles (documents) and words. We generated document embeddings in batches of 32 articles. Each article is used 40 times (epoch size) to improve the document encoding. To reduce noise, we have used only those keywords that appear in at least 50 documents.</li>
+  <li><strong>From sparse to dense. </strong>The dimensionality of the embedding vector can be very large. Hence, we reduce the dimensionality using Uniform Manifold Approximation and Projection (<a href="https://github.com/lmcinnes/umap" rel="noopener ugc nofollow" target="_blank">UMAP</a>) so that the dense areas in the embedding vector will emerge.</li>
+  <li><strong>Identifying clusters (topics) within the vector. </strong>To label each dense area as a topic, Top2Vec algorithm uses an unsupervised learning algorithm called <a href="https://github.com/scikit-learn-contrib/hdbscan" rel="noopener ugc nofollow" target="_blank">HDBSCAN</a> (Hierarchical Density-Based Spatial Clustering of Applications with Noise).</li>
+  <li><strong>Labeling the cluster. </strong>In this step, we need to name the cluster (topic). To do this, we find the centroid of each cluster. Words that are closest to the centroid can be used to name the topic.</li>
+</ul>
+<p>Using Top2Vec we can find related articles, topics, and keywords with a confidence score. To do this, Top2Vec provides the following outputs:</p>
+<ul>
+  <li>A list of topics with their size, keywords, and articles (documents)</li>
+  <li>These topics are organized in a hierarchy</li>
+</ul>
+<h3>How Top2Vec and BERTopic are similar</h3>
+<p>Here’s what we found:</p>
+<ul>
+  <li><strong>Pros. </strong>Both Top2Vec and BERTopic are similar in many aspects. Both support hierarchical topic reduction, multilingual analysis, unsupervised finding of topics, and use embeddings so no preprocessing of the original data (like stemming and lemmatization) is required.</li>
+  <li><strong>Cons. </strong>Both also suffer from some similar disadvantages. They can generate many topics (some even outliers with too few related articles) and thus require labor-intensive inspection of each topic. Also both lack objective evaluation of performance.</li>
+</ul>
+<h3>How Top2Vec and BERTopic differ</h3>
+<p>Here’s what we found:</p>
+<ul>
+  <li><strong>Labeling. </strong>Both use clustering algorithms like HDBSCAN but BERTopic goes a step further and identifies the topic names of dense semantic space using class-based TF-IDF. This ensures uniqueness across topics.</li>
+  <li><strong>Outliers. </strong>BERTopic automatically removes outliers. To achieve the same thing with Top2Vec we would have to filter out results below a certain threshold confidence score.</li>
+  <li><strong>Search. </strong>While both methods support search, Top2Vec supports document search for related articles. To support this in BERTopic, we will need to code more.</li>
+</ul>
+<h2>Evaluating the models</h2>
+<p>Here’s what we tried:</p>
+<ul>
+  <li><strong>Method 1: </strong>Top2Vec with Doc2Vec embeddings</li>
+  <li><strong>Method 2: </strong>Top2Vec with <a href="https://tfhub.dev/google/universal-sentence-encoder/4" rel="noopener ugc nofollow" target="_blank">Universal Sentence Encoder</a> embeddings. While USE is for the English language, you may also use <a href="https://tfhub.dev/google/universal-sentence-encoder-multilingual/3" rel="noopener ugc nofollow" target="_blank">multilingual</a> or other encoders.</li>
+  <li><strong>Method 3: </strong>BERTopic with <a href="https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2" rel="noopener ugc nofollow" target="_blank">all-MiniLM-L6-v2</a> embeddings</li>
+</ul>
+<h2>Comparing the results</h2>
+<h3>Quantitative review</h3>
+<p>So far it seems that BERTopic (method 3) is performing better because it has detected greater diversity in the number of topics (news cycles) and it is maintaining a higher accuracy than the other methods.</p>
+<figure class="doc-figure"><img alt="" width="700" height="394" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
+<h3>Editorial review</h3>
+<p>Top stories for following keywords: “Women, Gender, Girls, Afghanistan, Taliban”</p>
+<p><strong>Method 1 (Top2Vec, doc2vec)</strong></p>
+<ul>
+  <li><a href="http://timesofindia.indiatimes.com/articleshow/86013559.cms?pcode=462&amp;utm_source=contentofinterest&amp;utm_medium=text&amp;utm_campaign=cppst" rel="noopener ugc nofollow" target="_blank">Afghanistan: Ground reality contradicts Taliban’s claim on women rights</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/articleshow/86806098.cms" rel="noopener ugc nofollow" target="_blank">Why Taliban’s control of women has nothing to do with ideology</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/articleshow/85553933.cms" rel="noopener ugc nofollow" target="_blank">LGBTQ people fear for their lives, says first openly gay Afghan activist</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/a-year-since-us-pullout-how-taliban-2-0-has-changed-afghanistan/articleshow/93900825.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">A year since US pullout: How Taliban 2.0 has changed Afghanistan</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/many-prominent-afghan-female-leaders-have-fled-or-are-now-hiding/articleshow/86171059.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">Many prominent Afghan female leaders have fled or are now hiding</a></li>
+</ul>
+<p><strong>Method 2 (Top2Vec, universal-se)</strong></p>
+<ul>
+  <li><a href="https://timesofindia.indiatimes.com/world/pakistan/pakistan-backs-taliban-with-men-money-military-aid-says-expert/articleshow/85451661.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">Pakistan backs Taliban with men, money, military aid, says expert</a></li>
+  <li><a href="http://timesofindia.indiatimes.com/articleshow/86013559.cms?pcode=462&amp;utm_source=contentofinterest&amp;utm_medium=text&amp;utm_campaign=cppst" rel="noopener ugc nofollow" target="_blank">Afghanistan: Ground reality contradicts Taliban’s claim on women rights</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/faceoff-panjshir-resistance-against-taliban-triggers-discussion/articleshow/85561094.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">Faceoff: Panjshir resistance against Taliban triggers discussion</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/women-should-give-birth-they-cant-be-ministers-taliban-spokesperson/articleshow/86090247.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">Women should give birth, they can’t be ministers: Taliban</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/ghani-fled-with-169-million-claims-afghan-ambassador-to-tajikistan/articleshow/85436376.cms?pcode=462" rel="noopener ugc nofollow" target="_blank">Ghani fled with $169 million, claims Afghan ambassador to Tajikistan</a></li>
+</ul>
+<p><strong>Method 3 (BERTopic)</strong></p>
+<ul>
+  <li><a href="http://timesofindia.indiatimes.com/articleshow/86013559.cms?pcode=462&amp;utm_source=contentofinterest&amp;utm_medium=text&amp;utm_campaign=cppst" rel="noopener ugc nofollow" target="_blank">Afghanistan: Ground reality contradicts Taliban’s claim on women rights</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/articleshow/86806098.cms" rel="noopener ugc nofollow" target="_blank">Why Taliban’s control of women has nothing to do with ideology</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/articleshow/85553933.cms" rel="noopener ugc nofollow" target="_blank">LGBTQ people fear for their lives, says first openly gay Afghan activist</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/world/south-asia/afghan-universities-deserted-as-taliban-impose-new-rules/articleshow/85996399.cms" rel="noopener ugc nofollow" target="_blank">Afghan universities deserted as Taliban impose new rules</a></li>
+  <li><a href="https://timesofindia.indiatimes.com/articleshow/86806098.cms" rel="noopener ugc nofollow" target="_blank">Why Taliban’s control of women has nothing to do with ideology</a></li>
+</ul>
+<h2>What next</h2>
+<p><strong>Seek guidance. </strong>We plan to reach back to the experts and showcase progress and get inputs on the next steps.</p>
+<p><strong>Improve accuracy. </strong>We intend to work on improving the accuracy.</p>
+<p><strong>Labeling topics. </strong>We intend to build an application to showcase the result of topic modeling to our editors so they can:</p>
+<ul>
+  <li>Review the results of the topic modeling algorithm</li>
+  <li>Provide feedback to the algorithm i.e. which stories should or should not be part of a topic</li>
+  <li>Manually rename a topic (related to news cycle) for audience-facing display</li>
+</ul>
+<h2>Related readings</h2>
+<p>Inspiration.</p>
+<ul>
+  <li><a href="https://medium.com/the-wall-street-journal/staying-on-topic-building-an-automated-topic-model-of-wsj-news-coverage-d4dc4369f71b" rel="noopener">Staying on Topic - Building an Automated Topic Model of WSJ News Coverage</a></li>
+</ul>
+<p>Comparison between Top2Vec and BERTopic.</p>
+<ul>
+  <li><a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9120935/" rel="noopener ugc nofollow" target="_blank">https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9120935/</a></li>
+  <li><a href="https://arxiv.org/abs/2203.05794" rel="noopener ugc nofollow" target="_blank">https://arxiv.org/abs/2203.05794</a></li>
+  <li><a href="https://towardsdatascience.com/topic-modeling-with-bert-779f7db187e6" rel="noopener">https://towardsdatascience.com/topic-modeling-with-bert-779f7db187e6</a></li>
+  <li><a href="https://towardsdatascience.com/interactive-topic-modeling-with-bertopic-1ea55e7d73d8" rel="noopener">https://towardsdatascience.com/interactive-topic-modeling-with-bertopic-1ea55e7d73d8</a></li>
+</ul>
+<p>Universal Sentence Encoder:</p>
+<ul>
+  <li><a href="https://tfhub.dev/google/universal-sentence-encoder/4" rel="noopener ugc nofollow" target="_blank">https://tfhub.dev/google/universal-sentence-encoder/4</a></li>
+  <li><a href="https://tfhub.dev/google/universal-sentence-encoder-multilingual/3" rel="noopener ugc nofollow" target="_blank">https://tfhub.dev/google/universal-sentence-encoder-multilingual/3</a></li>
+</ul>
+<p>Libraries:</p>
+<ul>
+  <li>Top2Vec <a href="https://github.com/ddangelov/Top2Vec" rel="noopener ugc nofollow" target="_blank">https://github.com/ddangelov/Top2Vec</a></li>
+  <li>BERTopic: <a href="https://maartengr.github.io/BERTopic/index.html" rel="noopener ugc nofollow" target="_blank">https://maartengr.github.io/BERTopic/index.html</a></li>
+  <li>HDBSCAN <a href="https://github.com/scikit-learn-contrib/hdbscan" rel="noopener ugc nofollow" target="_blank">https://github.com/scikit-learn-contrib/hdbscan</a></li>
+  <li>UMAP <a href="https://github.com/lmcinnes/umap" rel="noopener ugc nofollow" target="_blank">https://github.com/lmcinnes/umap</a></li>
+</ul>
+<p>Related TOI blogs:</p>
+<ul>
+  <li>Timelines: <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/context-newscards-6d57e6677847">https://tech.timesinternet.in/context-newscards-6d57e6677847</a></li>
+  <li>Discovering TOI’s taxonomy manually: <a href="https://next.timesofindia.com/taxonomy-2d3a002a737c" rel="noopener ugc nofollow">https://next.timesofindia.com/taxonomy-2d3a002a737c</a></li>
+  <li>Bundles and Newscards: <a href="https://next.timesofindia.com/newscards-usecases-1e4d95c75cce" rel="noopener ugc nofollow">https://next.timesofindia.com/newscards-usecases-1e4d95c75cce</a></li>
+  <li>Editorial Analytics: <a href="https://next.timesofindia.com/editorial-analytics-9565305ef42" rel="noopener ugc nofollow">https://next.timesofindia.com/editorial-analytics-9565305ef42</a></li>
+</ul>
+<blockquote><p>Update on 7th December 2022: The project was presented at JournalismAI Festival 2022 and is documented at <a href="https://context-cards.com" rel="noopener ugc nofollow" target="_blank">context-cards.com</a></p></blockquote>

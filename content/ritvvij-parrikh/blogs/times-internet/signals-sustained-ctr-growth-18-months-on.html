@@ -1,0 +1,113 @@
+---
+title: "Signals: Sustained CTR Growth 18 Months On"
+date: 2024-09-03
+schema_type: "BlogPosting"
+canonical_url: "https://www.linkedin.com/pulse/signals-sustained-ctr-growth-18-months-timesinternet-ahuqf/"
+description: "Quick Recap: In February 2022, we began work on Signals, a publication-agnostic personalization platform for news. Within six months, we had built a..."
+image: "/ritvvij-parrikh/blogs/times-internet/assets/signals-sustained-ctr-growth-18-months-on/cover.jpg"
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/signals-sustained-ctr-growth-18-months-timesinternet-ahuqf/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on September 3, 2024.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/signals-sustained-ctr-growth-18-months-on/cover.jpg" alt="Signals: Sustained CTR Growth 18 Months On">
+</figure>
+
+<p><strong>Authored By:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a></p>
+<p><strong>Co-authored By:</strong> <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a> and <a target="_self" href="https://www.linkedin.com/in/mishra9manish/">Manish Mishra</a></p>
+<p><strong>Quick Recap:</strong> In February 2022, we began work on Signals, a publication-agnostic personalization platform for news. Within six months, we had built a <a target="_self" href="https://tech.timesinternet.in/signals-1-a74eeaaa7fad">simple ranking model</a> for TOI+, our subscription product, which resulted in a minimum 100% boost in CTR. Encouraged by this success, we formally launched work on a <a target="_self" href="https://tech.timesinternet.in/change-management-4eb1e4bc4e60">large-scale collaborative filtering model</a> for the larger business. By March 2023, we had implemented it on our website in our recirculation widgets, achieving an 85% boost in CTR.</p>
+<p>A lot has happened since then.</p>
+<p>The engineering teams put in a tremendous amount of work to improve the reliability of our infrastructure: data ingestion, low-latency data pipelines, regular data audits, scaling of servers, and tweaking caching to serve millions of audiences. A deep dive into these topics will be covered in a separate blog post.</p>
+<p>In this post, we’ll focus primarily on the evolution of our product and machine learning functions.</p>
+<hr>
+<h2>Outcomes</h2>
+<p>Compared to editorial distribution, Signals continues to sustain its CTR growth even after 1.5 years:</p>
+<ul>
+  <li><strong>Web:</strong> We are seeing a 95% higher CTR on widgets and 2.5x higher CTR on push notifications.</li>
+  <li><strong>App:</strong> We are seeing a 30–50% higher CTR on the homepage feed and push notifications.</li>
+  <li>The algorithm is successfully tapping into the archive and getting clicks on older stories. 50% of clicks from personalized push notifications are from stories older than 2 days.</li>
+</ul>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/signals-sustained-ctr-growth-18-months-on/img-01.png" loading="lazy" alt="Article content">
+</figure>
+<p>The last point is critical because it demonstrates that tapping into evergreen content is a ‘distribution problem.’</p>
+<hr>
+<h2>Improvements to the Model</h2>
+<h3>Self-Learning (and Data Drift):</h3>
+<p>One of the major reasons the CTR increase percentage has sustained (and grown in many situations) is because we’ve resisted the urge to add any business rules to the model. It is completely self-learning. Whenever we discover a new negative phenomenon, instead of adding business rules as a band-aid solution, our ML team tries to discover causality (why it is happening) in the data and solve it mathematically.</p>
+<p>Here’s an example:</p>
+<p><strong>Phenomenon:</strong> Until just a couple of months ago, most of our analysis was at the day level. When we explored the data at the hour level, we realized that the model’s performance was extremely high during the morning but progressively worsened from 1 PM until 4 AM the next morning.</p>
+<p><strong>Caused by Data Drift:</strong> After weeks of exploratory data analysis and tests, the team established a direct causal relationship between the quality of personalization and the quantity and diversity of fresh content supply available. While our digital editorial team publishes a steady quantity of stories across multiple shifts, at 4 AM, our digital CMS (Denmark) pulls all stories from yesterday’s newspaper (from across all editions) and auto-publishes them.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/signals-sustained-ctr-growth-18-months-on/img-02.jpg" loading="lazy" alt="Article content">
+</figure>
+<p><strong>Solution:</strong> The team started dynamically changing hyperparameters of the model to account for this phenomenon, which stopped the degradation of CTR in the evening.</p>
+<h3>Progressively Personalize:</h3>
+<p>All good search systems start wide and progressively narrow down to what the user sees. At each phase of narrowing, the number of data points considered increases.</p>
+<p>At the training layer, conceptually it works like this:</p>
+<ul>
+  <li><strong>100 million:</strong> Filter out records from the entire archive and clickstream history primarily using one data point - event date.</li>
+  <li><strong>10 million:</strong> Use collaborative filtering but with only 3 data points.</li>
+  <li><strong>1 million:</strong> Remove bias through normalization from the previous phase’s output.</li>
+  <li><strong>100 thousand:</strong> Use content filtering with 10 data points to re-sort the previous phase’s output.</li>
+  <li><strong>10 thousand:</strong> Use a model to remove stale stories from the previous phase’s output.</li>
+</ul>
+<p>At the model serving API layer, it further optimizes while serving the API output:</p>
+<ul>
+  <li><strong>1 thousand:</strong> Remove all stories read by this user and stories presented to them recently but not clicked on.</li>
+  <li><strong>100:</strong> Run in-session adjustments to further refine what’s shown.</li>
+</ul>
+<h3>Remove Stale Stories:</h3>
+<p>Personalization teams in news companies have a major advantage over those at social media firms.</p>
+<ul>
+  <li>The entire content supply at a news firm is vetted and verified by the editorial team, eliminating concerns about conspiracy theories, misinformation, etc.</li>
+  <li>Moreover, there’s no risk of the model leading users down echo chambers, as our editorial team maintains a balanced content mix.</li>
+</ul>
+<p>However, there’s one big challenge: Audiences do not expect to see stale content on their feed. Identifying and removing such stories is an extremely hard problem to solve.</p>
+<ul>
+  <li>Stale doesn’t necessarily mean old. Stories can be old, but their information value can remain relevant.</li>
+</ul>
+<ul>
+  <li>Stories like ‘who won the toss before a cricket match begins’ become obsolete within as little as 1 hour.</li>
+  <li>Daily stock market updates become stale in 12 hours.</li>
+  <li>In some cases, the information isn’t stale, but the way the story is written makes it appear stale.</li>
+</ul>
+<p>Our first attempt at solving this problem was to train a binary classifier. However, the model occasionally produced false positives, leading to user complaints about stale stories.</p>
+<p>Next, we then started forecasting CTR from a story based on its prior day’s performance, which greatly reduced the number of stale stories being recommended.</p>
+<h3>Forgetting:</h3>
+<p>In civil law, there is a concept of the statute of limitations, a period within which legal proceedings may be initiated. Similarly, in personalization, it is important for the model to forget user preferences after a certain period. This keeps recommendations adaptive to recent trends and interests.</p>
+<hr>
+<h2>Change in Perspective</h2>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/signals-sustained-ctr-growth-18-months-on/img-03.jpg" loading="lazy" alt="Article content">
+</figure>
+<p>A year and a half ago, we thought of personalization as a layer sitting on top of everything else. Now we increasingly see personalization impacting every aspect of the business. Here are three examples:</p>
+<h3>Mitigate ‘Concept Drift’ with the Product Team:</h3>
+<p>Concept Drift occurs when the relationship between input and output starts changing. This can happen if the input data collected isn’t representative of reality (i.e., what users are experiencing) or if its definition has changed. Such drifts would typically bypass most data audit systems because the data’s valid values remain the same. Eventually, this makes that particular data point no longer reliable or fully accurate.</p>
+<p>For example, let’s say there is a data point that is true if a user sees a paywall on a story. If, after a feature release, users still see the paywall but this data point is now false, it results in silent concept drift.</p>
+<p>So far, there doesn’t seem to be an automated way to catch this. Hence, just as teams take SEO and performance approval before launching a feature on the browser, we will need to introduce a review process for data concept checks.</p>
+<h3>Mitigate ‘Bias’ with the Design Team:</h3>
+<p>There’s a reason why most algorithmically distributed internet products serve content in simple, straightforward feeds. This is true for Google, LinkedIn, X, Facebook, Instagram, Google News, News Inshorts, etc. This is because:</p>
+<p>The user experience adds bias to clickstream data, which can negatively impact a model's performance. Hence, it is critical for models to normalize and de-bias the input data. However, this normalization step requires input data, which is only possible to collect reliably if the UX is a simple feed.</p>
+<p>Additionally, all personalization is essentially a search and sort problem. Therefore, you won’t find ‘widgets’ or ‘sections’ in the middle of the feed, as widgets distort the sort order of the algorithm.</p>
+<p>To ensure this, we need to work closely with the platform design teams to drive decisions.</p>
+<h3>Factor in ‘Cost of Revenue’ in Distribution With The Business Team:</h3>
+<p>The Times of India digital operates multiple revenue models - direct ads, indirect ads, sponsored content, subscription, affiliate, microtransactions, etc. - on the same real estate (website or app) targeting the same users. Previously, what was shown to each user was governed by business rules. For example, story numbers 6 and 10 in the feed would be affiliate stories. However, data shows that such rules drastically reduce engagement levels.</p>
+<p>We’ve come to realize that our ‘recommender systems’ need not just to personalize but also to ‘maximize revenue’ while balancing the trade-offs of these competing revenue models.</p>
+<p>The closest analogy we found is from the Mutual Fund industry. Depending on each user’s risk appetite, a mutual fund builds a portfolio of investments across various asset classes - gold, real estate, equity, etc. Similarly, our recommender models need to compute the risk/reward from each revenue model for a particular user to maximize revenue while maintaining engagement.</p>
+<p>However, this again requires working closely with business teams to ensure their targets are met, regardless of how exposure is managed by Signals.</p>
+<hr>
+<p>And before we sign off, the customary hiring plug.</p>
+<p>There is a lot of hype about AI in the market. However, there are few jobs in the market where companies are investing in building in-house models that scale cost-effectively and handle subtle nuances. More importantly, you’ll get to work under the tutelage of an extremely senior data science and data pipeline team that has decades of putting such products into production.</p>
+<p>We are looking to hire Java and Android developers.</p>
+<p>Additionally, we are considering hiring an AI Training Editor. Personalization is inherently an editorial product. It involves editorial judgment regarding what should and shouldn’t be shown to users. In this regard, there is much to learn from editorial leads about how they make editorial judgments. Deep conversations with them can lead to better understanding and formulation of nuances. Additionally, manually labeled datasets can help with rolling out algorithms. Yes, this is tedious work, but you’ll get to observe how AI works firsthand.</p>
+<p>Join Us and <em>#TakeUsToTheNextLevel:</em> <a target="_self" href="https://timesinternet.in/careers">https://timesinternet.in/careers</a></p>
+<hr>
+<p><strong>Credits:</strong></p>
+<ul>
+  <li><strong>Algorithm:</strong> <a target="_self" href="https://www.linkedin.com/in/dharmendra-mahajani-899367188/">Dharmendra Mahajani</a>, <a target="_self" href="https://www.linkedin.com/in/honey-bansal-91-hb/">Honey Bansal</a>, <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="https://www.linkedin.com/in/mishra9manish/">Manish Mishra</a></li>
+  <li><strong>Backend:</strong> <a target="_self" href="https://www.linkedin.com/in/amit-chouhan-47a69027/">Amit Chouhan</a>, <a target="_self" href="https://www.linkedin.com/in/kulbhushan-pandey-76659654/">Kulbhushan Pandey</a>, <a target="_self" href="https://www.linkedin.com/in/prafulla-gupta-a75415a/">Prafulla Gupta</a></li>
+  <li><strong>Design:</strong> <a target="_self" href="https://www.linkedin.com/in/jay-kedia-450729213/"><strong>Jay Kedia</strong></a><strong>, </strong><a target="_self" href="https://www.linkedin.com/in/irahuldas/"><strong>Rahul Das</strong></a></li>
+  <li><strong>Frontend:</strong> <a target="_self" href="https://www.linkedin.com/in/ankit-jindal-90882989/">Ankit Jindal</a>, <a target="_self" href="https://www.linkedin.com/in/arpit2k8/">Arpit Toshniwal</a>, <a target="_self" href="https://www.linkedin.com/in/rahul-tokas-465b645b/">Rahul Tokas</a>, <a target="_self" href="https://www.linkedin.com/in/subhashish-singh-614a8333/">Subhashish Singh</a></li>
+  <li><strong>Product:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a></li>
+</ul>
