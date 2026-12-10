@@ -36,17 +36,22 @@
 {{- end }}
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
 {{- end }}
-{{- with .Params.image }}
-<meta property="og:image" content="{{ . | absURL }}">
-{{- end }}
+{{- $ogImage := (.Params.image | default "/images/home-desk.jpg") | absURL -}}
+<meta property="og:image" content="{{ $ogImage }}">
+<meta property="og:image:alt" content="{{ $title }}">
 
 <!-- Twitter / X Card -->
-<meta name="twitter:card" content="{{ if .Params.image }}summary_large_image{{ else }}summary{{ end }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@ritvvijparrikh">
+<meta name="twitter:creator" content="@ritvvijparrikh">
 <meta name="twitter:title" content="{{ $title }}">
 <meta name="twitter:description" content="{{ $desc }}">
-{{- with .Params.image }}
-<meta name="twitter:image" content="{{ . | absURL }}">
-{{- end }}
+<meta name="twitter:image" content="{{ $ogImage }}">
+
+<!-- Icons -->
+<link rel="icon" href="/logo/Ritvvij-Parrikh_black_high-res.png" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/logo/Ritvvij-Parrikh_white_high-res.png" media="(prefers-color-scheme: dark)">
+<link rel="apple-touch-icon" href="/logo/Ritvvij-Parrikh_black_high-res.png">
 
 <!-- Feeds & GEO (AI Agent Discovery) -->
 {{- with .Site.Home.OutputFormats.Get "RSS" }}
@@ -66,7 +71,15 @@
   "@type" "Person"
   "@id" $personId
   "name" .Site.Params.author
+  "jobTitle" "Founder & Product Builder"
   "url" (printf "%sritvvij-parrikh/" .Site.BaseURL)
+  "knowsAbout" (slice
+    "AI-native video editing"
+    "Digital media strategy"
+    "Algorithmic distribution"
+    "Newsroom workflows"
+    "Product management"
+  )
   "sameAs" (slice
     "https://x.com/ritvvijparrikh"
     "https://www.linkedin.com/in/ritvvijparrikh/"

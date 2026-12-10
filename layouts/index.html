@@ -1,8 +1,15 @@
 {{ define "main" }}
 <div class="homehero">
   <div class="homeintro">
+    <div class="home-brand-logo">
+      <img src="/logo/Ritvvij-Parrikh_black_high-res.png" alt="Ritvvij Parrikh" class="home-logo site-logo-light">
+      <img src="/logo/Ritvvij-Parrikh_white_high-res.png" alt="Ritvvij Parrikh" class="home-logo site-logo-dark">
+    </div>
     <h1 class="blog-title-h1">It's Time to Build</h1>
     {{ .Content }}
   </div>
+  <figure class="home-desk-wrap">
+    <img src="/images/home-desk.jpg" alt="Minimalist desk setup next to a sunlit balcony window" class="home-desk-photo" loading="eager">
+  </figure>
 </div>
 {{ end }}

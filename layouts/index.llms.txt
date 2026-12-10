@@ -4,9 +4,25 @@
 
 {{ .Site.Params.description }}
 
-Full text corpus: {{ "llms-full.txt" | absURL }}
+## Author
+- **Name:** {{ .Site.Params.author }}
+- **Profile:** {{ "ritvvij-parrikh/" | absURL }}
+- **CV:** {{ "ritvvij-parrikh/cv/" | absURL }}
+- **X:** https://x.com/ritvvijparrikh
+- **LinkedIn:** https://www.linkedin.com/in/ritvvijparrikh/
+- **Instagram:** https://www.instagram.com/ritvvijparrikh_/
 
-## Pages
+## Flagship Project: Vasu
+- [Vasu]({{ "projects/vasu/" | absURL }}): The video editor for writers. Timelines were invented for film strips; your ideas live in sentences.
+- [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): An open invitation to news organizations, publishers, and regular video creators where video is a priority to co-build Vasu.
+- [Vasu Changelog]({{ "project/vasu/commits/" | absURL }}): A crisp, day-by-day log of user-facing features and improvements shipped in Vasu.
+
+## AI Corpus & Feeds
+- Full text corpus: {{ "llms-full.txt" | absURL }}
+- RSS Feed: {{ "index.xml" | absURL }}
+- Sitemap: {{ "sitemap.xml" | absURL }}
+
+## All Pages
 {{ range .Site.RegularPages.ByWeight }}
 - [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
 {{- end }}

@@ -26,23 +26,25 @@
   <script src="/scripts/read-n-cut-demo.js" defer></script>
   {{- end }}
 </head>
-<body>
+<body{{ if .IsHome }} class="is-home"{{ end }}>
   {{- partial "audience-notice.html" . }}
   <header class="header">
     <nav class="navigation" aria-label="Breadcrumb and social links">
-      <div id="navigation-left">
+      <div id="navigation-left" class="nav-breadcrumb">
         {{- if not .IsHome }}
+        <a href="/" class="site-logo-link" aria-label="Ritvvij Parrikh Home">
+          <img src="/logo/Ritvvij-Parrikh_black_high-res.png" alt="Ritvvij Parrikh" class="site-logo site-logo-light">
+          <img src="/logo/Ritvvij-Parrikh_white_high-res.png" alt="Ritvvij Parrikh" class="site-logo site-logo-dark">
+        </a>
         {{- if .Params.breadcrumbs }}
-          <a href="/"><b>Home</b></a>
-          {{- range .Params.breadcrumbs }} / <a href="{{ .url }}">{{ .title }}</a>{{- end }} /
+          {{- range .Params.breadcrumbs }} <span class="crumb-sep">/</span> <a href="{{ .url }}">{{ .title }}</a>{{- end }} <span class="crumb-sep">/</span>
         {{- else }}
           {{- range .Ancestors.Reverse }}
-            {{- if .IsHome }}
-              <a href="/"><b>Home</b></a> /
-            {{- else }}
-              <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a> /
+            {{- if not .IsHome }}
+              <span class="crumb-sep">/</span> <a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>
             {{- end }}
           {{- end }}
+          <span class="crumb-sep">/</span>
         {{- end }}
         {{- end }}
       </div>

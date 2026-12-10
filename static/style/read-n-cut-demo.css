@@ -840,3 +840,27 @@
   border-color: var(--link-color);
   color: var(--link-color);
 }
+
+/* Tokyo Night dark mode overrides for Read & Cut demo outer labels */
+:root[data-theme="dark"] .tb-col-head,
+:root[data-theme="dark"] .tb-col-head p,
+:root[data-theme="dark"] .tb-col-head span,
+:root[data-theme="dark"] .tb-arrow,
+:root[data-theme="dark"] .tb-footnote,
+:root[data-theme="dark"] .tb-caption {
+  color: #c0caf5 !important;
+}
+
+:root[data-theme="dark"] .tb-col-head strong,
+:root[data-theme="dark"] .tb-col-head b {
+  color: #dde4ff !important;
+}
+
+:root[data-theme="dark"] .tb-step-tag {
+  color: #7aa2f7 !important;
+}
+
+:root[data-theme="dark"] .tb-box {
+  border-color: #292e42;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
