@@ -12,6 +12,7 @@
 {{- if eq .Params.schema_type "BlogPosting" }}{{ $ogType = "article" }}{{ end -}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ .Site.Params.author }}">
 {{- if .Site.Params.noindex }}
 <meta name="robots" content="noindex, nofollow, noarchive">
 {{- else }}
@@ -21,10 +22,20 @@
 
 <!-- Open Graph (SEO / Social) -->
 <meta property="og:site_name" content="{{ .Site.Title }}">
+<meta property="og:locale" content="en_US">
 <meta property="og:title" content="{{ $title }}">
 <meta property="og:description" content="{{ $desc }}">
 <meta property="og:type" content="{{ $ogType }}">
 <meta property="og:url" content="{{ $canonical }}">
+{{- if eq $ogType "article" }}
+{{- if not .Date.IsZero }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+{{- if not .Lastmod.IsZero }}
+<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
+<meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
+{{- end }}
 {{- with .Params.image }}
 <meta property="og:image" content="{{ . | absURL }}">
 {{- end }}
@@ -48,30 +59,56 @@
 <link rel="alternate" type="text/plain" title="LLMs Full Text (AI Agent Corpus)" href="{{ .Permalink }}">
 {{- end }}
 
-<!-- AEO: JSON-LD Structured Data -->
-{{- $author := dict "@type" "Person" "name" .Site.Params.author "url" (.Site.BaseURL) -}}
-{{- $graph := slice -}}
-{{- if .IsHome -}}
-  {{- $graph = $graph | append (dict
-    "@type" "WebSite"
-    "name" .Site.Title
-    "url" .Site.BaseURL
-    "description" $desc
-    "author" $author
-  ) -}}
-{{- else -}}
+<!-- AEO / GEO: JSON-LD Entity Graph -->
+{{- $personId := printf "%s#person" .Site.BaseURL -}}
+{{- $websiteId := printf "%s#website" .Site.BaseURL -}}
+{{- $person := dict
+  "@type" "Person"
+  "@id" $personId
+  "name" .Site.Params.author
+  "url" (printf "%sritvvij-parrikh/" .Site.BaseURL)
+  "sameAs" (slice
+    "https://x.com/ritvvijparrikh"
+    "https://www.linkedin.com/in/ritvvijparrikh/"
+    "https://www.instagram.com/ritvvijparrikh_/"
+  )
+-}}
+{{- $website := dict
+  "@type" "WebSite"
+  "@id" $websiteId
+  "name" .Site.Title
+  "url" .Site.BaseURL
+  "description" .Site.Params.description
+  "inLanguage" "en-US"
+  "publisher" (dict "@id" $personId)
+-}}
+{{- $graph := slice $person $website -}}
+{{- if not .IsHome -}}
   {{- $schemaType := .Params.schema_type | default "WebPage" -}}
   {{- $pageSchema := dict
     "@type" $schemaType
+    "@id" (printf "%s#main" $canonical)
     "name" .Title
     "headline" .Title
     "description" $desc
     "url" $canonical
-    "author" $author
+    "inLanguage" "en-US"
+    "isPartOf" (dict "@id" $websiteId)
+    "author" (dict "@id" $personId)
     "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
   -}}
+  {{- if eq $schemaType "SoftwareApplication" -}}
+    {{- $pageSchema = merge $pageSchema (dict
+      "applicationCategory" "MultimediaApplication"
+      "operatingSystem" "macOS"
+      "creator" (dict "@id" $personId)
+    ) -}}
+  {{- end -}}
   {{- if not .Date.IsZero -}}
     {{- $pageSchema = merge $pageSchema (dict "datePublished" (.Date.Format "2006-01-02")) -}}
+  {{- end -}}
+  {{- if not .Lastmod.IsZero -}}
+    {{- $pageSchema = merge $pageSchema (dict "dateModified" (.Lastmod.Format "2006-01-02")) -}}
   {{- end -}}
   {{- with .Params.image -}}
     {{- $pageSchema = merge $pageSchema (dict "image" (. | absURL)) -}}
@@ -80,11 +117,20 @@
 
   {{- $crumbs := slice -}}
   {{- $pos := 1 -}}
-  {{- range .Ancestors.Reverse -}}
-    {{- $name := .LinkTitle -}}
-    {{- if .IsHome }}{{ $name = "Home" }}{{ end -}}
-    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" $name "item" .Permalink) -}}
+  {{- if .Params.breadcrumbs -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" "Home" "item" .Site.BaseURL) -}}
     {{- $pos = add $pos 1 -}}
+    {{- range .Params.breadcrumbs -}}
+      {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .title "item" (.url | absURL)) -}}
+      {{- $pos = add $pos 1 -}}
+    {{- end -}}
+  {{- else -}}
+    {{- range .Ancestors.Reverse -}}
+      {{- $name := .LinkTitle -}}
+      {{- if .IsHome }}{{ $name = "Home" }}{{ end -}}
+      {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" $name "item" .Permalink) -}}
+      {{- $pos = add $pos 1 -}}
+    {{- end -}}
   {{- end -}}
   {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" $canonical) -}}
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
