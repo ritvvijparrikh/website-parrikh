@@ -5,22 +5,25 @@
 
 <section class="doc-section" id="{{ .Params.doc_id | default "section-index" }}">
   {{ .Content }}
-  {{- if .Pages }}
-  <div class="doc-cards">
-    {{- range .Pages.ByDate.Reverse }}
-    <article class="doc-card">
-      <div class="doc-card-head">
-        <h5><a href="{{ .RelPermalink }}">{{ .Title }}</a></h5>
-        {{- if not .Date.IsZero }}
-        <span class="doc-tag">{{ .Date.Format "January 2, 2006" }}</span>
+  {{- if or (eq .Params.doc_id "ritvvij-parrikh-intro") (eq .Params.doc_id "blogs-index") }}
+    {{- $blogsSection := site.GetPage "/ritvvij-parrikh/blogs" }}
+    {{- if $blogsSection }}
+      {{- $posts := $blogsSection.RegularPagesRecursive.ByDate.Reverse }}
+      {{- if $posts }}
+      <h2>Blogs</h2>
+      <ul class="blog-list">
+        {{- range $posts }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
         {{- end }}
-      </div>
-      {{- with .Description }}
-      <p>{{ . }}</p>
+      </ul>
       {{- end }}
-    </article>
     {{- end }}
-  </div>
+  {{- else if .Pages }}
+  <ul class="blog-list">
+    {{- range .Pages.ByDate.Reverse }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
   {{- end }}
 </section>
 {{ end }}

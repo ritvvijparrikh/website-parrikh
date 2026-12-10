@@ -1,0 +1,158 @@
+---
+title: "How editors and data scientists can collaborate"
+date: 2025-09-14
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published September 14, 2025 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
+
+<p>
+ We’ve already established that only a machine can beat a machine. The data scientist and the ML engineer are the team that builds the machine that competes. This is not a support function. It is the business.
+</p>
+<h2>
+ The data scientist’s thinking bias
+</h2>
+<p>
+ The data scientist operates in the predictive-and-mathematical archetype. Economists, data scientists, and investment bankers model, anticipate trends, and optimize for pattern fit. Success is measured by how well the model generalizes, not by how well it explains.
+</p>
+<p>
+ Data scientists lean toward predictive utility over epistemic clarity. If a model generalizes well, why it works is often secondary. This stems from training in statistics and optimization, where correlations suffice and interpretability is rarely practical.
+</p>
+<p>
+ Data scientists treat models as instruments or black boxes, not explanations. Success is measured by pattern fit, not comprehension.
+</p>
+<p>
+<strong>Why this bias is useful: </strong>It produces systems that work at scale. A model that lifts click-through rate by three percentage points does not need to explain itself to justify shipping. The generalization is the product.
+</p>
+<p>
+<strong>How do they know it is working: </strong>Precision-recall can then be measured against a human-tagged dataset. If it works, then it works.
+</p>
+<h2>
+ The editor’s thinking bias
+</h2>
+<p>
+ Editors are placed in the curation-and-narrative archetype. Editors, information designers, and information architects choose what is said and how.
+</p>
+<p>
+ Editors are uncomfortable with AI. Here’s why:
+</p>
+<ul>
+<li>Editors lean toward semantic nuance and contextual depth. Their judgments are shaped by tacit knowledge, lived history, institutional memory, and cultural sensitivity. None of these reduce cleanly into quantifiable features for AI models to get right immediately.</li>
+<li>For an editor, meaning is not found in patterns. It is found in exceptions, subtext, and interpretive judgment. This makes editors skeptical of any abstraction that discards ambiguity as noise.</li>
+<li>The skepticism is earned. An editor who has worked through a libel case, a communal flare-up, or an election cycle has pattern memory that no dashboard captures. The memory is the craft.</li>
+</ul>
+<h2>
+ The risk that editors flag is real
+</h2>
+<p>
+ News has an operating constraint most machine-learning problems do not share. Reputational risk. A single harmful decision that ships at scale can cost years of reader trust. The trust is the business.
+</p>
+<p>
+ Precision-recall on historical labels does not capture:
+</p>
+<ul>
+<li><strong>Edge cases:</strong> In journalism, good stories are the ones that break the norm.</li>
+<li><strong>Shifting cultural norms:</strong> What was acceptable last year may not count as acceptable next year. The label set decays.</li>
+<li><strong>Emerging sensitivities:</strong> New categories of harm appear that the training set did not name.</li>
+</ul>
+<p>
+ This approach also creates an accountability vacuum. When a harmful decision occurs, no one can trace its lineage or explain it. In journalism, the inability to explain is indistinguishable from negligence.
+</p>
+<h2>
+ But it is only half of the story
+</h2>
+<p>
+ The economics of the news business are so brutal that the only way to stay viable is to scale the newsroom without spending too much.
+</p>
+<p>
+ AI outperforms manual distribution for one structural reason. It can work 24x7x365 without having bad days. In comparison, manual editorial judgement at scale does not exist.
+</p>
+<p>
+ Editorial Judgement Agents ensures ML can not only optimize target outcomes but also reflect editorial intentionality at the same time.
+</p>
+<p>
+ The smartest editors know this and will lean into AI.
+</p>
+<h2>
+ What AI is actually doing
+</h2>
+<p>
+ In the field of information design, there is something called ‘encoding’. Encoding always transforms a nuanced reality into a reduced abstraction. It retains nuance just enough to remain useful.
+</p>
+<p>
+ Consider a chart that shows 9.3 percent of people are students. How did a number become a circle? Is the circle the most accurate representation of the statistic? Obviously not. The circle is the most practical encoding for a computer screen that humans can read.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-editors-and-data-scientists-can-collaborate/img-01.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Editorial Judgement Agents encode editorial judgement. Yes, there is erosion in editorial judgement at a per story level. But the agent is useful at scale by Machine Learning algorithms. Thus, at scale, on an average, it will outperform the editor.
+</p>
+<h2>
+ How CXOs strike the balance
+</h2>
+<p>
+ The operator move is not to argue the data scientist out of generalization. The operator move is to hand the decisions rights of left-brain decisions to the data scientist. For everything right-brained, the editor holds decision rights.
+</p>
+<p>
+ Editors are preservers. Data scientists are innovators. The editor holds the decision rights on what counts as acceptable. The data scientist holds the decision rights on how the model generalizes across a million articles.
+</p>
+<h2>
+ How both can collaborate
+</h2>
+<p>
+ AI output in a newsroom falls into three buckets.
+</p>
+<ul>
+<li><strong>Harmful.</strong> Clearly bad or dangerous. Legal exposure. Safety risk. Reputational damage.</li>
+<li><strong>Acceptable.</strong> Factually correct and functional, but inelegant and not especially useful or engaging.</li>
+<li><strong>Delightful.</strong> On par with or better than what a skilled human editor would produce.</li>
+</ul>
+<p>
+ The first step that editors should take is to ensure that output is not harmful. Then slowly iterate through to improve to improve from acceptable to delightful.
+</p>
+<p>
+ To do this, editors should tell their data scientists to optimize their model for false negatives rather than false positives. It is okay to not ship a good story than to amplify a bad one.
+</p>
+<h2>
+ Both collaborate using labeled datasets
+</h2>
+<p>
+ The scientific impulse is to ask for standardized, falsifiable labels before a model gets shipped.
+</p>
+<p>
+ The editorial instinct is to make judgments that can feel arbitrary to an outsider, dependent on the priors of a single editor rather than a replicable system. Watch the meme: <a target="_self" href="https://www.youtube.com/shorts/EKLsNmQU3TQ">https://www.youtube.com/shorts/EKLsNmQU3TQ</a>
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-editors-and-data-scientists-can-collaborate/img-02.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ The friction is the design, not a bug.
+</p>
+<ul>
+<li>Manual tagging by experienced editors is the first encoding of tacit editorial standards into observable signals. It anchors model development in domain-grounded judgment.</li>
+<li>Over time, as patterns emerge and disagreements surface, the tags get stress-tested, generalized, and converted into rule sets or training datasets.</li>
+<li>What begins as a subjective exercise becomes the seed of an intersubjective framework. That framework is the scaffolding for a testable, replicable, and ultimately scalable system.</li>
+</ul>
+<h3>
+ Conclusion
+</h3>
+<p>
+ The friction between predictive utility and epistemic clarity is not a bug of cross-functional collaboration - it is the design. Data scientists push for generalization; editors push for accountability. The creative tension between them is what moves algorithms toward both performance and responsibility.
+</p>

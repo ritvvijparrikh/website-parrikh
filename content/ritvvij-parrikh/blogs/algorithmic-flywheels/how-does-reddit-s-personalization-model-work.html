@@ -1,0 +1,164 @@
+---
+title: "How does Reddit’s Personalization Model work"
+date: 2024-12-27
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published December 27, 2024 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
+
+<p>
+ Originally published in <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin/how-does-reddits-personalization-model-work/">The Times of India</a>.
+</p>
+<p>
+ In the previous post, we discussed <a target="_self" href="https://www.linkedin.com/pulse/23-understand-personalization-media-through-xs-example-parrikh-kzj6c/?trackingId=4CsvOsAYS1evoK8Z5NGDDQ%3D%3D">how X or Twitter’s Personalization Model works</a>. This post will attempt to juxtapose Reddit’s personalization model against X’s so that we develop a coherent understanding of personalization models.
+</p>
+<p>
+<strong>How X &amp; Reddit are similar:</strong> X and Reddit both thrive on user-generated, community-driven content and engagement algorithms, enabling real-time discussions and content virality. In fact, Reddit is the only other social network that Apple’s App Store also classifies as a news product.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-reddit-s-personalization-model-work/img-01.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>How X &amp; Reddit are different:</strong> Reddit is a network of 100k subreddits centered on shared interests, while X emphasizes individual user accounts providing brief, real-time updates.
+</p>
+<ul>
+<li><strong>Content Depth:</strong> Reddit fosters in-depth discussions and analyses; X focuses on short-form content.</li>
+<li><strong>User Identity:</strong> Reddit users are mostly anonymous, while X often features public figures and influencers.</li>
+<li><strong>Feed Design:</strong> Reddit’s feed aggregates posts from joined communities; X’s feed highlights individual trends and viral posts.</li>
+<li><strong>Interaction Style:</strong> Reddit prioritizes shared community dialogue, while X thrives on concise, personal expression.</li>
+<li>Reddit’s DAU is 52 million, while X’s is 245 million.</li>
+</ul>
+<p>
+<strong>Historically, personalization on Reddit:</strong>
+</p>
+<ul>
+<li>Reddit used to recommend subreddits (communities) to help users discover new niches of interest. However, users complained that these recommendations were distracting on the feed, which is meant to display content directly, not the communities that host the content.</li>
+<li>In contrast, the feed itself was made using posts within communities using simple Analytics and If-Then Business Rules - Hot, New, Top, Controversial, Rising.</li>
+</ul>
+<p>
+<strong>In July 2021, Reddit introduced a personalized feed: </strong>Instead of recommending subreddits, they started recommending posts directly in the user’s feed.
+</p>
+<ul>
+<li>This is a critical detail because the primitive now shifted from subreddit to post.</li>
+</ul>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-reddit-s-personalization-model-work/img-02.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Source: <a target="_self" href="https://www.reddit.com/r/RedditEng/comments/158f8o3/evolving_reddits_feed_architecture/">https://www.reddit.com/r/RedditEng/comments/158f8o3/evolving_reddits_feed_architecture/</a>
+</p>
+<hr>
+<h2>
+ How it works
+</h2>
+<p>
+ With this context out of the way, let’s get into how they’ve built it by placing Reddit’s model in the six stages that we introduced in the previous blog - <a target="_self" href="https://www.linkedin.com/pulse/23-understand-personalization-media-through-xs-example-parrikh-kzj6c/?trackingId=4CsvOsAYS1evoK8Z5NGDDQ%3D%3D">Twitter’s Personalization Model</a>:
+</p>
+<ol>
+<li>Selecting from the Corpus</li>
+<li>Candidate Generation</li>
+<li>Filtering</li>
+<li>Scoring or Ranking</li>
+<li>Re-Ranking or Mixing</li>
+<li>Serving</li>
+</ol>
+<h3>
+ 1. Selection from the Corpus
+</h3>
+<p>
+ The system starts with all Reddit submissions from the past 24 hours.
+</p>
+<h3>
+ 2. Candidate Generation
+</h3>
+<p>
+ It then uses machine learning to identify posts from subreddits you’ve joined, subreddits similar to those you’ve joined, or subreddits you’ve visited recently. For diversity, it also recommends posts from subreddits that are popular or geographically popular.
+</p>
+<h3>
+ 3. Filtering
+</h3>
+<p>
+ They remove posts that are:
+</p>
+<ul>
+<li>Spam, deleted, removed, hidden, or promoted</li>
+<li>Posts the user has already seen</li>
+<li>Posts from subreddits or topics that the user asked we show less of</li>
+<li>Posts the user has hidden</li>
+<li>Posts from authors the user has blocked</li>
+</ul>
+<h3>
+ 4. Scoring
+</h3>
+<p>
+ A ML model assigns a weighted-score to each of the remaining posts by probability of click (CTR), propensity of joining (or leaving) the subreddit, propensity of commenting or upvoting/downvoting the post and watch probability if the post has a video.
+</p>
+<p>
+ Below are some interesting quotes from Reddit blogs:
+</p>
+<blockquote>
+<em>Multi-task models have become particularly important at Reddit. Users engage with content in many ways, with many content types, and their engagement tells us what content and communities they value.</em>
+</blockquote>
+<blockquote>
+<em>This type of training also implicitly captures negative feedback - content the user chose not to engage with, downvotes, or communities they unsubscribe from.</em>
+</blockquote>
+<blockquote>
+<em>These probabilities can be used to estimate long term measures such as retention.</em>
+</blockquote>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-reddit-s-personalization-model-work/img-03.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<h3>
+ 5. Re-ranking
+</h3>
+<p>
+ At this point, Reddit doesn’t blindly always put the posts with the highest score at the top. Instead, they use sampling to inject:
+</p>
+<ul>
+<li>Diverse posts so you can explore new topics</li>
+<li>Unpredictable posts so the feed doesn’t become monotonous</li>
+<li>Low-ranking posts so less popular or niche subreddits also have a chance</li>
+</ul>
+<p>
+ The feed is curated to avoid showing too many similar posts in a row. Even if several posts have high scores, they might be spaced apart to enhance variety. Posts from different subreddits, topics, and formats (e.g., text, video, link) are interspersed to keep the feed engaging.
+</p>
+<hr>
+<h2>
+ Conclusion
+</h2>
+<p>
+ I will continue reviewing additional product literature on personalization models employed across various media products, but it is likely that the six stages mentioned above will remain applicable.
+</p>
+<p>
+ - - -
+</p>
+<p>
+<strong>Curious how I’m managing to write?</strong> I created a CustomGPT for myself, which serves as my go-to editor and audits my first draft. Here’s the link - give it a spin! It’s free to use. <a target="_self" href="https://chatgpt.com/g/g-hgI62sWPm-mediaflywheels-review-opinion-pieces">https://chatgpt.com/g/g-hgI62sWPm-mediaflywheels-review-opinion-pieces</a>
+</p>
+<p>
+<strong>Want to republish it?</strong> This post was released under CC BY-ND - you can republish it as is with the following credit and backlinks: ‘Originally published by <a target="_self" href="https://ritvvij.parrikh.com/">Ritvvij Parrikh</a> on <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin">The Times of India</a>. The author retains the copyright and any other ancillary rights to the post.
+</p>

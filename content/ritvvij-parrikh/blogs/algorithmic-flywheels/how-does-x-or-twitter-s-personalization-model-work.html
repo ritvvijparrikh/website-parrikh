@@ -1,0 +1,321 @@
+---
+title: "How does X or Twitter's Personalization Model work"
+date: 2024-12-24
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published December 24, 2024 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
+
+<p>
+ Originally published in <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin/how-does-x-or-twitters-personalization-model-work/">The Times of India</a>.
+</p>
+<p>
+ Every major Big Tech product you use is powered by a recommender model. This blog series will help you build a clear understanding of how recommender models work. In the first blog, we’ll explore X’s recommender model.
+</p>
+<hr>
+<h2>
+ X is a News Product
+</h2>
+<p>
+ This blog explains what happens behind the scenes in X’s “For You” feed, Search, Explore (Trending), and Ads. Both X (formerly known as Twitter) and news products address a similar user need: helping users stay informed about what’s happening around the world - essentially, news.
+</p>
+<p>
+ Apple App Store knows this and hence it classifies X as a news product.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-01.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Elon knows this and hence he is doubling down on this positioning:
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-02.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<p>
+ In 2023, Elon Musk open-sourced X’s recommender model.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-03.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Here’s X’s architecture diagram that <a target="_self" href="https://x.com/elonmusk/status/1593899029531803649">Elon Musk had shared</a>:
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1593899029531803649" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-04.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Recommender architectures progressively reduce a huge corpus (millions/billions of items) into a relevant set of recommendations that the user can act upon: It can have 6 distinct stages:
+</p>
+<ol>
+<li>Selecting from the Corpus</li>
+<li>Candidate Generation</li>
+<li>Filtering</li>
+<li>Scoring or Ranking</li>
+<li>Re-Ranking or Mixing</li>
+<li>Serving</li>
+</ol>
+<p>
+ In most literature on recommenders, step 1 and step 2 are combined into one step. However, I am choosing to separate it simply because interesting choices can be made at the query layer too.
+</p>
+<hr>
+<h2>
+ Step 1: Selecting from the Corpus
+</h2>
+<p>
+ Every media product generates a vast amount of content daily. For X, this amounts to approximately 500 million tweets per day. However, content from previous days or weeks can still be relevant. Processing all of this content would be computationally expensive, so recommender systems start by using a basic SQL filter to narrow down the archive into a manageable list.
+</p>
+<hr>
+<h2>
+ Step 2: Candidate Generation
+</h2>
+<p>
+ The next step needs to be computational efficient to quickly narrow down the selection list (millions or billions of items) to a small subset of content that is both consumable and relevant to the user. There can be multiple candidate generator models, each producing a separate list. At this stage, the model doesn’t precisely rank content but filters it down to a quantity the user is likely to consume.
+</p>
+<p>
+<strong>How X approaches this</strong>
+</p>
+<p>
+ For X, users typically consume around 1,500 tweets in a session.
+</p>
+<p>
+ X recognizes the importance of avoiding echo chambers or rabbit holes by not serving users only what they are interested in. Additionally, users don’t come to X to dive deeply into a single topic - they typically want a mix of content they enjoy alongside other engaging or relevant topics. To achieve this balance, X’s model retrieves 50% of the 1,500 tweets from within your network (people you follow) and 50% from outside your network.
+</p>
+<h3>
+ Part 1 - Here’s how X finds 750 tweets from within a user’s network:
+</h3>
+<p>
+ X uses a <a target="_self" href="https://github.com/twitter/the-algorithm/blob/main/src/java/com/twitter/search/README.md">search engine</a> to identify tweets posted by the people you follow using the following criteria:
+</p>
+<ul>
+<li>Engagement likelihood: A <a target="_self" href="https://github.com/twitter/the-algorithm/blob/main/src/scala/com/twitter/interaction_graph/README.md">graph</a>-based model predicts how likely you are to interact with the tweet’s author.</li>
+<li>Author’s <a target="_self" href="https://github.com/twitter/the-algorithm/blob/main/src/scala/com/twitter/graph/batch/job/tweepcred/README">influence</a></li>
+<li><a target="_self" href="https://github.com/twitter/the-algorithm/blob/main/trust_and_safety_models/README.md">Trust and safety</a>: A filter removes tweets deemed NSFW, toxic, or abusive.</li>
+</ul>
+<p>
+ Over the years, X’s search engine now can find key ideas without the use of hashtags.
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1869070358210572306" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-05.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+ Source:
+</figcaption>
+</figure>
+</div>
+<h3>
+ Part 2 - Here’s how X finds 750 tweets from outside a user’s network:
+</h3>
+<p>
+ This part leverages and strengthens X’s network effects by recommending tweets from outside of the people you follow.
+</p>
+<ul>
+<li><a target="_self" href="https://github.com/twitter/GraphJet">2nd Degree Connections or Friends-Follow</a> (FoF): Much like collaborative filtering, X recommends tweets from people with similar interests or from people whom those you follow engage with, following the principle of “a friend’s friend is a friend.”</li>
+<li><a target="_self" href="https://github.com/twitter/the-algorithm/blob/main/src/scala/com/twitter/simclusters_v2/README.md">Communities</a>: Beyond FOF, X cannot find tweets from all of its daily active users (hundreds of millions). Hence, X clusters its entire DAU into approximately 100k communities using user/tweet embeddings. Then it finds the communities you are part of and recommends tweets that are either trending within the community or from influencers within the community.</li>
+</ul>
+<p>
+ One downside of the Communities feature is that it helps big accounts grow more. Elon recognized this and probably rolled out a way to fix this.
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1827364850432970966" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-06.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<h2>
+ Step 3: Filtering
+</h2>
+<p>
+ At this stage, use business rules to remove ineligible or irrelevant items.
+</p>
+<p>
+<strong>How X approaches this</strong>
+</p>
+<p>
+ X removes tweets that:
+</p>
+<ul>
+<li>The user has provided negative feedback on - tweets from users they’ve muted or blocked, tweets that include words they’ve muted and tweets that users have explicitly marked as ‘Not interested in this post.’</li>
+<li>Tweets that are restricted in a specific country.</li>
+<li>That have been recently deleted or edited.</li>
+</ul>
+<hr>
+<h2>
+ Step 4: Scoring or Ranking
+</h2>
+<p>
+ Okay - we are almost there.
+</p>
+<p>
+ The simplest comparison that I can think of is that all the steps so far were like your city’s metro network. It gets you from place A to place B (Shivaji Park in the map below). But you still need last-mile connectivity to reach home (big pink line). This step gets you there. In this step, you bring in each user’s preference.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-07.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+ Delhi's Metro Map
+</figcaption>
+</figure>
+</div>
+<p>
+ The goal of this step is to truly 1:1 personalize - rank the retrieved content by the likelihood of achieving the target outcome. To generate a higher precision result, this stage would:
+</p>
+<ul>
+<li>Take in richer feature sets (user context or item-specific details)</li>
+<li>Use more sophisticated models, typically deep learning.</li>
+</ul>
+<p>
+ Also, this cannot be precomputed and hence this is typically done real-time just before serving content to the frontend.
+</p>
+<p>
+<strong>What does likely to consume mean</strong>
+</p>
+<p>
+ Different platforms use different metrics:
+</p>
+<ul>
+<li><strong>First-order metrics:</strong> Primary actions like clickthrough rate (CTR) for long-form platforms like YouTube or session time for short-form platforms like X.</li>
+<li><strong>Second/third-order metrics:</strong> Mature models account for post-CTR actions (e.g., read time, repeat sessions, conversion). <a target="_self" href="https://www.uber.com/en-IN/blog/improving-uber-eats-home-feed-recommendations/">Platforms like Uber Eats optimize for conversion (CVR) - eaters ordering from a particular store after it is shown to them on the home feed.</a></li>
+</ul>
+<p>
+ In the below tweet, Elon acknowledges that the recommender algorithm is optimized for engagement time on app and thus it automatically promotes videos over text-only tweets.
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1795471904297382306" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-08.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Does the algorithm downrank tweets with links because it knows it has to optimize for user-seconds on platform?
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1661035071552344066" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-09.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>How X approaches this</strong>
+</p>
+<p>
+ X computes the probability of different engagement types (Like, Retweet, Reply, Share, Bookmark, etc.), assigns weights to each type, and <a target="_self" href="https://github.com/twitter/the-algorithm-ml/blob/main/projects/home/recap/README.md">calculates a weighted average</a> to sort the tweets.
+</p>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1830440852411326782" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-10.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<div>
+<figure class="doc-figure">
+<a href="https://x.com/elonmusk/status/1830457658433839161" target="_blank" rel="noopener noreferrer">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-does-x-or-twitter-s-personalization-model-work/img-11.jpg" loading="lazy" alt="">
+</div>
+</div>
+</a>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<h2>
+ Step 5: Re-Ranking or Mixing
+</h2>
+<p>
+ Yes, technically, the previous stage has already sorted the results. However, this stage is necessary to incorporate last-minute adjustments specific to your application. For example:
+</p>
+<ul>
+<li>To avoid echo chambers or loss of interest, platforms might choose to serve a balanced mix of content, including relevance, similar-but-novel, novelty, and diversity.</li>
+<li>Since the feed is unified, product interventions like prompts and onboarding can be seamlessly integrated.</li>
+<li>Finally, ads may also be included based on your revenue model.</li>
+</ul>
+<hr>
+<h2>
+ Conclusion
+</h2>
+<p>
+ This layered approach allows X to curate content efficiently while balancing personalization, diversity, and user engagement.
+</p>
+<hr>
+<p>
+<strong>Curious how I’m managing to write?</strong> I created a CustomGPT for myself, which serves as my go-to editor and audits my first draft. Here’s the link - give it a spin! It’s free to use. <a target="_self" href="https://chatgpt.com/g/g-hgI62sWPm-mediaflywheels-review-opinion-pieces">https://chatgpt.com/g/g-hgI62sWPm-mediaflywheels-review-opinion-pieces</a>
+</p>
+<p>
+<strong>Want to republish it?</strong> This post was released under CC BY-ND - you can republish it as is with the following credit and backlinks: ‘Originally published by <a target="_self" href="https://ritvvij.parrikh.com/">Ritvvij Parrikh</a> on <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin">The Times of India</a>. The author retains the copyright and any other ancillary rights to the post.
+</p>

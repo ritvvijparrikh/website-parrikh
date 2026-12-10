@@ -1,0 +1,181 @@
+---
+title: "The Differential Diagnosis of a Stalled ML"
+date: 2026-07-16
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published July 16, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
+        <figure class="doc-figure">
+          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/the-differential-diagnosis-of-a-stalled-ml/cover.jpg" alt="The Differential Diagnosis of a Stalled ML">
+          <figcaption>Dr. House</figcaption>
+        </figure>
+
+<p>The most expensive sentence in applied machine learning is not written in code.</p>
+
+<blockquote>It is spoken in a quarterly review: "We retrained and nothing moved." Said by a data science lead, it is a status update. Heard by a budget holder, it is a verdict: ML has plateaued here.</blockquote>
+
+<p>The verdict triggers reallocation, and reallocation is close to irreversible. The team disperses, the instrumentation decays, the surface gets re-staffed with cheaper heuristics. Half the time the system was not at a plateau at all. It was sick with something diagnosable, and the diagnosis was never run because the sentence sounded like a conclusion.</p>
+
+<p>Medicine has a name for the discipline that prevents this: differential diagnosis. A symptom that looks like a conclusion and a team forced to list what could cause it and then eliminate in order. Cheap tests first. Invasive tests last. Nobody announces the exotic diagnosis until the boring ones are excluded, because the boring answer is boring precisely because it is usually right.</p>
+
+<p>A plateau is a diagnosis of exclusion. You are only allowed to say it after everything else has been ruled out.</p>
+
+<hr>
+
+<h2>One warning before we start</h2>
+
+<p>The earlier posts in this series each went deep on one layer: <a target="_self" href="https://www.linkedin.com/pulse/how-business-shapes-data-engineering-event-streaming-ritvvij-parrikh-1a6nc/">streaming</a> economics, <a target="_self" href="https://www.linkedin.com/pulse/how-business-shapes-machine-learning-carrot-stick-model-parrikh-merac/">reward</a> design, <a target="_self" href="https://www.linkedin.com/pulse/beyond-scaling-servers-pl-modelling-ai-inference-layer-parrikh-yb8nc/">inference</a> unit costs, <a target="_self" href="https://www.linkedin.com/pulse/model-architecture-budget-document-funnels-feature-ritvvij-parrikh-ernkc/">funnel</a> architecture. This piece is deliberately different. It is shallower and wider, because its job is to pull the string that has been running underneath every post so far, the diagnostic habit, and finally write it down as a procedure.</p>
+
+<p>Which also means the value here is mostly non-technical. Nothing below needs new infrastructure or a bigger model. It needs an agreement, between the CEO, CFO, CTO, and Chief Data Scientist, on three things: who gets to say the word "plateaued," in what order the evidence must be gathered, and what that sentence is allowed to trigger. Once the room agrees on that, the technical steps are close to mechanical.</p>
+
+<p>Structurally, this is the RCA companion to the <a target="_self" href="https://www.linkedin.com/pulse/always-close-feedback-loop-machine-learning-ritvvij-parrikh-zhwvc/">feedback loop</a> post, the same way the loss function was the companion to the reward function. That one was prevention, a budgeting decision made before failure. This one is diagnosis, a discipline applied after it.</p>
+
+<hr>
+
+<h2>We have been running differentials all along</h2>
+
+<p>If you have read this series from the start, you have already run three of them without the label.</p>
+
+<p>The fitment piece was a differential on adoption itself: No, Yes, or Yes with Corrections, with the deterministic boundary and the spatial gap as the exclusion tests. You were never asked whether ML is good. You were asked which conditions would have to be true for it to fail here, and to check them.</p>
+
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://www.linkedin.com/pulse/should-you-even-adopt-machine-learning-ritvvij-parrikh-q1vuc" target="_blank" rel="noopener">Should you even adopt Machine Learning?</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+
+<p>Each of those was a differential scoped to one seam. This piece is the general procedure, applied to the one symptom expensive enough to deserve it: the stall.</p>
+
+<hr>
+
+<h2>Stalled v/s degrading: not the same disease</h2>
+
+<p>The earlier pieces covered degradation: a model that was working and is now worse, with nobody having touched the training pipeline. That differential is short, and the <a target="_self" href="https://www.linkedin.com/pulse/how-product-design-shapes-data-engineering-machine-learning-parrikh-zyhec/">design</a> piece and the <a target="_self" href="https://www.linkedin.com/pulse/always-close-feedback-loop-machine-learning-ritvvij-parrikh-zhwvc/">feedback loop</a> piece already walked it. Either a redesign nobody flagged as a data change, or an open loop compounding its own corruption.</p>
+
+<p>A stall is a different pathology. The investment curve is rising: more data, more retrains, more features, sometimes more headcount. The metric curve is flat. Nothing broke. Nothing improved.</p>
+
+<p>The distinction matters because the differentials barely overlap. Degrading points at change: something in the environment, the interface, or the loop shifted. Stalled points at a ceiling or a mask: either the system has genuinely exhausted its signal or its capacity, or the aggregate metric is hiding movements that cancel out.</p>
+
+<p>Treat a stall with the degradation playbook and you burn the diagnosis budget auditing for changes that never happened. Treat degradation as a stall and it is worse: you read active corruption as maturity.</p>
+
+<hr>
+
+<h2>Why misdiagnosis is the expensive part</h2>
+
+<p>The stall verdict is a capital allocation decision wearing a technical costume.</p>
+
+<p>The manifesto opened this series with a miscalculation: An inference budget projection was nearly 10x off because of incorrect assumptions. Misreading a stall is the same class of mistake with a bigger blast radius, because it can be wrong in two directions, and the costs are not symmetric.</p>
+
+<p><strong>False plateau: cutting a fixable system.</strong> The budget moves, the team moves, and the exposure-corrected interaction data that the feedback loop piece priced as the compounding asset stops compounding. Rebuilding the loop later costs more than maintaining it ever did, because the corpus now has a gap that cannot be backfilled at any price.</p>
+
+<p><strong>False hope: funding a genuinely plateaued one.</strong> Every retrain burns compute, every roadmap quarter defends headcount, and the opportunity cost is whatever that team was not building. This error is quieter and slower, which is exactly why organizations tolerate it longer.</p>
+
+<p>Most organizations get the asymmetry backwards. The false plateau feels like discipline: we cut a non-performing line. The false hope feels like waste.</p>
+
+<blockquote>In practice the false plateau is usually the larger write-off, because it liquidates an appreciating asset to stop a depreciating expense.</blockquote>
+
+<hr>
+
+<h2>The three signatures</h2>
+
+<p>Stalled systems rarely present as one flat line. They present as one of three signatures, and each has its own differential.</p>
+
+<h3>Flat accuracy with growing data</h3>
+
+<p>Data volume is up 40% year on year. Offline accuracy has not moved in three quarters. The intuition, that more data means better models, has stopped paying out.</p>
+
+<p><strong>The differential:</strong> volume is not information. If the new data comes from the same users, on the same surfaces, exhibiting the same behaviors, the corpus is growing in rows while flat in signal. The model learned everything this distribution had to teach long ago; the marginal row is a near-duplicate of one it has already seen. The alternative explanation is capacity: the data still contains unlearned structure, but the model class cannot represent it. These two look identical on a dashboard and require opposite treatments, which is why Section 6 separates their tests.</p>
+
+<h3>Segment drops masked by a flat aggregate</h3>
+
+<p>The topline is stable. Underneath, one cohort is deteriorating while another grows fast enough to offset it. The weighted average reports calm.</p>
+
+<p><strong>The differential:</strong> mix shift. Acquisition brought in a new population, an SEO surge, a notification campaign, a new geography, whose behavior the model handles better or worse than the base, and the mix change moves the aggregate independently of model quality. The aggregate is no longer measuring the model. It is measuring the blend. The design piece asked whether anyone in your org knows what fraction of training data comes from notification-primed sessions v/s organic ones. This is where that question sends its bill.</p>
+
+<blockquote>An operator I compared notes with put it plainly: they read a flat aggregate as a plateau, moved the budget off the surface, and found out two quarters later that the heaviest-usage cohort had been sinking the whole time underneath a growing casual one. The dashboard was not wrong. It was answering a question nobody had asked it to stop answering.</blockquote>
+
+<h3>Erratic retrains</h3>
+
+<p>Retrain on refreshed data and the metric jumps. Retrain again and it drops. No stable direction, run to run.</p>
+
+<p><strong>The differential:</strong> the training process itself is noisy, and each retrain is sampling a different corrupted corpus. Candidate causes, roughly in order of frequency: label noise (the pollution the feedback loop piece catalogued: exposure not logged, overrides not recorded, proxies drifting), pipeline nondeterminism (unpinned snapshots, race conditions in feature computation, unseeded randomness), and training instability (a model class sensitive to initialization at this data size).</p>
+
+<p>The funnel piece already described a quieter cousin of this: embeddings refreshing every 30 minutes while the re-ranker's weights retrained daily, discovered through a dip in ranking performance rather than any pipeline alert. Retrain erraticism is that same disease presenting louder. An erratic system is not stalled. It is unmeasurable, which is a more urgent condition, and no verdict of any kind is trustworthy until the variance is explained.</p>
+
+<hr>
+
+<h2>The order of operations</h2>
+
+<p>A differential is ordered by the cost of the test, not only by the probability of the condition. Cheap tests run first even when the prior is low, because a cheap test that rules something out is never wasted. You do not order the MRI before checking blood pressure.</p>
+
+<h3>Step 0: Confirm the stall is real</h3>
+
+<p>Before diagnosing the model, audit the ruler. Did the metric definition change? Did a taxonomy migration rename or merge the categories the metric aggregates over? Did the denominator shift, a change in what counts as an impression, a session, an active user? The design piece covered how every redesign silently migrates the schema of the training corpus. The same migrations silently migrate the schema of the dashboard. A metric that changed meaning mid-window will manufacture a stall out of nothing.</p>
+
+<p>This costs days of analyst time and rules out measurement artifacts. Skipping it is how teams spend a quarter diagnosing a model that was never sick.</p>
+
+<h3>Step 1: Decompose the aggregate</h3>
+
+<p>Break the flat line by cohort, surface, geography, device class, and tenure. Three outcomes. Flat everywhere: the stall is real and uniform, proceed. Offsetting movements: signature 5.2, the problem is now scoped to specific cohorts and the diagnosis restarts per cohort, which is a materially better position than a global stall. One dominant segment flat with tails moving: check whether the tails sit below the exploration budget's coverage, in which case the model has never had the data to learn them at all.</p>
+
+<p>A week of queries against logs that already exist. What it rules out is masking.</p>
+
+<h3>Step 2: Reproduce a retrain</h3>
+
+<p>Retrain twice on an identical, pinned data snapshot with fixed seeds.</p>
+
+<p>If the two runs produce materially different models, the pipeline is nondeterministic, and every historical retrain comparison you have ever discussed was noise. If the runs match but retrains on refreshed data still swing, the instability lives in the data refresh, which almost always means the labels: signature 5.3, and the feedback loop audit (Propose, Expose, Observe, Attribute) is the next test.</p>
+
+<p>When your team retrains, do two runs on identical data produce the same model? Has anyone ever actually checked? One redundant training run buys the answer, and with it, the right to trust anything else you measure.</p>
+
+<h3>Step 3: Audit the loop</h3>
+
+<p>The feedback loop piece is the full checklist; the compressed version: is the model being graded on an exam it did not sit? Overrides not logged, exposure not deduplicated, "user rejected X" indistinguishable from "user never saw X." A polluted label stream produces a model that converges to the pollution and stays there. That convergence looks exactly like a plateau because it is one. The model has perfectly learned a corrupted signal and has nothing further to learn from it. That piece already carried the confession that applies here: this has happened to me, and I still didn't believe it the first time.</p>
+
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://www.linkedin.com/pulse/always-close-feedback-loop-machine-learning-ritvvij-parrikh-zhwvc" target="_blank" rel="noopener">Always Close The &#x27;Feedback&#x27; Loop in Machine Learning</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+
+<p>This one is not cheap: a cross-functional instrumentation audit, a sprint or two, and it needs product and data engineering in the room, not just data science.</p>
+
+<h3>Step 4: Measure information growth v/s volume growth</h3>
+
+<p>Train on nested subsets: 25%, 50%, 75%, 100% of the corpus. If accuracy at 50% is within noise of accuracy at 100%, the marginal data carries no marginal information, and acquiring more of the same distribution will move nothing. The remedy is not volume. It is coverage: new surfaces, new signals, the exploration traffic the design piece argued should be budgeted like R&amp;D.</p>
+
+<p>A handful of training runs, and it kills or confirms the "more data" plan before that plan gets a budget line.</p>
+
+<h3>Step 5: Test the capacity ceiling</h3>
+
+<p>Take the same pinned data and train a deliberately larger or structurally different model class, offline only. If offline metrics move, the ceiling was architectural, and the stall is actually a build decision in disguise. If a much larger model on the same data does not move, the data ceiling from Step 4 is confirmed from the other side.</p>
+
+<p>The most expensive test on the list, which is exactly why it runs last and never first, however much more interesting it is than Step 0.</p>
+
+<h3>Step 6: Plateau, as a diagnosis of exclusion</h3>
+
+<p>Only after Steps 0 through 5 does "ML has plateaued on this surface" become a defensible sentence. Even then it is a scoped one: this model class, on this data distribution, against this metric, has converged. That is not a verdict on ML at the company. It is a verdict on one configuration, and it comes bundled with the map of what would un-stall it, and that map is the beginning of the next roadmap, not the end of this one.</p>
+
+<p>The verdict that survives this sequence is worth acting on. The verdict that skips it is a guess with a budget attached.</p>
+
+<hr>
+
+<h2>⚠️ Operator Discipline</h2>
+
+<ul>
+  <li><strong>Price the differential before running it.</strong> Steps 0 through 2 cost days. Steps 3 through 5 cost sprints and compute. The full sequence is cheaper than one wrong reallocation, but it is not free, and presenting it with its price attached is what makes the ask credible in the room where the budget cut was about to happen.</li>
+  <li><strong>Never let Step 6 be announced by the team whose budget depends on the answer.</strong> Not because the team is dishonest. Because the verdict is a capital decision, and capital decisions get independent review everywhere else in the company.</li>
+  <li><strong>Write the verdict with its scope attached.</strong> "Converged" without "this model class, this data, this metric" will be quoted without the qualifiers within a quarter.</li>
+</ul>
+
+<hr>
+
+<h2>Conclusion</h2>
+
+<p>A stalled system and a plateaued system present identically and cost entirely different amounts to be wrong about. The sequence above exists because the cheap tests are boring and the verdict meeting is not, and organizations reliably prefer the interesting room to the boring queries. Dr. House needs eight wrong guesses per episode because his team keeps reaching for the exotic answer first. Your org will too.</p>

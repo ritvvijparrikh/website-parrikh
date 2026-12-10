@@ -1,0 +1,74 @@
+---
+title: "Manifesto: Welcome to Techno-nomics"
+date: 2026-07-05
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published July 5, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
+
+<p>This blog is a result of deep, sometimes uncomfortable reflections about work.</p>
+<p>We like to believe we shape our work environments. But the converse is equally true: the work we choose to focus on, the people in our lives, and what our institutions reward or penalize quietly shape our identity, our skills, and our mental models. It wires how we perceive competence and success.</p>
+<p>When you are caught in the daily grind, sometimes for years, you rarely notice this push-and-pull. The changes are invisible day-to-day. It is only when you step back and look from afar that the shifts become stark.</p>
+<p>A non-linear background spanning engineering, startup founding, and AI product leadership shapes how one approaches system trade-offs.</p>
+<ul>
+  <li>Programmer, architect, and B2B consultative sales roles across India, Israel, and the US</li>
+  <li>B2B Founder (analytics and visualization) at Pykih</li>
+  <li>B2B Co-founder (media development) at PROTO</li>
+  <li>GTM Subscription → Machine Learning → B2C App at Times Internet</li>
+</ul>
+<p>Each phase, each place, and each face has left its imprint, subtly altering my cognitive biases and creating a distinct filter through which I view the world.</p>
+<p>This philosophy explains why these posts aren't hyper-structured or meticulously polished marketing copy. They tend to jump across topics, occasionally double back on themselves, and reflect raw thinking in real-time.</p>
+<p><strong>For whom do I write?</strong> These frameworks aren't written for broad consumer reach; they are designed as public stress tests to attract technical and business peers facing parallel architectural trade-offs.</p>
+<p><strong>When do I publish? </strong>I have spurts of intense writing followed by silence for months. I write when I reflect, and I write when I read. And that is entirely the point. I publish a piece when I am done, even if I published the last piece just four hours ago.</p>
+<p><strong>Do I use AI to write? </strong>AI isn't used here to manufacture insights or bypass domain experience; it serves as a compression harness to turn raw operator notes into structured, reviewable frameworks.</p>
+<hr>
+<p>This blog focuses on three lessons that kept repeating. Writing is how I make sense of them.</p>
+<hr>
+<h2>Lesson 1: Why, What, How are Interconnected</h2>
+<p>The classic web let leadership stay in the why and what. Execution was a webpage on a CDN. Distribution was SEO or a Google Ads budget. The why and what v/s the how were cleanly separable, and the separation worked for two decades.</p>
+<p>Algorithm-dense products break the separation. The what and the how become structurally coupled, and every architectural choice picks up second and third order financial effects. A strategy that wins on paper can lose on margin in production.</p>
+<p>We learned this the hard way on an early deployment. It is a common trap for teams to cost an inference workload using assumptions borrowed from training runs, inflating budget projections by an order of magnitude.</p>
+<p>When technical teams clash over these tradeoffs, outsiders tend to read the friction as interpersonal. Usually it is not. It is two architectures that cannot both be true at once. The instinctive management fix is a trader's mindset: negotiate a middle where both sides give a little.</p>
+<blockquote>There is a Gujarati saying for it, "not yours, not mine, but the middle."</blockquote>
+<p>Engineering realities rarely split down the middle. Force a compromise between two conflicting architectures and you usually get a fragile mutation that fails at both. There are legitimate middle paths, a phased migration, a deliberate interim state, but only when someone funds it, time-boxes it, and owns it as a decision rather than inheriting it as a default.</p>
+<blockquote>You cannot negotiate with physics.</blockquote>
+<p><em>Techno-nomics</em> exists to bridge this execution gap by connecting deep technical architecture with commercial reality.</p>
+<hr>
+<h2>Lesson 2: Technical Tradeoffs are Business Decisions</h2>
+<p>Engineering leaders are good at managing architectural complexity, and the old contract, "give us the requirements, leave the engineering to us," served software well for decades. Enterprise-scale algorithmic products are what void that contract. Not bad judgment on either side.</p>
+<p>A retrieval architecture choice is a gross margin choice. Technical tradeoffs are business strategy written in code instead of a memo, and the leverage sits in the gray area where the two meet.</p>
+<p>Here is a test worth running on your own org: the last time an infrastructure decision materially moved your unit costs, was anyone in that room able to price it before it shipped, or did finance discover it two quarters later in a variance report?</p>
+<hr>
+<h2>Lesson 3: The AI Complexity Multiplier</h2>
+<p>Both problems above are, underneath, one problem: nobody sees broad enough and deep enough to keep the whole system aligned. Data engineering, machine learning, and agentic systems amplify it, because each role is scored on a different slice of the loop.</p>
+<ul>
+  <li>Data engineers are scored on pipelines staying up.</li>
+  <li>Data scientists are scored on pattern-fit and accuracy, which sounds right until you notice that mandate says nothing about second-order business risk.</li>
+  <li>Product managers get scored on velocity and test wins while long-run data integrity sits in nobody's OKR.</li>
+</ul>
+<p>None of these gaps is a failure of the person in the seat. The gap is the back of alignment.</p>
+<blockquote>Allowing these three domains to run in isolation introduces profound operational volatility to algorithmic infrastructure.</blockquote>
+<p>That is part of why it is recommended to structure data engineering, data science, and MLOps closer within one product mandate, so the three disciplines optimize the same system loop instead of reconciling it after the fact.</p>
+<hr>
+<h2>Why the Logo is Rahul Dravid</h2>
+<p>The logo is Dravid ducking under a bouncer, not swinging at it. Anyone who watched him bat through the 2000s knows the choice that duck represents: you concede the crowd's roar now to still be at the crease in the final session.</p>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/manifesto-welcome-to-techno-nomics/img-01.png" loading="lazy" alt="Article content">
+  <figcaption></figcaption>
+</figure>
+<p>The agility mindset works for top-of-funnel experiments. It breaks fast in fragile, high-stakes domains like ML and data infrastructure, where the expensive failures are the slow, compounding ones.</p>
+<blockquote>You don't need a flash in the pan here; you need a wall.</blockquote>
+<p>Seen through a trading P&amp;L lens, deep technology gets misclassified as a cost center. Anyone who has watched a system scale knows it never stays one. Building is expensive early, and scale rewrites the math entirely. <a href="https://www.linkedin.com/in/shubham-mishra-914948bb/">Shubham Mishra</a> of EV Doctor highlights this in his recent X post.</p>
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://x.com/brahma_4u/status/2072935639570608572" target="_blank" rel="noopener">Shubham Mishra (@brahma_4u) on X</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+<hr>
+<h2>Paying It Forward</h2>
+<p>This blog serves as a public stress test for operational mental models, designed to connect with engineering and product leaders tackling parallel structural challenges.</p>
+<p>Putting these frameworks in one place means the next round of builders can start from them instead of rediscovering unit economics on their own time, with their own budget on the line.</p>
+<p>Welcome to <em>Techno-nomics</em>.</p>

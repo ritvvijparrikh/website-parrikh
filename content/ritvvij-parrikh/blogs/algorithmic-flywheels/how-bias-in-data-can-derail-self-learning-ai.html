@@ -1,0 +1,303 @@
+---
+title: "How Bias in Data can Derail Self-Learning AI"
+date: 2024-12-26
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published December 26, 2024 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
+
+<p>
+ Originally published in <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin/self-learning-ai-doesnt-like-bias-but-bias-follows-it/">The Times of India</a>.
+</p>
+<p>
+ All well-built AI is self-learning in nature, i.e., it observes reality for what it is without bias, decides a course of action, acts on it without any interference, and then observes whether its prediction turned out to be true or not, and then predicts the next time.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-01.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ However, one of the most common challenges that one faces is bias in data. Let’s discuss this topic more but from the vantage point of recommenders.
+</p>
+<hr>
+<h2>
+ What’s at stake
+</h2>
+<p>
+ Self-learning AI allows you to scale - that’s how YouTube scales across hundreds of countries. Beyond that, gains from self-learning AI can compound as you add more layers of optimization on top of it.
+</p>
+<p>
+ But if AI is built on biased data, the AI model will neither scale nor will the returns from the model sustain. In fact, it is likely you’ll return back to <a target="_self" href="https://www.linkedin.com/pulse/22-reality-check-medias-wicked-problem-ritvvij-parrikh-nsxdc/?trackingId=iTwF3KO3RwCBN17ycg%2Fu2Q%3D%3D">tactical hell</a> (described in <a target="_self" href="https://www.linkedin.com/pulse/22-reality-check-medias-wicked-problem-ritvvij-parrikh-nsxdc/?trackingId=iTwF3KO3RwCBN17ycg%2Fu2Q%3D%3D">Media Flywheels #22 - Media’s Wicked Problem</a>).
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-02.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Worst case scenario - it can also become a reputational risk. For example, in February 2024, Google’s Gemini AI faced criticism for generating historically inaccurate images, such as <a target="_self" href="https://www.theverge.com/2024/2/21/24079371/google-ai-gemini-generative-inaccurate-historical?utm_source=chatgpt.com">depicting America’s Founding Fathers as Black individuals</a>. This led to discussions about AI biases and historical representation. Likely, this happened due to Google wanting to promote inclusivity (overcompensation) led to historically inaccurate images.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-03.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<h3>
+ What is Bias in Data
+</h3>
+<p>
+ In AI training, data bias refers to systematic errors or prejudices present in the training datasets, leading models to produce inaccurate outcomes.
+</p>
+<p>
+ All recommender models are built on user preferences and each user’s interaction data - clickstream data, like impressions, clicks, orders. However, clickstreams do not tend to reflect user preference cleanly because it contains statistical biases.
+</p>
+<hr>
+<h2>
+ Examples of Bias
+</h2>
+<p>
+ There are many forms of bias but below are the most common:
+</p>
+<p>
+<strong>Position Bias: </strong>You have a cup of fresh coffee on your table. Yet, you get up, walk to the kitchen, pick up a cup of freshly made tea, and come back to your desk. From this information alone, what do you prefer more? The answer is tea. However, if your clickstream data only indicates whether you drank tea or coffee (a boolean yes or no) and doesn’t measure or record the extra effort involved, you are introducing bias into the clickstream. Most apps today are straight up vertical feeds - one item below the other. A click on the first item in the feed and the 100th item isn’t the same. The click on the 100th item is more valuable.
+</p>
+<ul>
+<li>Here’s an excellent blogpost by <a target="_self" href="https://www.uber.com/en-IN/blog/improving-uber-eats-home-feed-recommendations/">Uber Eats on position bias</a>.</li>
+</ul>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-04.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+ CTR drops as user scrolls down the feed.
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Trust Bias: </strong>AirBnb places the ‘Superhost’ label on certain properties and this adds trust bias to clicks on these properties.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-05.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Context Bias: </strong>Users browsing and usage can vary based on the user’s context - platform, time of the day, day of the week, weather, festive season, location, etc.
+</p>
+<p>
+<strong>Clickbait Bias: </strong>If a model is optimized for click through rates (CTR), then sensational or misleading content will be given higher priority.
+</p>
+<ul>
+<li>Related Read: In the previous issue - <a target="_self" href="https://www.linkedin.com/pulse/23-understand-personalization-media-through-xs-example-parrikh-kzj6c/?trackingId=r3mdmgtITxCSOoYBy9sNHw%3D%3D">#23 How does X or Twitter's Personalization Model work</a> – We discussed scoring stages that can be optimized for first-order metrics or second and third order metrics.</li>
+</ul>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-06.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Feedback Loop Bias:</strong> Whatever you do on the platform, you are likely to see more of that kinds of recommendations.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-07.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Duration Bias: </strong>Sometimes, models optimized for cumulative watch/read time tend to favor long-form content, potentially overlooking shorter, more snackable content that a specific user might prefer.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-08.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Popularity Bias: </strong>A good media product should tap into each user’s niche interests. However, sometimes models can suffer from popularity bias - the model favors content that has received high engagement, often at the cost of other more relevant but underrepresented content that may be more relevant to specific users.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-09.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<strong>Selection Bias: </strong>Selection bias occurs if the data you are training your model on itself has a bias, which could be towards a political inclination or demographic. For example, LinkedIn’s salary insights tool may suffer from selection bias as its voluntary data collection skews toward younger, urban, higher-earning professionals, potentially misrepresenting broader workforce realities.
+</p>
+<hr>
+<h2>
+ Example: Bias In New York Times Clickstream
+</h2>
+<p>
+ An illustrative example of bias in clickstream data is evident in the New York Times’ online platform. The prominence given to an article through homepage placement or social media promotion significantly influences its pageviews, introducing selection bias. This phenomenon makes it challenging for algorithms to assess the content’s true value based solely on clickstream data.
+</p>
+<p>
+<a target="_self" href="https://source.opennews.org/articles/promotion-pageviews/">Research conducted by Brian Abelson during his OpenNews fellowship at the New York Times</a> highlighted this issue. By analyzing data on article promotions and corresponding pageviews, Abelson demonstrated a clear correlation between the extent of an article’s promotion and its pageview count. This correlation suggests that articles receiving more promotion garner higher pageviews, regardless of their intrinsic quality. Consequently, relying solely on pageview metrics without accounting for promotion can lead to biased assessments of content performance.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-10.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ On top of this, Google Search contributes a disproportionate quantity of pageviews to news products. However, Google Search promotes stories that are featured on the homepage and thus reinforces the selection bias.
+</p>
+<p>
+ Another selection bias that news products suffer from is heavily influenced by the political bias of the editorial team.
+</p>
+<hr>
+<h2>
+ How could above bias impact
+</h2>
+<p>
+ Ideally, short shelf-life content reaches its peak cumulative pageview potential quickly, whereas evergreen, long shelf-life content takes time to achieve similar results, often delivering 500–700% higher page views over time. However, in a system like The New York Times, which exhibits heavy selection bias, even long-tail content can appear to behave like short shelf-life content. As a result, machine learning algorithms struggle to identify these patterns and accurately classify content as short or long shelf-life.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-11.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<h2>
+ How Product Managers Can Add Bias
+</h2>
+<p>
+ Decisions that product managers take can add new bias in the clickstream. Below are few examples:
+</p>
+<p>
+<strong>Widgets inside of Feed:</strong> A feed is a list of items - one below the other. The moment a product manager adds a widget, typically a carousel, in the middle of the feed, they introduce complexity to position bias.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-12.jpg" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+<a target="_self" href="https://www.linkedin.com/pulse/cant-win-media-static-business-rules-ritvvij-parrikh-q7f0c/?trackingId=iUVfuT13TGSK828MZ0ae5A%3D%3D"><strong>If-Then Business Rules</strong></a><strong>: </strong>Sometimes, product teams can use analytics based rules to inject items into the feed. This too adds bias.
+</p>
+<ul>
+<li>Likely, Google Gemini <a target="_self" href="https://www.theverge.com/2024/2/21/24079371/google-ai-gemini-generative-inaccurate-historical?utm_source=chatgpt.com">depicting America’s Founding Fathers as Black individuals</a> was a business rule to overcompensate for Diversity, Equity, and Inclusion.</li>
+</ul>
+<p>
+<strong>Navigation UX: </strong>Imagine if YouTube applied the Shorts UX - flicking up to see the next video - to long-form documentaries. In this scenario, users would likely watch only 10-20 seconds of a 1-hour documentary before moving on to the next one. This would increase the total number of videos watched, but each “watch” wouldn’t really qualify as a proper viewing.
+</p>
+<p>
+<strong>Visual Differentiation:</strong> Below is a fictitious example that I created in Figma. But what if one of the items in the feed (3rd item) is designed differently from others. This too adds bias.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-13.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<hr>
+<h2>
+ How much bias is okay?
+</h2>
+<p>
+ Frankly, I don’t have an answer to this. This is my limitation as a practitioner and likely an expert can answer this. My personal belief is to avoid it as much as possible.
+</p>
+<div>
+<figure class="doc-figure">
+<div>
+<div>
+<img src="/ritvvij-parrikh/blogs/algorithmic-flywheels/assets/how-bias-in-data-can-derail-self-learning-ai/img-14.png" loading="lazy" alt="Article content">
+</div>
+</div>
+<figcaption>
+</figcaption>
+</figure>
+</div>
+<p>
+ Even if it were manageable by BigTech, many media firms are likely to <a target="_self" href="https://www.linkedin.com/pulse/18-media-must-rethink-its-tech-capability-compete-age-parrikh-3dvoc/?trackingId=%2FcIGHEDHT7S5MftMwrZGXQ%3D%3D">lack the technical chops</a> to mitigate the negative effects of bias.
+</p>
+<hr>
+<h2>
+ Conclusion
+</h2>
+<p>
+ To conclude, bias in data is an omnipresent challenge that can silently sabotage even the most sophisticated AI systems (read, Google Gemini) can suffer from it. Building effective AI models requires an intentional focus on unbiased, self-learning systems that can scale sustainably and deliver compounding benefits. For product managers and AI practitioners, recognizing these biases and proactively addressing them is not just a technical necessity but a strategic imperative.
+</p>
+<p>
+ - - -
+</p>
+<p>
+<strong>Bored? </strong>I am looking to host <a target="_self" href="https://www.linkedin.com/pulse/thinkin-bfsi-professionals-weigh-news-product-ux-ritvvij-parrikh-stm5c/?trackingId=wx78PMNFTD2dAtW%2FK5lh6A%3D%3D">ThinkIns</a> - one or two long brainstorming sessions on a well-defined topic with 3-5 domain experts in the field. Which topic? Could be any. <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">DM me.</a> Exquisite green tea or coffee is on me.
+</p>
+<p>
+<strong>Want to republish it?</strong> This post was released under CC BY-ND - you can republish it as is with the following credit and backlinks: ‘Originally published by <a target="_self" href="https://ritvvij.parrikh.com/">Ritvvij Parrikh</a> on <a target="_self" href="https://timesofindia.indiatimes.com/blogs/3-sides-of-the-same-coin">The Times of India</a>. The author retains the copyright and any other ancillary rights to the post.
+</p>

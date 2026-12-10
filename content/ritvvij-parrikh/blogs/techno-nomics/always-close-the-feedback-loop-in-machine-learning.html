@@ -1,0 +1,122 @@
+---
+title: "Always Close The 'Feedback' Loop in Machine Learning"
+date: 2026-07-11
+collapsible: true
+doc_id: "blog-post"
+---
+<p class="doc-lead">Published July 11, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
+        <figure class="doc-figure">
+          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/cover.png" alt="Always Close The &#x27;Feedback&#x27; Loop in Machine Learning">
+          <figcaption>** The Ancient One tells Dr. Banner to close the loop.</figcaption>
+        </figure>
+
+<p>The last piece ended on an uncomfortable accounting note: sometimes a trained model is CapEx with a brutally short useful life. This raises the question: if the model depreciates that fast, what exactly is the appreciating asset in an ML organization? It is the feedback loop that retrains the model!</p>
+<hr>
+<h2>What’s ‘closing the feedback loop’</h2>
+<p>Two restaurants collect data. Only the second one closes the loop.</p>
+<ul>
+  <li>The first asks every guest to tick what they want in their meal, cooks strictly from those ticks, and never looks at a plate again.</li>
+  <li>The second watches what actually comes back to the kitchen: the untouched salad, the empty biryani bowl. It quietly adjusts tomorrow's menu.</li>
+</ul>
+<p>Nassim Taleb calls this taking feedback from reality. Either you win a chess game or you lose it. The feedback is instant and unambiguous, and your loop should grade you as honestly as a chess match does.</p>
+<hr>
+<h2>Why it matters</h2>
+<p><strong>This isn't my opinion; it's a 70-year-old lesson.</strong> In 2019, Rich Sutton compressed 70 years of AI research into one essay, <a target="_self" href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"><em>The Bitter Lesson</em></a>. Each time, researchers who built human knowledge into the system won the short term and lost the decade. The methods that won eventually were the ones that let computation, search, and learning do the work.</p>
+<figure class="doc-figure">
+  <video controls preload="metadata" playsinline poster="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/video-01-poster.jpg"><source src="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/video-01.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+  <figcaption></figcaption>
+</figure>
+<figure class="doc-figure">
+  <video controls preload="metadata" playsinline poster="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/video-02-poster.jpg"><source src="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/video-02.mp4" type="video/mp4">Your browser does not support the video tag.</video>
+  <figcaption></figcaption>
+</figure>
+<p><strong>You can't explain why a model that was working isn't anymore.</strong> Business environments lie constantly. Exposure is partial. Outcomes like clicks are proxies. Attribution is delayed, contested, or blended. And sometimes you do things because your boss asked you to. ML amplifies whatever it's fed.</p>
+<ul>
+  <li>A clean closed loop means that the model is learning what the user wants.</li>
+  <li>A corrupted open loop means the model is learning an internal stakeholder's bias. Eventually, the model starts confidently serving the stakeholder, instead of the user.</li>
+</ul>
+<p>Eventually performance routinely degrades quietly inside the statistics without anyone changing a line of model code, a silent decay that catches even seasoned operators off guard.</p>
+<p><strong>The corpus, not the weights, is the moat.</strong> Weights leak, papers publish, talent moves, and any competitor can license the same foundation model tomorrow. What they cannot license is years of exposure-corrected interaction data. You can't buy that off a shelf. You can only accumulate it, with a loop that was closed early. Yours probably wasn't.</p>
+<p><strong>It's how your model survives a changing world.</strong> A closed loop regenerates the model from live data, converting every user interaction into labeled training data at a fraction of the cost of manual labeling. Users adapt, inventory turns, markets move. A system that cannot learn from production faster than production changes is structurally behind, and the gap compounds the longer the loop stays open, no matter how good the model looked on launch day.</p>
+<hr>
+<h2>Should you care</h2>
+<p>There are two types of feedback loops, and only one of them is your problem.</p>
+<ul>
+  <li><strong>Reality.</strong> Google Maps says 14 minutes; the trip takes 17. Salesforce predicts 55 closed leads; you lose 20. A fraud system clears a transaction; the chargeback arrives in 45 days. Reality itself files the correction. Late, maybe. But it arrives.</li>
+  <li><strong>User actions.</strong> In ranking, recommendation, search, and ad tech, a prediction is served through an interface. Reality never files a correction. Your instrumentation has to construct one. Every distortion catalogued in the design piece sits between the model's decision and its report card.</li>
+</ul>
+<p>The first? It is what it is. Record it. The second is where your problems live.</p>
+<hr>
+<h2>Detecting and reversing open loops is hard</h2>
+<p>Here's the tell: your model's performance is degrading in production and nobody changed the model's code. Congratulations, you most likely have an open loop. Now try running the RCA. Here's why you'll hate it:</p>
+<blockquote>Nobody, in the default org chart, owns the feedback loop.</blockquote>
+<p>Every piece in this series has ended up in the same place: the expensive failures live in the seams between mandates. This one has the sharpest seam of all.</p>
+<ul>
+  <li>Product owns the re-ranking decisions: ad slots, pins, diversity rules, overrides.</li>
+  <li>Data science owns the model's proposed rank.</li>
+  <li>Data engineering owns whether both get logged faithfully enough to tell apart later.</li>
+</ul>
+<blockquote>Everyone is right in their domain, and the loop stays open.</blockquote>
+<p>Product changes a slotting rule and doesn't file it as a data change. Why would they? Nothing broke. Data science sees metrics drift and audits the pipeline. Data engineering confirms the pipeline is fine. Everyone did their job. The loop is still open.</p>
+<hr>
+<h2>Yet, reasonable business and product teams insist on requirements that open the loop</h2>
+<p>Before you get smug: none of these are failures of judgment. I have made several of these requests myself. Each is the rational move under the targets that person holds, the same role-incentive gap this series opened with.</p>
+<blockquote>Which is why the fix is structural, not rhetorical. You will not argue your way out of this.</blockquote>
+<p><strong>Declared versus revealed preference.</strong> Users follow classical music but listen to classic rock. People declare who they want to be and consume as who they are. Business leaders insist on declared preference because an entire tradition (voice of customer, surveys, focus groups, NPS) endorses it. It's a perfectly rational instinct that happens to poison your loop.</p>
+<p><strong>Interfering with predictions.</strong> The model proposes A, B, C, D, E; the page shows 1, 2, A, B, C, 3, D. The model is now graded on an exam it did not sit. Over millions of sessions, it learns the committee's preference, not the user. And each override was rational: revenue, partnerships, brand safety. That's the trap.</p>
+<p><strong>Proxies.</strong> You want leads; the model optimizes clicks. The reward-function piece covered why the payoff signal must be post-click: read time, purchase, retention. A perfectly closed loop pointed at the wrong outcome just automates the wrong lesson faster. But the proxy is measurable, and the plan is that top-of-funnel growth will trickle down automatically. It won't.</p>
+<p><strong>Only hearing applause.</strong> Are you building only for explicit positive signals: clicks, thumbs up, shares, the stuff that's easy to measure? An early session closure could mean instant success or instant failure. Absence of evidence gets read as absence of cost. It isn't.</p>
+<p><strong>Last click attribution.</strong> A recommendation seen Tuesday converts to a subscription on Friday. Which surface gets credit, within what window? Too short and long-consideration items look like failures; too long and everything claims credit for everything. There is no correct answer, only a declared one: written down, versioned, and owned. Most teams have neither written it down nor picked an owner, and then act surprised when two dashboards disagree.</p>
+<p><strong>Cost-benefit analysis.</strong> A feature pays back at launch, inside the quarter it was scored in. Loop investments pay back over retrain cycles, often inside someone else's OKR year. Any quarterly target will discount the loop to zero, and by its own rules it is right to. That last part is the bit people miss: the target isn't broken, it's just scoring a different game.</p>
+<p>Sometimes users evolve faster than retraining and the loop closes anyway. Don't count on it.</p>
+<figure class="doc-figure">
+  <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;max-width:100%;">
+    <iframe src="https://www.youtube.com/embed/oqPWB4BQCas" title="From Signal to Model: Reward, Loss, Risk" style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</figure>
+<ul>
+  <li><strong>Set expectations with management that ML operates in S-curves. </strong>Build a version of the model and demonstrate growth in metrics. Once achieved, do not open the loop and disturb the model’s operations. Let it run. Meanwhile, invest in the next big model upgrade and A/B test it in parallel. Once a significant growth is proven over the previous version, then upgrade and then again stop making tactical changes.</li>
+</ul>
+<figure class="doc-figure">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/img-01.png" loading="lazy" alt="Article content">
+  <figcaption></figcaption>
+</figure>
+<p>You won't want to do this. Every instinct says tinker, and every tinker is a hand reaching into the loop.</p>
+<hr>
+<h3>Budget investments in observability as insurance</h3>
+<p>Yes, there's a regular premium. Weigh it against what a silent degradation costs: an open loop can quietly erode a revenue-bearing surface for weeks before anyone files a ticket, and by then the corrupted interactions are already in the training data. The premium is priced against that, and it's cheaper.</p>
+<hr>
+<h3>Invest In Reversibility</h3>
+<p>Most analytics stacks save what was clicked. That's not enough, and you know it's not enough. Closing the loop requires more:</p>
+<ul>
+  <li><strong>Proposal:</strong> The model predicts a decision. Record the full list, not just what got used.</li>
+  <li><strong>Exposure:</strong> Record what the user actually saw: final order, position, shown or skipped.</li>
+  <li><strong>Observation:</strong> Did the desired outcome happen? Not the click, the post-click.</li>
+  <li><strong>Attribution:</strong> Learn. The model predicted X. Did X happen, and by when?</li>
+</ul>
+<p>Are Propose, Expose, Observe, and Attribute all actually instrumented? Not planned for next quarter, actually instrumented today? If not, self-learning does not accelerate learning. It hardens the model's existing biases, faster and with more confidence.</p>
+<p>This exists so future training can distinguish "user rejected X" from "user never saw X."</p>
+<p><strong><em>Trade-off:</em></strong> Saving full proposals means writing more per request on the inference path, which adds response time (covered in the inference piece).</p>
+<div class="doc-cards">
+  <article class="doc-card">
+    <div class="doc-card-head">
+      <h5><a href="https://www.linkedin.com/pulse/beyond-scaling-servers-pl-modelling-ai-inference-layer-parrikh-yb8nc" target="_blank" rel="noopener">Scaling Economics: Cost Modelling AI Inference Layer</a></h5>
+      <span class="doc-tag">Related</span>
+    </div>
+  </article>
+</div>
+<hr>
+<h3>Retrain at two speeds</h3>
+<p>Mature loops run at two cadences:</p>
+<ul>
+  <li><strong>Fast path, for known failure classes</strong>, on comparison pairs the product already generates for free: the answer the user accepted versus the one they rephrased away. Targeted corrections turn around in hours or days, no labeling queue required.</li>
+  <li><strong>Slow path, for structural improvement.</strong> Full retrains on curated, bias-corrected data, on a scheduled cadence or a drift trigger. This is where distribution shifts and new capabilities get absorbed.</li>
+</ul>
+<p>The velocity decision, like every other one in this series, is a cost decision: fast paths are cheap per fix and narrow, slow paths are expensive per run and broad.</p>
+<hr>
+<h2>Conclusion</h2>
+<p>The model is the depreciating asset; this series already priced its short useful life. The loop is the compounding one. A competitor can hire your data scientists, read the same papers, even license a better foundation model. What they cannot license is years of exposure-corrected, deviation-logged, exploration-funded interaction data that only a closed loop produces.</p>
+<p>The Bitter Lesson, translated for the operating room: computation compounds through search and learning, and in a business, learning compounds only through a closed loop. Sutton got his honest environment for free. You have to buy yours, line item by line item, and defend it every quarter.</p>
+<p>But you're not going to do this, are you?</p>
+<p>You'll ship the feature. You'll accept the override because the leader asking is reasonable and the quarter is short. You'll log the click and skip the exposure record because nothing is visibly broken. And eighteen months from now you'll be staring at a drifting dashboard, auditing a pipeline that was fine all along.</p>
+<p>Closing the loop is the price of admission. Deciding which surfaces have earned self-learning is your job.</p>
