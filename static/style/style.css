@@ -1962,3 +1962,230 @@ body {
 main.wrapper {
   flex: 1 0 auto;
 }
+
+/* ------------------------------------------------------------
+   LIGHT & DARK THEME (Tokyo Night) + FLOATING BOTTOM-RIGHT TOGGLE
+   ------------------------------------------------------------ */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --link-color: #7aa2f7;
+}
+
+:root[data-theme="dark"] body {
+  background-color: #1a1b26;
+  color: #c0caf5;
+}
+
+:root[data-theme="dark"] a {
+  color: #7aa2f7;
+}
+
+:root[data-theme="dark"] a:visited {
+  color: #bb9af7;
+}
+
+:root[data-theme="dark"] .audience-notice {
+  background-color: #16161e;
+  color: #e0af68;
+  border-bottom-color: #292e42;
+}
+
+:root[data-theme="dark"] .doc-sticky-header {
+  background-color: #1a1b26;
+  border-bottom-color: #292e42;
+}
+
+:root[data-theme="dark"] .doc-title-h1,
+:root[data-theme="dark"] h1,
+:root[data-theme="dark"] h2,
+:root[data-theme="dark"] h3,
+:root[data-theme="dark"] h4,
+:root[data-theme="dark"] h5,
+:root[data-theme="dark"] h6 {
+  color: #dde4ff;
+}
+
+:root[data-theme="dark"] .doc-lead {
+  color: #a9b1d6;
+}
+
+:root[data-theme="dark"] .doc-section h3,
+:root[data-theme="dark"] .doc-card,
+:root[data-theme="dark"] hr {
+  border-color: #292e42;
+}
+
+:root[data-theme="dark"] .doc-tag {
+  background-color: #24283b;
+  color: #7dcfff;
+  border-color: #292e42;
+}
+
+:root[data-theme="dark"] code,
+:root[data-theme="dark"] pre {
+  background-color: #16161e;
+  color: #c0caf5;
+  border-color: #292e42;
+}
+
+:root[data-theme="dark"] blockquote {
+  color: #9aa5ce;
+  border-left-color: #565f89;
+}
+
+:root[data-theme="dark"] table,
+:root[data-theme="dark"] th,
+:root[data-theme="dark"] td {
+  border-color: #292e42;
+}
+
+:root[data-theme="dark"] th {
+  background-color: #24283b;
+}
+
+:root[data-theme="dark"] .nav-social a,
+:root[data-theme="dark"] #navigation-left a {
+  color: #9aa5ce;
+}
+
+:root[data-theme="dark"] .nav-social a:hover,
+:root[data-theme="dark"] #navigation-left a:hover {
+  color: #7aa2f7;
+}
+
+:root[data-theme="dark"] .site-footer {
+  border-top-color: #292e42;
+  color: #9aa5ce;
+}
+
+:root[data-theme="dark"] .site-footer-heading {
+  color: #565f89;
+}
+
+:root[data-theme="dark"] .site-footer-col a {
+  color: #a9b1d6;
+}
+
+:root[data-theme="dark"] .site-footer-col a:hover {
+  color: #7aa2f7;
+}
+
+:root[data-theme="dark"] .site-footer-meta {
+  border-top-color: #24283b;
+  color: #565f89;
+}
+
+/* Single floating theme toggle icon button (bottom-right) */
+.theme-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid #dcdcdc;
+  background-color: #ffffff;
+  color: #222222;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-1px);
+  border-color: #aaaaaa;
+}
+
+.theme-toggle .theme-icon-sun {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle {
+  background-color: #24283b;
+  color: #e0af68;
+  border-color: #414868;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .theme-toggle:hover {
+  border-color: #7aa2f7;
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-icon-moon {
+  display: none;
+}
+
+:root[data-theme="dark"] .theme-toggle .theme-icon-sun {
+  display: block;
+}
+
+/* Comprehensive Tokyo Night contrast coverage across all components */
+:root[data-theme="dark"] .audience-notice strong {
+  color: #f0c674;
+}
+
+:root[data-theme="dark"] p,
+:root[data-theme="dark"] li,
+:root[data-theme="dark"] dd,
+:root[data-theme="dark"] dt,
+:root[data-theme="dark"] strong,
+:root[data-theme="dark"] b,
+:root[data-theme="dark"] .doc-card p,
+:root[data-theme="dark"] .doc-card-head h5,
+:root[data-theme="dark"] .doc-toc-title,
+:root[data-theme="dark"] .doc-toc-link,
+:root[data-theme="dark"] .doc-toc-trigger {
+  color: #c0caf5;
+}
+
+:root[data-theme="dark"] .doc-card-head h5,
+:root[data-theme="dark"] strong,
+:root[data-theme="dark"] b {
+  color: #dde4ff;
+}
+
+:root[data-theme="dark"] .doc-section mark,
+:root[data-theme="dark"] mark {
+  background-color: #3b331d;
+  color: #f7d794;
+}
+
+:root[data-theme="dark"] .doc-pill,
+:root[data-theme="dark"] .doc-chip,
+:root[data-theme="dark"] .doc-level-badge,
+:root[data-theme="dark"] .fold-all-btn {
+  background-color: #24283b;
+  color: #c0caf5;
+  border-color: #414868;
+}
+
+:root[data-theme="dark"] .doc-toc-panel {
+  background-color: rgba(26, 27, 38, 0.96);
+  border-color: #292e42;
+  color: #c0caf5;
+}
+
+:root[data-theme="dark"] .doc-scroll-crumb,
+:root[data-theme="dark"] .doc-scroll-crumb a,
+:root[data-theme="dark"] .fold-num,
+:root[data-theme="dark"] .fold-toggle,
+:root[data-theme="dark"] .doc-learn-legend,
+:root[data-theme="dark"] figcaption,
+:root[data-theme="dark"] small {
+  color: #9aa5ce;
+}
+
+:root[data-theme="dark"] .banner {
+  background-color: #24283b;
+  border-color: #414868;
+  color: #c0caf5;
+}
+
+:root[data-theme="dark"] .footer,
+:root[data-theme="dark"] .copy a {
+  color: #9aa5ce;
+}
