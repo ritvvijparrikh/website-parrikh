@@ -1,7 +1,7 @@
 baseURL = "https://parrikh.com/"
 locale = "en-us"
 title = "Parrikh"
-uglyURLs = true
+uglyURLs = false
 enableRobotsTXT = true
 
 [params]
