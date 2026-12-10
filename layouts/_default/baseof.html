@@ -25,6 +25,9 @@
   {{- if .Params.read_n_cut_demo }}
   <script src="/scripts/read-n-cut-demo.js" defer></script>
   {{- end }}
+  {{- if .IsHome }}
+  <script src="/scripts/sunlight-background.js" defer></script>
+  {{- end }}
 </head>
 <body{{ if .IsHome }} class="is-home"{{ end }}>
   {{- partial "audience-notice.html" . }}

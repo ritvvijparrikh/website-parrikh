@@ -109,6 +109,73 @@ a:active, a:hover {
 
 
 /* ------------------------------------------------------------
+   SUNLIGHT BACKGROUND CANVAS
+   Subtle architectural sunlight that shifts every minute.
+   ------------------------------------------------------------ */
+
+#sunlight-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+#sunlight-canvas.is-ready {
+  opacity: 1;
+}
+
+body > :not(#sunlight-canvas):not(.theme-toggle):not(.sunlight-play-btn) {
+  position: relative;
+  z-index: 1;
+}
+
+.sunlight-play-btn {
+  position: fixed;
+  right: 70px;
+  bottom: 20px;
+  z-index: 1000;
+  height: 40px;
+  min-width: 40px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid #dcdcdc;
+  background-color: #ffffff;
+  color: #222222;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+}
+
+.sunlight-play-btn:hover {
+  transform: translateY(-1px);
+  border-color: #aaaaaa;
+}
+
+:root[data-theme="dark"] .sunlight-play-btn {
+  background-color: #24283b;
+  color: #c0caf5;
+  border-color: #414868;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+:root[data-theme="dark"] .sunlight-play-btn:hover {
+  border-color: #7aa2f7;
+}
+
+/* ------------------------------------------------------------
    PAGE FRAME
    The breadcrumb header at the top, the .wrapper that holds the
    page content, and the copyright footer.
