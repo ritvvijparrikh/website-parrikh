@@ -3,16 +3,18 @@
 {{- $useCollapsible := and .Params.collapsible (not $isEssay) }}
 <article{{ if $isEssay }} class="essay-page"{{ end }}>
   {{- if not $useCollapsible }}
-  <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
+  <h1 class="blog-title-h1"{{ if .Params.logo }} style="display:flex;align-items:center;gap:0.6rem;"{{ end }}>{{ with .Params.logo }}<img src="{{ . }}" alt="{{ $.Params.logo_alt | default "Logo" }}" style="width:40px;height:40px;border-radius:10px;object-fit:contain;flex-shrink:0;">{{ end }}<span>{{ .Params.heading | default .Title }}</span></h1>
   {{- else }}
   <div class="doc-sticky-header">
     <h1 class="doc-title-h1">
       {{- if $useCollapsible }}
       <button type="button" class="doc-toc-trigger" id="doc-toc-trigger" aria-expanded="false" aria-controls="doc-toc-overlay">
         <span class="doc-toc-icon" aria-hidden="true">&#9776;</span>
+        {{ with .Params.logo }}<img src="{{ . }}" alt="{{ $.Params.logo_alt | default "Logo" }}" style="width:32px;height:32px;border-radius:8px;object-fit:contain;flex-shrink:0;">{{ end }}
         <span>{{ .Params.heading | default .Title }}</span>
       </button>
       {{- else }}
+      {{ with .Params.logo }}<img src="{{ . }}" alt="{{ $.Params.logo_alt | default "Logo" }}" style="width:36px;height:36px;border-radius:9px;object-fit:contain;vertical-align:middle;margin-right:0.5rem;">{{ end }}
       <span>{{ .Params.heading | default .Title }}</span>
       {{- end }}
     </h1>

@@ -190,6 +190,7 @@ body > :not(#sunlight-canvas):not(.theme-toggle):not(.sunlight-play-btn) {
   font-size: 13px;
   line-height: 1.5;
   padding: 10px 20px;
+  text-align: center;
 }
 
 .audience-notice strong {
@@ -1952,8 +1953,9 @@ a.doc-toc-item.is-active:visited {
 .navigation {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px 24px;
 }
 
 .nav-social {
