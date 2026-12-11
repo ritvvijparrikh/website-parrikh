@@ -36,7 +36,7 @@
 {{- end }}
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
 {{- end }}
-{{- $ogImage := (.Params.image | default "/images/home-desk.jpg") | absURL -}}
+{{- $ogImage := (.Params.image | default .Params.logo | default "/images/home-desk.jpg") | absURL -}}
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:image:alt" content="{{ $title }}">
 
@@ -108,13 +108,19 @@
     "inLanguage" "en-US"
     "isPartOf" (dict "@id" $websiteId)
     "author" (dict "@id" $personId)
+    "publisher" (dict "@id" $personId)
+    "image" $ogImage
     "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
   -}}
+  {{- if eq $schemaType "BlogPosting" -}}
+    {{- $pageSchema = merge $pageSchema (dict "wordCount" (countwords .Content)) -}}
+  {{- end -}}
   {{- if eq $schemaType "SoftwareApplication" -}}
     {{- $pageSchema = merge $pageSchema (dict
       "applicationCategory" "MultimediaApplication"
       "operatingSystem" "macOS"
       "creator" (dict "@id" $personId)
+      "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD" "description" "Early Collaborator access and roadmap-aligned co-building")
     ) -}}
   {{- end -}}
   {{- if not .Date.IsZero -}}

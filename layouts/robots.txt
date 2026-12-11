@@ -35,4 +35,11 @@ Allow: /
 User-agent: Meta-ExternalAgent
 Allow: /
 
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+# AI Agent Index: {{ "llms.txt" | absURL }}
 Sitemap: {{ "sitemap.xml" | absURL }}
