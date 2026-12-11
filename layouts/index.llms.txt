@@ -17,6 +17,7 @@
 - [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Why Ritvvij Parrikh is building an AI-native video editor as an open-ended exploration, learning a new domain from scratch, and engineering lean, invisible AI.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): An open invitation to news organizations, publishers, and regular video creators where video is a priority to co-build Vasu.
 - [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): A chronological log of milestones, essays, and updates for Vasu.
+- [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): What is coming next in Vasu: adaptive per-series learning, Windows desktop support, and deeper regional language coverage.
 - [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): A crisp, day-by-day log of user-facing features and improvements shipped in Vasu.
 
 ## AI Corpus & Feeds
