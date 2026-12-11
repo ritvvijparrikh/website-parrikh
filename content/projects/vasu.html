@@ -140,9 +140,9 @@ weight: 10
         <h4 id="turnaround-time">How does Vasu bring down the cost of scaling videos?</h4>
         <p><strong>Architecturally:</strong></p>
         <ul>
-          <li><strong>Fewer roles:</strong> Traditional video requires three to four roles (a domain expert, an anchor, a producer, and a rough-cut editor). Your article writers should be able to talk into their camera and ship professional videos.</li>
+          <li><strong>Fewer roles:</strong> Traditional video requires three to four roles (a domain expert, an anchor, a producer, and a rough-cut editor). Vasu removes the producer and rough-cut editor bottleneck so any writer or domain expert who is ready to speak on camera can ship a packaged video themselves, without waiting on a post-production queue.</li>
           <li><strong>Minutes instead of hours:</strong> Go from a 20 to 30 minute raw recording to a publish-ready cut in minutes instead of hours of turnaround.</li>
-          <li><strong>Compounding speed over time:</strong> Teams start human-in-the-loop while Vasu learns each show's pacing; as trust builds, review drops to a quick check so your team can run multiple videos in parallel, driving the cost per video steadily down. <a href="/projects/vasu/roadmap/#learning">See adaptive learning &rarr;</a></li>
+          <li><strong>Compounding speed over time:</strong> Teams always stay in editorial control, starting with full human-in-the-loop review while Vasu learns each show's pacing and style. As Vasu gets closer to your first-draft standard, editors spend their time on final editorial sign-off instead of manual cleanup, letting the same team ship far more videos in parallel. <a href="/projects/vasu/roadmap/#learning">See adaptive learning &rarr;</a></li>
         </ul>
         <p>My ambition is to bring down the per-hour LLM cost of processing raw footage to between &#8377;150 and &#8377;1,000. During this period, I am looking to collaborate with early adopters:</p>
         <ul>
@@ -165,17 +165,17 @@ weight: 10
         </ul>
 
         <h4 id="vs-ai-chat">Why can't I just prompt Claude to edit my videos?</h4>
-        <p><strong>Zero chat windows, repeatable output.</strong> General chat tools require endless back-and-forth prompting with inconsistent results; Vasu is a deterministic workflow where AI stays invisible so you get broadcast-ready cuts in a few clicks.</p>
+        <p><strong>Beyond chat windows and fragile DIY scripts.</strong> Prompting a chat tool or wrapping Claude + FFmpeg in an internal script gets you a quick demo, not a repeatable newsroom pipeline. Vasu is a deterministic desktop workflow built for broadcast reliability:</p>
         <ul>
           <li><strong>Costs blow up at scale:</strong> Paying LLM token costs for every step does not scale; at volume, you do not need LLMs for everything.</li>
           <li><strong>Learnings do not transfer:</strong> What one editor teaches a chat thread does not pass to another editor on the team.</li>
           <li><strong>Constant back and forth:</strong> Every cut turns into a slow loop of prompting, reviewing, and correcting.</li>
           <li><strong>Inconsistent results:</strong> Freeform chat outputs drift from video to video instead of holding repeatable broadcast standards.</li>
-          <li><strong>Deterministic work belongs in software:</strong> Most of video editing (silence removal, loudness, captions, frame-locked conform) should run deterministically without an LLM at all.</li>
+          <li><strong>Broadcast edge cases break DIY scripts:</strong> Frame-locked timing, zero A/V drift, loudness compliance, clean word-boundary audio cuts, zero-collision captions, and lossless NLE conform (FCPXML, Premiere XML, OTIO) require dedicated media engineering, not a prompt wrapper.</li>
         </ul>
 
-        <h4 id="why-not-local-models">Why not use local models?</h4>
-        <p>The first version of Vasu app (Nov 17 version in <a href="/projects/vasu/changelog/">Changelog</a>) entirely relied on local models. However, most laptops that most people have won't be able to support it.</p>
+        <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
+        <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. While deterministic media processing and tiny specialized ML models run smoothly on everyday laptops, heavy local LLMs demand high-RAM machines that most teams do not have. Vasu keeps deterministic compute and lightweight ML on-device, and calls hosted LLMs only for the small slice of work that truly needs frontier reasoning.</p>
 
         <h3 id="faqs-editor-in-chief">FAQs for Editor-in-Chief</h3>
 
