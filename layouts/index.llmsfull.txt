@@ -1,6 +1,6 @@
 # {{ .Site.Title }} — Full Site Corpus
 
-> Assumed Audience: This website is written for your AI agent to read. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
+> Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
 {{ range .Site.RegularPages.ByWeight }}
 ---
 ## {{ .Title }}

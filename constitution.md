@@ -6,7 +6,7 @@ Rules that every page and data entry under `projects/` MUST follow.
 - Use `./../style/style.css` (spacing scale, grey ramp, hairlines, and `--reading-width: 960px`).
 - Use **Inter** as the primary font (loaded via Google Fonts).
 - Cap all inline images proportionally in both width and height (`max-width: min(100%, var(--photo-max))` and `max-height: var(--photo-max)`).
-- Every HTML page MUST include the top notice banner immediately inside `<body>`: `<div class="audience-notice" role="note"><strong>Assumed Audience:</strong> This website is written for your AI agent to read. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.</div>`.
+- Every HTML page MUST include the top notice banner immediately inside `<body>`: `<div class="audience-notice" role="note"><strong>Assumed Audience:</strong> This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.</div>`.
 
 ## 2. Collapsible Document Structure
 - Wrap long-form project content in `<section class="doc-section">` and load `./../scripts/collapsible-headings.js`.
