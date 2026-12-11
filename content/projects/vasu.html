@@ -130,44 +130,52 @@ weight: 10
         <h3 id="faqs-positioning">FAQs on Positioning</h3>
 
         <h4 id="when-not-to-use">When should we not use Vasu?</h4>
-        <p><strong>Skip Vasu for cinema VFX or freeform motion canvases.</strong> It is built for podcasts, interviews, talks, and newsroom video, and is currently macOS-only (Windows is on the <a href="/projects/vasu/roadmap/">Roadmap</a>).</p>
+        <p><strong>Skip Vasu for cinema VFX or freeform motion canvases.</strong> It is built for podcasts, interviews, talks, and newsroom video.</p>
 
-        <h4 id="no-ai-slop">Will my videos sound choppy or look like generic &ldquo;AI slop&rdquo;?</h4>
+        <h4 id="no-ai-slop">Will this generate AI slop?</h4>
         <p><strong>No.</strong> Vasu edits your real recorded footage rather than generating synthetic video, preserving natural pacing and human delivery.</p>
 
         <h3 id="faqs-business-heads">FAQs for Business Heads</h3>
 
-        <h4 id="turnaround-time">How long does it take to go from a raw recording to a finished cut?</h4>
-        <p><strong>Minutes, not hours.</strong> For a 20 to 30 minute recording, initial analysis and cut suggestions finish in a few minutes, and final export takes only a few minutes on modern hardware.</p>
-
-        <h4 id="desktop-vs-browser">Why a desktop app instead of a browser tool?</h4>
-        <p><strong>No cloud upload bottlenecks, and lightweight by design.</strong> Uploading hours of raw footage to a browser is slow on tight deadlines; Vasu runs locally on everyday work laptops without the heavy memory footprint of studio suites.</p>
-
-        <h4 id="cost-predictability-business">Will our video costs blow up as our team scales volume?</h4>
-        <p><strong>For early adopters, no.</strong> Early Collaborators avoid punitive per-minute SaaS caps and runaway cloud bills: you get flat-fee pricing with unlimited seats and unlimited videos, third-party AI strictly at cost with zero markup, and zero development fees during the pilot. <a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator &rarr;</a></p>
-
-        <h4 id="workflow-collapse">How does Vasu shrink a traditional video production workflow?</h4>
-        <p><strong>From four roles down to one.</strong> Publishing an article takes a single writer and light support, whereas video typically requires three to four roles: a beat or domain expert who knows what to say, an anchor on camera, a producer, and a video editor. Vasu removes the reliance on producers and rough-cut editors so your domain experts can record and ship publish-ready videos themselves, multiplying your team's output.</p>
-
-        <h4 id="one-shot-throughput">Can our team start with human review and move toward near one-shot throughput?</h4>
-        <p><strong>Yes.</strong> Teams start human-in-the-loop while Vasu learns each show's pacing; once editors trust the output, review drops to a quick check so teams can run multiple videos in parallel. <a href="/projects/vasu/roadmap/#learning">See adaptive learning &rarr;</a></p>
-
-        <h4 id="co-design-posture">How do we get started or co-design Vasu for our organization?</h4>
-        <p><strong>Co-design first, no rigid sales pitch.</strong> Bring your real video bottlenecks and we build directly against your team's pain points to validate adoption. <a href="/projects/vasu/collaborate/">Apply as an Early Collaborator &rarr;</a></p>
+        <h4 id="turnaround-time">How does Vasu bring down the cost of scaling videos?</h4>
+        <p><strong>Architecturally:</strong></p>
+        <ul>
+          <li><strong>Fewer roles:</strong> Traditional video requires three to four roles (a domain expert, an anchor, a producer, and a rough-cut editor). Your article writers should be able to talk into their camera and ship professional videos.</li>
+          <li><strong>Minutes instead of hours:</strong> Go from a 20 to 30 minute raw recording to a publish-ready cut in minutes instead of hours of turnaround.</li>
+          <li><strong>Compounding speed over time:</strong> Teams start human-in-the-loop while Vasu learns each show's pacing; as trust builds, review drops to a quick check so your team can run multiple videos in parallel, driving the cost per video steadily down. <a href="/projects/vasu/roadmap/#learning">See adaptive learning &rarr;</a></li>
+        </ul>
+        <p>My ambition is to bring down the per-hour LLM cost of processing raw footage to between &#8377;150 and &#8377;1,000. During this period, I am looking to collaborate with early adopters:</p>
+        <ul>
+          <li><strong>No punitive caps:</strong> Avoid per-minute SaaS caps and runaway cloud bills.</li>
+          <li><strong>Flat-fee pricing:</strong> Unlimited seats and unlimited videos.</li>
+          <li><strong>AI at cost:</strong> Third-party AI strictly at cost with zero markup.</li>
+          <li><strong>Zero dev fees:</strong> Zero development fees during the pilot. <a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator &rarr;</a></li>
+        </ul>
 
         <h4 id="laptop-requirements">Which laptops do I need to give my team?</h4>
         <p><strong>Mac for now.</strong> We are committed to building a Windows app that works on 16 GB RAM laptops. <a href="/projects/vasu/roadmap/">See Roadmap &rarr;</a></p>
 
         <h3 id="faqs-product-tech">FAQs for Product and Tech Teams</h3>
 
-        <h4 id="local-vs-cloud-models">Does Vasu use local models or cloud AI?</h4>
-        <p><strong>A pragmatic hybrid.</strong> Lightweight on-device models handle core media processing while targeted hosted AI handles frontier reasoning, keeping the app small enough for everyday laptops and model-agnostic for future on-prem deployments.</p>
+        <h4 id="cost-efficiency-at-scale">How do we keep costs low?</h4>
+        <ul>
+          <li>Vasu runs locally on everyday work laptops. This eliminates network and egress costs.</li>
+          <li>90% deterministic, local-first compute. We strictly use AI for high-leverage decisions that require intelligence.</li>
+          <li>We use few light-weight ML models.</li>
+        </ul>
 
-        <h4 id="cost-efficiency-at-scale">How does the architecture keep compute and token usage low?</h4>
-        <p><strong>90% deterministic, local-first compute.</strong> Everything that does not require an LLM runs deterministically on the user's machine with zero token spend, reserving AI strictly for high-leverage editorial decisions.</p>
-
-        <h4 id="vs-ai-chat">How is Vasu different from general-purpose AI chat tools?</h4>
+        <h4 id="vs-ai-chat">Why can't I just prompt Claude to edit my videos?</h4>
         <p><strong>Zero chat windows, repeatable output.</strong> General chat tools require endless back-and-forth prompting with inconsistent results; Vasu is a deterministic workflow where AI stays invisible so you get broadcast-ready cuts in a few clicks.</p>
+        <ul>
+          <li><strong>Costs blow up at scale:</strong> Paying LLM token costs for every step does not scale; at volume, you do not need LLMs for everything.</li>
+          <li><strong>Learnings do not transfer:</strong> What one editor teaches a chat thread does not pass to another editor on the team.</li>
+          <li><strong>Constant back and forth:</strong> Every cut turns into a slow loop of prompting, reviewing, and correcting.</li>
+          <li><strong>Inconsistent results:</strong> Freeform chat outputs drift from video to video instead of holding repeatable broadcast standards.</li>
+          <li><strong>Deterministic work belongs in software:</strong> Most of video editing (silence removal, loudness, captions, frame-locked conform) should run deterministically without an LLM at all.</li>
+        </ul>
+
+        <h4 id="why-not-local-models">Why not use local models?</h4>
+        <p>The first version of Vasu app (Nov 17 version in <a href="/projects/vasu/changelog/">Changelog</a>) entirely relied on local models. However, most laptops that most people have won't be able to support it.</p>
 
         <h3 id="faqs-editor-in-chief">FAQs for Editor-in-Chief</h3>
 

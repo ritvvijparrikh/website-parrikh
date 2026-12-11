@@ -1982,6 +1982,10 @@ a.doc-toc-item.is-active:visited {
   font-weight: 500;
 }
 #vasu-doc h4 + p,
+#vasu-doc h4 + ul,
+#vasu-doc h4 + p + ul,
+#vasu-doc h4 + p + ul + p,
+#vasu-doc h4 + p + ul + p + ul,
 #vasu-doc h4 + p + .doc-cards,
 #vasu-doc h4 + p + .doc-yes-list,
 #vasu-doc h4 + p + .doc-yes-list + p,
