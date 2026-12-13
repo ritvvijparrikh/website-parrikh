@@ -1,45 +1,80 @@
 User-agent: *
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
-# Explicitly welcome AI / Generative Engine crawlers (GEO)
+# Explicitly welcome Search & AI / Generative Engine crawlers (SEO / AEO / GEO), except unlisted pages
+User-agent: Googlebot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Bingbot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
 User-agent: GPTBot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: OAI-SearchBot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: ChatGPT-User
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: ClaudeBot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Claude-Web
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: anthropic-ai
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: PerplexityBot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Perplexity-User
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Google-Extended
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Applebot-Extended
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Meta-ExternalAgent
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: meta-externalfetcher
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: DuckAssistBot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: MistralAI-User
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: YouBot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Amazonbot
+Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 # AI Agent Index: {{ "llms.txt" | absURL }}
+# AI Full Text Corpus: {{ "llms-full.txt" | absURL }}
 Sitemap: {{ "sitemap.xml" | absURL }}

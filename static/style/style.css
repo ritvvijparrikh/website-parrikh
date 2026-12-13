@@ -1866,13 +1866,13 @@ a.doc-toc-item.is-active:visited {
   grid-template-columns: 1fr;
 }
 
-/* Vasu page: single-column editorial flow without box/grid chrome */
-#vasu-doc .doc-cards {
+/* Project editorial docs (Vasu, HawaKal, Cerebro): single-column flow without box/grid chrome */
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) .doc-cards {
   grid-template-columns: 1fr;
   gap: 18px;
 }
 
-#vasu-doc .doc-card {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) .doc-card {
   border: none;
   padding-top: 0;
   background: transparent;
@@ -1950,50 +1950,50 @@ a.doc-toc-item.is-active:visited {
 /* ------------------------------------------------------------
    TOP NAVIGATION BAR (Breadcrumb left + Social icons right)
    ------------------------------------------------------------ */
-/* Hierarchical CSS heading numbering for Vasu doc (no accordion) */
-#vasu-doc {
+/* Hierarchical CSS heading numbering for project docs (no accordion) */
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) {
   counter-reset: h2;
 }
-#vasu-doc h2 {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h2 {
   counter-increment: h2;
   counter-reset: h3;
 }
-#vasu-doc h2::before {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h2::before {
   content: counter(h2) ". ";
   color: var(--muted, #777);
   font-weight: 500;
 }
-#vasu-doc h3 {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h3 {
   counter-increment: h3;
   counter-reset: h4;
 }
-#vasu-doc h3::before {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h3::before {
   content: counter(h2) "." counter(h3) " ";
   color: var(--muted, #777);
   font-weight: 500;
 }
-#vasu-doc h4 {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 {
   counter-increment: h4;
   margin-left: 1.5rem;
 }
-#vasu-doc h4::before {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4::before {
   content: counter(h2) "." counter(h3) "." counter(h4) " ";
   color: var(--muted, #777);
   font-weight: 500;
 }
-#vasu-doc h4 + p,
-#vasu-doc h4 + ul,
-#vasu-doc h4 + p + ul,
-#vasu-doc h4 + p + ul + p,
-#vasu-doc h4 + p + ul + p + ul,
-#vasu-doc h4 + p + .doc-cards,
-#vasu-doc h4 + p + .doc-yes-list,
-#vasu-doc h4 + p + .doc-yes-list + p,
-#vasu-doc h4 + p + .doc-chips,
-#vasu-doc h4 + p + .doc-chips + .doc-nle-icons,
-#vasu-doc h4 + p + .doc-chips + .doc-nle-icons + .doc-figure,
-#vasu-doc h4 + p + .doc-figure,
-#vasu-doc ul ul ul {
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + ul,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + ul,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + ul + p,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + ul + p + ul,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-cards,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-yes-list,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-yes-list + p,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-chips,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-chips + .doc-nle-icons,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-chips + .doc-nle-icons + .doc-figure,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) h4 + p + .doc-figure,
+:is(#vasu-doc, #hawa-kal-doc, #cerebro-doc) ul ul ul {
   margin-left: 1.5rem;
 }
 
@@ -2513,4 +2513,77 @@ body.is-home .blog-title-h1 {
 
 :root[data-theme="dark"] .home-logo.site-logo-dark {
   display: block;
+}
+
+/* Competitor comparison & alternative pages */
+.doc-compare-logos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 22px;
+}
+
+.doc-compare-logo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 11px;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.doc-compare-logo-pill img {
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+  object-fit: contain;
+  margin: 0;
+}
+
+.doc-competitor-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.doc-competitor-title img {
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  object-fit: contain;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.doc-compare-table-wrap {
+  overflow-x: auto;
+  margin: 18px 0 28px;
+}
+
+.doc-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.doc-compare-table th,
+.doc-compare-table td {
+  padding: 10px 12px;
+  text-align: left;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.22);
+  vertical-align: top;
+}
+
+.doc-compare-table thead th {
+  font-weight: 700;
+  border-bottom-width: 2px;
+}
+
+.doc-compare-table .is-vasu-col {
+  font-weight: 600;
+  background: rgba(128, 128, 128, 0.06);
 }

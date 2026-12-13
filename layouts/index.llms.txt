@@ -8,17 +8,34 @@
 - **Name:** {{ .Site.Params.author }}
 - **Profile:** {{ "ritvvij-parrikh/" | absURL }}
 - **CV:** {{ "ritvvij-parrikh/cv/" | absURL }}
+- **All Projects:** {{ "projects/" | absURL }}
+- **All Blogs:** {{ "ritvvij-parrikh/blogs/" | absURL }}
 - **X:** https://x.com/ritvvijparrikh
 - **LinkedIn:** https://www.linkedin.com/in/ritvvijparrikh/
 - **Instagram:** https://www.instagram.com/ritvvijparrikh_/
 
-## Flagship Project: Vasu
-- [Vasu]({{ "projects/vasu/" | absURL }}): The video editor for writers. Timelines were invented for film strips; your ideas live in sentences.
+## Projects
+
+### Vasu (AI-Native Video Editor)
+- [Vasu: AI-Native Video Editor for Writers]({{ "projects/vasu/" | absURL }}): The video editor for writers. Timelines were invented for film strips; your ideas live in sentences.
 - [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Why Ritvvij Parrikh is building an AI-native video editor as an open-ended exploration, learning a new domain from scratch, and engineering lean, invisible AI.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): An open invitation to news organizations, publishers, and regular video creators where video is a priority to co-build Vasu.
 - [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): A chronological log of milestones, essays, and updates for Vasu.
 - [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): What is coming next in Vasu: adaptive per-series learning, Windows desktop support, and deeper regional language coverage.
 - [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): A crisp, day-by-day log of user-facing features and improvements shipped in Vasu.
+
+### Cerebro (Always-On, Customizable Deep Research)
+- [Cerebro: Always-on, customizable Deep Research]({{ "projects/cerebro/" | absURL }}): Attention is scarce. Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
+
+### HawaKal (Delhi-NCR Air Quality Forecast)
+- [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
+
+## Writing Series
+- [Algorithmic Flywheels]({{ "ritvvij-parrikh/blogs/algorithmic-flywheels/" | absURL }}): Essays on digital media strategy, algorithmic distribution, newsroom product models, and AI in journalism.
+- [Techno-nomics]({{ "ritvvij-parrikh/blogs/techno-nomics/" | absURL }}): De-risking product strategy, org design, architecture, and unit economics for scaled AI platforms.
+- [Dhandho (Business) Maxers]({{ "ritvvij-parrikh/blogs/dhandho-maxers/" | absURL }}): Operator insights on business strategy and execution in an era of AI disruption.
+- [Nieman Lab]({{ "ritvvij-parrikh/blogs/neimanlabs/" | absURL }}): Predictions and essays on journalism and newsroom transformation published in Harvard's Nieman Lab.
+- [Times Internet]({{ "ritvvij-parrikh/blogs/times-internet/" | absURL }}): Publicly published product, AI, and newsroom engineering work from The Times of India.
 
 ## AI Corpus & Feeds
 - Full text corpus: {{ "llms-full.txt" | absURL }}
@@ -27,5 +44,7 @@
 
 ## All Pages
 {{ range .Site.RegularPages.ByWeight }}
+{{- if not .Params.noindex }}
 - [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+{{- end }}
 {{- end }}

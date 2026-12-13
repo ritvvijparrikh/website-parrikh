@@ -25,7 +25,7 @@ doc_id: "blog-post"
 </ul>
 <p>Hence, we decided to train and test on only 5000 stories as a quick test to see if it gives promising results.</p>
 <p>First, we tried out <a href="https://www.sbert.net/docs/pretrained_models.html" rel="noopener ugc nofollow" target="_blank">pre-trained sentence transformers models</a> in BERTopic. Below were the results.</p>
-<figure class="doc-figure"><img alt="" width="700" height="195" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 1" width="700" height="195" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
 <p>We also tried out the <a href="https://tfhub.dev/google/collections/universal-sentence-encoder/1" rel="noopener ugc nofollow" target="_blank">universal-sentence-encoder</a> with Top2Vec but found the accuracy to be very low (33%).</p>
 <p>Finally, we tried <a href="https://github.com/bnosac/doc2vec" rel="noopener ugc nofollow" target="_blank">Doc2Vec</a> which generated word and document embeddings. This performed significantly better (&gt;70%).</p>
 <h2>Evaluating failed cases</h2>
@@ -37,17 +37,17 @@ doc_id: "blog-post"
 <p>Satisfied with the accuracy for now, we have decided to go ahead with production and test results in real-world scenarios. In case, in the future, we need to improve the accuracy further, we intend to tune the hyper-parameters of UMAP and HDBSCAN.</p>
 <h2>Dashboard for supervising the output</h2>
 <p>The dashboard lists all the topics that the algorithm has found.</p>
-<figure class="doc-figure"><img alt="" width="700" height="312" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 2" width="700" height="312" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
 <p>Editor can choose a topic and then it shows all the stories in that topic.</p>
-<figure class="doc-figure"><img alt="" width="700" height="377" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 3" width="700" height="377" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
 <p>Editor can label the topic and write a 160-character description for the same.</p>
-<figure class="doc-figure"><img alt="" width="700" height="363" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 4" width="700" height="363" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
 <p>Editors can also mark a story as False Positives, i.e., stories that the algorithm said are part of a topic but isn’t.</p>
-<figure class="doc-figure"><img alt="" width="700" height="167" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 5" width="700" height="167" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
 <p>On doing so, the row appears struck out in the dashboard.</p>
-<figure class="doc-figure"><img alt="" width="700" height="80" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 6" width="700" height="80" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
 <p>Editors can also fix False Negatives, i.e. stories that the Editor feels are part of the topic but the algorithm did not catch it. They do this by adding the story’s ID.</p>
-<figure class="doc-figure"><img alt="" width="700" height="204" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-07.png"></figure>
+<figure class="doc-figure"><img alt="Refining topic modeling to automate taxonomy #JournalismAI illustration 7" width="700" height="204" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/refining-topic-modeling-to-automate-taxonomy-journalismai/img-07.png"></figure>
 <h2>What next</h2>
 <p>We’ll be deploying the algorithm in the production environment and generate and tag topics against TOI and TOI+ stories live with a 15-minute delay.</p>
 <p>To build confidence in the algorithm’s ability to find and tag topics, we will also get our Editors to use the dashboard.</p>

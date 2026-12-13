@@ -1,0 +1,93 @@
+---
+title: "Vasu: DIY AI Script Alternative (Claude, ChatGPT, FFmpeg)"
+heading: "DIY AI Script Alternative"
+logo: "/logo/vasu-logo.png"
+logo_alt: "Vasu"
+description: "Why newsrooms and engineering teams choose Vasu over wrapping Claude, ChatGPT, and FFmpeg in internal scripts."
+doc_id: "vasu-diy-ai-script-alternative-doc"
+collapsible: false
+url: "/projects/vasu/diy-ai-script-alternative/"
+breadcrumbs:
+  - title: "Projects"
+    url: "/projects/"
+  - title: "Vasu"
+    url: "/projects/vasu/"
+faqs:
+  - q: "Why not build an internal video pipeline with Claude, ChatGPT, and FFmpeg?"
+    a: "A prompt wrapper plus FFmpeg gets you a quick prototype, not a repeatable newsroom pipeline. Token costs blow up at volume, learnings do not transfer across editors, and broadcast edge cases (frame-locked timing, zero A/V drift, EBU R128 loudness, clean word-boundary audio cuts, zero-collision Indic captions, and lossless NLE conform) require dedicated media engineering."
+weight: 36
+noindex: true
+build:
+  list: never
+  render: always
+sitemap:
+  disable: true
+---
+
+<p class="doc-lead">Comparing <a href="/projects/vasu/">Vasu</a> against DIY chat workflows and internal scripts built on Claude, ChatGPT, and FFmpeg.</p>
+
+<div class="doc-compare-logos" aria-label="Compared DIY tools">
+  <span class="doc-compare-logo-pill"><img src="/images/vasu/logos/competitors/claude.png" alt="Claude logo" />Claude</span>
+  <span class="doc-compare-logo-pill"><img src="/images/vasu/logos/competitors/chatgpt.png" alt="ChatGPT logo" />ChatGPT</span>
+  <span class="doc-compare-logo-pill"><img src="/images/vasu/logos/competitors/ffmpeg.png" alt="FFmpeg logo" />FFmpeg</span>
+</div>
+
+<p>Prompting a chat tool or wrapping an LLM and FFmpeg in an internal script gets you a compelling Friday demo, not a repeatable newsroom pipeline. Vasu is a deterministic desktop workflow engineered for broadcast reliability.</p>
+
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="doc-compare-table-wrap">
+  <table class="doc-compare-table">
+    <thead>
+      <tr>
+        <th>Dimension</th>
+        <th class="is-vasu-col">Vasu</th>
+        <th>DIY LLM + FFmpeg Scripts</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>Compute split</th>
+        <td class="is-vasu-col">90% deterministic local code + targeted LLM calls</td>
+        <td>Heavy token usage for every step</td>
+      </tr>
+      <tr>
+        <th>Team learning transfer</th>
+        <td class="is-vasu-col">Shared per-series taste amplifier</td>
+        <td>Trapped in individual chat threads</td>
+      </tr>
+      <tr>
+        <th>Editorial UX for writers</th>
+        <td class="is-vasu-col">4-key document reading, instant playback</td>
+        <td>Prompting, reviewing, and re-running scripts</td>
+      </tr>
+      <tr>
+        <th>Broadcast edge cases</th>
+        <td class="is-vasu-col">Frame-locked timing, zero A/V drift, EBU R128, stems</td>
+        <td>Fragile cut seams, drift on VFR, manual QC</td>
+      </tr>
+      <tr>
+        <th>Agent automation</th>
+        <td class="is-vasu-col">Built-in MCP server with reversible edits</td>
+        <td>Custom glue code to maintain</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<h2 id="why-diy-breaks">Where DIY Scripts Break at Scale</h2>
+<ul>
+  <li><strong>Costs blow up at scale:</strong> Paying LLM token costs for every step does not scale; at volume, you do not need LLMs for deterministic media work.</li>
+  <li><strong>Learnings do not transfer:</strong> What one editor teaches a chat thread does not pass to another editor on the team.</li>
+  <li><strong>Constant back and forth:</strong> Every cut turns into a slow loop of prompting, waiting, reviewing, and correcting.</li>
+  <li><strong>Inconsistent results:</strong> Freeform chat outputs drift from video to video instead of holding repeatable broadcast standards.</li>
+  <li><strong>Broadcast edge cases require dedicated media engineering:</strong> Frame-locked rational timing, zero A/V drift on variable-frame-rate recordings, loudness compliance, clean word-boundary audio crossfades, zero-collision English and Indic captions, and lossless NLE conform (FCPXML, Premiere XML, OTIO).</li>
+</ul>
+
+<h2 id="economics">Economics &amp; Co-Design Instead of Internal Maintenance</h2>
+<ul>
+  <li><strong>Stop burning USD on autonomous agents while earning in Rupees:</strong> 90% of Vasu's pipeline runs deterministically on everyday work laptops (Mac today, 16 GB RAM Windows on the <a href="/projects/vasu/roadmap/">roadmap</a>), targeting &#8377;150 to &#8377;1,000 per hour of raw footage in LLM costs.</li>
+  <li><strong>Zero dev fees during pilot:</strong> Through the <a href="/projects/vasu/collaborate/">Early Collaborator program</a>, roadmap-aligned core development and pilot LLM costs are covered, followed by flat-fee unlimited seats, unlimited videos, and third-party AI strictly at cost.</li>
+  <li><strong>Still open to your agents:</strong> Engineering teams that want programmatic automation get Vasu's built-in MCP server with inspectable, reversible edits instead of maintaining fragile FFmpeg glue code.</li>
+</ul>
+
+<p class="doc-sublinks"><a href="/projects/vasu/">Back to Vasu overview</a> &bull; <a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> &bull; <a href="/projects/vasu/roadmap/">Roadmap</a></p>

@@ -1,16 +1,32 @@
-# {{ .Site.Title }} — Full Site Corpus
+# {{ .Site.Title }}: Full Site Corpus
 
 > Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
 {{ range .Site.RegularPages.ByWeight }}
+{{- if not .Params.noindex }}
 ---
 ## {{ .Title }}
 URL: {{ .Permalink }}
 {{- if not .Date.IsZero }}
 Date: {{ .Date.Format "2006-01-02" }}
 {{- end }}
+{{- if not .Lastmod.IsZero }}
+Last Updated: {{ .Lastmod.Format "2006-01-02" }}
+{{- end }}
 {{- with .Description }}
 Summary: {{ . }}
 {{- end }}
+{{- with .Keywords }}
+Topics: {{ delimit . ", " }}
+{{- end }}
 
 {{ .Plain }}
+{{- with .Params.faqs }}
+
+### Key Questions & Answers
+{{- range . }}
+- Q: {{ .q }}
+  A: {{ .a }}
+{{- end }}
+{{- end }}
+{{- end }}
 {{ end }}

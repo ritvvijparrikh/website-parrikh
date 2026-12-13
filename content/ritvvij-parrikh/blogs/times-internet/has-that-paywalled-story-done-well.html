@@ -20,21 +20,21 @@ doc_id: "blog-post"
 <h2>Complication #1 - Dealing with noisy data</h2>
 <p>Traffic to a news site varies greatly based on what’s in the news cycle. The variation increases if there are marketing or audience engagement campaigns. Given that, how to benchmark if a particular story in a given news cycle is performing well or bad?</p>
 <p>For example, 50k users on a story in a peak news cycle would be less but during a lull season, 50k users would be a stellar outlier story.</p>
-<figure class="doc-figure"><img alt="" width="700" height="475" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-01.png"><figcaption>Chart simulates the noise that is commonly observed.</figcaption></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 1" width="700" height="475" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-01.png"><figcaption>Chart simulates the noise that is commonly observed.</figcaption></figure>
 <p><strong>To reduce this noise</strong>, we calculate a 14-day moving average, which we consider as a typical newscycle period. We get a relatively stable line to base our calculation.</p>
-<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-02.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 2" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-02.png"></figure>
 <h2>Complication #2 - Rating performance within noisy data</h2>
 <p>Once we have this, we calculate standard deviation.</p>
-<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-03.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 3" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-03.png"></figure>
 <p>And then compute high threshold as moving average plus standard deviation and low threshold as moving average minus standard deviation.</p>
-<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-04.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 4" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-04.png"></figure>
 <p><strong>Rating: </strong>Each story’s performance is compared against the last 14-days averages from the story’s publish date. Finally, we can categorize traffic to each story into three clear buckets:</p>
 <ul>
   <li>High: If the story’s traffic is above the high threshold</li>
   <li>Medium: If the story’s traffic is between the high and low threshold i.e. the yellow area</li>
   <li>Low: If the story’s traffic is below the low threshold i.e. the red area</li>
 </ul>
-<figure class="doc-figure"><img alt="" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-05.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 5" width="700" height="475" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-05.png"></figure>
 <h2>Complication #3 - Making diverse metrics comparable</h2>
 <p>Typically, there are three major metric groups in a subscription news product.</p>
 <ul>
@@ -55,20 +55,20 @@ doc_id: "blog-post"
 <h2>Complication #5 - Connecting story performance back to business goals</h2>
 <p>Going back to our original goal, we want to reduce everything down to only two actions - converting non-subscribers and retaining subscribers.</p>
 <p>Hence, Net Conversion Score is a composite measure of Conversion Performance and Interest Performance.</p>
-<figure class="doc-figure"><img alt="" width="700" height="232" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-06.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 6" width="700" height="232" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-06.png"></figure>
 <p>Similarly, Net Retention Score is a composite measure of Retention Performance and Interest Performance.</p>
-<figure class="doc-figure"><img alt="" width="700" height="234" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-07.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 7" width="700" height="234" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-07.png"></figure>
 <h2>Impact</h2>
 <h3>Operational Use</h3>
 <p><strong>Feedback Loop: </strong>The Signals dashboard daily tells the editorial team which of their recently published stories did well.</p>
 <p><strong>Replugging Efforts: </strong>We are extracting four-hour updates from Google Analytics and strive to give editorial regularly feedback on their replugging decisions. For example, the editorial team made a <a href="https://timesofindia.indiatimes.com/videos/toi-original/have-you-heard-of-the-queen-who-jumped-to-her-death-from-the-qutub-minar-75-years-ago/videoshow/89438464.cms" rel="noopener ugc nofollow" target="_blank">video</a> of an <a href="https://timesofindia.indiatimes.com/india/75-years-ago-a-queen-jumped-to-her-death-from-qutub-minar/articleshow/88065392.cms" rel="noopener ugc nofollow" target="_blank">evergreen TOI Plus story</a>. Within a day, the algorithm picked up the spike in performance of the story.</p>
-<figure class="doc-figure"><img alt="" width="700" height="324" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-08.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 8" width="700" height="324" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-08.png"></figure>
 <h3>Strategic</h3>
 <p><strong>What to do more or less: </strong>With this, we know which topics, authors, style of writing is most conversion-worthy and which are retention-worthy.</p>
 <p><strong>Clarity about our audience behavior: </strong>We also came to know that the topics that convert aren’t the topics that people read after purchasing the subscription.</p>
-<figure class="doc-figure"><img alt="" width="700" height="706" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-09.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 9" width="700" height="706" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-09.png"></figure>
 <p>Similarly, there is no correlation between stories that convert well and stories that receive a lot of engagement via comments.</p>
-<figure class="doc-figure"><img alt="" width="700" height="704" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-10.png"></figure>
+<figure class="doc-figure"><img alt="Has that paywalled story done well? illustration 10" width="700" height="704" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/img-10.png"></figure>
 <p><strong>Hiring Alert:</strong> We continue to expand our journey into building a sophisticated editorial analytics system for subscription news products. We are have openings for data scientists (AI/ML), product managers for data science (deep knowledge of designing instrumentation around AI/ML), and Big Data data engineers. DM open <a href="https://twitter.com/ritvvijparrikh" rel="noopener ugc nofollow" target="_blank">@ritvvijparrikh</a>.</p>
 <p><strong>Contributors (alphabetical order)</strong></p>
 <ul>

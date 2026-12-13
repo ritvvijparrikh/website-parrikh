@@ -28,13 +28,13 @@ doc_id: "blog-post"
 </ul>
 <p><strong>Hard problem. </strong>However, generally, topic modeling is used to classify documents against a static list of topics. Let’s look at three instances of how this algorithm performs on Twitter.com</p>
 <p>1) A tweet on the acquisition of News Product Kinzen by Spotify is classified under Backstage.</p>
-<figure class="doc-figure"><img alt="" width="700" height="672" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 1" width="700" height="672" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-01.png"></figure>
 <p>2) A tweet on <a href="https://en.wikipedia.org/wiki/Winklevoss_twins" rel="noopener ugc nofollow" target="_blank">Winklevoss twins</a> is classified under the topic Horoscope possibly because their company is called Gemini.</p>
-<figure class="doc-figure"><img alt="" width="700" height="276" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 2" width="700" height="276" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-02.png"></figure>
 <p>3) Here’s a tweet on the need for star cricketers to go back to domestic cricket when they are out of form. Even though the tweet mentions five cricketers, the Twitter algorithm classified it as only under one cricketer.</p>
-<figure class="doc-figure"><img alt="" width="700" height="212" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 3" width="700" height="212" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-03.png"></figure>
 <p>4) Finally, here’s a tweet that reports on a news article where a dog mauled down an old lady. Twitter classified it under Fitness.</p>
-<figure class="doc-figure"><img alt="" width="700" height="431" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 4" width="700" height="431" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-04.png"></figure>
 <p>As you can see, in each of the three examples, the topic modeling algorithm chooses a topic that isn’t what a human would have chosen.</p>
 <p><strong>Applications. </strong>Apart from <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/context-newscards-6d57e6677847">automating timelines</a>, a functioning topic modeling algorithm can help with following product use cases.</p>
 <ul>
@@ -51,7 +51,7 @@ doc_id: "blog-post"
 </ul>
 <p><strong>Data for training. </strong>We trained on 70,730 articles from the TOI archive from January 1, 2021 to 22nd September, 2022.</p>
 <p><strong>Data for testing. </strong>Turns out, for the last many years, TOI Editors have been manually tagging related articles in our CMS. For example, for this article, <a href="https://timesofindia.indiatimes.com/city/kolkata/kolkata-dont-touch-me-you-are-a-woman-bjps-suvendu-adhikari-tells-female-cop-during-protest-march/articleshow/94179545.cms" rel="noopener ugc nofollow" target="_blank">Kolkata: Don’t touch me, you are a woman, BJP’s Suvendu Adhikari tells female cop during protest march</a>, the team has tagged a READ ALSO article. We pulled out this information from our CMS and organized it into structured information.</p>
-<figure class="doc-figure"><img alt="" width="700" height="551" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 5" width="700" height="551" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-05.png"></figure>
 <h2>Literature review</h2>
 <p>We are exploring two methods: Top2Vec and BERTopic.</p>
 <h3>Understanding Top2Vec</h3>
@@ -96,7 +96,7 @@ doc_id: "blog-post"
 <h2>Comparing the results</h2>
 <h3>Quantitative review</h3>
 <p>So far it seems that BERTopic (method 3) is performing better because it has detected greater diversity in the number of topics (news cycles) and it is maintaining a higher accuracy than the other methods.</p>
-<figure class="doc-figure"><img alt="" width="700" height="394" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
+<figure class="doc-figure"><img alt="Exploring topic modeling to automate taxonomy #JournalismAI illustration 6" width="700" height="394" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/exploring-topic-modeling-to-automate-taxonomy-journalismai/img-06.png"></figure>
 <h3>Editorial review</h3>
 <p>Top stories for following keywords: “Women, Gender, Girls, Afghanistan, Taliban”</p>
 <p><strong>Method 1 (Top2Vec, doc2vec)</strong></p>

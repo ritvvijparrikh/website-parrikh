@@ -3,6 +3,7 @@ locale = "en-us"
 title = "Parrikh"
 uglyURLs = false
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Ritvvij Parrikh"

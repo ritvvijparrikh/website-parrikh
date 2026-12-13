@@ -1,7 +1,7 @@
 {{ define "main" }}
 {{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
 {{- $useCollapsible := and .Params.collapsible (not $isEssay) }}
-<article{{ if $isEssay }} class="essay-page"{{ end }}>
+<article{{ if $isEssay }} class="essay-page"{{ end }}{{ if .Params.noindex }} data-nosnippet{{ end }}>
   {{- if not $useCollapsible }}
   <h1 class="blog-title-h1"{{ if .Params.logo }} style="display:flex;align-items:center;gap:0.6rem;"{{ end }}>{{ with .Params.logo }}<img src="{{ . }}" alt="{{ $.Params.logo_alt | default "Logo" }}" style="width:40px;height:40px;border-radius:10px;object-fit:contain;flex-shrink:0;">{{ end }}<span>{{ .Params.heading | default .Title }}</span></h1>
   {{- else }}

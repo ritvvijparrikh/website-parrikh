@@ -26,20 +26,20 @@ doc_id: "blog-post"
 <h2>User Interface</h2>
 <p>We decided to implement three widgets:</p>
 <p><strong>1. Read Next:</strong> At the bottom of an article, the Read Next widget provides a list of recommended stories. The user needs to click on one of these stories.</p>
-<figure class="doc-figure"><img alt="" width="700" height="175" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-01.png"><figcaption>Read Next widget at the bottom of articles in The Times of India</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 1" width="700" height="175" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-01.png"><figcaption>Read Next widget at the bottom of articles in The Times of India</figcaption></figure>
 <p><strong>2. Up Next:</strong> Stories recommended in Up Next will be auto-loaded after the user finishes reading the current story.</p>
-<figure class="doc-figure"><img alt="" width="700" height="399" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-02.png"><figcaption>Perpetual Stories widget in The Times of India</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 2" width="700" height="399" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-02.png"><figcaption>Perpetual Stories widget in The Times of India</figcaption></figure>
 <p>3. <strong>Utility Belt: </strong>This feature builds affinity towards celebrity authors, premium podcast, and video content.</p>
-<figure class="doc-figure"><img alt="" width="700" height="149" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-03.png"><figcaption>Instagram Stories like widget in The Times of India</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 3" width="700" height="149" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-03.png"><figcaption>Instagram Stories like widget in The Times of India</figcaption></figure>
 <h2><strong>Algorithm</strong></h2>
 <p>For our first quick and dirty build, we decided to reuse two existing investments:</p>
 <p>The first was a new <a href="https://next.timesofindia.com/taxonomy-2d3a002a737c" rel="noopener ugc nofollow">taxonomy for TOI Plus</a> that was much more granular than the sections/categories already in use. We decided to reuse it as a proxy for content similarity. To find similar content, we would filter out stories that were not from the relevant subtree. The solution was hacky because the <strong>relatedness</strong> was limited at the topic level instead of the story level.</p>
 <p>The second was Signals, a <a rel="noopener ugc nofollow" href="https://tech.timesinternet.in/has-that-paywalled-story-done-well-5b0b8c48bef3">story-ranking algorithm</a> that ranked every TOI Plus story by its conversion-worthiness and retention-worthiness. TOI Plus Editors used Signals to know which authors, agencies, nature of contents, sections, topics, etc. is providing the most conversion.</p>
-<figure class="doc-figure"><img alt="" width="700" height="1006" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-04.png"><figcaption>Signals Editorial Analytics Dashboard for TOI Plus</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 4" width="700" height="1006" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-04.png"><figcaption>Signals Editorial Analytics Dashboard for TOI Plus</figcaption></figure>
 <p><strong>Upgrading the algorithm: </strong>To factor in the recency of news, we added a freshness score to Signals. We found out how old the article was (today minus the date of publication) and then exponentially dropped the relevance of age. The final number was normalized and then added as an additional factor to compute a recommendation score.</p>
 <p><strong>Accounting for user’s status: </strong>If the user was a subscriber, then we would rank the stories by retention-worthiness else by conversion-worthiness.</p>
 <p><strong>Accounting for diversity: </strong>The content similarity was taking audiences deep into what they were reading. However, we also needed a way to showcase stories that are different from the topic being consumed. Hence, we decided to launch two widgets. The second widget would showcase Classics and Most Recent stories.</p>
-<figure class="doc-figure"><img alt="" width="700" height="365" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-05.png"></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 5" width="700" height="365" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-05.png"></figure>
 <p><strong>Making the APIs production-ready: </strong>Another challenge was that the original Signals was built for offline analytics and not as a recommendations API. Hence, we decided to set up SPARK to pre-compute a conversion-worthy and retention-worthy JSON for each taxonomy tree node and keep it ready. Based on the user and situation, we would pick up one of these JSONs and serve the front end.</p>
 <h2>Outcome</h2>
 <p>The below data is for the period between August 2022 and December 2022.</p>
@@ -55,13 +55,13 @@ doc_id: "blog-post"
   <li>5.14% of non-subscribers who see the Utility Belt on the TOI+ Homepage on Browser click.</li>
   <li>2.88% of non-subscribers on TOI+ content who see our Read Next widgets inside of articles click on another story.</li>
 </ul>
-<figure class="doc-figure"><img alt="" width="700" height="434" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-06.png"><figcaption>CTR on Browser</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 6" width="700" height="434" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-06.png"><figcaption>CTR on Browser</figcaption></figure>
 <h3>On Android App</h3>
 <ul>
   <li>9.66% of subscribers who see our widgets inside of articles click on another story. All of this is from Read Next because we’ve not implemented Up Next on Android.</li>
   <li>3.84% of non-subscriber users who see our Read Next widgets inside of articles click on another story.</li>
 </ul>
-<figure class="doc-figure"><img alt="" width="700" height="434" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-07.png"><figcaption>CTR on Android App</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Introducing algorithmic distribution in TOI Plus illustration 7" width="700" height="434" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/img-07.png"><figcaption>CTR on Android App</figcaption></figure>
 <h2>What Next</h2>
 <p>There are obvious limitations to what we’ve built:</p>
 <ul>

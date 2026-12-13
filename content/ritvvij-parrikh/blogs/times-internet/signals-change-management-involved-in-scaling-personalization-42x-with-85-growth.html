@@ -30,7 +30,7 @@ doc_id: "blog-post"
   <li>The CTR of the widget when a default algorithm is served provides a baseline for the real estate component of the widget’s CTR potential.</li>
   <li>The CTR of the same widget when the personalization algorithm is served demonstrates the uplift that the algorithm provides, above and beyond the real estate component of the widget’s CTR.</li>
 </ul>
-<figure class="doc-figure"><img alt="" width="700" height="207" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-01.png"></figure>
+<figure class="doc-figure"><img alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR illustration 1" width="700" height="207" loading="eager" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-01.png"></figure>
 <h3>Viable: There is sufficient room to grow the outcome (pageviews)</h3>
 <p>There is immense scope to increase CTR:</p>
 <ul>
@@ -51,16 +51,16 @@ doc_id: "blog-post"
 </ul>
 <h3>It won’t negatively impact existing major channels</h3>
 <p>Search engines are a major source of traffic for news websites in India, and SEO has become increasingly sophisticated over the years. Therefore, it was important for us to implement personalization in a way that did not negatively impact web vitals. Hence, we server-side render a default feed that is SEO-friendly and then replace the stories on client-side with a personalized feed.</p>
-<figure class="doc-figure"><img alt="" width="700" height="393" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-02.png"><figcaption><em>Reuters Institute 2022 Digital News Report</em></figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR illustration 2" width="700" height="393" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-02.png"><figcaption><em>Reuters Institute 2022 Digital News Report</em></figcaption></figure>
 <h2>Beyond technology: Owning the outcome</h2>
 <p>The data pipeline powering personalization is vast and fragile, and any technical failure in any part of the pipeline will directly and immediately impact the business outcome. Decoupling the two wasn’t feasible.</p>
-<figure class="doc-figure"><img alt="" width="700" height="532" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-03.png"><figcaption>Data Pipelines can be FRAGILE</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR illustration 3" width="700" height="532" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-03.png"><figcaption>Data Pipelines can be FRAGILE</figcaption></figure>
 <p>For example:</p>
 <p>1- Bugs in the front-end code were counting failure as success, which incorrectly inflated the denominator of personalization CTR.</p>
 <p>2- A bug in the front-end resulted in a drastic rise in the default percentage (yellow area), causing a drop in CTR and thus an increase in unrealized business potential.</p>
-<figure class="doc-figure"><img alt="" width="700" height="173" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-04.png"><figcaption>What our mornings look like</figcaption></figure>
+<figure class="doc-figure"><img alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR illustration 4" width="700" height="173" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-04.png"><figcaption>What our mornings look like</figcaption></figure>
 <p>3- A data pipeline broke, resulting in an increase in the number of buggy algorithms being served. Luckily, even in this buggy scenario, the CTR of the originally intended algorithm (red line) is still higher than the other incorrect algorithm, which further validates our original choices.</p>
-<figure class="doc-figure"><img alt="" width="700" height="127" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-05.png"></figure>
+<figure class="doc-figure"><img alt="Signals: Change management involved in scaling personalization 42x with 85% growth in CTR illustration 5" width="700" height="127" loading="lazy" src="/ritvvij-parrikh/blogs/times-internet/assets/signals-change-management-involved-in-scaling-personalization-42x-with-85-growth/img-05.png"></figure>
 <p>Therefore, we decided to own the business outcome and abstract away the technical nuance from other teams, irrespective of the channel and sub-product.</p>
 <h2>Minimizing impact on other stakeholders</h2>
 <p>To onboard various stakeholders, we ensured Signals handled nuances that they care about.</p>
