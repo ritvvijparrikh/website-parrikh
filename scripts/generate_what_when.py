@@ -113,8 +113,6 @@ def extract_page_events() -> list[dict]:
     events: list[dict] = []
     for path in sorted(CONTENT_DIR.rglob("*.html")):
         rel = str(path.relative_to(CONTENT_DIR)).replace("\\", "/")
-        if "video-moodboard" in rel:
-            continue
         if rel == "ritvvij-parrikh/what-when.html" or rel.startswith("ritvvij-parrikh/changelog"):
             continue
         raw = path.read_text(encoding="utf-8", errors="ignore")
