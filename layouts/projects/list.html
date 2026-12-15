@@ -6,21 +6,14 @@
   {{- if .Pages }}
     {{- $vasuPages := slice }}
     {{- $hawaKalPages := slice }}
-    {{- $cerebroPages := slice }}
-    {{- $otherPages := slice }}
     {{- range .Pages.ByWeight }}
-      {{- if or (strings.HasPrefix .RelPermalink "/projects/vasu") (strings.HasPrefix .RelPermalink "/project/vasu") }}
+      {{- if and (or (strings.HasPrefix .RelPermalink "/projects/vasu/") (strings.HasPrefix .RelPermalink "/project/vasu/")) (ne .RelPermalink "/projects/vasu/") }}
         {{- $vasuPages = $vasuPages | append . }}
       {{- else if strings.HasPrefix .RelPermalink "/projects/hawa-kal" }}
         {{- $hawaKalPages = $hawaKalPages | append . }}
-      {{- else if strings.HasPrefix .RelPermalink "/projects/cerebro" }}
-        {{- $cerebroPages = $cerebroPages | append . }}
-      {{- else }}
-        {{- $otherPages = $otherPages | append . }}
       {{- end }}
     {{- end }}
     {{- if $vasuPages }}
-    <h3>Vasu AI-native Video Editor</h3>
     <ul class="blog-list">
       {{- range $vasuPages }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
@@ -28,25 +21,9 @@
     </ul>
     {{- end }}
     {{- if $hawaKalPages }}
-    <h3>Hawa Kal</h3>
+    <h2>Other</h2>
     <ul class="blog-list">
       {{- range $hawaKalPages }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-      {{- end }}
-    </ul>
-    {{- end }}
-    {{- if $cerebroPages }}
-    <h3>Cerebro</h3>
-    <ul class="blog-list">
-      {{- range $cerebroPages }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-      {{- end }}
-    </ul>
-    {{- end }}
-    {{- if $otherPages }}
-    <h3>Other Projects</h3>
-    <ul class="blog-list">
-      {{- range $otherPages }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{- end }}
     </ul>

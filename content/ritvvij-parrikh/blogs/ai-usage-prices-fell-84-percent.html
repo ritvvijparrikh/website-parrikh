@@ -1,0 +1,192 @@
+---
+title: "AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan?"
+date: 2026-12-15
+lastmod: 2026-12-15
+collapsible: true
+doc_id: "blog-post"
+schema_type: "BlogPosting"
+description: "Why 49% of corporate AI budgets are still over plan despite an 84% drop in per-token prices: prompt caching (29x), senior rework (8.6x), and verbosity (4.3x) outweigh rate cards (2.6x). Includes full video, 24 PykCharts visuals, and 46 primary citations."
+url: "/ritvvij-parrikh/blogs/ai-usage-prices-fell-84-percent/"
+keywords:
+  - "enterprise AI budget overrun 2026"
+  - "AI token price drop 84 percent"
+  - "cost per verified outcome vs cost per token"
+  - "prompt cache hit rate AI spend"
+  - "agentic AI cost control"
+  - "PykCharts deterministic video charts"
+  - "Cerebro deep research"
+faqs:
+  - q: "Why are half of corporate AI budgets still over plan after an 84% drop in token prices?"
+    a: "Per-token list price is only a small fraction of total operating cost. Across 46 primary sources, prompt-cache hit rates (29x swing), senior human rework wages (8.6x), and output verbosity (4.3x) move real enterprise AI spend far more than the rate card (2.6x)."
+  - q: "What is the difference between cost per token and cost per verified outcome?"
+    a: "Cost per token measures raw API sticker price. Cost per verified outcome measures the full cost to ship a correct result, including retries, verbose output tokens, cache misses, and senior engineering or legal review hours spent fixing subtle errors."
+  - q: "Which operational levers cut enterprise AI bills the most?"
+    a: "Pinning prompt caches, auditing agent harness setup before swapping models, capping verbose output and default maximum-effort modes, enforcing hard spend caps, and splitting verifiable routine work from unverified high-stakes work."
+  - q: "Why can switching to a cheap model or third-party router backfire?"
+    a: "Unvetted third-party routers add latency, opacity, and Zero Data Retention risks, while cheap models on unverified judgment tasks can trigger hours of senior payroll rework that erase any token savings."
+  - q: "How was this video researched and visualized?"
+    a: "The script was researched across 46 primary reporting, benchmark, and disclosure sources using Cerebro, and all 24 animated charts, maps, and diagrams were compiled deterministically using PykCharts."
+---
+
+<p class="doc-lead">Published December 15, 2026. Researched with <a href="/projects/cerebro/">Cerebro</a> and visualized with <a href="/projects/pykcharts/">PykCharts</a>.</p>
+
+<figure class="doc-figure">
+  <blockquote class="twitter-tweet" data-media-max-width="960">
+    <p lang="en" dir="ltr">AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan? <a href="https://x.com/ritvvijparrikh/status/2132677991658619209">Watch on X</a></p>
+    - Ritvvij Parrikh (@ritvvijparrikh) <a href="https://twitter.com/ritvvijparrikh/status/2132677991658619209">December 15, 2026</a>
+  </blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <figcaption>AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan? (<a href="https://x.com/ritvvijparrikh/status/2132677991658619209" target="_blank" rel="noopener noreferrer">Watch on X</a>)</figcaption>
+</figure>
+
+<p>Headlines say ultra-cheap open-weight models slashed average token prices by 84%. Yet enterprise telemetry tells a different story: closed frontier models still capture the majority of dollars, and nearly half of CIOs are blowing past their AI budgets anyway.</p>
+
+<p>The gap comes down to confusing <strong>cost per token</strong> with <strong>cost per verified outcome</strong>. Prompt-cache hit rates, output verbosity, harness design, senior engineering rework, and third-party routing risks move real operating costs far more than list price.</p>
+
+<h2 id="key-takeaways">Key Takeaways</h2>
+<ul>
+  <li><strong>The 84% price-drop paradox:</strong> Average paid token usage on OpenRouter fell 84% in 2026 ($0.88 to $0.14 per million tokens), yet 49% of surveyed CIOs report AI spending is running above their approved plan and only 6% are proving measurable ROI.</li>
+  <li><strong>Rate cards are the smallest lever:</strong> Across real enterprise telemetry, prompt caching (29x), senior human rework (8.6x), and verbose replies (4.3x) each swing total cost far more than the model rate card (2.6x).</li>
+  <li><strong>Setup beats model swaps:</strong> Across 85,000 ShellBench runs, agent harness and workspace setup moved real-world performance more than switching models, while mid-tier models at $0.19/run reached near-parity with $1.00 frontier runs.</li>
+  <li><strong>Split workloads into two buckets:</strong> Route verifiable routine tasks (where automated tests catch errors) to fast cached models, and reserve frontier reliability for unverified or regulated judgment work where one mistake burns senior payroll.</li>
+  <li><strong>Guardrails before shortcuts:</strong> Enforce hard spend caps, pin prompt caches, disable default maximum-effort modes, and verify Zero Data Retention before routing sensitive prompts through third-party intermediaries.</li>
+</ul>
+
+<h2 id="chapters">How <a href="/projects/pykcharts/">PykCharts</a> Generated 24 Charts for This Video</h2>
+
+<style>
+  .pykcharts-collage {
+    width: min(76vw, 1280px);
+    max-width: calc(100vw - 2rem);
+    margin: 1.5rem 0 2.5rem 50%;
+    transform: translateX(-50%);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    padding: 8px;
+    background: #f5f5f4;
+    border: 1px solid #e5e5e4;
+    border-radius: 10px;
+    box-sizing: border-box;
+  }
+  .pykcharts-collage a {
+    display: block;
+    overflow: hidden;
+    border-radius: 5px;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    background: #ffffff;
+    line-height: 0;
+  }
+  .pykcharts-collage img {
+    width: 100%;
+    height: auto;
+    max-width: 100% !important;
+    max-height: none !important;
+    display: block;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+  @media (max-width: 900px) {
+    .pykcharts-collage {
+      width: 100%;
+      margin-left: 0;
+      transform: none;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      padding: 6px;
+    }
+  }
+</style>
+
+<div class="pykcharts-collage" aria-label="Collage of all 24 charts generated by PykCharts for this video">
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-01-b1-st2-price-cliff.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-01-b1-st2-price-cliff.jpg" alt="Chart 01: 84% OpenRouter token price drop" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-02-b1-st4-cio-waffle.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-02-b1-st4-cio-waffle.jpg" alt="Chart 02: 49% of CIOs over AI budget" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-03-b1-st5-split-map.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-03-b1-st5-split-map.jpg" alt="Chart 03: Global token volume versus spend map" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-04-b2-st1-ramp-bars.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-04-b2-st1-ramp-bars.jpg" alt="Chart 04: Enterprise spend concentration" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-05-b2-st2-seat-shockwave.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-05-b2-st2-seat-shockwave.jpg" alt="Chart 05: Per-seat spend shockwave" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-06-b2-st4-bookmark-seed.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-06-b2-st4-bookmark-seed.jpg" alt="Chart 06: Agent context bookmark folder" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-07-b3-st2-dollars-flip.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-07-b3-st2-dollars-flip.jpg" alt="Chart 07: Token volume versus enterprise dollars" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-08-b4-st1-rate-cards.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-08-b4-st1-rate-cards.jpg" alt="Chart 08: Identical rate cards diverging" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-09-b4-st2-verbosity-race.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-09-b4-st2-verbosity-race.jpg" alt="Chart 09: Output verbosity token race" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-10-b4-st3-workspace-scatter.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-10-b4-st3-workspace-scatter.jpg" alt="Chart 10: ShellBench 85,000-run scatter matrix" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-11-b5-st2-asana-waterfall.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-11-b5-st2-asana-waterfall.jpg" alt="Chart 11: Asana 76x cost reduction waterfall" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-12-b5-st3-sarvam-audit.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-12-b5-st3-sarvam-audit.jpg" alt="Chart 12: Silent prompt-cache miss audit" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-13-b6-st1-canva-floorplan.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-13-b6-st1-canva-floorplan.jpg" alt="Chart 13: Compute infrastructure load map" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-14-b6-st3-epoch-deflation.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-14-b6-st3-epoch-deflation.jpg" alt="Chart 14: Epoch AI cost deflation curve" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-15-b7-st1-pnl-tear.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-15-b7-st1-pnl-tear.jpg" alt="Chart 15: Cloud bill versus senior payroll P&amp;L split" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-16-b7-st2-metr-rework.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-16-b7-st2-metr-rework.jpg" alt="Chart 16: Human code rework ledger" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-17-b8-st1-two-way-split.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-17-b8-st1-two-way-split.jpg" alt="Chart 17: Verifiable versus unverified workflow split" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-18-b8-st2-legalon-cube.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-18-b8-st2-legalon-cube.jpg" alt="Chart 18: LegalOn layered cost strata cube" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-19-b8-st4-starting-audit.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-19-b8-st4-starting-audit.jpg" alt="Chart 19: Operational cost-control breakers" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-20-b9-st1-unsealed-envelope.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-20-b9-st1-unsealed-envelope.jpg" alt="Chart 20: Unsealed envelope data retention flow" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-21-b9-st2-router-trace.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-21-b9-st2-router-trace.jpg" alt="Chart 21: Third-party router packet trace" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-22-b9-st3-weekend-burn.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-22-b9-st3-weekend-burn.jpg" alt="Chart 22: Runaway weekend API burn terminal" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-23-b10-st2a-callback.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-23-b10-st2a-callback.jpg" alt="Chart 23: 84% price drop versus 6% ROI callback" loading="lazy"></a>
+  <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-24-b10-st2b-summary-table.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-24-b10-st2b-summary-table.jpg" alt="Chart 24: Ranked cost-lever summary table" loading="lazy"></a>
+</div>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<h3 id="faq-why-over-budget">Why are half of corporate AI budgets still over plan after an 84% drop in token prices?</h3>
+<p>Per-token list price is only a small fraction of total operating cost. Prompt-cache hit rates (29x), senior human rework wages (8.6x), and output verbosity (4.3x) swing real enterprise AI spend far more than the model rate card (2.6x).</p>
+
+<h3 id="faq-cost-per-outcome">What is the difference between cost per token and cost per verified outcome?</h3>
+<p>Cost per token measures raw API sticker price. Cost per verified outcome measures the full cost to ship a correct result, including retries, verbose output tokens, silent cache misses, and senior engineering or legal review hours spent fixing subtle errors.</p>
+
+<h3 id="faq-cut-bills">Which operational levers cut enterprise AI bills the most?</h3>
+<p>Pin prompt caches, audit agent harness setup before swapping models, cap verbose output and default maximum-effort modes, enforce hard spend caps, and split verifiable routine tasks from unverified high-stakes work.</p>
+
+<h3 id="faq-shortcuts">Why can switching to a cheap model or third-party router backfire?</h3>
+<p>Unvetted third-party routers add latency, opacity, and Zero Data Retention risks, while cheap models on unverified judgment tasks can trigger hours of senior payroll rework that erase any token discount.</p>
+
+<h2 id="citations">How <a href="/projects/cerebro/">Cerebro</a> Did Deep Research</h2>
+<p>Every claim, figure, and case study in this script was researched with <a href="/projects/cerebro/">Cerebro</a> and anchored to the 46 primary reporting, research notes, and technical disclosures below:</p>
+
+<ol>
+  <li><strong>1Password Blog:</strong> <a href="https://1password.com/blog/scaling-security-reviews-agentic-pipeline" target="_blank" rel="noopener noreferrer">Scaling security reviews at 1Password: Adding an agentic pipeline stage (safely)</a></li>
+  <li><strong>a16z:</strong> <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">Charts of the Week: Agents Pay In Cache</a></li>
+  <li><strong>Amazon News:</strong> <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener noreferrer">New AWS research shows that AI systems are the fastest-growing target for threat actors</a></li>
+  <li><strong>Android Headlines:</strong> <a href="https://www.androidheadlines.com/2026/12/openai-enterprise-revenue-missed-targets-gpt-6-3-astra.html" target="_blank" rel="noopener noreferrer">OpenAI's Enterprise Revenue Missed Targets by 42% as GPT-6.2 Failed to Impress</a></li>
+  <li><strong>Artificial Analysis / explainx.ai:</strong> <a href="https://explainx.ai/blog/gpt-6-3-astra-vs-claude-fable-gemini-comparison-december-2026" target="_blank" rel="noopener noreferrer">GPT-6.3 vs Fable 5.2: 64 vs 65, ~4x Cheaper/Task</a></li>
+  <li><strong>Artificial Lawyer:</strong> <a href="https://www.artificiallawyer.com/2026/12/10/proof-that-ai-is-changing-how-inhouse-lawyers-work/" target="_blank" rel="noopener noreferrer">Proof That AI Is Changing How Inhouse Lawyers Work</a></li>
+  <li><strong>Big Technology:</strong> <a href="https://www.bigtechnology.com/p/the-big-technology-guide-to-ai-roi" target="_blank" rel="noopener noreferrer">The Big Technology Guide To: AI ROI</a></li>
+  <li><strong>Big Technology:</strong> <a href="https://www.bigtechnology.com/p/what-i-got-wrong-about-metas-muse" target="_blank" rel="noopener noreferrer">What I Got Wrong About Meta's Muse, And The Deeper Threat To Frontier AI</a></li>
+  <li><strong>Bitcoin Insider:</strong> <a href="https://www.bitcoininsider.org/article/trace-act-id-checks-download-chinese-open-weight-ai-models" target="_blank" rel="noopener noreferrer">A House Bill Would Require ID Checks to Download Some Chinese Open-Weight AI Models</a></li>
+  <li><strong>CIO:</strong> <a href="https://www.cio.com/article/4258615/who-gets-blamed-for-the-agent.html" target="_blank" rel="noopener noreferrer">Who gets blamed for the agent?</a></li>
+  <li><strong>City AM:</strong> <a href="https://www.cityam.com/deepseek-eyes-250bn-ipo-amid-ai-price-war/" target="_blank" rel="noopener noreferrer">Deepseek eyes $250bn IPO amid AI price war</a></li>
+  <li><strong>Creative Strategies:</strong> <a href="https://creativestrategies.com/research/ai-agents-need-new-processes-and-most-companies-havent-started-building-them/" target="_blank" rel="noopener noreferrer">AI Agents Need New Processes, and Most Companies Haven't Started Building Them</a></li>
+  <li><strong>Creative Strategies:</strong> <a href="https://creativestrategies.com/research/at-ignite-microsoft-made-ai-cost-control-the-product/" target="_blank" rel="noopener noreferrer">At Ignite, Microsoft Made AI Cost Control the Product</a></li>
+  <li><strong>DataFLOQ:</strong> <a href="https://datafloq.com/canvas-cora-arrived-five-weeks-after-a-restructuring-behind-it-a-bet-on-cheaper-ai/" target="_blank" rel="noopener noreferrer">Canva's Cora Arrived Five Weeks After a Restructuring: Behind It, a Bet on Cheaper AI</a></li>
+  <li><strong>Dealroom News:</strong> <a href="https://dealroom.co/news/181284-openai-missed-november-sales-targets-across-its-business-as-it-eyes-an-i/" target="_blank" rel="noopener noreferrer">OpenAI missed November sales targets across its business as it eyes an IPO in the first half of 2027</a></li>
+  <li><strong>Epoch AI:</strong> <a href="https://epochai.substack.com/p/how-fast-is-ai-getting-cheaper" target="_blank" rel="noopener noreferrer">AI is getting cheaper faster than any other transformative technology</a></li>
+  <li><strong>Epoch AI:</strong> <a href="https://epochai.substack.com/p/what-happens-if-ai-revenue-growth" target="_blank" rel="noopener noreferrer">What happens if AI revenue growth doesn't slow?</a></li>
+  <li><strong>Forbes Australia:</strong> <a href="https://www.forbes.com.au/news/entrepreneurs/bill-tai-canva-cora-ai-margins/" target="_blank" rel="noopener noreferrer">Why Canva built Cora: Inside Perkins, Obrecht and Adams' AI margin play</a></li>
+  <li><strong>Forrester:</strong> <a href="https://www.forrester.com/blogs/aws-reinvent-2026-taming-the-cost-of-agentic-ai/" target="_blank" rel="noopener noreferrer">AWS re:Invent 2026: Taming The Cost Of Agentic AI</a></li>
+  <li><strong>Google Antigravity Blog:</strong> <a href="https://antigravity.google/blog/autonomous-codebase-optimization-with-teamwork" target="_blank" rel="noopener noreferrer">Autonomous codebase optimization with Antigravity and Gemini</a></li>
+  <li><strong>HIT Consultant:</strong> <a href="https://hitconsultant.net/2026/12/11/stop-buying-medical-ai-start-buying-defined-clinical-capability-lorenzo-giuntini/" target="_blank" rel="noopener noreferrer">Stop Buying "Medical AI." Start Buying a Defined Clinical Capability.</a></li>
+  <li><strong>Jesse Felder (Bluesky):</strong> <a href="https://bsky.app/profile/jessefelder.com/post/3n4ibfkzmvs2j" target="_blank" rel="noopener noreferrer">GitHub, Jane Street, and OpenRouter enterprise spend shift note</a></li>
+  <li><strong>Key Context by Tae Kim:</strong> <a href="https://taekim.substack.com/p/an-interview-with-kari-briski-on" target="_blank" rel="noopener noreferrer">An Interview with Kari Briski on Nvidia's Open Model Strategy</a></li>
+  <li><strong>Latent Space:</strong> <a href="https://latent.space/p/decision-models-security/" target="_blank" rel="noopener noreferrer">Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double</a></li>
+  <li><strong>Lukasz Olejnik (Bluesky):</strong> <a href="https://bsky.app/profile/lukaszolejnik.bsky.social/post/3n2pzoespy22v" target="_blank" rel="noopener noreferrer">Note on compromised inference servers and replaced open-weight model</a></li>
+  <li><strong>Martin Alderson:</strong> <a href="https://martinalderson.com/posts/has-jevons-paradox-broken-down/" target="_blank" rel="noopener noreferrer">Has Jevons paradox broken down?</a></li>
+  <li><strong>Martin Alderson:</strong> <a href="https://martinalderson.com/posts/ai-margin-collapse-gathering-pace/" target="_blank" rel="noopener noreferrer">The AI margin collapse is gathering pace</a></li>
+  <li><strong>METR:</strong> <a href="https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/" target="_blank" rel="noopener noreferrer">Measuring AI Uplift on a Fixed Research Task</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/asana" target="_blank" rel="noopener noreferrer">Asana completed a years-long code migration in 2 weeks with Codex</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/asana-browser-agent" target="_blank" rel="noopener noreferrer">Asana cuts model costs 76x in browser tests with GPT-6.1 Sol</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/legalon-halves-codex-costs" target="_blank" rel="noopener noreferrer">LegalOn halves Codex costs while maintaining development speed</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/separating-signal-from-noise-coding-evaluations" target="_blank" rel="noopener noreferrer">Separating signal from noise in coding evaluations</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/the-demand-for-frontier-intelligence" target="_blank" rel="noopener noreferrer">The demand for frontier intelligence</a></li>
+  <li><strong>OpenAI:</strong> <a href="https://openai.com/index/why-we-no-longer-evaluate-swe-bench-verified" target="_blank" rel="noopener noreferrer">Why we no longer evaluate SWE-bench Verified</a></li>
+  <li><strong>OpenClaw Blog:</strong> <a href="https://openclaw.ai/blog/shellbench/" target="_blank" rel="noopener noreferrer">Introducing ShellBench, the benchmark for real-world tasks</a></li>
+  <li><strong>OpenClaw Blog:</strong> <a href="https://openclaw.ai/blog/shellbench-december-update/" target="_blank" rel="noopener noreferrer">ShellBench expands to 19 models across five agent harnesses</a></li>
+  <li><strong>Petri IT Knowledgebase:</strong> <a href="https://petri.com/ai-agent-guardrails-how-to-stop-an-agent-from-shipping-mistakes/" target="_blank" rel="noopener noreferrer">AI Agent Guardrails: How to Stop an Agent from Shipping Mistakes</a></li>
+  <li><strong>PocketGamer.biz:</strong> <a href="https://www.pocketgamer.biz/golden-lynx-maysalward-ai-value-pgc-jordan/" target="_blank" rel="noopener noreferrer">A design document in minutes, then hours of fixes: What two Jordanian studios learned about getting value from AI</a></li>
+  <li><strong>RuntimeWire Investigations:</strong> <a href="https://runtimewire.com/article/we-tested-the-lazarus-ai-backdoor-it-fired-32-out-of-32-times-2" target="_blank" rel="noopener noreferrer">Trojan horse AI models are here. We tested one.</a></li>
+  <li><strong>Sarvam AI Blog:</strong> <a href="https://www.sarvam.ai/blogs/sarvam-token-factory/" target="_blank" rel="noopener noreferrer">Introducing Sarvam Token Factory</a></li>
+  <li><strong>Startup Daily:</strong> <a href="https://www.startupdaily.net/topic/artificial-intelligence-machine-learning/canva-releases-cora-one-ai-agent-to-rule-them-all-on-the-design-platform/" target="_blank" rel="noopener noreferrer">Canva releases Cora, one AI agent to rule them all on the design platform</a></li>
+  <li><strong>Tech Times:</strong> <a href="https://www.techtimes.com/articles/332503/20261211/china-mobile-pitches-moma-ai-router-one-summit-japan-savings-claims-are-self-reported.htm" target="_blank" rel="noopener noreferrer">China Mobile Pitches MoMA AI Router at ONE Summit Japan; Savings Claims Are Self-Reported</a></li>
+  <li><strong>Techstrong.ai:</strong> <a href="https://techstrong.ai/articles/low-cost-chinese-ai-models-challenge-openai-and-anthropic-as-enterprise-usage-shifts/" target="_blank" rel="noopener noreferrer">Low-Cost Chinese AI Models Challenge OpenAI and Anthropic as Enterprise Usage Shifts</a></li>
+  <li><strong>The Decoder:</strong> <a href="https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/" target="_blank" rel="noopener noreferrer">OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode</a></li>
+  <li><strong>Together.ai:</strong> <a href="https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026" target="_blank" rel="noopener noreferrer">Security event: Prompt leakage for requests in June and July of 2026</a></li>
+  <li><strong>Vals AI Blog:</strong> <a href="https://www.vals.ai/blogs/gpt-6-3-astra-evaluation" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra tops the Vals Index. How should you use it?</a></li>
+</ol>
