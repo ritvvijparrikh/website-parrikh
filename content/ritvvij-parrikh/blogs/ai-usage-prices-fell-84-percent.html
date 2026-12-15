@@ -31,36 +31,36 @@ faqs:
 
 <p class="doc-lead">Published December 15, 2026. Researched with <a href="/projects/cerebro/">Cerebro</a> and visualized with <a href="/projects/pykcharts/">PykCharts</a>.</p>
 
-<figure class="doc-figure">
-  <blockquote class="twitter-tweet" data-media-max-width="960">
+<figure class="doc-figure video-wide">
+  <blockquote class="twitter-tweet" data-width="1280" data-media-max-width="1280">
     <p lang="en" dir="ltr">AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan? <a href="https://x.com/ritvvijparrikh/status/2132677991658619209">Watch on X</a></p>
     - Ritvvij Parrikh (@ritvvijparrikh) <a href="https://twitter.com/ritvvijparrikh/status/2132677991658619209">December 15, 2026</a>
   </blockquote>
   <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
-  <figcaption>AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan? (<a href="https://x.com/ritvvijparrikh/status/2132677991658619209" target="_blank" rel="noopener noreferrer">Watch on X</a>)</figcaption>
 </figure>
 
-<p>Headlines say ultra-cheap open-weight models slashed average token prices by 84%. Yet enterprise telemetry tells a different story: closed frontier models still capture the majority of dollars, and nearly half of CIOs are blowing past their AI budgets anyway.</p>
+<h2 id="how-it-was-made">How it was made</h2>
 
-<p>The gap comes down to confusing <strong>cost per token</strong> with <strong>cost per verified outcome</strong>. Prompt-cache hit rates, output verbosity, harness design, senior engineering rework, and third-party routing risks move real operating costs far more than list price.</p>
-
-<h2 id="key-takeaways">Key Takeaways</h2>
-<ul>
-  <li><strong>The 84% price-drop paradox:</strong> Average paid token usage on OpenRouter fell 84% in 2026 ($0.88 to $0.14 per million tokens), yet 49% of surveyed CIOs report AI spending is running above their approved plan and only 6% are proving measurable ROI.</li>
-  <li><strong>Rate cards are the smallest lever:</strong> Across real enterprise telemetry, prompt caching (29x), senior human rework (8.6x), and verbose replies (4.3x) each swing total cost far more than the model rate card (2.6x).</li>
-  <li><strong>Setup beats model swaps:</strong> Across 85,000 ShellBench runs, agent harness and workspace setup moved real-world performance more than switching models, while mid-tier models at $0.19/run reached near-parity with $1.00 frontier runs.</li>
-  <li><strong>Split workloads into two buckets:</strong> Route verifiable routine tasks (where automated tests catch errors) to fast cached models, and reserve frontier reliability for unverified or regulated judgment work where one mistake burns senior payroll.</li>
-  <li><strong>Guardrails before shortcuts:</strong> Enforce hard spend caps, pin prompt caches, disable default maximum-effort modes, and verify Zero Data Retention before routing sensitive prompts through third-party intermediaries.</li>
-</ul>
-
-<h2 id="chapters">How <a href="/projects/pykcharts/">PykCharts</a> Generated 24 Charts for This Video</h2>
+<h3 id="chapters">Visuals by <a href="/projects/pykcharts/">PykCharts</a></h3>
 
 <style>
+  .video-wide {
+    width: 100%;
+    max-width: 100%;
+    margin: 1.5rem 0 2.5rem;
+    box-sizing: border-box;
+  }
+  .video-wide .twitter-tweet,
+  .video-wide .twitter-tweet-rendered,
+  .video-wide iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
   .pykcharts-collage {
-    width: min(76vw, 1280px);
-    max-width: calc(100vw - 2rem);
-    margin: 1.5rem 0 2.5rem 50%;
-    transform: translateX(-50%);
+    width: 100%;
+    max-width: 100%;
+    margin: 1.5rem 0 2.5rem;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 8px;
@@ -69,6 +69,15 @@ faqs:
     border: 1px solid #e5e5e4;
     border-radius: 10px;
     box-sizing: border-box;
+  }
+  @media (min-width: 1200px) {
+    .video-wide,
+    .pykcharts-collage {
+      width: min(76vw, 1280px);
+      max-width: calc(100vw - 3rem);
+      margin-left: 50%;
+      transform: translateX(-50%);
+    }
   }
   .pykcharts-collage a {
     display: block;
@@ -87,14 +96,27 @@ faqs:
     aspect-ratio: 16 / 9;
     object-fit: cover;
   }
-  @media (max-width: 900px) {
+  .citations-list {
+    padding-left: 1.25rem;
+  }
+  .citations-list li {
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 1024px) {
     .pykcharts-collage {
-      width: 100%;
-      margin-left: 0;
-      transform: none;
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  @media (max-width: 640px) {
+    .pykcharts-collage {
       grid-template-columns: repeat(2, 1fr);
       gap: 6px;
       padding: 6px;
+    }
+  }
+  @media (max-width: 380px) {
+    .pykcharts-collage {
+      grid-template-columns: 1fr;
     }
   }
 </style>
@@ -126,24 +148,10 @@ faqs:
   <a href="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/chart-24-b10-st2b-summary-table.jpg" target="_blank" rel="noopener noreferrer"><img src="/ritvvij-parrikh/blogs/assets/ai-usage-prices-fell-84-percent/charts/thumbs/chart-24-b10-st2b-summary-table.webp" alt="Chart 24: Ranked cost-lever summary table" width="640" height="360" loading="lazy" decoding="async"></a>
 </div>
 
-<h2 id="faq">Frequently Asked Questions</h2>
-
-<h3 id="faq-why-over-budget">Why are half of corporate AI budgets still over plan after an 84% drop in token prices?</h3>
-<p>Per-token list price is only a small fraction of total operating cost. Prompt-cache hit rates (29x), senior human rework wages (8.6x), and output verbosity (4.3x) swing real enterprise AI spend far more than the model rate card (2.6x).</p>
-
-<h3 id="faq-cost-per-outcome">What is the difference between cost per token and cost per verified outcome?</h3>
-<p>Cost per token measures raw API sticker price. Cost per verified outcome measures the full cost to ship a correct result, including retries, verbose output tokens, silent cache misses, and senior engineering or legal review hours spent fixing subtle errors.</p>
-
-<h3 id="faq-cut-bills">Which operational levers cut enterprise AI bills the most?</h3>
-<p>Pin prompt caches, audit agent harness setup before swapping models, cap verbose output and default maximum-effort modes, enforce hard spend caps, and split verifiable routine tasks from unverified high-stakes work.</p>
-
-<h3 id="faq-shortcuts">Why can switching to a cheap model or third-party router backfire?</h3>
-<p>Unvetted third-party routers add latency, opacity, and Zero Data Retention risks, while cheap models on unverified judgment tasks can trigger hours of senior payroll rework that erase any token discount.</p>
-
-<h2 id="citations">How <a href="/projects/cerebro/">Cerebro</a> Did Deep Research</h2>
+<h3 id="citations">Citations by <a href="/projects/cerebro/">Cerebro</a></h3>
 <p>Every claim, figure, and case study in this script was researched with <a href="/projects/cerebro/">Cerebro</a> and anchored to the 46 primary reporting, research notes, and technical disclosures below:</p>
 
-<ol>
+<ol class="citations-list">
   <li><strong>1Password Blog:</strong> <a href="https://1password.com/blog/scaling-security-reviews-agentic-pipeline" target="_blank" rel="noopener noreferrer">Scaling security reviews at 1Password: Adding an agentic pipeline stage (safely)</a></li>
   <li><strong>a16z:</strong> <a href="https://www.a16z.news/p/charts-of-the-week-agents-take-cache" target="_blank" rel="noopener noreferrer">Charts of the Week: Agents Pay In Cache</a></li>
   <li><strong>Amazon News:</strong> <a href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence" target="_blank" rel="noopener noreferrer">New AWS research shows that AI systems are the fastest-growing target for threat actors</a></li>
@@ -191,3 +199,31 @@ faqs:
   <li><strong>Together.ai:</strong> <a href="https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026" target="_blank" rel="noopener noreferrer">Security event: Prompt leakage for requests in June and July of 2026</a></li>
   <li><strong>Vals AI Blog:</strong> <a href="https://www.vals.ai/blogs/gpt-6-3-astra-evaluation" target="_blank" rel="noopener noreferrer">GPT-6.3 Astra tops the Vals Index. How should you use it?</a></li>
 </ol>
+
+<h2 id="summary">Summary</h2>
+<p>Headlines say ultra-cheap open-weight models slashed average token prices by 84%. Yet enterprise telemetry tells a different story: closed frontier models still capture the majority of dollars, and nearly half of CIOs are blowing past their AI budgets anyway.</p>
+
+<p>The gap comes down to confusing <strong>cost per token</strong> with <strong>cost per verified outcome</strong>. Prompt-cache hit rates, output verbosity, harness design, senior engineering rework, and third-party routing risks move real operating costs far more than list price.</p>
+
+<h2 id="key-takeaways">Key Takeaways</h2>
+<ul>
+  <li><strong>The 84% price-drop paradox:</strong> Average paid token usage on OpenRouter fell 84% in 2026 ($0.88 to $0.14 per million tokens), yet 49% of surveyed CIOs report AI spending is running above their approved plan and only 6% are proving measurable ROI.</li>
+  <li><strong>Rate cards are the smallest lever:</strong> Across real enterprise telemetry, prompt caching (29x), senior human rework (8.6x), and verbose replies (4.3x) each swing total cost far more than the model rate card (2.6x).</li>
+  <li><strong>Setup beats model swaps:</strong> Across 85,000 ShellBench runs, agent harness and workspace setup moved real-world performance more than switching models, while mid-tier models at $0.19/run reached near-parity with $1.00 frontier runs.</li>
+  <li><strong>Split workloads into two buckets:</strong> Route verifiable routine tasks (where automated tests catch errors) to fast cached models, and reserve frontier reliability for unverified or regulated judgment work where one mistake burns senior payroll.</li>
+  <li><strong>Guardrails before shortcuts:</strong> Enforce hard spend caps, pin prompt caches, disable default maximum-effort modes, and verify Zero Data Retention before routing sensitive prompts through third-party intermediaries.</li>
+</ul>
+
+<h2 id="faq">Frequently Asked Questions</h2>
+
+<h3 id="faq-why-over-budget">Why are half of corporate AI budgets still over plan after an 84% drop in token prices?</h3>
+<p>Per-token list price is only a small fraction of total operating cost. Prompt-cache hit rates (29x), senior human rework wages (8.6x), and output verbosity (4.3x) swing real enterprise AI spend far more than the model rate card (2.6x).</p>
+
+<h3 id="faq-cost-per-outcome">What is the difference between cost per token and cost per verified outcome?</h3>
+<p>Cost per token measures raw API sticker price. Cost per verified outcome measures the full cost to ship a correct result, including retries, verbose output tokens, silent cache misses, and senior engineering or legal review hours spent fixing subtle errors.</p>
+
+<h3 id="faq-cut-bills">Which operational levers cut enterprise AI bills the most?</h3>
+<p>Pin prompt caches, audit agent harness setup before swapping models, cap verbose output and default maximum-effort modes, enforce hard spend caps, and split verifiable routine tasks from unverified high-stakes work.</p>
+
+<h3 id="faq-shortcuts">Why can switching to a cheap model or third-party router backfire?</h3>
+<p>Unvetted third-party routers add latency, opacity, and Zero Data Retention risks, while cheap models on unverified judgment tasks can trigger hours of senior payroll rework that erase any token discount.</p>
