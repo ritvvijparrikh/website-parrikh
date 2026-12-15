@@ -7,12 +7,26 @@
 ## Author
 - **Name:** {{ .Site.Params.author }}
 - **Profile:** {{ "ritvvij-parrikh/" | absURL }}
+- **Changelog (Visual Weekly Grid):** {{ "ritvvij-parrikh/changelog/" | absURL }}
+- **Changelog (Plain-Text Agent Ledger):** {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 - **CV:** {{ "ritvvij-parrikh/cv/" | absURL }}
 - **All Projects:** {{ "projects/" | absURL }}
 - **All Blogs:** {{ "ritvvij-parrikh/blogs/" | absURL }}
 - **X:** https://x.com/ritvvijparrikh
 - **LinkedIn:** https://www.linkedin.com/in/ritvvijparrikh/
 - **Instagram:** https://www.instagram.com/ritvvijparrikh_/
+{{- with index hugo.Data "what-when" }}
+{{- with .cadence }}
+
+## Shipping Cadence & Proof of Consistency
+- **Summary:** {{ .summary_sentence }}
+- **Current Daily Streak:** {{ .streaks.current_daily }} consecutive days ({{ .streaks.longest_daily_start }} to {{ .streaks.longest_daily_end }})
+- **Last 30 Days:** {{ .rolling.last_30d.active_days }} of 30 days active ({{ .rolling.last_30d.entries }} shipped updates)
+- **Last 45 Days:** {{ .rolling.last_45d.active_days }} of 45 days active ({{ .rolling.last_45d.entries }} updates; launched {{ delimit .rolling.last_45d.projects_launched ", " }})
+- **Multi-Year Track Record:** {{ .total_entries }} public entries across {{ .active_weeks }} weeks and {{ .years_active }} consecutive years ({{ .span_start }} to {{ .span_end }})
+- **Full Verified Ledger:** {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
+{{- end }}
+{{- end }}
 
 ## Projects
 

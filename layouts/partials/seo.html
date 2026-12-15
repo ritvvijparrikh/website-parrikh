@@ -55,7 +55,14 @@
 {{- end }}
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
 {{- end }}
-{{- $ogImage := (.Params.image | default .Params.logo | default "/images/home-desk.jpg") | absURL -}}
+{{- $ogImagePath := .Params.image -}}
+{{- if not $ogImagePath -}}
+  {{- $imgMatches := findRESubmatch `<img[^>]+src=["']([^"']+)["']` .RawContent 1 -}}
+  {{- if $imgMatches -}}
+    {{- $ogImagePath = index (index $imgMatches 0) 1 -}}
+  {{- end -}}
+{{- end -}}
+{{- $ogImage := ($ogImagePath | default .Params.logo | default "/images/home-desk.jpg") | absURL -}}
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:image:alt" content="{{ $title }}">
 
@@ -76,6 +83,11 @@
 <!-- Feeds & GEO (AI Agent Discovery) -->
 {{- with .Site.Home.OutputFormats.Get "RSS" }}
 <link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }} RSS" href="{{ .Permalink }}">
+{{- end }}
+{{- with .OutputFormats.Get "LLMS" }}
+{{- if not $.IsHome }}
+<link rel="alternate" type="text/plain" title="{{ $.Title }} (Plain Text for AI Agents)" href="{{ .Permalink }}">
+{{- end }}
 {{- end }}
 {{- with .Site.Home.OutputFormats.Get "LLMS" }}
 <link rel="alternate" type="text/plain" title="LLMs.txt (AI Agent Index)" href="{{ .Permalink }}">

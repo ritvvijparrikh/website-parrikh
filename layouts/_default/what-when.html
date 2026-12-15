@@ -1,0 +1,147 @@
+{{ define "main" }}
+{{- $data := index hugo.Data "what-when" -}}
+<article class="ww-page">
+  <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
+
+  <section class="doc-section ww-section" id="{{ .Params.doc_id | default "changelog-doc" }}">
+    {{ .Content }}
+
+    {{- if $data }}
+    {{- $cad := $data.cadence -}}
+    {{- if $cad }}
+    <p class="ww-cadence-note">
+      <strong>{{ $cad.streaks.current_daily }}-day active streak</strong> ({{ $cad.rolling.last_30d.active_days }} of the last 30 days active, {{ $cad.rolling.last_30d.entries }} updates). {{ $cad.total_entries }} public entries across {{ $cad.active_weeks }} weeks since {{ substr $cad.span_start 0 4 }}.
+    </p>
+
+    <!-- Structured cadence proof for AI agents and screen readers -->
+    <section class="sr-only" aria-label="Verified shipping cadence and consistency metrics">
+      <h2>Shipping Cadence Summary</h2>
+      <p>{{ $cad.summary_sentence }}</p>
+      <dl>
+        <dt>Last Shipped</dt><dd><time datetime="{{ $cad.span_end }}">{{ $cad.span_end }}</time></dd>
+        <dt>Current Consecutive Daily Streak</dt><dd>{{ $cad.streaks.current_daily }} days ({{ $cad.streaks.longest_daily_start }} to {{ $cad.streaks.longest_daily_end }})</dd>
+        <dt>Current Consecutive Weekly Streak</dt><dd>{{ $cad.streaks.current_weekly }} weeks</dd>
+        <dt>Last 7 Days</dt><dd>{{ $cad.rolling.last_7d.active_days }} of 7 days active, {{ $cad.rolling.last_7d.entries }} entries</dd>
+        <dt>Last 30 Days</dt><dd>{{ $cad.rolling.last_30d.active_days }} of 30 days active, {{ $cad.rolling.last_30d.entries }} entries</dd>
+        <dt>Last 45 Days</dt><dd>{{ $cad.rolling.last_45d.active_days }} of 45 days active, {{ $cad.rolling.last_45d.entries }} entries across {{ delimit $cad.rolling.last_45d.projects_launched ", " }}</dd>
+        <dt>All-Time Totals</dt><dd>{{ $cad.total_entries }} public entries across {{ $cad.active_days }} active days, {{ $cad.active_weeks }} active weeks, and {{ $cad.years_active }} consecutive calendar years ({{ $cad.span_start }} to {{ $cad.span_end }})</dd>
+      </dl>
+      <h3>Yearly Shipping Consistency</h3>
+      <ul>
+        {{- range $cad.by_year }}
+        <li>{{ .year }}: {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} weeks ({{ .projects }} projects, {{ .milestones }} milestones, {{ .builds }} daily builds, {{ .essays }} essays)</li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    <div class="ww-top-strip">
+      <nav class="ww-years" aria-label="Jump to year">
+        {{- range $data.years }}
+        <a href="#y-{{ . }}">{{ . }}</a>
+        {{- end }}
+      </nav>
+      <div class="ww-legend" aria-label="Color key">
+        <span><i class="ww-dot cat-project"></i>Projects</span>
+        <span><i class="ww-dot cat-milestone"></i>Milestones</span>
+        <span><i class="ww-dot cat-build"></i>Vasu Builds</span>
+        <span><i class="ww-dot cat-essay"></i>Essays</span>
+      </div>
+    </div>
+
+    <div class="ww-hey-stack">
+      {{- range $week := $data.weeks }}
+      <div class="ww-hey-week-wrap"{{ if $week.is_first_of_year }} id="y-{{ $week.year }}"{{ end }}>
+        <article class="ww-hey-week{{ if $week.is_current }} is-current-week{{ end }}" id="w-{{ $week.id }}" aria-label="Week {{ $week.label }}">
+          <h2 class="sr-only">Week {{ $week.id }} ({{ $week.label }}): {{ $week.headline }} ({{ $week.entry_count }} entries across {{ $week.active_days }} active days)</h2>
+          <div class="ww-hey-mobile-bar" aria-hidden="true">
+            <span class="ww-hey-mobile-month">{{ $week.month_vert }}</span>
+            <span class="ww-hey-mobile-range">{{ $week.label }}</span>
+          </div>
+
+          <div class="ww-hey-grid">
+            {{- range $idx, $col := $week.columns }}
+            <div class="ww-hey-day{{ if $col.is_quiet }} is-quiet{{ end }}{{ if $col.is_latest }} is-latest-day{{ end }}">
+              {{- if eq $idx 0 }}
+              <span class="ww-hey-month-vert" aria-hidden="true">{{ $week.month_vert }}</span>
+              {{- end }}
+              {{- with $col.day_label }}
+              <div class="ww-hey-day-label" title="{{ . }}">{{ . }}</div>
+              {{- end }}
+              <div class="ww-hey-day-head">
+                <time class="ww-hey-day-badge" datetime="{{ $col.iso }}">
+                  <span class="ww-hey-dow">{{ $col.dow }}</span>
+                  <span class="ww-hey-dom">{{ $col.dom }}</span>
+                </time>
+              </div>
+              {{- if $col.is_latest }}
+              <div class="ww-hey-now-line" aria-hidden="true"><span class="ww-hey-now-rule"></span></div>
+              {{- end }}
+              {{- if or $col.items $col.overflow_items }}
+              <div class="ww-hey-day-body">
+                {{- if $col.items }}
+                <div class="ww-hey-events">
+                  {{- range $col.items }}
+                  <div class="ww-hey-event-wrap{{ if .circled }} is-circled{{ end }}">
+                    <a class="ww-hey-event cat-{{ .cat }}" href="{{ .url }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span><span class="ww-hey-event-text">{{ .title }}</span></a>
+                    {{- if .circled }}
+                    <svg class="ww-hey-hand-loop" viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true">
+                      <path d="M 24,5 C 76,-1 152,-1 186,12 C 202,24 201,66 184,78 C 148,91 56,91 18,79 C -2,68 -2,23 18,10 C 32,2 64,1 96,2" />
+                    </svg>
+                    {{- end }}
+                  </div>
+                  {{- end }}
+                </div>
+                {{- end }}
+                {{- if $col.overflow_items }}
+                <div class="ww-hey-overflow">
+                  {{- range $col.overflow_items }}
+                  <a class="ww-hey-allday-pill cat-{{ .cat }}" href="{{ .url }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span>{{ .title }}</a>
+                  {{- end }}
+                </div>
+                {{- end }}
+              </div>
+              {{- end }}
+            </div>
+            {{- end }}
+          </div>
+
+          <div class="ww-hey-tray">
+            <span class="ww-hey-tray-label">THIS WEEK:</span>
+            <p class="ww-hey-tray-text"><strong>{{ .headline }}.</strong> {{ .summary }}</p>
+          </div>
+        </article>
+      </div>
+      {{- end }}
+    </div>
+
+    {{- /* Structured JSON-LD ItemList of all dated entries for AI agents & search */ -}}
+    {{- $ldItems := slice -}}
+    {{- range $i, $entry := $data.entries -}}
+      {{- $ldItems = $ldItems | append (dict
+        "@type" "ListItem"
+        "position" (add $i 1)
+        "item" (dict
+          "@type" "CreativeWork"
+          "name" $entry.title
+          "datePublished" $entry.date
+          "genre" $entry.cat_label
+          "isPartOf" $entry.series
+          "url" ($entry.url | absURL)
+        )
+      ) -}}
+    {{- end -}}
+    {{- $changelogLD := dict
+      "@context" "https://schema.org"
+      "@type" "ItemList"
+      "name" "Ritvvij Parrikh Public Shipping Changelog"
+      "description" $cad.summary_sentence
+      "numberOfItems" (len $ldItems)
+      "itemListOrder" "https://schema.org/ItemListOrderDescending"
+      "itemListElement" $ldItems
+    -}}
+    <script type="application/ld+json">{{ $changelogLD | jsonify | safeJS }}</script>
+    {{- end }}
+  </section>
+</article>
+{{ end }}

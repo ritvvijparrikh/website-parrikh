@@ -18,6 +18,9 @@
   {{- if .Params.read_n_cut_demo }}
   <link rel="stylesheet" type="text/css" href="/style/read-n-cut-demo.css">
   {{- end }}
+  {{- if .Params.what_when_timeline }}
+  <link rel="stylesheet" type="text/css" href="/style/what-when.css">
+  {{- end }}
   {{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
   {{- if and .Params.collapsible (not $isEssay) }}
   <script src="/scripts/collapsible-headings.js" defer></script>

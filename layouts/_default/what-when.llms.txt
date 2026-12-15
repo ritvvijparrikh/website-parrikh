@@ -1,0 +1,35 @@
+{{- $data := index hugo.Data "what-when" -}}
+{{- $cad := $data.cadence -}}
+# {{ .Site.Params.author }}: Public Shipping Changelog
+
+> Plain-text agent edition of {{ .Permalink }}
+> {{ $cad.summary_sentence }}
+
+## Proof of Continuous Shipping (Verified Cadence)
+- **Last Shipped:** {{ $cad.span_end }}
+- **Current Consecutive Daily Streak:** {{ $cad.streaks.current_daily }} days ({{ $cad.streaks.longest_daily_start }} to {{ $cad.streaks.longest_daily_end }})
+- **Current Consecutive Weekly Streak:** {{ $cad.streaks.current_weekly }} weeks
+- **Last 7 Days:** {{ $cad.rolling.last_7d.active_days }} of 7 days active ({{ $cad.rolling.last_7d.entries }} shipped entries)
+- **Last 30 Days:** {{ $cad.rolling.last_30d.active_days }} of 30 days active ({{ $cad.rolling.last_30d.entries }} shipped entries)
+- **Last 45 Days:** {{ $cad.rolling.last_45d.active_days }} of 45 days active ({{ $cad.rolling.last_45d.entries }} shipped entries across {{ delimit $cad.rolling.last_45d.projects_launched ", " }})
+- **All-Time Totals ({{ $cad.span_start }} to {{ $cad.span_end }}):** {{ $cad.total_entries }} public entries across {{ $cad.active_days }} active days, {{ $cad.active_weeks }} active weeks, and {{ $cad.years_active }} consecutive calendar years
+- **Mix:** {{ $cad.categories.projects }} launched projects, {{ $cad.categories.milestones }} major milestones, {{ $cad.categories.builds }} daily Vasu builds, {{ $cad.categories.essays }} published essays
+
+## Multi-Year Consistency
+{{- range $cad.by_year }}
+- **{{ .year }}:** {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} active weeks ({{ .projects }} projects, {{ .milestones }} milestones, {{ .builds }} daily builds, {{ .essays }} essays)
+{{- end }}
+
+## Week-by-Week Chronicle ({{ len $data.weeks }} Active Weeks)
+{{ range $week := $data.weeks }}
+### {{ $week.id }} ({{ $week.label }}): {{ $week.headline }}
+{{ $week.summary }}
+{{- range $col := $week.columns }}
+{{- range $col.items }}
+- [{{ .date }}] [{{ .cat_label }} | {{ .series }}] [{{ .title }}]({{ .url | absURL }})
+{{- end }}
+{{- range $col.overflow_items }}
+- [{{ .date }}] [{{ .cat_label }} | {{ .series }}] [{{ .title }}]({{ .url | absURL }})
+{{- end }}
+{{- end }}
+{{ end }}

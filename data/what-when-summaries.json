@@ -1,0 +1,549 @@
+{
+  "months": {
+    "2026-12": {
+      "headline": "From Video Editor to a Full-Stack AI Media Studio",
+      "summary": "Shipped publish-ready packaging, Cold-Open Trailers, and a Shorts workspace in Vasu, then launched three companion products: HawaKal (Delhi AQI), Cerebro (always-on deep research), and PykCharts (deterministic video charting), culminating in an end-to-end 24-chart documentary video.",
+      "locked": true
+    },
+    "2026-11": {
+      "headline": "Starting Vasu: 25 Days of Non-Stop Daily Shipping",
+      "summary": "Kicked off Vasu, an AI-native video editor for writers, on November 5 and shipped daily from first workspace and Read & Cut through stem separation, ProRes export, cloud sync, the Memory taste-learning workspace, and Final Cut Pro / Premiere Pro / OpenTimelineIO export.",
+      "locked": true
+    },
+    "2026-09": {
+      "headline": "AI Agents, Behavioral Drag, and Escaping Pilot Purgatory",
+      "summary": "Examined why enterprise AI programs stall in pilot purgatory and laid out a practical framework for separating the behavioral drag AI agents should eliminate from the meaningful human judgment they must preserve.",
+      "locked": true
+    },
+    "2026-08": {
+      "headline": "Running the Product Organization as Capital Allocation",
+      "summary": "Three Techno-nomics essays unpacking how leaders should hire, structure cross-functional collaboration, and treat cost-to-company prioritization as disciplined capital allocation.",
+      "locked": true
+    },
+    "2026-07": {
+      "headline": "Launching Techno-nomics: Economics of Scaled AI Systems",
+      "summary": "Launched the Techno-nomics newsletter with twelve deep essays covering event streaming, signal integrity, inference cost modeling, closed feedback loops, model architecture as a budget document, and what replaces Jira when execution becomes cheap.",
+      "locked": true
+    },
+    "2026-06": {
+      "headline": "Navigating No-Win Scenarios in Media and Product Strategy",
+      "summary": "Reflected on asymmetric decision-making when every conventional option looks boxed in, using the Star Trek Kobayashi Maru lens to reframe structural media trade-offs.",
+      "locked": true
+    },
+    "2026-03": {
+      "headline": "Shipping a Production Headline Writing Agent",
+      "summary": "Published the blueprint and lessons from building an editorial Headline Writing Agent designed to assist newsroom desks at scale without sacrificing voice or standards.",
+      "locked": true
+    },
+    "2026-01": {
+      "headline": "Structural Paradoxes and Traditional Market Mechanics",
+      "summary": "Opened 2026 with two contrasting essays: an inside look at how Indian jewelers recycle family heirlooms in Dhandho Maxers, and a structural analysis of competing product incentives in Algorithmic Flywheels.",
+      "locked": true
+    },
+    "2025-12": {
+      "headline": "Beyond Volume Journalism and AI Licensing Leverage",
+      "summary": "Published the 2026 Nieman Lab prediction arguing that Google will look beyond volume journalism, paired with a playbook for publishers to maximize AI licensing fees while growing owned-and-operated audiences.",
+      "locked": true
+    },
+    "2025-11": {
+      "headline": "Reimagining News Products: Taleb, Polymarket, and Pre-News",
+      "summary": "A prolific seven-essay run exploring probability-driven news, pre-news forecasting, purchasing-power-parity subscription pricing, Nassim Taleb's critique of daily news, and why off-platform virality fails on-platform retention.",
+      "locked": true
+    },
+    "2025-10": {
+      "headline": "Dhandho Maxers Launches with Restaurant Economics and LLM Evals",
+      "summary": "Launched the Dhandho Maxers operator series with a three-part dissection of restaurant unit economics, strategy, and Zomato's marketplace algorithms, alongside a Times Internet deep dive on evals for consistent LLM classification.",
+      "locked": true
+    },
+    "2025-09": {
+      "headline": "Production LLM Evals and Editorial Judgement Agents",
+      "summary": "Shared real-world newsroom AI engineering work on hallucination detection evals and the Editorial Judgement Agent, alongside essays on editor-data-scientist collaboration and truth-maximizing news feeds.",
+      "locked": true
+    },
+    "2025-01": {
+      "headline": "Audio Shorts and Trusted Local Community Media",
+      "summary": "Explored two emerging editorial formats: distilling longform journalism into thought-provoking audio shorts, and reframing local community media around a high-trust club model.",
+      "locked": true
+    },
+    "2024-12": {
+      "headline": "Ten Essays on AI Newsrooms and Personalization Mechanics",
+      "summary": "Published a ten-essay sprint covering the Nieman Lab left-brain/right-brain newsroom divide, media's wicked problem, premature revenue diversification, and technical teardowns of X and Reddit's personalization models.",
+      "locked": true
+    },
+    "2024-11": {
+      "headline": "Media Platform Flywheels and Why Commodity Content Fails",
+      "summary": "Laid out the Media Platform Flywheel, assessed why LLMs were not yet turnkey game-changers for newsrooms in late 2024, and argued against commodity copying.",
+      "locked": true
+    },
+    "2024-10": {
+      "headline": "Recommender Systems Podcast and CXO Balance",
+      "summary": "Appeared on Newsroom Robots for a 43-minute conversation on newsroom recommender systems and wrote on why balancing competing strategic metrics sits top of mind for CXOs.",
+      "locked": true
+    },
+    "2024-09": {
+      "headline": "Sustained Personalization Gains and Management Clarity",
+      "summary": "Reported 18 months of sustained CTR growth from Times Internet's Signals recommender system, paired with essays on group-level media strategy, logged-in algorithmic distribution, and management clarity before AI adoption.",
+      "locked": true
+    },
+    "2024-08": {
+      "headline": "Marketplaces, Org Design, and Commoditizing Platform Leverage",
+      "summary": "Six Algorithmic Flywheels essays diagnosing why divisional org charts and static if-then rules stall digital media, how marketplace owners retain asymmetry, and why publishers should commoditize distribution leverage.",
+      "locked": true
+    },
+    "2024-07": {
+      "headline": "Launching Algorithmic Flywheels",
+      "summary": "Introduced the Media Flywheels framework and explored how AI could surface left, right, and center perspectives in news.",
+      "locked": true
+    },
+    "2023-12": {
+      "headline": "Nieman Lab 2024 Prediction: Open Systems for News",
+      "summary": "Published an annual Nieman Lab prediction making the case for open, modular systems to improve editorial workflows and monetize digital journalism.",
+      "locked": true
+    },
+    "2023-03": {
+      "headline": "Scaling Algorithmic Distribution 42x at TOI Plus",
+      "summary": "Documented the launch of Signals in TOI Plus and the organizational change management behind scaling personalization 42x with an 85% lift in click-through rate.",
+      "locked": true
+    },
+    "2022-12": {
+      "headline": "Early GPT-3 Experiments on Modular Journalism User Needs",
+      "summary": "Tested whether GPT-3 davinci-003 could reliably answer modular journalism user-need questions in real newsroom workflows.",
+      "locked": true
+    },
+    "2022-11": {
+      "headline": "Refining Automated Topic Modeling for JournalismAI",
+      "summary": "Iterated on automated taxonomy and topic modeling pipelines developed during the JournalismAI Fellowship.",
+      "locked": true
+    },
+    "2022-10": {
+      "headline": "Automating Newsroom Taxonomy with Topic Modeling",
+      "summary": "Refined The Times of India's supply-side content taxonomy and began exploring unsupervised topic modeling as part of JournalismAI.",
+      "locked": true
+    },
+    "2022-05": {
+      "headline": "Turning Up the Notch on Newsroom Data",
+      "summary": "Shared how TOI upgraded its newsroom data stack, measured whether paywalled stories actually performed, and rebuilt Covid-19 coverage around live data.",
+      "locked": true
+    },
+    "2021-12": {
+      "headline": "Crossing 120k TOI Plus Subscribers and Pay-Per-Story",
+      "summary": "Celebrated crossing 120,000 annual subscribers on TOI Plus with a pay-per-story launch and brought the newspaper's classic funny page to digital subscribers.",
+      "locked": true
+    },
+    "2021-10": {
+      "headline": "Scaling Journalist-Developers in the Newsroom",
+      "summary": "Wrote on the workflows and reusable primitives that let small journalist-developer teams create outsized newsroom impact.",
+      "locked": true
+    },
+    "2021-09": {
+      "headline": "Launching Newscards: Modular Mobile Widgets at TOI",
+      "summary": "Introduced Newscards at The Times of India, showing how editors could mix and match mobile-first storytelling widgets across beats and breaking coverage.",
+      "locked": true
+    }
+  },
+  "weeks": {
+    "2026-W51": {
+      "headline": "PykCharts Launch and First End-to-End 24-Chart Video Essay",
+      "summary": "Combined Cerebro research (46 primary sources) and PykCharts deterministic charting to ship a full documentary video and deep essay on why half of corporate AI budgets remain over plan despite an 84% drop in usage prices.",
+      "locked": true
+    },
+    "2026-W50": {
+      "headline": "Vasu Packaging & Shorts, Plus HawaKal, Cerebro, and PykCharts POCs",
+      "summary": "After completing 30 days of Vasu development, shipped Show Packaging, a Shorts 9:16 workspace, inline comments, and B-roll suggestions, then launched HawaKal and built working POCs for Cerebro and PykCharts.",
+      "locked": true
+    },
+    "2026-W49": {
+      "headline": "Vasu Visual Overhaul, Inline Chapters, and Cold-Open Trailers",
+      "summary": "Refreshed Vasu into a writer-first single-column layout, added inline chapter editing, faster transcription, a Command-hold shortcut overlay, and launched Cold-Open Podcast Trailers.",
+      "locked": true
+    },
+    "2026-W48": {
+      "headline": "Memory Workspace, Cut Steering, and Pro NLE Timeline Export",
+      "summary": "Launched the Memory taste-learning workspace, Cut More / Cut Less steering, J/K/L shuttle playback, and non-destructive export to Final Cut Pro, Premiere Pro, and OpenTimelineIO.",
+      "locked": true
+    },
+    "2026-W47": {
+      "headline": "Cloud Sync, Mixed Hindi-English Transcription, and Waveform Docking",
+      "summary": "Unified reading and audio cleanup into one workflow, enabled cloud project sync and bilingual transcription, added manual word cuts and spelling fixes, and anchored the waveform beside the transcript.",
+      "locked": true
+    },
+    "2026-W46": {
+      "headline": "Audio Stem Separation, ProRes Export, and Transcript Markers",
+      "summary": "Added automatic chapters, filler and silence markers, concurrent stem separation, a dedicated Mixed/Music/Voice audio review workspace, and ProRes 422 HQ rough-cut export.",
+      "locked": true
+    },
+    "2026-W45": {
+      "headline": "Launching Vasu and Building the Core Read & Cut Workspace",
+      "summary": "Announced Vasu with the Starting Vasu essay on November 5 and built the foundational workspace, speaker identification, overlap detection, and core Read & Cut transcript editor in four days.",
+      "locked": true
+    },
+    "2026-W39": {
+      "headline": "What Meaningful Work AI Agents Must Protect",
+      "summary": "Closed the AI behavioral-drag mini-series by defining the creative and strategic craft that human operators should keep rather than delegate to agents.",
+      "locked": true
+    },
+    "2026-W38": {
+      "headline": "Targeting Behavioral Drag with AI Agents",
+      "summary": "Mapped out the friction and repetitive coordination overhead that AI agents are best suited to eliminate.",
+      "locked": true
+    },
+    "2026-W37": {
+      "headline": "Escaping AI Pilot Purgatory and Generative AI Resilience",
+      "summary": "Published paired Techno-nomics and Dhandho Maxers essays on why enterprise ML pilots stall before production and which roles stay resilient in the generative AI wave.",
+      "locked": true
+    },
+    "2026-W32": {
+      "headline": "Product Org Design, Capital Allocation, and Collaboration",
+      "summary": "Published three Techno-nomics essays on hiring and running product organizations, managing cross-functional teams, and viewing prioritization through a capital-allocation lens.",
+      "locked": true
+    },
+    "2026-W29": {
+      "headline": "ML Adoption Discipline, Exploration Spend, and Post-Jira Execution",
+      "summary": "Five essays examining when to adopt machine learning, how model architecture acts as a budget document, diagnosing stalled models, budgeting exploration spend, and rethinking Jira when execution costs collapse.",
+      "locked": true
+    },
+    "2026-W28": {
+      "headline": "Signals, Feedback Loops, and AI Inference Economics",
+      "summary": "Five Techno-nomics essays covering reward/loss/risk modeling, design's impact on ML signal integrity, inference cost modeling, closing feedback loops, and Indigo's pricing dynamics.",
+      "locked": true
+    },
+    "2026-W27": {
+      "headline": "Launching the Techno-nomics Manifesto and Data Pipelines",
+      "summary": "Bridged June and July with an essay on no-win strategic scenarios before launching the Techno-nomics manifesto and its first technical deep dive on event streaming.",
+      "locked": true
+    },
+    "2026-W12": {
+      "headline": "Headline Writing Agent in Production",
+      "summary": "Detailed the architecture, editorial guardrails, and newsroom workflow behind Times Internet's Headline Writing Agent.",
+      "locked": true
+    },
+    "2026-W01": {
+      "headline": "Heirloom Recycling Economics and Dual-Incentive Paradoxes",
+      "summary": "Opened the year with a Dhandho Maxers field study of India's jewelry recycling market and an Algorithmic Flywheels essay on structural product paradoxes.",
+      "locked": true
+    },
+    "2025-W51": {
+      "headline": "Nieman Lab 2026 Prediction and AI Licensing Strategy",
+      "summary": "Published the Nieman Lab prediction on Google moving past volume journalism alongside a strategy piece on growing owned audiences while maximizing AI licensing fees.",
+      "locked": true
+    },
+    "2025-W47": {
+      "headline": "Pre-News Thinking and the Off-Platform Retention Trap",
+      "summary": "Explored anticipating stories before they break ('Pre-News') and explained why content optimized for social distribution rarely drives owned-platform retention.",
+      "locked": true
+    },
+    "2025-W46": {
+      "headline": "Deep Feed, Polymarket, and PPP Media Pricing",
+      "summary": "Four essays examining Nassim Taleb's critique of news, designing a signal-rich Deep Feed, Polymarket as a probability news app, and auto-discounting subscriptions by purchasing power parity.",
+      "locked": true
+    },
+    "2025-W45": {
+      "headline": "Restaurant Flywheels Instead of Funnels",
+      "summary": "Wrapped up the four-part Dhandho Maxers restaurant series by showing how top operators build compounding customer flywheels instead of leaky marketing funnels.",
+      "locked": true
+    },
+    "2025-W44": {
+      "headline": "Evals for Consistent LLM Classification",
+      "summary": "Documented practical evaluation methods used at Times Internet to keep LLM-based content classification reliable and consistent in production.",
+      "locked": true
+    },
+    "2025-W43": {
+      "headline": "Dissecting Zomato's Marketplace Algorithms and UX",
+      "summary": "Part 3 of Dhandho Maxing Restaurants unpacked how aggregator ranking algorithms and UX mechanics shape restaurant discoverability and margins.",
+      "locked": true
+    },
+    "2025-W42": {
+      "headline": "Restaurant Business Strategy in an Aggregator World",
+      "summary": "Part 2 of Dhandho Maxing Restaurants examined positioning, menu architecture, and strategic levers for independent operators.",
+      "locked": true
+    },
+    "2025-W41": {
+      "headline": "Launching Dhandho Maxers: Restaurant Market Economics",
+      "summary": "Kicked off the Dhandho Maxers series with an operator's breakdown of restaurant market structure and unit economics.",
+      "locked": true
+    },
+    "2025-W40": {
+      "headline": "Scaling Trust with an Editorial Judgement Agent",
+      "summary": "Published Times Internet's case study on encoding editorial taste into an LLM agent to scale trust across algorithmic distribution.",
+      "locked": true
+    },
+    "2025-W38": {
+      "headline": "Can X Become a Truth-Maximizing News App?",
+      "summary": "Analyzed whether X's incentives, Community Notes, and feed mechanics can support a genuinely truth-maximizing news experience.",
+      "locked": true
+    },
+    "2025-W37": {
+      "headline": "Hallucination Evals and Editor-Data Scientist Collaboration",
+      "summary": "Paired a technical Times Internet post on catching LLM hallucinations with a practical guide to bridging editorial and data science teams.",
+      "locked": true
+    },
+    "2025-W36": {
+      "headline": "Sharing a Production Contributions Editor Prompt",
+      "summary": "Opened up a concrete editorial prompt workflow showing how structured instructions sharpen draft review.",
+      "locked": true
+    },
+    "2025-W03": {
+      "headline": "Local Community Media as a Trusted Club",
+      "summary": "Reframed local news sustainability around high-trust community membership rather than low-margin ad scale.",
+      "locked": true
+    },
+    "2025-W02": {
+      "headline": "Turning Longform Reading into Audio Shorts",
+      "summary": "Shared Meditations, an experiment in distilling deep longform pieces into concise, thought-provoking audio shorts.",
+      "locked": true
+    },
+    "2024-W52": {
+      "headline": "Reverse-Engineering X, Reddit, and Self-Learning AI Bias",
+      "summary": "Three technical essays breaking down X and Reddit's personalization models and demonstrating how subtle clickstream bias can derail self-learning AI.",
+      "locked": true
+    },
+    "2024-W51": {
+      "headline": "Newsroom Tech Capability, Left/Right Brain Divide, and Media's Wicked Problem",
+      "summary": "A six-essay surge including the Nieman Lab feature on the left-brain/right-brain newsroom divide, strategic control loss, premature revenue diversification, and rebuilding media tech capability for AI.",
+      "locked": true
+    },
+    "2024-W49": {
+      "headline": "Redefining Editorial Jobs in an AI-Driven Newsroom",
+      "summary": "Outlined how newsroom roles shift from repetitive packaging toward judgment, sourcing, and orchestration as AI matures.",
+      "locked": true
+    },
+    "2024-W48": {
+      "headline": "Escaping Commodity News Coverage",
+      "summary": "Made the strategic case for differentiation over imitation in an era where commodity summaries are instantly replicable.",
+      "locked": true
+    },
+    "2024-W47": {
+      "headline": "A Grounded Check on LLMs in News (Late 2024)",
+      "summary": "Assessed where LLMs genuinely helped newsrooms in November 2024 and where hype still outpaced reliable production value.",
+      "locked": true
+    },
+    "2024-W45": {
+      "headline": "Mapping the Media Platform Flywheel",
+      "summary": "Synthesized how audience data, personalization, engagement, and monetization compound into a durable media flywheel.",
+      "locked": true
+    },
+    "2024-W44": {
+      "headline": "Why Balance Dominates the CXO Agenda",
+      "summary": "Examined how media executives juggle short-term yield against long-term product and audience equity.",
+      "locked": true
+    },
+    "2024-W43": {
+      "headline": "Newsroom Robots Podcast on Recommender Systems",
+      "summary": "Shared a 43-minute interview unpacking real-world lessons from deploying recommender systems inside a major newsroom.",
+      "locked": true
+    },
+    "2024-W38": {
+      "headline": "Management Clarity as the Prerequisite for AI",
+      "summary": "Argued that AI initiatives fail without clear executive trade-offs and unambiguous organizational priorities.",
+      "locked": true
+    },
+    "2024-W37": {
+      "headline": "Why Logged-In Products Depend on Algorithmic Distribution",
+      "summary": "Explained why retention in logged-in consumer apps hinges on matching supply to individual intent dynamically.",
+      "locked": true
+    },
+    "2024-W36": {
+      "headline": "18 Months of Sustained CTR Gains and Big-Media Group Strategy",
+      "summary": "Published an 18-month progress report on Signals' sustained CTR growth alongside a group-level strategy framework for multi-brand media houses.",
+      "locked": true
+    },
+    "2024-W35": {
+      "headline": "BFSI Professionals Weigh In on News Product UX",
+      "summary": "Synthesized user-research insights from banking and finance readers on what makes a news app genuinely indispensable.",
+      "locked": true
+    },
+    "2024-W34": {
+      "headline": "Commoditizing Platform Leverage Instead of Waiting for Regulation",
+      "summary": "Argued that publishers build lasting strength by owning direct distribution and reducing dependence on search gatekeepers.",
+      "locked": true
+    },
+    "2024-W33": {
+      "headline": "Why Divisional Orgs and Static Rules Break in Digital Media",
+      "summary": "Two foundational essays explaining why siloed org structures and hard-coded if-then business rules cannot keep pace with dynamic consumer feeds.",
+      "locked": true
+    },
+    "2024-W32": {
+      "headline": "Information Asymmetry Inside Someone Else's Marketplace",
+      "summary": "Explained why marketplace owners always hold a structural data advantage over dependent suppliers.",
+      "locked": true
+    },
+    "2024-W31": {
+      "headline": "Defining Media Flywheels and Marketplace Dependence",
+      "summary": "Laid out the core premise of Media Flywheels and the risks of building a media business on rented distribution.",
+      "locked": true
+    },
+    "2024-W30": {
+      "headline": "Imagining AI-Assisted Multi-Perspective News",
+      "summary": "Kicked off Algorithmic Flywheels by asking what happens if AI helps readers view a story across left, right, and center viewpoints.",
+      "locked": true
+    },
+    "2023-W51": {
+      "headline": "Nieman Lab 2024 Prediction on Open News Systems",
+      "summary": "Forecasted a shift toward open, composable systems that strengthen both editorial quality and publisher monetization.",
+      "locked": true
+    },
+    "2023-W13": {
+      "headline": "Change Management Behind 42x Personalization Growth",
+      "summary": "Shared the organizational and editorial alignment required to scale TOI Plus personalization 42x with an 85% CTR gain.",
+      "locked": true
+    },
+    "2023-W12": {
+      "headline": "Introducing Signals Algorithmic Distribution in TOI Plus",
+      "summary": "Published the debut write-up of Signals, introducing algorithmic story distribution to TOI Plus subscribers.",
+      "locked": true
+    },
+    "2022-W49": {
+      "headline": "Testing GPT-3 on Modular Journalism User Needs",
+      "summary": "Ran an early benchmark of GPT-3 davinci-003 on structured journalism user-need classification.",
+      "locked": true
+    },
+    "2022-W45": {
+      "headline": "Iterating on Topic Modeling for JournalismAI",
+      "summary": "Refined unsupervised topic-modeling experiments to automate newsroom content taxonomy.",
+      "locked": true
+    },
+    "2022-W42": {
+      "headline": "Exploring Automated Taxonomy with JournalismAI",
+      "summary": "Shared early JournalismAI Fellowship research into topic modeling for newsroom classification.",
+      "locked": true
+    },
+    "2022-W40": {
+      "headline": "Refining TOI's Supply-Side Content Taxonomy",
+      "summary": "Detailed how restructuring editorial metadata unlocked downstream discovery and personalization.",
+      "locked": true
+    },
+    "2022-W20": {
+      "headline": "Rebuilding Covid-19 Coverage Around Clarity and Data",
+      "summary": "Retrospective on redesigning The Times of India's April 2021 Covid-19 coverage for rapid, trustworthy utility.",
+      "locked": true
+    },
+    "2022-W19": {
+      "headline": "Measuring Paywalled Story Impact and Newsroom Data",
+      "summary": "Two Times Internet posts explaining how TOI elevated its data capabilities and evaluated true subscriber story performance.",
+      "locked": true
+    },
+    "2021-W51": {
+      "headline": "120k Annual Subscribers and Pay-Per-Story Launch",
+      "summary": "Marked TOI Plus crossing 120,000 annual subscribers alongside the rollout of a pay-per-story option for casual readers.",
+      "locked": true
+    },
+    "2021-W50": {
+      "headline": "Bringing the Newspaper's Funny Page to TOI Plus",
+      "summary": "Shared how beloved print rituals were reimagined as daily digital subscriber habits.",
+      "locked": true
+    },
+    "2021-W40": {
+      "headline": "How Journalist-Developers Scale Impact",
+      "summary": "Outlined componentized workflows that let journalist-developers ship repeatable interactive stories across the newsroom.",
+      "locked": true
+    },
+    "2021-W37": {
+      "headline": "Mix-and-Match Editorial Workflows with Newscards",
+      "summary": "Demonstrated how editors combined modular Newscard widgets across diverse breaking and explainer formats.",
+      "locked": true
+    },
+    "2021-W35": {
+      "headline": "Introducing Newscards at The Times of India",
+      "summary": "First published write-up introducing mobile-first, modular Newscard widgets inside The Times of India.",
+      "locked": true
+    }
+  },
+  "days": {
+    "2026-12-15": {
+      "headline": "Launched PykCharts and Published the 24-Chart AI Pricing Essay",
+      "locked": true
+    },
+    "2026-12-14": {
+      "headline": "Packaged Cerebro and PykCharts into an End-to-End Video",
+      "locked": true
+    },
+    "2026-12-13": {
+      "headline": "Launched Cerebro Page and Built PykCharts POC",
+      "locked": true
+    },
+    "2026-12-12": {
+      "headline": "Launched HawaKal Delhi AQI Forecast and Built Cerebro POC",
+      "locked": true
+    },
+    "2026-12-11": {
+      "headline": "Shipped Publish-Ready Packaging in Vasu",
+      "locked": true
+    },
+    "2026-12-10": {
+      "headline": "Shipped Shorts Workspace, Inline Comments, and B-Roll Suggestions",
+      "locked": true
+    },
+    "2026-12-09": {
+      "headline": "Shipped Unified Single-Timeline Preview and Audio Auto-Fix Spans",
+      "locked": true
+    },
+    "2026-12-08": {
+      "headline": "Expanded Show Packaging, People Directory, and 4-Region Playback Sync",
+      "locked": true
+    },
+    "2026-12-07": {
+      "headline": "Completed 30 Days of Vasu and Added Show Packaging Controls",
+      "locked": true
+    },
+    "2026-12-06": {
+      "headline": "Launched Cold-Open Podcast Trailers in Vasu",
+      "locked": true
+    },
+    "2026-12-05": {
+      "headline": "Added Command-Hold Shortcut Overlay and Ambient Night Mode",
+      "locked": true
+    },
+    "2026-12-04": {
+      "headline": "Redesigned Job Details Log and Read & Cut Help Flow",
+      "locked": true
+    },
+    "2026-12-03": {
+      "headline": "Accelerated Long-Video Transcription and Deeper Fluff Reduction",
+      "locked": true
+    },
+    "2026-12-02": {
+      "headline": "Added Inline Chapter Editing and Unified Speaker Assignment",
+      "locked": true
+    },
+    "2026-12-01": {
+      "headline": "Refreshed Vasu into a Writer-First Single-Column Workspace",
+      "locked": true
+    },
+    "2026-11-30": {
+      "headline": "Added Live Export Progress and Smoother Transcript Navigation",
+      "locked": true
+    },
+    "2026-11-29": {
+      "headline": "Shipped Final Cut Pro, Premiere Pro, and OpenTimelineIO Export",
+      "locked": true
+    },
+    "2026-11-27": {
+      "headline": "Launched the Memory Taste-Learning Workspace in Vasu",
+      "locked": true
+    },
+    "2026-11-25": {
+      "headline": "Added Cut More and Cut Less Steering Controls",
+      "locked": true
+    },
+    "2026-11-18": {
+      "headline": "Added Bilingual Cloud Transcription and Zoomable Waveform",
+      "locked": true
+    },
+    "2026-11-17": {
+      "headline": "Unified Review Workflow, Cloud Sync, and Early Demo on X",
+      "locked": true
+    },
+    "2026-11-15": {
+      "headline": "Added ProRes 422 HQ Export and Three-Column Audio Review",
+      "locked": true
+    },
+    "2026-11-08": {
+      "headline": "Introduced the Core Read & Cut Transcript Workspace",
+      "locked": true
+    },
+    "2026-11-05": {
+      "headline": "Started Vasu: AI-Native Video Editor for Writers",
+      "locked": true
+    }
+  }
+}
