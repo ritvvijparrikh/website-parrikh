@@ -11,7 +11,7 @@
   "cadence": {
     "span_start": "2021-09-03",
     "span_end": "2026-12-15",
-    "total_entries": 172,
+    "total_entries": 180,
     "active_days": 121,
     "active_weeks": 61,
     "active_months": 28,
@@ -19,7 +19,7 @@
     "categories": {
       "projects": 4,
       "milestones": 7,
-      "builds": 73,
+      "builds": 81,
       "essays": 88
     },
     "streaks": {
@@ -33,43 +33,43 @@
       "last_7d": {
         "window_days": 7,
         "active_days": 7,
-        "entries": 15,
+        "entries": 23,
         "projects_launched": [
           "Cerebro",
           "HawaKal",
-          "PykCharts"
+          "Vasu's Motion Graphics"
         ]
       },
       "last_30d": {
         "window_days": 30,
         "active_days": 30,
-        "entries": 71,
+        "entries": 79,
         "projects_launched": [
           "Cerebro",
           "HawaKal",
-          "PykCharts"
+          "Vasu's Motion Graphics"
         ]
       },
       "last_45d": {
         "window_days": 45,
         "active_days": 40,
-        "entries": 86,
+        "entries": 94,
         "projects_launched": [
           "Cerebro",
           "HawaKal",
-          "PykCharts",
-          "Vasu"
+          "Vasu",
+          "Vasu's Motion Graphics"
         ]
       },
       "last_90d": {
         "window_days": 90,
         "active_days": 41,
-        "entries": 87,
+        "entries": 95,
         "projects_launched": [
           "Cerebro",
           "HawaKal",
-          "PykCharts",
-          "Vasu"
+          "Vasu",
+          "Vasu's Motion Graphics"
         ]
       }
     },
@@ -78,12 +78,12 @@
         "year": 2026,
         "first_date": "2026-01-01",
         "last_date": "2026-12-15",
-        "entries": 109,
+        "entries": 117,
         "active_days": 60,
         "active_weeks": 16,
         "projects": 4,
         "milestones": 7,
-        "builds": 73,
+        "builds": 81,
         "essays": 25
       },
       {
@@ -147,7 +147,7 @@
         "essays": 5
       }
     ],
-    "summary_sentence": "Last shipped 2026-12-15. 172 public entries shipped across 121 active days and 61 weeks (2021 to 2026), including a 36-day current streak (30 of the last 30 days active, 71 updates across 4 launched projects, 73 daily builds, and 88 essays)."
+    "summary_sentence": "Last shipped 2026-12-15. 180 public entries shipped across 121 active days and 61 weeks (2021 to 2026), including a 36-day current streak (30 of the last 30 days active, 79 updates across 4 launched projects, 81 daily builds, and 88 essays)."
   },
   "weeks": [
     {
@@ -160,9 +160,9 @@
       "is_current": true,
       "month_vert": "DECEMBER 2026",
       "active_days": 2,
-      "entry_count": 3,
-      "headline": "PykCharts Launch and First End-to-End 24-Chart Video Essay",
-      "summary": "Combined Cerebro research (46 primary sources) and PykCharts deterministic charting to ship a full documentary video and deep essay on why half of corporate AI budgets remain over plan despite an 84% drop in usage prices.",
+      "entry_count": 11,
+      "headline": "Vasu's Motion Graphics Launch and First End-to-End 24-Chart Video Essay",
+      "summary": "Combined Cerebro research (46 primary sources) and Vasu's Motion Graphics deterministic charting to ship a full documentary video and deep essay on why half of corporate AI budgets remain over plan despite an 84% drop in usage prices.",
       "columns": [
         {
           "iso": "2026-12-14",
@@ -180,9 +180,44 @@
               "series": "Vasu Changelog",
               "date": "2026-12-14",
               "circled": false
+            },
+            {
+              "title": "Added broadcast visual components including itemized receipts, ranked multiplier tables, chapter bumpers, comparison views, geographic maps, and bookmark folders.",
+              "url": "/project/vasu/commits/#d-2026-12-14",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-14",
+              "circled": false
+            },
+            {
+              "title": "Added cinema optical finishing, smooth transitions, and single-pass rendering for full-length visual explainers.",
+              "url": "/project/vasu/commits/#d-2026-12-14",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-14",
+              "circled": false
             }
           ],
-          "overflow_items": []
+          "overflow_items": [
+            {
+              "title": "Built the responsive motion graphics compiler supporting native 16:9 landscape and 9:16 vertical recomposition with built-in pacing, legibility, and narration-sync checks.",
+              "url": "/project/vasu/commits/#d-2026-12-14",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-14"
+            },
+            {
+              "title": "Introduced multi-bus documentary audio mastering with balanced vocals, music beds, stingers, subtle foley, and rapid music-track swaps without re-rendering video.",
+              "url": "/project/vasu/commits/#d-2026-12-14",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-14"
+            }
+          ]
         },
         {
           "iso": "2026-12-15",
@@ -190,14 +225,14 @@
           "dom": 15,
           "is_latest": true,
           "is_quiet": false,
-          "day_label": "PykCharts Launch",
+          "day_label": "Motion Graphics Launch",
           "items": [
             {
-              "title": "PykCharts: Deterministic Charting & Motion Graphics for Video",
-              "url": "/projects/pykcharts/",
+              "title": "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video",
+              "url": "/projects/vasu/motion-graphics/",
               "cat": "project",
               "cat_label": "Project",
-              "series": "PykCharts",
+              "series": "Vasu's Motion Graphics",
               "date": "2026-12-15",
               "circled": true
             },
@@ -209,9 +244,43 @@
               "series": "Journal",
               "date": "2026-12-15",
               "circled": false
+            },
+            {
+              "title": "Added multi-theme brand support (including daylight and warm newsprint editorial themes) with consistent primary-first brand identity across every component.",
+              "url": "/project/vasu/commits/#d-2026-12-15",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-15",
+              "circled": false
             }
           ],
-          "overflow_items": []
+          "overflow_items": [
+            {
+              "title": "Added standalone single-beat B-roll composition with secure asset packaging and faster cached re-renders.",
+              "url": "/project/vasu/commits/#d-2026-12-15",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Expanded Vasu's Motion Graphics library to 38 fluid visual components verified across both 16:9 widescreen and 9:16 portrait formats, including editorial illustration plates and cinema camera transitions.",
+              "url": "/project/vasu/commits/#d-2026-12-15",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-15"
+            },
+            {
+              "title": "Launched standalone B-roll rendering and automated broadcast audio mixing with sidechain-ducked music beds, deliberate silence pockets, room tone, and loudness compliance.",
+              "url": "/project/vasu/commits/#d-2026-12-15",
+              "cat": "build",
+              "cat_label": "Vasu Daily Build",
+              "series": "Vasu Daily Build",
+              "date": "2026-12-15"
+            }
+          ]
         },
         {
           "iso": "2026-12-16",
@@ -276,8 +345,8 @@
       "month_vert": "DECEMBER 2026",
       "active_days": 7,
       "entry_count": 19,
-      "headline": "Vasu Packaging & Shorts, Plus HawaKal, Cerebro, and PykCharts POCs",
-      "summary": "After completing 30 days of Vasu development, shipped Show Packaging, a Shorts 9:16 workspace, inline comments, and B-roll suggestions, then launched HawaKal and built working POCs for Cerebro and PykCharts.",
+      "headline": "Vasu Packaging & Shorts, Plus HawaKal, Cerebro, and Motion Graphics POCs",
+      "summary": "After completing 30 days of Vasu development, shipped Show Packaging, a Shorts 9:16 workspace, inline comments, and B-roll suggestions, then launched HawaKal and built working POCs for Cerebro and Vasu's Motion Graphics.",
       "columns": [
         {
           "iso": "2026-12-07",
@@ -7072,9 +7141,9 @@
       "year": 2026,
       "cat": "project",
       "cat_label": "Project",
-      "series": "PykCharts",
-      "title": "PykCharts: Deterministic Charting & Motion Graphics for Video",
-      "url": "/projects/pykcharts/"
+      "series": "Vasu's Motion Graphics",
+      "title": "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video",
+      "url": "/projects/vasu/motion-graphics/"
     },
     {
       "date": "2026-12-15",
@@ -7086,6 +7155,42 @@
       "url": "/ritvvij-parrikh/blogs/ai-usage-prices-fell-84-percent/"
     },
     {
+      "date": "2026-12-15",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Added multi-theme brand support (including daylight and warm newsprint editorial themes) with consistent primary-first brand identity across every component.",
+      "url": "/project/vasu/commits/#d-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Added standalone single-beat B-roll composition with secure asset packaging and faster cached re-renders.",
+      "url": "/project/vasu/commits/#d-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Expanded Vasu's Motion Graphics library to 38 fluid visual components verified across both 16:9 widescreen and 9:16 portrait formats, including editorial illustration plates and cinema camera transitions.",
+      "url": "/project/vasu/commits/#d-2026-12-15"
+    },
+    {
+      "date": "2026-12-15",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Launched standalone B-roll rendering and automated broadcast audio mixing with sidechain-ducked music beds, deliberate silence pockets, room tone, and loudness compliance.",
+      "url": "/project/vasu/commits/#d-2026-12-15"
+    },
+    {
       "date": "2026-12-14",
       "year": 2026,
       "cat": "milestone",
@@ -7093,6 +7198,42 @@
       "series": "Vasu Changelog",
       "title": "Packaged both into a Video",
       "url": "/projects/vasu/changelog/#december-14-2026"
+    },
+    {
+      "date": "2026-12-14",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Added broadcast visual components including itemized receipts, ranked multiplier tables, chapter bumpers, comparison views, geographic maps, and bookmark folders.",
+      "url": "/project/vasu/commits/#d-2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Added cinema optical finishing, smooth transitions, and single-pass rendering for full-length visual explainers.",
+      "url": "/project/vasu/commits/#d-2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Built the responsive motion graphics compiler supporting native 16:9 landscape and 9:16 vertical recomposition with built-in pacing, legibility, and narration-sync checks.",
+      "url": "/project/vasu/commits/#d-2026-12-14"
+    },
+    {
+      "date": "2026-12-14",
+      "year": 2026,
+      "cat": "build",
+      "cat_label": "Vasu Daily Build",
+      "series": "Vasu Daily Build",
+      "title": "Introduced multi-bus documentary audio mastering with balanced vocals, music beds, stingers, subtle foley, and rapid music-track swaps without re-rendering video.",
+      "url": "/project/vasu/commits/#d-2026-12-14"
     },
     {
       "date": "2026-12-13",

@@ -139,9 +139,12 @@ def extract_page_events() -> list[dict]:
 
         if rel.startswith("projects/"):
             cat = "project"
-            slug = rel.split("/")[1].replace(".html", "")
-            series_map = {"vasu": "Vasu", "cerebro": "Cerebro", "pykcharts": "PykCharts", "hawa-kal": "HawaKal"}
-            series = series_map.get(slug, slug.replace("-", " ").title())
+            if rel == "projects/vasu/motion-graphics.html":
+                series = "Vasu's Motion Graphics"
+            else:
+                slug = rel.split("/")[1].replace(".html", "")
+                series_map = {"vasu": "Vasu", "cerebro": "Cerebro", "hawa-kal": "HawaKal"}
+                series = series_map.get(slug, slug.replace("-", " ").title())
         elif "algorithmic-flywheels/" in rel:
             cat, series = "essay", "Algorithmic Flywheels"
         elif "techno-nomics/" in rel:
@@ -251,6 +254,8 @@ def format_week_label(start: dt.date, end: dt.date) -> str:
 def day_label_for_items(items: list[dict]) -> str:
     for it in items:
         if it["cat"] == "project":
+            if it["series"] == "Vasu's Motion Graphics":
+                return "Motion Graphics Launch"
             return f"{it['series']} Launch"
     for it in items:
         if it["cat"] == "milestone":
@@ -263,8 +268,8 @@ def day_label_for_items(items: list[dict]) -> str:
                 return "Vasu Packaging"
             if "deep research" in low:
                 return "Cerebro POC"
-            if "charting" in low:
-                return "PykCharts POC"
+            if "charting" in low or "motion graphics" in low:
+                return "Motion Graphics POC"
     for it in items:
         if it["series"] == "Nieman Lab":
             return "Nieman Lab"

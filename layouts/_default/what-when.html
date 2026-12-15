@@ -1,11 +1,17 @@
 {{ define "main" }}
 {{- $data := index hugo.Data "what-when" -}}
-{{- $currentYear := index $data.years 0 -}}
+{{- $currentYear := 2026 -}}
+{{- with $data.years }}{{- $currentYear = index . 0 -}}{{- end -}}
 {{- $pageYear := .Params.changelog_year | default $currentYear -}}
 {{- $isCurrentYear := eq (int $pageYear) (int $currentYear) -}}
-{{- $yearWeeks := where $data.weeks "year" (int $pageYear) -}}
+{{- $yearWeeks := slice -}}
+{{- with $data.weeks }}{{- $yearWeeks = where . "year" (int $pageYear) -}}{{- end -}}
 {{- $cad := $data.cadence -}}
-{{- $yearRow := index (where $cad.by_year "year" (int $pageYear)) 0 -}}
+{{- $yearRow := false -}}
+{{- if and $cad $cad.by_year -}}
+  {{- $matchedRows := where $cad.by_year "year" (int $pageYear) -}}
+  {{- if gt (len $matchedRows) 0 }}{{- $yearRow = index $matchedRows 0 -}}{{- end -}}
+{{- end -}}
 <article class="ww-page">
   <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
 

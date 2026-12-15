@@ -2,7 +2,7 @@
   "months": {
     "2026-12": {
       "headline": "From Video Editor to a Full-Stack AI Media Studio",
-      "summary": "Shipped publish-ready packaging, Cold-Open Trailers, and a Shorts workspace in Vasu, then launched three companion products: HawaKal (Delhi AQI), Cerebro (always-on deep research), and PykCharts (deterministic video charting), culminating in an end-to-end 24-chart documentary video.",
+      "summary": "Shipped publish-ready packaging, Cold-Open Trailers, and a Shorts workspace in Vasu, then launched three companion products: HawaKal (Delhi AQI), Cerebro (always-on deep research), and Vasu's Motion Graphics (deterministic video charting and motion graphics), culminating in an end-to-end 24-chart documentary video.",
       "locked": true
     },
     "2026-11": {
@@ -143,13 +143,13 @@
   },
   "weeks": {
     "2026-W51": {
-      "headline": "PykCharts Launch and First End-to-End 24-Chart Video Essay",
-      "summary": "Combined Cerebro research (46 primary sources) and PykCharts deterministic charting to ship a full documentary video and deep essay on why half of corporate AI budgets remain over plan despite an 84% drop in usage prices.",
+      "headline": "Vasu's Motion Graphics Launch and First End-to-End 24-Chart Video Essay",
+      "summary": "Combined Cerebro research (46 primary sources) and Vasu's Motion Graphics deterministic charting to ship a full documentary video and deep essay on why half of corporate AI budgets remain over plan despite an 84% drop in usage prices.",
       "locked": true
     },
     "2026-W50": {
-      "headline": "Vasu Packaging & Shorts, Plus HawaKal, Cerebro, and PykCharts POCs",
-      "summary": "After completing 30 days of Vasu development, shipped Show Packaging, a Shorts 9:16 workspace, inline comments, and B-roll suggestions, then launched HawaKal and built working POCs for Cerebro and PykCharts.",
+      "headline": "Vasu Packaging & Shorts, Plus HawaKal, Cerebro, and Motion Graphics POCs",
+      "summary": "After completing 30 days of Vasu development, shipped Show Packaging, a Shorts 9:16 workspace, inline comments, and B-roll suggestions, then launched HawaKal and built working POCs for Cerebro and Vasu's Motion Graphics.",
       "locked": true
     },
     "2026-W49": {
@@ -450,15 +450,15 @@
   },
   "days": {
     "2026-12-15": {
-      "headline": "Launched PykCharts and Published the 24-Chart AI Pricing Essay",
+      "headline": "Launched Vasu's Motion Graphics and Published the 24-Chart AI Pricing Essay",
       "locked": true
     },
     "2026-12-14": {
-      "headline": "Packaged Cerebro and PykCharts into an End-to-End Video",
+      "headline": "Packaged Cerebro and Vasu's Motion Graphics into an End-to-End Video",
       "locked": true
     },
     "2026-12-13": {
-      "headline": "Launched Cerebro Page and Built PykCharts POC",
+      "headline": "Launched Cerebro Page and Built Vasu's Motion Graphics POC",
       "locked": true
     },
     "2026-12-12": {

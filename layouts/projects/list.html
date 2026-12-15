@@ -7,7 +7,7 @@
     {{- $vasuPages := slice }}
     {{- $hawaKalPages := slice }}
     {{- range .Pages.ByWeight }}
-      {{- if and (or (strings.HasPrefix .RelPermalink "/projects/vasu/") (strings.HasPrefix .RelPermalink "/project/vasu/")) (ne .RelPermalink "/projects/vasu/") }}
+      {{- if and (or (strings.HasPrefix .RelPermalink "/projects/vasu/") (strings.HasPrefix .RelPermalink "/project/vasu/")) (ne .RelPermalink "/projects/vasu/") (ne .RelPermalink "/projects/vasu/motion-graphics/") }}
         {{- $vasuPages = $vasuPages | append . }}
       {{- else if strings.HasPrefix .RelPermalink "/projects/hawa-kal" }}
         {{- $hawaKalPages = $hawaKalPages | append . }}

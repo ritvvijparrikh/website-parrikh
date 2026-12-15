@@ -33,6 +33,7 @@
 
 ### Vasu (AI-Native Video Editor)
 - [Vasu: AI-Native Video Editor for Writers]({{ "projects/vasu/" | absURL }}): The video editor for writers. Timelines were invented for film strips; your ideas live in sentences.
+- [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/motion-graphics/" | absURL }}): Motion graphics and charts are an integral part of modern video, as full visual stories or drop-in B-roll. Vasu's Motion Graphics replaces costly, fragile LLM trial-and-error with a deterministic visual system that is drastically cheaper, faster, and more reliable.
 - [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Why Ritvvij Parrikh is building an AI-native video editor as an open-ended exploration, learning a new domain from scratch, and engineering lean, invisible AI.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): An open invitation to news organizations, publishers, and regular video creators where video is a priority to co-build Vasu.
 - [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): A chronological log of milestones, essays, and updates for Vasu.

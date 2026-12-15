@@ -1,12 +1,19 @@
 {{- $data := index hugo.Data "what-when" -}}
 {{- $cad := $data.cadence -}}
-{{- $currentYear := index $data.years 0 -}}
+{{- $currentYear := 2026 -}}
+{{- with $data.years }}{{- $currentYear = index . 0 -}}{{- end -}}
 {{- $pageYear := .Params.changelog_year | default $currentYear -}}
-{{- $yearWeeks := where $data.weeks "year" (int $pageYear) -}}
-{{- $yearRow := index (where $cad.by_year "year" (int $pageYear)) 0 -}}
+{{- $yearWeeks := slice -}}
+{{- with $data.weeks }}{{- $yearWeeks = where . "year" (int $pageYear) -}}{{- end -}}
+{{- $yearRow := false -}}
+{{- if and $cad $cad.by_year -}}
+  {{- $matchedRows := where $cad.by_year "year" (int $pageYear) -}}
+  {{- if gt (len $matchedRows) 0 }}{{- $yearRow = index $matchedRows 0 -}}{{- end -}}
+{{- end -}}
 # {{ .Site.Params.author }}: Public Shipping Changelog ({{ $pageYear }})
 
 > Plain-text agent edition of {{ .Permalink }}
+{{- if $cad }}
 > {{ $cad.summary_sentence }}
 
 ## Proof of Continuous Shipping (Verified Cadence)
@@ -15,7 +22,7 @@
 - **Current Consecutive Weekly Streak:** {{ $cad.streaks.current_weekly }} weeks
 - **Last 7 Days:** {{ $cad.rolling.last_7d.active_days }} of 7 days active ({{ $cad.rolling.last_7d.entries }} shipped entries)
 - **Last 30 Days:** {{ $cad.rolling.last_30d.active_days }} of 30 days active ({{ $cad.rolling.last_30d.entries }} shipped entries)
-- **Last 45 Days:** {{ $cad.rolling.last_45d.active_days }} of 45 days active ({{ $cad.rolling.last_45d.entries }} shipped entries across {{ delimit $cad.rolling.last_45d.projects_launched ", " }})
+- **Last 45 Days:** {{ $cad.rolling.last_45d.active_days }} of 45 days active ({{ $cad.rolling.last_45d.entries }} shipped entries{{ with $cad.rolling.last_45d.projects_launched }} across {{ delimit . ", " }}{{ end }})
 - **All-Time Totals ({{ $cad.span_start }} to {{ $cad.span_end }}):** {{ $cad.total_entries }} public entries across {{ $cad.active_days }} active days, {{ $cad.active_weeks }} active weeks, and {{ $cad.years_active }} consecutive calendar years
 
 ## Yearly Changelog Pages
@@ -23,6 +30,7 @@
 {{- $yrPath := printf "ritvvij-parrikh/changelog/%d/" (int .year) -}}
 {{- if eq (int .year) (int $currentYear) }}{{- $yrPath = "ritvvij-parrikh/changelog/" -}}{{- end -}}
 - **{{ .year }}:** {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} active weeks ({{ .projects }} projects, {{ .milestones }} milestones, {{ .builds }} daily builds, {{ .essays }} essays) | HTML: {{ $yrPath | absURL }} | Plain text: {{ printf "%sllms.txt" $yrPath | absURL }}
+{{- end }}
 {{- end }}
 
 ## {{ $pageYear }} Week-by-Week Chronicle ({{ len $yearWeeks }} Active Weeks{{ with $yearRow }}, {{ .entries }} Entries{{ end }})

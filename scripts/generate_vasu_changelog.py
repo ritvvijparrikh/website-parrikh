@@ -32,12 +32,14 @@ REPOS = [
     ("TheHumaneClub", "VideoEditorOnRust"),
     ("TheHumaneClub", "LaunchpadOnRust"),
     ("TheHumaneClub", "RustOnRails"),
+    ("TheHumaneClub", "MotionGraphicsOnJS"),
 ]
 
 # Patterns that indicate internal plumbing/tests/refactors not suitable for user-facing changelog.
 INTERNAL_SKIP_RE = re.compile(
-    r"^(merge |chore|ci|test|tests|refactor|spec\s+\d+|tasks?\(|wip|fixup|squash|reformat|"
-    r"regenerate|sync uniffi|update .*\.md|prune unused|remove dead|gate test|deflake|"
+    r"^(merge |chore|ci|test|tests|refactor|docs\(|spec\s+\d+|tasks?\(|wip|fixup|squash|reformat|"
+    r"regenerate|sync uniffi|update .*\.md|add behavioral guidelines|add 12-article constitution|"
+    r"add agents_|rename .* references to |prune unused|remove dead|gate test|deflake|"
     r"co-locate unit tests|add unit tests|bump )",
     re.IGNORECASE,
 )
@@ -45,10 +47,10 @@ INTERNAL_SKIP_RE = re.compile(
 # Forbidden internal terms per website-parrikh/constitution.md (Section 5).
 SANITIZE_REPLACEMENTS = [
     (r"\b(UniFFI|VasuBindings|VasuEngine|VasuApp|VasuDLS|ReadNCut|VideoPlayerKit|AmbientLightKit)\b", ""),
-    (r"\b(VideoEditorOnRust|LaunchpadOnRust|RustOnRails)\b", ""),
-    (r"\b(Supabase|PostHog|CoreML|Codex|Gemini|Chirp\s*3|Silero|Whisper|Parakeet|GoogleDecisions|NoulCriteria)\b", ""),
-    (r"\b(Stage\s*\d+[A-Z]?|Tier\s*\d+(/\d+)?|Phase\s*\d+(/\d+)?)\b", ""),
-    (r"\b(RPC|FFI|SQL|AVPlayer|MainActor|LOC|STT|LLM|NLP|OCR)\b", ""),
+    (r"\b(VideoEditorOnRust|LaunchpadOnRust|RustOnRails|MotionGraphicsOnJS)\b", ""),
+    (r"\b(Supabase|PostHog|CoreML|Codex|Gemini|Chirp\s*3|Silero|Whisper|Parakeet|GoogleDecisions|NoulCriteria|Supernormal|PykCharts)\b", ""),
+    (r"\b(Stage\s*\d+[A-Z]?|Tier\s*\d+(/\d+)?|Phase\s*\d+(/\d+)?|PATCH-\d+|Wave\s*\d+(\.\d+)?)\b", ""),
+    (r"\b(RPC|FFI|SQL|AVPlayer|MainActor|LOC|STT|LLM|NLP|OCR|CLI|VB01|HKDF|AES)\b", ""),
     (r"[—–]", ", "),
     (r"\s{2,}", " "),
 ]
@@ -140,11 +142,16 @@ def render_html(days: list[dict]) -> str:
         )
 
     body = "\n\n".join(sections)
+    latest_date = sorted_days[0]["date"] if sorted_days else dt.date.today().isoformat()
 
     return f"""---
-title: "Vasu Changelog"
-heading: "Vasu Changelog"
+title: "Commits to Vasu"
+logo: "/logo/vasu-logo.png"
+logo_alt: "Vasu"
+heading: "Commits to Vasu"
 description: "A crisp, day-by-day log of user-facing features and improvements shipped in Vasu."
+schema_type: "WebPage"
+lastmod: {latest_date}
 doc_id: "vasu-commits-doc"
 collapsible: false
 essay_layout: true

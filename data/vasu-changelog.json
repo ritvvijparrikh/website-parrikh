@@ -2,6 +2,24 @@
   "generated_from": "git",
   "days": [
     {
+      "date": "2026-12-15",
+      "entries": [
+        "Launched standalone B-roll rendering and automated broadcast audio mixing with sidechain-ducked music beds, deliberate silence pockets, room tone, and loudness compliance.",
+        "Expanded Vasu's Motion Graphics library to 38 fluid visual components verified across both 16:9 widescreen and 9:16 portrait formats, including editorial illustration plates and cinema camera transitions.",
+        "Added multi-theme brand support (including daylight and warm newsprint editorial themes) with consistent primary-first brand identity across every component.",
+        "Added standalone single-beat B-roll composition with secure asset packaging and faster cached re-renders."
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "entries": [
+        "Built the responsive motion graphics compiler supporting native 16:9 landscape and 9:16 vertical recomposition with built-in pacing, legibility, and narration-sync checks.",
+        "Added broadcast visual components including itemized receipts, ranked multiplier tables, chapter bumpers, comparison views, geographic maps, and bookmark folders.",
+        "Introduced multi-bus documentary audio mastering with balanced vocals, music beds, stingers, subtle foley, and rapid music-track swaps without re-rendering video.",
+        "Added cinema optical finishing, smooth transitions, and single-pass rendering for full-length visual explainers."
+      ]
+    },
+    {
       "date": "2026-12-10",
       "entries": [
         "Launched a dedicated Shorts workspace with a live vertical clip player, one-click regeneration, and 9:16 single-clip export.",
