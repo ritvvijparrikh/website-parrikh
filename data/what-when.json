@@ -76,6 +76,8 @@
     "by_year": [
       {
         "year": 2026,
+        "first_date": "2026-01-01",
+        "last_date": "2026-12-15",
         "entries": 109,
         "active_days": 60,
         "active_weeks": 16,
@@ -86,6 +88,8 @@
       },
       {
         "year": 2025,
+        "first_date": "2025-01-12",
+        "last_date": "2025-12-21",
         "entries": 21,
         "active_days": 21,
         "active_weeks": 14,
@@ -96,6 +100,8 @@
       },
       {
         "year": 2024,
+        "first_date": "2024-07-23",
+        "last_date": "2024-12-27",
         "entries": 27,
         "active_days": 26,
         "active_weeks": 17,
@@ -106,6 +112,8 @@
       },
       {
         "year": 2023,
+        "first_date": "2023-03-20",
+        "last_date": "2023-12-20",
         "entries": 3,
         "active_days": 3,
         "active_weeks": 3,
@@ -116,6 +124,8 @@
       },
       {
         "year": 2022,
+        "first_date": "2022-05-10",
+        "last_date": "2022-12-05",
         "entries": 7,
         "active_days": 6,
         "active_weeks": 6,
@@ -126,6 +136,8 @@
       },
       {
         "year": 2021,
+        "first_date": "2021-09-03",
+        "last_date": "2021-12-23",
         "entries": 5,
         "active_days": 5,
         "active_weeks": 5,
@@ -7057,6 +7069,7 @@
   "entries": [
     {
       "date": "2026-12-15",
+      "year": 2026,
       "cat": "project",
       "cat_label": "Project",
       "series": "PykCharts",
@@ -7065,6 +7078,7 @@
     },
     {
       "date": "2026-12-15",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Journal",
@@ -7073,6 +7087,7 @@
     },
     {
       "date": "2026-12-14",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7081,6 +7096,7 @@
     },
     {
       "date": "2026-12-13",
+      "year": 2026,
       "cat": "project",
       "cat_label": "Project",
       "series": "Cerebro",
@@ -7089,6 +7105,7 @@
     },
     {
       "date": "2026-12-13",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7097,6 +7114,7 @@
     },
     {
       "date": "2026-12-12",
+      "year": 2026,
       "cat": "project",
       "cat_label": "Project",
       "series": "HawaKal",
@@ -7105,6 +7123,7 @@
     },
     {
       "date": "2026-12-12",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7113,6 +7132,7 @@
     },
     {
       "date": "2026-12-11",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7121,6 +7141,7 @@
     },
     {
       "date": "2026-12-10",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7129,6 +7150,7 @@
     },
     {
       "date": "2026-12-10",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7137,6 +7159,7 @@
     },
     {
       "date": "2026-12-10",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7145,6 +7168,7 @@
     },
     {
       "date": "2026-12-10",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7153,6 +7177,7 @@
     },
     {
       "date": "2026-12-09",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7161,6 +7186,7 @@
     },
     {
       "date": "2026-12-09",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7169,6 +7195,7 @@
     },
     {
       "date": "2026-12-09",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7177,6 +7204,7 @@
     },
     {
       "date": "2026-12-08",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7185,6 +7213,7 @@
     },
     {
       "date": "2026-12-08",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7193,6 +7222,7 @@
     },
     {
       "date": "2026-12-08",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7201,6 +7231,7 @@
     },
     {
       "date": "2026-12-07",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7209,6 +7240,7 @@
     },
     {
       "date": "2026-12-07",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7217,6 +7249,7 @@
     },
     {
       "date": "2026-12-07",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7225,6 +7258,7 @@
     },
     {
       "date": "2026-12-07",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7233,6 +7267,7 @@
     },
     {
       "date": "2026-12-06",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7241,6 +7276,7 @@
     },
     {
       "date": "2026-12-06",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7249,6 +7285,7 @@
     },
     {
       "date": "2026-12-05",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7257,6 +7294,7 @@
     },
     {
       "date": "2026-12-05",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7265,6 +7303,7 @@
     },
     {
       "date": "2026-12-05",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7273,6 +7312,7 @@
     },
     {
       "date": "2026-12-04",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7281,6 +7321,7 @@
     },
     {
       "date": "2026-12-04",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7289,6 +7330,7 @@
     },
     {
       "date": "2026-12-04",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7297,6 +7339,7 @@
     },
     {
       "date": "2026-12-03",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7305,6 +7348,7 @@
     },
     {
       "date": "2026-12-03",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7313,6 +7357,7 @@
     },
     {
       "date": "2026-12-02",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7321,6 +7366,7 @@
     },
     {
       "date": "2026-12-02",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7329,6 +7375,7 @@
     },
     {
       "date": "2026-12-02",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7337,6 +7384,7 @@
     },
     {
       "date": "2026-12-01",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7345,6 +7393,7 @@
     },
     {
       "date": "2026-12-01",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7353,6 +7402,7 @@
     },
     {
       "date": "2026-12-01",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7361,6 +7411,7 @@
     },
     {
       "date": "2026-12-01",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7369,6 +7420,7 @@
     },
     {
       "date": "2026-11-30",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7377,6 +7429,7 @@
     },
     {
       "date": "2026-11-30",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7385,6 +7438,7 @@
     },
     {
       "date": "2026-11-29",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7393,6 +7447,7 @@
     },
     {
       "date": "2026-11-29",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7401,6 +7456,7 @@
     },
     {
       "date": "2026-11-29",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7409,6 +7465,7 @@
     },
     {
       "date": "2026-11-28",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7417,6 +7474,7 @@
     },
     {
       "date": "2026-11-28",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7425,6 +7483,7 @@
     },
     {
       "date": "2026-11-27",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7433,6 +7492,7 @@
     },
     {
       "date": "2026-11-27",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7441,6 +7501,7 @@
     },
     {
       "date": "2026-11-27",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7449,6 +7510,7 @@
     },
     {
       "date": "2026-11-26",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7457,6 +7519,7 @@
     },
     {
       "date": "2026-11-25",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7465,6 +7528,7 @@
     },
     {
       "date": "2026-11-25",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7473,6 +7537,7 @@
     },
     {
       "date": "2026-11-24",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7481,6 +7546,7 @@
     },
     {
       "date": "2026-11-24",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7489,6 +7555,7 @@
     },
     {
       "date": "2026-11-23",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7497,6 +7564,7 @@
     },
     {
       "date": "2026-11-23",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7505,6 +7573,7 @@
     },
     {
       "date": "2026-11-22",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7513,6 +7582,7 @@
     },
     {
       "date": "2026-11-22",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7521,6 +7591,7 @@
     },
     {
       "date": "2026-11-21",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7529,6 +7600,7 @@
     },
     {
       "date": "2026-11-21",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7537,6 +7609,7 @@
     },
     {
       "date": "2026-11-20",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7545,6 +7618,7 @@
     },
     {
       "date": "2026-11-20",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7553,6 +7627,7 @@
     },
     {
       "date": "2026-11-19",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7561,6 +7636,7 @@
     },
     {
       "date": "2026-11-19",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7569,6 +7645,7 @@
     },
     {
       "date": "2026-11-18",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7577,6 +7654,7 @@
     },
     {
       "date": "2026-11-18",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7585,6 +7663,7 @@
     },
     {
       "date": "2026-11-17",
+      "year": 2026,
       "cat": "milestone",
       "cat_label": "Milestone",
       "series": "Vasu Changelog",
@@ -7593,6 +7672,7 @@
     },
     {
       "date": "2026-11-17",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7601,6 +7681,7 @@
     },
     {
       "date": "2026-11-17",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7609,6 +7690,7 @@
     },
     {
       "date": "2026-11-16",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7617,6 +7699,7 @@
     },
     {
       "date": "2026-11-16",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7625,6 +7708,7 @@
     },
     {
       "date": "2026-11-15",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7633,6 +7717,7 @@
     },
     {
       "date": "2026-11-15",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7641,6 +7726,7 @@
     },
     {
       "date": "2026-11-14",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7649,6 +7735,7 @@
     },
     {
       "date": "2026-11-14",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7657,6 +7744,7 @@
     },
     {
       "date": "2026-11-13",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7665,6 +7753,7 @@
     },
     {
       "date": "2026-11-13",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7673,6 +7762,7 @@
     },
     {
       "date": "2026-11-12",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7681,6 +7771,7 @@
     },
     {
       "date": "2026-11-12",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7689,6 +7780,7 @@
     },
     {
       "date": "2026-11-11",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7697,6 +7789,7 @@
     },
     {
       "date": "2026-11-10",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7705,6 +7798,7 @@
     },
     {
       "date": "2026-11-08",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7713,6 +7807,7 @@
     },
     {
       "date": "2026-11-07",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7721,6 +7816,7 @@
     },
     {
       "date": "2026-11-06",
+      "year": 2026,
       "cat": "build",
       "cat_label": "Vasu Daily Build",
       "series": "Vasu Daily Build",
@@ -7729,6 +7825,7 @@
     },
     {
       "date": "2026-11-05",
+      "year": 2026,
       "cat": "project",
       "cat_label": "Project",
       "series": "Vasu",
@@ -7737,6 +7834,7 @@
     },
     {
       "date": "2026-11-05",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Journal",
@@ -7745,6 +7843,7 @@
     },
     {
       "date": "2026-09-23",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -7753,6 +7852,7 @@
     },
     {
       "date": "2026-09-15",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -7761,6 +7861,7 @@
     },
     {
       "date": "2026-09-09",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -7769,6 +7870,7 @@
     },
     {
       "date": "2026-09-08",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7777,6 +7879,7 @@
     },
     {
       "date": "2026-08-09",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7785,6 +7888,7 @@
     },
     {
       "date": "2026-08-09",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7793,6 +7897,7 @@
     },
     {
       "date": "2026-08-08",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7801,6 +7906,7 @@
     },
     {
       "date": "2026-07-18",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7809,6 +7915,7 @@
     },
     {
       "date": "2026-07-18",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -7817,6 +7924,7 @@
     },
     {
       "date": "2026-07-16",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7825,6 +7933,7 @@
     },
     {
       "date": "2026-07-15",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7833,6 +7942,7 @@
     },
     {
       "date": "2026-07-13",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7841,6 +7951,7 @@
     },
     {
       "date": "2026-07-12",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7849,6 +7960,7 @@
     },
     {
       "date": "2026-07-11",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7857,6 +7969,7 @@
     },
     {
       "date": "2026-07-09",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7865,6 +7978,7 @@
     },
     {
       "date": "2026-07-07",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7873,6 +7987,7 @@
     },
     {
       "date": "2026-07-06",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7881,6 +7996,7 @@
     },
     {
       "date": "2026-07-05",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7889,6 +8005,7 @@
     },
     {
       "date": "2026-07-05",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Techno-nomics",
@@ -7897,6 +8014,7 @@
     },
     {
       "date": "2026-06-30",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7905,6 +8023,7 @@
     },
     {
       "date": "2026-03-16",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -7913,6 +8032,7 @@
     },
     {
       "date": "2026-01-02",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7921,6 +8041,7 @@
     },
     {
       "date": "2026-01-01",
+      "year": 2026,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -7929,6 +8050,7 @@
     },
     {
       "date": "2025-12-21",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7937,6 +8059,7 @@
     },
     {
       "date": "2025-12-18",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7945,6 +8068,7 @@
     },
     {
       "date": "2025-12-16",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Nieman Lab",
@@ -7953,6 +8077,7 @@
     },
     {
       "date": "2025-11-23",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7961,6 +8086,7 @@
     },
     {
       "date": "2025-11-17",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7969,6 +8095,7 @@
     },
     {
       "date": "2025-11-16",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7977,6 +8104,7 @@
     },
     {
       "date": "2025-11-13",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7985,6 +8113,7 @@
     },
     {
       "date": "2025-11-12",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -7993,6 +8122,7 @@
     },
     {
       "date": "2025-11-11",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8001,6 +8131,7 @@
     },
     {
       "date": "2025-11-04",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -8009,6 +8140,7 @@
     },
     {
       "date": "2025-10-28",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8017,6 +8149,7 @@
     },
     {
       "date": "2025-10-23",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -8025,6 +8158,7 @@
     },
     {
       "date": "2025-10-14",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -8033,6 +8167,7 @@
     },
     {
       "date": "2025-10-07",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Dhandho Maxers",
@@ -8041,6 +8176,7 @@
     },
     {
       "date": "2025-09-30",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8049,6 +8185,7 @@
     },
     {
       "date": "2025-09-19",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8057,6 +8194,7 @@
     },
     {
       "date": "2025-09-14",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8065,6 +8203,7 @@
     },
     {
       "date": "2025-09-10",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8073,6 +8212,7 @@
     },
     {
       "date": "2025-09-03",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8081,6 +8221,7 @@
     },
     {
       "date": "2025-01-18",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8089,6 +8230,7 @@
     },
     {
       "date": "2025-01-12",
+      "year": 2025,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8097,6 +8239,7 @@
     },
     {
       "date": "2024-12-27",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8105,6 +8248,7 @@
     },
     {
       "date": "2024-12-26",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8113,6 +8257,7 @@
     },
     {
       "date": "2024-12-24",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8121,6 +8266,7 @@
     },
     {
       "date": "2024-12-22",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8129,6 +8275,7 @@
     },
     {
       "date": "2024-12-21",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8137,6 +8284,7 @@
     },
     {
       "date": "2024-12-20",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8145,6 +8293,7 @@
     },
     {
       "date": "2024-12-19",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8153,6 +8302,7 @@
     },
     {
       "date": "2024-12-18",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8161,6 +8311,7 @@
     },
     {
       "date": "2024-12-18",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Nieman Lab",
@@ -8169,6 +8320,7 @@
     },
     {
       "date": "2024-12-04",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8177,6 +8329,7 @@
     },
     {
       "date": "2024-11-29",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8185,6 +8338,7 @@
     },
     {
       "date": "2024-11-22",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8193,6 +8347,7 @@
     },
     {
       "date": "2024-11-07",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8201,6 +8356,7 @@
     },
     {
       "date": "2024-10-28",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8209,6 +8365,7 @@
     },
     {
       "date": "2024-10-26",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8217,6 +8374,7 @@
     },
     {
       "date": "2024-09-21",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8225,6 +8383,7 @@
     },
     {
       "date": "2024-09-13",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8233,6 +8392,7 @@
     },
     {
       "date": "2024-09-06",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8241,6 +8401,7 @@
     },
     {
       "date": "2024-09-03",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8249,6 +8410,7 @@
     },
     {
       "date": "2024-08-30",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8257,6 +8419,7 @@
     },
     {
       "date": "2024-08-20",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8265,6 +8428,7 @@
     },
     {
       "date": "2024-08-15",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8273,6 +8437,7 @@
     },
     {
       "date": "2024-08-12",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8281,6 +8446,7 @@
     },
     {
       "date": "2024-08-10",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8289,6 +8455,7 @@
     },
     {
       "date": "2024-08-04",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8297,6 +8464,7 @@
     },
     {
       "date": "2024-07-31",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8305,6 +8473,7 @@
     },
     {
       "date": "2024-07-23",
+      "year": 2024,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Algorithmic Flywheels",
@@ -8313,6 +8482,7 @@
     },
     {
       "date": "2023-12-20",
+      "year": 2023,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Nieman Lab",
@@ -8321,6 +8491,7 @@
     },
     {
       "date": "2023-03-31",
+      "year": 2023,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8329,6 +8500,7 @@
     },
     {
       "date": "2023-03-20",
+      "year": 2023,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8337,6 +8509,7 @@
     },
     {
       "date": "2022-12-05",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8345,6 +8518,7 @@
     },
     {
       "date": "2022-11-11",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8353,6 +8527,7 @@
     },
     {
       "date": "2022-10-18",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8361,6 +8536,7 @@
     },
     {
       "date": "2022-10-07",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8369,6 +8545,7 @@
     },
     {
       "date": "2022-05-16",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8377,6 +8554,7 @@
     },
     {
       "date": "2022-05-10",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8385,6 +8563,7 @@
     },
     {
       "date": "2022-05-10",
+      "year": 2022,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8393,6 +8572,7 @@
     },
     {
       "date": "2021-12-23",
+      "year": 2021,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8401,6 +8581,7 @@
     },
     {
       "date": "2021-12-14",
+      "year": 2021,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8409,6 +8590,7 @@
     },
     {
       "date": "2021-10-06",
+      "year": 2021,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8417,6 +8599,7 @@
     },
     {
       "date": "2021-09-17",
+      "year": 2021,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",
@@ -8425,6 +8608,7 @@
     },
     {
       "date": "2021-09-03",
+      "year": 2021,
       "cat": "essay",
       "cat_label": "Essay",
       "series": "Times Internet",

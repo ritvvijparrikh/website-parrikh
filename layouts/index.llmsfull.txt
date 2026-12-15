@@ -1,8 +1,41 @@
 # {{ .Site.Title }}: Full Site Corpus
 
 > Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
+{{- with site.GetPage "/ritvvij-parrikh/changelog" }}
+{{- with index hugo.Data "what-when" }}
+---
+## Changelog (Current Year 2026 & Full Shipping Cadence)
+URL: {{ "ritvvij-parrikh/changelog/" | absURL }}
+Plain Text: {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
+{{- with .cadence }}
+
+### Verified Shipping Cadence
+{{ .summary_sentence }}
+- Current consecutive daily streak: {{ .streaks.current_daily }} days ({{ .streaks.longest_daily_start }} to {{ .streaks.longest_daily_end }})
+- Last 7 days: {{ .rolling.last_7d.active_days }} of 7 days active ({{ .rolling.last_7d.entries }} entries)
+- Last 30 days: {{ .rolling.last_30d.active_days }} of 30 days active ({{ .rolling.last_30d.entries }} entries)
+- Last 45 days: {{ .rolling.last_45d.active_days }} of 45 days active ({{ .rolling.last_45d.entries }} entries across {{ delimit .rolling.last_45d.projects_launched ", " }})
+{{- range .by_year }}
+- {{ .year }}: {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} active weeks
+{{- end }}
+{{- end }}
+
+### Weekly Summary Log (All 61 Active Weeks)
+{{- range .weeks }}
+- {{ .id }} ({{ .label }}): {{ .headline }}. {{ .summary }} ({{ .entry_count }} entries, {{ .active_days }} active days)
+{{- end }}
+{{- with (site.GetPage "/ritvvij-parrikh/changelog").Params.faqs }}
+
+### Key Questions & Answers
+{{- range . }}
+- Q: {{ .q }}
+  A: {{ .a }}
+{{- end }}
+{{- end }}
+{{- end }}
+{{- end }}
 {{ range .Site.RegularPages.ByWeight }}
-{{- if not .Params.noindex }}
+{{- if and (not .Params.noindex) (not .Params.changelog_year) }}
 ---
 ## {{ .Title }}
 URL: {{ .Permalink }}
@@ -20,27 +53,6 @@ Topics: {{ delimit . ", " }}
 {{- end }}
 
 {{ .Plain }}
-{{- if eq .Params.doc_id "changelog-doc" }}
-{{- with index hugo.Data "what-when" }}
-{{- with .cadence }}
-
-### Verified Shipping Cadence
-{{ .summary_sentence }}
-- Current consecutive daily streak: {{ .streaks.current_daily }} days ({{ .streaks.longest_daily_start }} to {{ .streaks.longest_daily_end }})
-- Last 7 days: {{ .rolling.last_7d.active_days }} of 7 days active ({{ .rolling.last_7d.entries }} entries)
-- Last 30 days: {{ .rolling.last_30d.active_days }} of 30 days active ({{ .rolling.last_30d.entries }} entries)
-- Last 45 days: {{ .rolling.last_45d.active_days }} of 45 days active ({{ .rolling.last_45d.entries }} entries across {{ delimit .rolling.last_45d.projects_launched ", " }})
-{{- range .by_year }}
-- {{ .year }}: {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} active weeks
-{{- end }}
-{{- end }}
-
-### Weekly Summary Log
-{{- range .weeks }}
-- {{ .id }} ({{ .label }}): {{ .headline }}. {{ .summary }} ({{ .entry_count }} entries, {{ .active_days }} active days)
-{{- end }}
-{{- end }}
-{{- end }}
 {{- with .Params.faqs }}
 
 ### Key Questions & Answers

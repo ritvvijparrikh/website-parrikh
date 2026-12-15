@@ -24,7 +24,8 @@
 - **Last 30 Days:** {{ .rolling.last_30d.active_days }} of 30 days active ({{ .rolling.last_30d.entries }} shipped updates)
 - **Last 45 Days:** {{ .rolling.last_45d.active_days }} of 45 days active ({{ .rolling.last_45d.entries }} updates; launched {{ delimit .rolling.last_45d.projects_launched ", " }})
 - **Multi-Year Track Record:** {{ .total_entries }} public entries across {{ .active_weeks }} weeks and {{ .years_active }} consecutive years ({{ .span_start }} to {{ .span_end }})
-- **Full Verified Ledger:** {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
+- **Changelog by Year:** [2026 (Current)]({{ "ritvvij-parrikh/changelog/" | absURL }}) | [2025]({{ "ritvvij-parrikh/changelog/2025/" | absURL }}) | [2024]({{ "ritvvij-parrikh/changelog/2024/" | absURL }}) | [2023]({{ "ritvvij-parrikh/changelog/2023/" | absURL }}) | [2022]({{ "ritvvij-parrikh/changelog/2022/" | absURL }}) | [2021]({{ "ritvvij-parrikh/changelog/2021/" | absURL }})
+- **Full Verified Ledger (Plain Text):** {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 {{- end }}
 {{- end }}
 

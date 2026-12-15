@@ -181,9 +181,11 @@
   {{- end -}}
   {{- if eq $schemaType "CollectionPage" -}}
     {{- $listItems := slice -}}
-    {{- if eq .Params.doc_id "changelog-doc" -}}
+    {{- if .Params.changelog_year -}}
+      {{- $yr := int .Params.changelog_year -}}
       {{- with index hugo.Data "what-when" -}}
-        {{- range $i, $entry := .entries -}}
+        {{- $yrEntries := where .entries "year" $yr -}}
+        {{- range $i, $entry := first 30 $yrEntries -}}
           {{- $listItems = $listItems | append (dict
             "@type" "ListItem"
             "position" (add $i 1)
@@ -191,9 +193,6 @@
               "@type" "CreativeWork"
               "name" $entry.title
               "datePublished" $entry.date
-              "genre" $entry.cat_label
-              "isPartOf" $entry.series
-              "author" (dict "@id" $personId)
               "url" ($entry.url | absURL)
             )
           ) -}}
@@ -203,9 +202,8 @@
             "about" (dict "@id" $personId)
             "mainEntity" (dict
               "@type" "ItemList"
-              "name" "Ritvvij Parrikh Public Shipping Changelog"
-              "description" .cadence.summary_sentence
-              "numberOfItems" (len $listItems)
+              "name" (printf "Ritvvij Parrikh Changelog (%d)" $yr)
+              "numberOfItems" (len $yrEntries)
               "itemListOrder" "https://schema.org/ItemListOrderDescending"
               "itemListElement" $listItems
             )
@@ -242,10 +240,12 @@
     {{- end -}}
     {{- $pageSchema = merge $pageSchema $appSchema -}}
   {{- end -}}
-  {{- if eq .Params.doc_id "changelog-doc" -}}
+  {{- if .Params.changelog_year -}}
+    {{- $yr := int .Params.changelog_year -}}
     {{- with index hugo.Data "what-when" -}}
-      {{- with .cadence -}}
-        {{- $pageSchema = merge $pageSchema (dict "datePublished" .span_start "dateModified" .span_end) -}}
+      {{- $yrRow := index (where .cadence.by_year "year" $yr) 0 -}}
+      {{- with $yrRow -}}
+        {{- $pageSchema = merge $pageSchema (dict "datePublished" .first_date "dateModified" .last_date) -}}
       {{- end -}}
     {{- end -}}
   {{- else -}}

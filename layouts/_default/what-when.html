@@ -1,16 +1,24 @@
 {{ define "main" }}
 {{- $data := index hugo.Data "what-when" -}}
+{{- $currentYear := index $data.years 0 -}}
+{{- $pageYear := .Params.changelog_year | default $currentYear -}}
+{{- $isCurrentYear := eq (int $pageYear) (int $currentYear) -}}
+{{- $yearWeeks := where $data.weeks "year" (int $pageYear) -}}
+{{- $cad := $data.cadence -}}
+{{- $yearRow := index (where $cad.by_year "year" (int $pageYear)) 0 -}}
 <article class="ww-page">
   <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
 
   <section class="doc-section ww-section" id="{{ .Params.doc_id | default "changelog-doc" }}">
     {{ .Content }}
 
-    {{- if $data }}
-    {{- $cad := $data.cadence -}}
     {{- if $cad }}
     <p class="ww-cadence-note">
-      <strong>{{ $cad.streaks.current_daily }}-day active streak</strong> ({{ $cad.rolling.last_30d.active_days }} of the last 30 days active, {{ $cad.rolling.last_30d.entries }} updates). {{ $cad.total_entries }} public entries across {{ $cad.active_weeks }} weeks since {{ substr $cad.span_start 0 4 }}.
+      {{- if $isCurrentYear }}
+      <strong>{{ $cad.streaks.current_daily }}-day active streak</strong> ({{ $cad.rolling.last_30d.active_days }} of the last 30 days active, {{ $cad.rolling.last_30d.entries }} updates). {{ with $yearRow }}{{ .entries }} entries in {{ .year }} &middot; {{ end }}{{ $cad.total_entries }} total across {{ $cad.active_weeks }} weeks since {{ substr $cad.span_start 0 4 }}.
+      {{- else if $yearRow }}
+      <strong>{{ $yearRow.year }} archive:</strong> {{ $yearRow.entries }} entries across {{ $yearRow.active_weeks }} active weeks ({{ $yearRow.active_days }} active days). {{ $cad.total_entries }} total across {{ $cad.active_weeks }} weeks since {{ substr $cad.span_start 0 4 }}.
+      {{- end }}
     </p>
 
     <!-- Structured cadence proof for AI agents and screen readers -->
@@ -20,25 +28,27 @@
       <dl>
         <dt>Last Shipped</dt><dd><time datetime="{{ $cad.span_end }}">{{ $cad.span_end }}</time></dd>
         <dt>Current Consecutive Daily Streak</dt><dd>{{ $cad.streaks.current_daily }} days ({{ $cad.streaks.longest_daily_start }} to {{ $cad.streaks.longest_daily_end }})</dd>
-        <dt>Current Consecutive Weekly Streak</dt><dd>{{ $cad.streaks.current_weekly }} weeks</dd>
-        <dt>Last 7 Days</dt><dd>{{ $cad.rolling.last_7d.active_days }} of 7 days active, {{ $cad.rolling.last_7d.entries }} entries</dd>
         <dt>Last 30 Days</dt><dd>{{ $cad.rolling.last_30d.active_days }} of 30 days active, {{ $cad.rolling.last_30d.entries }} entries</dd>
-        <dt>Last 45 Days</dt><dd>{{ $cad.rolling.last_45d.active_days }} of 45 days active, {{ $cad.rolling.last_45d.entries }} entries across {{ delimit $cad.rolling.last_45d.projects_launched ", " }}</dd>
         <dt>All-Time Totals</dt><dd>{{ $cad.total_entries }} public entries across {{ $cad.active_days }} active days, {{ $cad.active_weeks }} active weeks, and {{ $cad.years_active }} consecutive calendar years ({{ $cad.span_start }} to {{ $cad.span_end }})</dd>
       </dl>
-      <h3>Yearly Shipping Consistency</h3>
+      <h3>Yearly Changelog Pages</h3>
       <ul>
         {{- range $cad.by_year }}
-        <li>{{ .year }}: {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} weeks ({{ .projects }} projects, {{ .milestones }} milestones, {{ .builds }} daily builds, {{ .essays }} essays)</li>
+        {{- $yrUrl := printf "/ritvvij-parrikh/changelog/%d/" (int .year) -}}
+        {{- if eq (int .year) (int $currentYear) }}{{- $yrUrl = "/ritvvij-parrikh/changelog/" -}}{{- end -}}
+        <li><a href="{{ $yrUrl }}">{{ .year }}</a>: {{ .entries }} entries across {{ .active_days }} active days and {{ .active_weeks }} weeks</li>
         {{- end }}
       </ul>
     </section>
     {{- end }}
 
     <div class="ww-top-strip">
-      <nav class="ww-years" aria-label="Jump to year">
-        {{- range $data.years }}
-        <a href="#y-{{ . }}">{{ . }}</a>
+      <nav class="ww-years" aria-label="Changelog by year">
+        {{- range $yr := $data.years }}
+        {{- $href := printf "/ritvvij-parrikh/changelog/%d/" (int $yr) -}}
+        {{- if eq (int $yr) (int $currentYear) }}{{- $href = "/ritvvij-parrikh/changelog/" -}}{{- end -}}
+        {{- $active := eq (int $yr) (int $pageYear) -}}
+        <a href="{{ $href }}"{{ if $active }} class="is-active" aria-current="page"{{ end }}>{{ $yr }}</a>
         {{- end }}
       </nav>
       <div class="ww-legend" aria-label="Color key">
@@ -50,8 +60,8 @@
     </div>
 
     <div class="ww-hey-stack">
-      {{- range $week := $data.weeks }}
-      <div class="ww-hey-week-wrap"{{ if $week.is_first_of_year }} id="y-{{ $week.year }}"{{ end }}>
+      {{- range $week := $yearWeeks }}
+      <div class="ww-hey-week-wrap">
         <article class="ww-hey-week{{ if $week.is_current }} is-current-week{{ end }}" id="w-{{ $week.id }}" aria-label="Week {{ $week.label }}">
           <h2 class="sr-only">Week {{ $week.id }} ({{ $week.label }}): {{ $week.headline }} ({{ $week.entry_count }} entries across {{ $week.active_days }} active days)</h2>
           <div class="ww-hey-mobile-bar" aria-hidden="true">
@@ -114,7 +124,30 @@
       </div>
       {{- end }}
     </div>
-    {{- end }}
+
+    {{- /* Prev / Next Year Navigation */ -}}
+    {{- $newerYear := 0 -}}
+    {{- $olderYear := 0 -}}
+    {{- range $i, $yr := $data.years -}}
+      {{- if eq (int $yr) (int $pageYear) -}}
+        {{- if gt $i 0 }}{{- $newerYear = index $data.years (sub $i 1) -}}{{- end -}}
+        {{- if lt (add $i 1) (len $data.years) }}{{- $olderYear = index $data.years (add $i 1) -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+    <nav class="ww-year-pager" aria-label="Adjacent years">
+      <div>
+        {{- if gt (int $newerYear) 0 }}
+        {{- $newerHref := printf "/ritvvij-parrikh/changelog/%d/" (int $newerYear) -}}
+        {{- if eq (int $newerYear) (int $currentYear) }}{{- $newerHref = "/ritvvij-parrikh/changelog/" -}}{{- end -}}
+        <a href="{{ $newerHref }}">&larr; {{ $newerYear }}{{ if eq (int $newerYear) (int $currentYear) }} (Current){{ end }}</a>
+        {{- end }}
+      </div>
+      <div>
+        {{- if gt (int $olderYear) 0 }}
+        <a href="/ritvvij-parrikh/changelog/{{ $olderYear }}/">{{ $olderYear }} &rarr;</a>
+        {{- end }}
+      </div>
+    </nav>
   </section>
 </article>
 {{ end }}

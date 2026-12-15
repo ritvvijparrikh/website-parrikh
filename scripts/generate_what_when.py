@@ -115,7 +115,7 @@ def extract_page_events() -> list[dict]:
         rel = str(path.relative_to(CONTENT_DIR)).replace("\\", "/")
         if "video-moodboard" in rel:
             continue
-        if rel in ("ritvvij-parrikh/what-when.html", "ritvvij-parrikh/changelog.html"):
+        if rel == "ritvvij-parrikh/what-when.html" or rel.startswith("ritvvij-parrikh/changelog"):
             continue
         raw = path.read_text(encoding="utf-8", errors="ignore")
         fm, _ = parse_frontmatter(raw)
@@ -348,9 +348,12 @@ def compute_cadence(raw_events: list[dict], by_day: dict[str, list[dict]], by_we
             for e in evs
         })
         yr_cats = collections.Counter(e["cat"] for e in evs)
+        yr_dates = sorted({e["date"] for e in evs})
         yearly_rows.append(
             {
                 "year": yr,
+                "first_date": yr_dates[0],
+                "last_date": yr_dates[-1],
                 "entries": len(evs),
                 "active_days": yr_days,
                 "active_weeks": yr_weeks,
@@ -617,6 +620,7 @@ def build_weekly_changelog(use_llm: bool = False) -> dict:
         "entries": [
             {
                 "date": e["date"],
+                "year": int(e["date"][:4]),
                 "cat": e["cat"],
                 "cat_label": e["cat_label"],
                 "series": e["series"],

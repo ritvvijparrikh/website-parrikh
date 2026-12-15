@@ -107,6 +107,25 @@
   text-decoration: underline;
 }
 
+.ww-years a.is-active {
+  color: var(--ww-text);
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 2px;
+}
+
+.ww-year-pager {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--ww-col-line);
+  font-size: 13px;
+  font-weight: 600;
+}
+
 .ww-legend {
   display: inline-flex;
   flex-wrap: wrap;
