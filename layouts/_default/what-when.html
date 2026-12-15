@@ -114,33 +114,6 @@
       </div>
       {{- end }}
     </div>
-
-    {{- /* Structured JSON-LD ItemList of all dated entries for AI agents & search */ -}}
-    {{- $ldItems := slice -}}
-    {{- range $i, $entry := $data.entries -}}
-      {{- $ldItems = $ldItems | append (dict
-        "@type" "ListItem"
-        "position" (add $i 1)
-        "item" (dict
-          "@type" "CreativeWork"
-          "name" $entry.title
-          "datePublished" $entry.date
-          "genre" $entry.cat_label
-          "isPartOf" $entry.series
-          "url" ($entry.url | absURL)
-        )
-      ) -}}
-    {{- end -}}
-    {{- $changelogLD := dict
-      "@context" "https://schema.org"
-      "@type" "ItemList"
-      "name" "Ritvvij Parrikh Public Shipping Changelog"
-      "description" $cad.summary_sentence
-      "numberOfItems" (len $ldItems)
-      "itemListOrder" "https://schema.org/ItemListOrderDescending"
-      "itemListElement" $ldItems
-    -}}
-    <script type="application/ld+json">{{ $changelogLD | jsonify | safeJS }}</script>
     {{- end }}
   </section>
 </article>

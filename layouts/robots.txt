@@ -77,4 +77,5 @@ Allow: /
 
 # AI Agent Index: {{ "llms.txt" | absURL }}
 # AI Full Text Corpus: {{ "llms-full.txt" | absURL }}
+# Public Shipping Changelog (Plain Text): {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 Sitemap: {{ "sitemap.xml" | absURL }}
