@@ -57,15 +57,15 @@ faqs:
     a: "Mac for now. We are committed to building a Windows app that works smoothly on 16 GB RAM laptops."
 weight: 10
 ---
-<p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;"></p>
+<p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
 
 <h2>AI-native video production for people with real things to say</h2>
 <p>Turn raw recordings and research into broadcast video, source-verified, human-approved, and built to block AI slop.</p>
-<p><strong>Built for:</strong> CXOs, experts, policy-makers, writers who are into high-stakes, evidence-backed video</p>
-<p><strong>Claude, ChatGPT, or Gemini are impressive at video editing.</strong> But you'll struggle with:
+<p><strong>Built for:</strong> CXOs, domain experts, policy-makers, and writers producing high-stakes, evidence-backed video.</p>
+<p><strong>Claude, ChatGPT, or Gemini are impressive at video editing.</strong> But you'll struggle with:</p>
 <ul>
-  <li><strong>Skill</strong>: Agents follow instructions literally and miss obvious nuances, e.g., mid-syllable cuts. </li>
-  <li><strong>Verification</strong>: One wrong number and missing caveat can hurt credibility.</li>
+  <li><strong>Skill</strong>: Agents follow instructions literally and miss obvious nuances, e.g., mid-syllable cuts.</li>
+  <li><strong>Verification</strong>: One wrong number or missing caveat hurts credibility.</li>
   <li><strong>Polish</strong>: Episode 1 looks sharp; by Episode 20, quality drifts. Taste dies in chat threads.</li>
   <li><strong>Time</strong>: You never eliminate back-and-forth with AI chat or your producer.</li>
   <li><strong>Cost per finished video</strong>: Unbounded LLM retries and rework can blow up cost.</li>
@@ -74,21 +74,24 @@ weight: 10
 
 <p>Vasu is a <strong>deterministic video production harness</strong>.</p>
 <ul>
-  <li>90% of Vasu runs deterministically on your device and guarantees professional chops: VFR, pixel-perfect charts, ProRes 422 HQ, etc.</li>
+  <li>90% of Vasu runs deterministically on your device and guarantees professional chops: frame-locked VFR, pixel-perfect charts, ProRes 422 HQ, etc.</li>
   <li>We strictly use AI for high-leverage decisions that require intelligence.</li>
 </ul>
 
-
-          
-<p><strong>Why it's cheaper:</strong> One sharp article takes a writer. Turning that same idea into a well-produced video takes five more specialists: a Researcher, Producer, Anchor, Video Editor, and Motion Designer. Same team, 5x output: Vasu reduces their drudgery. Vasu runs locally on Mac laptops. This eliminates network and egress costs. My ambition is to bring down the per-hour LLM cost of processing raw footage to between &#8377;150 and &#8377;1,000.</p> 
+<p><strong>Why it's cheaper:</strong></p>
+<ul>
+  <li><strong>Same team, 5x output:</strong> One sharp article takes a writer; turning that same idea into a well-produced video takes five more specialists (Researcher, Producer, Anchor, Video Editor, and Motion Designer). Vasu reduces their drudgery.</li>
+  <li><strong>Zero cloud video egress:</strong> Runs locally on Mac laptops, eliminating multi-GB upload and cloud render fees.</li>
+  <li><strong>Lean AI spend:</strong> Our ambition is to bring per-hour LLM processing cost of raw footage down to &#8377;150 to &#8377;1,000 (~$2 to $12).</li>
+</ul>
 
 
 <p><strong>I want my styleguide and guardrails.</strong>
   Defaults are available to all, and custom brand kits are doable (<a href="#uniqueness-across-organizations">see Left Brain vs. Right Brain</a>). <a href="/projects/vasu/collaborate/">Let's talk.</a>
 </p> 
 
-<p><strong>AI:</strong>
-Vasu reuses your Claude, ChatGPT, or Gemini subscription for intelligence. It needs Google AI Studio and Google Cloud. ElevenLabs and HeyGen are only used if you don't want to record.
+<p><strong>No AI markup:</strong>
+Vasu plugs into your existing Claude, ChatGPT, or Gemini subscription (with lightweight Google AI Studio and Google Cloud APIs strictly at cost). Voice and avatar tools (ElevenLabs, HeyGen) are strictly optional, only used if you don't want to record.
 </p>
         <h2 id="features">Features</h2>
 
@@ -163,7 +166,7 @@ Vasu reuses your Claude, ChatGPT, or Gemini subscription for intelligence. It ne
         <h3 id="faqs-architecture">FAQs on Architecture</h3>
 
         <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
-        <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, soon realized that most everyday laptops won't run local models.</p>
+        <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, I soon realized that most everyday laptops won't run local models.</p>
 
         <h3 id="faqs-editor-in-chief">FAQs for Editor-in-Chief</h3>
 
