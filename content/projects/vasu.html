@@ -60,35 +60,64 @@ weight: 10
 <p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
 
 <h2>AI-native video production for people with real things to say</h2>
-<p>Turn raw recordings and research into broadcast video, source-verified, human-approved, and built to block AI slop.</p>
-<p><strong>Built for:</strong> CXOs, domain experts, policy-makers, and writers producing high-stakes, evidence-backed video.</p>
+<p>
+  Turn raw recordings and research into source-verified, human-approved broadcast video. Built to block AI slop.
+</p>
+<p><strong>Built for:</strong> CXOs, domain experts, policy-makers, and writers making high-stakes.</p>
 <p><strong>Claude, ChatGPT, or Gemini are impressive at video editing.</strong> But you'll struggle with:</p>
 <ul>
-  <li><strong>Skill</strong>: Agents follow instructions literally and miss obvious nuances, e.g., mid-syllable cuts.</li>
+  <li><strong>Skill</strong>: 
+    Agents follow literally and miss obvious nuances, e.g., mid-syllable cuts.</li>
   <li><strong>Verification</strong>: One wrong number or missing caveat hurts credibility.</li>
   <li><strong>Polish</strong>: Episode 1 looks sharp; by Episode 20, quality drifts. Taste dies in chat threads.</li>
-  <li><strong>Time</strong>: You never eliminate back-and-forth with AI chat or your producer.</li>
-  <li><strong>Cost per finished video</strong>: Unbounded LLM retries and rework can blow up cost.</li>
-  <li><strong>Workflow</strong>: End-to-end workflows for each series or format are glued together ad hoc.</li>
+  <li><strong>Time</strong>: Endless back-and-forth with chat threads or producers.</li>
+  <li><strong>Token Cost</strong>: Unbounded retries and rework blow up cost per video.</li>
+  <li><strong>Workflow</strong>: Every series is glued together ad hoc.</li>
 </ul>
 
-<p>Vasu is a <strong>deterministic video production harness</strong>.</p>
-<ul>
-  <li>90% of Vasu runs deterministically on your device and guarantees professional chops: frame-locked VFR, pixel-perfect charts, ProRes 422 HQ, etc.</li>
-  <li>We strictly use AI for high-leverage decisions that require intelligence.</li>
-</ul>
+<p>Vasu is a <strong>deterministic video production harness</strong> on your existing Claude, ChatGPT, or Gemini subscription.</p>
 
-<p><strong>Why it's cheaper:</strong></p>
+
+<p><strong>How Vasu cuts cost per video:</strong> Our ambition is to bring per-hour LLM cost of raw footage down to &#8377;150 to &#8377;1,000 (~$2 to $12).</p>
 <ul>
-  <li><strong>Same team, 5x output:</strong> One sharp article takes a writer; turning that same idea into a well-produced video takes five more specialists (Researcher, Producer, Anchor, Video Editor, and Motion Designer). Vasu reduces their drudgery.</li>
+  <li><strong>People cost:</strong> 
+    One sharp article takes a writer. Video needs 5 more: Researcher, Producer, Anchor, Video Editor, Motion Designer. Vasu automates the drudgery in their work.
+    Vasu guarantees professional chops: frame-locked VFR, pixel-perfect charts, ProRes 422 HQ, etc.
+  </li>
   <li><strong>Zero cloud video egress:</strong> Runs locally on Mac laptops, eliminating multi-GB upload and cloud render fees.</li>
-  <li><strong>Lean AI spend:</strong> Our ambition is to bring per-hour LLM processing cost of raw footage down to &#8377;150 to &#8377;1,000 (~$2 to $12).</li>
-  <li><strong>No AI markup:</strong> Vasu plugs into your existing Claude, ChatGPT, or Gemini subscription (with lightweight Google AI Studio and Google Cloud APIs strictly at cost). Voice and avatar tools (ElevenLabs, HeyGen) are strictly optional, only used if you don't want to record.</li>
+  <li><strong>We strictly use AI when needed </strong> for high-leverage decisions that require intelligence. 90% is deterministically.</li>
+  <li><strong>No AI markup:</strong> Any additional AI costs are at cost: Google AI Studio, Google Cloud APIs, and Voice and avatar tools (optional).</li>
 </ul>
 
-<p><strong>I want my styleguide and guardrails.</strong>
-  Defaults are available to all, and custom brand kits are doable (<a href="#uniqueness-across-organizations">see Left Brain vs. Right Brain</a>). <a href="/projects/vasu/collaborate/">Let's talk.</a>
+<p id="uniqueness-across-organizations"><strong>I want my styleguide and guardrails.</strong>
+  Left-brain craft is shared across all teams; right-brain taste is built for and private to you.
 </p>
+<div class="doc-compare-table-wrap">
+  <table class="doc-compare-table">
+    <thead>
+      <tr>
+        <th style="width: 50%;">Left-Brain (Shared Craft)</th>
+        <th style="width: 50%;">Right-Brain (Uniquely Yours)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Technical Excellence:</strong> accuracy, ease, baseline quality <span class="doc-tag">Included</span></td>
+        <td><strong><a href="/projects/vasu/roadmap/#learning">Taste Learning:</a></strong> learns each project's editorial taste <span class="doc-tag">Roadmap</span></td>
+      </tr>
+      <tr>
+        <td><strong>Visuals:</strong> clean, out-of-the-box components <span class="doc-tag">Free</span></td>
+        <td><strong>Bespoke:</strong> motion &amp; styling to your brand book <span class="doc-tag">One-Time Fee</span></td>
+      </tr>
+      <tr>
+        <td><strong>Flows:</strong> core editorial workflows ready to use <span class="doc-tag">Included</span></td>
+        <td><strong>Bespoke:</strong> specialized prompts for unique formats <span class="doc-tag">Custom Dev</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
         <h2 id="features">Features</h2>
 
         <h3 id="read-n-cut">Read &amp; Cut</h3>
@@ -157,59 +186,12 @@ weight: 10
         </figure>
 
         <h2 id="faq">Frequently Asked Questions</h2>
-        <p class="doc-sublinks">Jump to: <a href="#faqs-architecture">Architecture</a> <span aria-hidden="true" style="margin: 0 0.4rem;">&bull;</span> <a href="#faqs-editor-in-chief">Editor-in-Chief</a> <span aria-hidden="true" style="margin: 0 0.4rem;">&bull;</span> <a href="#faqs-video-experts">Video Experts</a></p>
+        
 
         <h3 id="faqs-architecture">FAQs on Architecture</h3>
 
         <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
         <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, I soon realized that most everyday laptops won't run local models.</p>
-
-        <h3 id="faqs-editor-in-chief">FAQs for Editor-in-Chief</h3>
-
-        <h4 id="uniqueness-across-organizations">If multiple organizations use Vasu, how do we make sure our videos do not look and sound like everyone else's?</h4>
-        <p><strong>Left Brain vs. Right Brain separation.</strong> Vasu shares objective technical craft across all users while keeping your editorial taste, voice, and brand identity uniquely yours.</p>
-
-        <div class="doc-cards">
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Left Brain: Shared Technical Excellence</h5>
-              <span class="doc-tag">Included</span>
-            </div>
-            <p>Objective technical fixes (audio cleanup, transcript accuracy, and baseline polish) are shared across all organizations so baseline quality rises for everyone.</p>
-          </article>
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5><a href="/projects/vasu/roadmap/#learning">Self-Learning Taste Amplifier (Free Right Brain)</a></h5>
-              <span class="doc-tag">Free</span>
-            </div>
-            <p>Within each show or project, Vasu learns your editors' cutting rhythm and predicts edits in your exact style, completely free. <a href="/projects/vasu/roadmap/#learning">See how it works &rarr;</a></p>
-          </article>
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Base Visuals vs. Bespoke Brand Design</h5>
-              <span class="doc-tag">Optional One-Time Fee</span>
-            </div>
-            <p>Clean out-of-the-box visual components are free; bespoke motion and styling engineered to your brand book are available for a one-time fee.</p>
-          </article>
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Custom Prompts for Specialized Formats</h5>
-              <span class="doc-tag">Optional Custom Dev</span>
-            </div>
-            <p>Specialized editorial prompts beyond what ships out of the box are available via custom development.</p>
-          </article>
-        </div>
-
-        <h4 id="ai-cut-control">How do writers stay in control of cuts, captions, spelling, and framing?</h4>
-        <p><strong>First-pass editor, never unchecked autopilot.</strong> Vasu flags fillers, retakes, dead air, and tangents in a familiar text document; every suggested cut is reversible, and writers can edit phrasing, framing, and caption spellings directly before export.</p>
-
-        <h3 id="faqs-video-experts">FAQs for Video Experts</h3>
-
-        <h4 id="replace-pro-editors">Does Vasu replace professional video editors like Premiere Pro or Final Cut Pro?</h4>
-        <p><strong>No.</strong> Publish directly for fast turnarounds, or <a href="#pro-handover">hand off an editable timeline</a> so pro editors jump straight to graphics, sound, and color.</p>
-
-        <h4 id="multi-speaker">Does it handle multi-speaker interviews and podcasts?</h4>
-        <p><strong>Yes.</strong> Vasu separates transcripts by speaker so you can review, trim, and tighten interviews, panels, and podcasts without scrubbing timelines.</p>
 
         <h4 id="pro-standards">Is Vasu built for Broadcast &amp; Pro Editors?</h4>
         <p class="doc-lead">Simple enough for a host to use in five minutes. Engineered to pass broadcast QC and survive real post-production pipelines.</p>
@@ -220,6 +202,5 @@ weight: 10
           <li><span><strong>Non-Destructive Graphics &amp; Clean Masters:</strong> Export a textless Clean Master alongside platform cuts, or hand over editable graphics tracks, with zero-collision layout across English and Indic scripts and platform safe-zone guardrails.</span><span class="doc-yes-badge">YES!</span></li>
           <li><span><strong>Built for Multi-Hour 4K Reliability:</strong> Native Apple Silicon speed, pre-export file-size and disk checks, pause &amp; resume background renders, automatic crash recovery, and zero cloud video uploads.</span><span class="doc-yes-badge">YES!</span></li>
         </ul>
-
-        <p class="doc-lead">Built for Apple Silicon Macs (macOS 14+). Built for your hands. Open to your agent.</p>
+        
         
