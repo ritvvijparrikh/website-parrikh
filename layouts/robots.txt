@@ -23,7 +23,19 @@ User-agent: ChatGPT-User
 Disallow: /projects/vasu/*-alternative/
 Allow: /
 
+User-agent: ChatGPT-Agent
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
 User-agent: ClaudeBot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Claude-SearchBot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Claude-User
 Disallow: /projects/vasu/*-alternative/
 Allow: /
 
@@ -44,6 +56,14 @@ Disallow: /projects/vasu/*-alternative/
 Allow: /
 
 User-agent: Google-Extended
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
+User-agent: Applebot
 Disallow: /projects/vasu/*-alternative/
 Allow: /
 

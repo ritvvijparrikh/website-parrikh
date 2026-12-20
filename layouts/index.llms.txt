@@ -31,14 +31,16 @@
 
 ## Projects
 
-### Vasu (AI-Native Video Editor)
-- [Vasu: AI-Native Video Editor for Writers]({{ "projects/vasu/" | absURL }}): The video editor for writers. Timelines were invented for film strips; your ideas live in sentences.
-- [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/motion-graphics/" | absURL }}): Motion graphics and charts are an integral part of modern video, as full visual stories or drop-in B-roll. Vasu's Motion Graphics replaces costly, fragile LLM trial-and-error with a deterministic visual system that is drastically cheaper, faster, and more reliable.
-- [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Why Ritvvij Parrikh is building an AI-native video editor as an open-ended exploration, learning a new domain from scratch, and engineering lean, invisible AI.
-- [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): An open invitation to news organizations, publishers, and regular video creators where video is a priority to co-build Vasu.
-- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): A chronological log of milestones, essays, and updates for Vasu.
-- [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): What is coming next in Vasu: adaptive per-series learning, Windows desktop support, and deeper regional language coverage.
-- [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): A crisp, day-by-day log of user-facing features and improvements shipped in Vasu.
+### Vasu (Deterministic AI-Native Video Production Harness)
+- [Vasu]({{ "projects/vasu/" | absURL }}): AI-native video production for people with real things to say. Same deterministic blocks, some intelligence with guardrails, and different wiring for each team and format.
+- [Paths to video at scale]({{ "projects/vasu/paths/" | absURL }}): Seven real-world production workflows through Vasu showing why neither Claude, ChatGPT, or Gemini alone nor rigid off-the-shelf tools work at scale.
+- [Vasu Features]({{ "projects/vasu/features/" | absURL }}): Read & Cut text-based editing, automated Show Packaging, Broadcast QC, and Pro NLE Hand-Off (Premiere XML, FCPXML, OTIO, EDL, 24-bit WAV stems).
+- [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/features/motion-graphics/" | absURL }}): Motion graphics and charts as full visual stories or drop-in B-roll, compiled deterministically instead of fragile LLM trial-and-error.
+- [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): Co-design Vasu with your team's real video bottlenecks via the Early Collaborator program.
+- [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): Adaptive per-series taste learning, Windows desktop support (16 GB RAM), and deeper regional language coverage.
+- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): Chronological log of Vasu milestones, essays, and releases.
+- [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): Day-by-day log of user-facing features and improvements shipped in Vasu.
+- [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Origin essay on building lean, deterministic, invisible AI for video production.
 
 ### Cerebro (Always-On, Customizable Deep Research)
 - [Cerebro: Always-on, customizable Deep Research]({{ "projects/cerebro/" | absURL }}): Attention is scarce. Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.

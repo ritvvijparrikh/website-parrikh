@@ -2,20 +2,29 @@
 title: "Vasu"
 logo: "/logo/vasu-logo.png"
 logo_alt: "Vasu"
-description: "AI-native video production for people with real things to say. A deterministic video production harness turning raw recordings and research into broadcast video, source-verified and human-approved."
+description: "AI-native video production harness turning raw recordings and research into source-verified, human-approved broadcast video on your Mac. Built to block slop."
 schema_type: "SoftwareApplication"
+application_sub_category: "Deterministic Video Production Harness"
+operating_system: "macOS 14+ (Apple Silicon)"
+software_requirements: "Apple Silicon Mac (macOS 14+)"
+feature_list:
+  - "Deterministic video production harness reusing your existing Claude, ChatGPT, or Gemini subscription"
+  - "Read & Cut transcript-based video editing across English and nine Indian languages"
+  - "Automated show packaging with logos, smart lower thirds, and zero-collision captions"
+  - "Broadcast audio hygiene, EBU R128 / ATSC A/85 loudness compliance, and invisible edit seams"
+  - "Camera-original conform for 10-bit HDR and ProRes 422 HQ plus Premiere XML, FCPXML, OTIO, and EDL hand-off"
+  - "Deterministic motion graphics, data charts, and documentary proof synced to narration"
 date: 2026-11-05
 lastmod: 2026-12-20
 keywords:
   - "Vasu"
   - "deterministic video production harness"
   - "AI-native video production"
-  - "text-based video editor for writers"
+  - "transcript-based video editing"
   - "automated video packaging and captions"
   - "Hindi and English video editing"
 doc_id: "vasu-doc"
 collapsible: false
-read_n_cut_demo: true
 faqs:
   - q: "What is Vasu?"
     a: "Vasu is a deterministic AI-native video production harness for CXOs, experts, policy-makers, writers, and teams producing high-stakes, evidence-backed video. Roughly 90% runs deterministically on your Mac while targeted AI handles high-leverage intelligence across research, producing, anchoring, motion graphics, and video editing in English and nine Indian languages."
@@ -32,7 +41,7 @@ faqs:
   - q: "Does it handle multi-speaker interviews and podcasts?"
     a: "Yes. Vasu separates transcripts by speaker so you can review, trim, and tighten interviews, panels, and podcasts without manually scrubbing timelines."
   - q: "How is Vasu different from general-purpose AI chat tools?"
-    a: "General-purpose AI chat tools struggle with broadcast skill (like mid-syllable cuts), verification, visual drift by Episode 20 because taste dies in chat threads, endless back-and-forth, unbounded retry costs, and ad-hoc workflows. Vasu is a deterministic video production harness where roughly 90% runs locally on your device for repeatable broadcast craft."
+    a: "Claude, ChatGPT, and Gemini alone struggle with broadcast skill (like mid-syllable cuts), verification, visual drift by Episode 20 because taste dies in chats, endless back-and-forth, unbounded retry costs, and ad-hoc workflows. Vasu uses the same deterministic blocks, some intelligence with guardrails, and different wiring for each team and format."
   - q: "Does Vasu replace professional video editors like Premiere Pro or Final Cut Pro?"
     a: "No. Publish directly for fast turnarounds, or hand off an editable timeline (Premiere XML, FCPXML, OTIO, EDL with clip handles and 24-bit WAV stems) so pro editors jump straight to graphics, sound, and color."
   - q: "How do writers stay in control of cuts, captions, spelling, and framing?"
@@ -57,7 +66,7 @@ faqs:
     a: "Mac for now. We are committed to building a Windows app that works smoothly on 16 GB RAM laptops."
 weight: 10
 ---
-<p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
+<p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/">Features</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/paths/">Paths</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
 
 <h2>AI-native video production for people with real things to say</h2>
 <p>
@@ -69,7 +78,7 @@ weight: 10
   <li><strong>Skill</strong>: 
     Agents follow literally and miss obvious nuances, e.g., mid-syllable cuts.</li>
   <li><strong>Verification</strong>: One wrong number or missing caveat hurts credibility.</li>
-  <li><strong>Polish</strong>: Episode 1 looks sharp; by Episode 20, quality drifts. Taste dies in chat threads.</li>
+  <li><strong>Polish</strong>: Episode 1 looks sharp; by Episode 20, quality drifts. Taste dies in chats.</li>
   <li><strong>Time</strong>: Endless back-and-forth with chat threads or producers.</li>
   <li><strong>Token Cost</strong>: Unbounded retries and rework blow up cost per video.</li>
   <li><strong>Workflow</strong>: Every series is glued together ad hoc.</li>
@@ -117,90 +126,44 @@ weight: 10
   </table>
 </div>
 
+        <h2 id="flows">Paths to video at scale</h2>
+        <link rel="stylesheet" href="/style/vasu-flow.css" />
+        <p class="doc-lead flow-lead">Production at scale uses the <mark>same deterministic blocks, some intelligence with guardrails, and different wiring</mark> for each team and format. Claude, ChatGPT, Gemini alone drifts across chats, and off-the-shelf tools lock you into one rigid template. <a href="/projects/vasu/paths/">See 7 real-world paths through Vasu &rarr;</a></p>
 
-        <h2 id="features">Features</h2>
+        <div id="flow-stage"></div>
 
-        <h3 id="read-n-cut">Read &amp; Cut</h3>
-        <p class="doc-lead">An hour of footage. Four keys. Edit video the way you think: in words.</p>
-        <div class="doc-rnc-demo" data-vasu-three-box></div>
+        <details class="flow-agent-spec">
+          <summary>Plain-text dependency reference (for readers &amp; AI agents)</summary>
+          <div class="flow-agent-spec-body">
+            <p><strong>Overview:</strong> Vasu organizes video production into a 10-stage directed flow. Stages 01 through 04 establish facts, script, spoken audio, and edit timing. Stages 05 through 09 run in parallel (music and mix, host A-roll, B-roll cutaways with sound effects, and captions/overlays). Stage 10 composites all active tracks into the final deliverable and runs broadcast quality checks.</p>
 
-        <div class="doc-cards">
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Clean before you even start</h5>
-              <span class="doc-tag">Automatic</span>
-            </div>
-            <p>Drop in a recording and Vasu transcribes English and nine Indian languages (even mixed mid-sentence), labels speakers, clears dead air, fillers, false starts, and weaker retakes, and bleeps profanity or private details while preserving natural pauses.</p>
-          </article>
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Edit like a document</h5>
-              <span class="doc-tag">Instant</span>
-            </div>
-            <p>Delete a sentence, add chapters, or pull hooks into a cold-open trailer. Fix a spelling and every caption updates automatically while your audio stays untouched, with instant playback and zero render wait.</p>
-          </article>
-          <article class="doc-card">
-            <div class="doc-card-head">
-              <h5>Studio-clean sound</h5>
-              <span class="doc-tag">Balanced</span>
-            </div>
-            <p>Background noise, room echo, electrical hum, mouth clicks, and uneven speaker volumes are cleaned up automatically so every cut sounds smooth, never choppy.</p>
-          </article>
-        </div>
+            <ol>
+              <li><strong>01 Source &amp; Research</strong> (Facts, proof &amp; data, citations). Modes: Web Research, Article / Blog, PDF / Book, Data, Off. Outputs: facts to 02 Script; source visuals to 07 Cutaways; sources to 09 Overlays.</li>
+              <li><strong>02 Script</strong> (Spoken script &amp; captions). Inputs: facts from 01 Source &amp; Research. Outputs: script to 03 A-Roll: Voice; captions to 09 Overlays.</li>
+              <li><strong>03 A-Roll: Voice</strong> (Spoken audio spine). Modes: Video Recording, Human Mic, Voice Clone, AI TTS. Inputs: script from 02 Script (optional when starting directly from a recording). Outputs: audio timing to 04 Edit Flow; voice track to 05 Music &amp; Mix; voice sync to 06 A-Roll: Host; transcript to 09 Overlays.</li>
+              <li><strong>04 Edit Flow</strong> (Times host shots, cuts &amp; graphics to audio). Inputs: audio timing from 03 A-Roll: Voice. Outputs: edit cuts to 05 Music &amp; Mix; host cues to 06 A-Roll: Host; cut cues to 07 Cutaways; overlay cues to 09 Overlays.</li>
+              <li><strong>05 Music &amp; Mix</strong> (Background music, leveling &amp; mix). Inputs: voice track from 03 A-Roll: Voice; edit cuts from 04 Edit Flow; pacing cues from 07 Cutaways; sfx track from 08 SFX. Outputs: master mix to 10 Final Video &amp; QA.</li>
+              <li><strong>06 A-Roll: Host</strong> (On-camera host track). Modes: Full Shoot, Studio Clips, AI Avatar, Off. Inputs: voice sync from 03 A-Roll: Voice; host cues from 04 Edit Flow. Outputs: host video to 10 Final Video &amp; QA.</li>
+              <li><strong>07 Cutaways</strong> (B-Roll &amp; motion graphics). Inputs: source visuals from 01 Source &amp; Research; cut cues from 04 Edit Flow. Outputs: visual cues to 08 SFX; pacing cues to 05 Music &amp; Mix; cutaways to 10 Final Video &amp; QA.</li>
+              <li><strong>08 SFX</strong> (Sound effects). Inputs: visual cues from 07 Cutaways. Outputs: sfx track to 05 Music &amp; Mix.</li>
+              <li><strong>09 Overlays</strong> (Captions, lower-thirds &amp; citations). Inputs: sources from 01 Source &amp; Research; captions from 02 Script; transcript from 03 A-Roll: Voice; overlay cues from 04 Edit Flow. Outputs: overlays to 10 Final Video &amp; QA.</li>
+              <li><strong>10 Final Video &amp; QA</strong> (Final master + broadcast quality checks). Modes: 16:9 + 9:16, Shorts &amp; Trailer, Quick Share, Pro NLE (XML/WAV). Inputs: master mix from 05 Music &amp; Mix; host video from 06 A-Roll: Host; cutaways from 07 Cutaways; overlays from 09 Overlays.</li>
+            </ol>
 
-        <h3 id="package">Package</h3>
-        <p class="doc-lead">One tool, not three. Set your show's look once on Episode 1 (~60 seconds); Episode 2+ wraps itself in zero clicks.</p>
-        <ul>
-          <li><strong>Logos, Bumpers &amp; Motion Plates:</strong> Publication logo, show logo, intro, outro, custom fonts, and motion plates are added automatically and stay crisp over bright or dark shots.</li>
-          <li><strong>Smart Lower Thirds (Never &ldquo;Speaker 2&rdquo;):</strong> Names and titles appear on each speaker's first real turn (skipping brief &ldquo;yeah&rdquo; interjections) and exit cleanly before hard cuts. Recurring hosts and guests are remembered across episodes.</li>
-          <li><strong>Zero-Collision Captions:</strong> Highlighted captions in English and Hindi step cleanly above lower thirds so nothing ever overlaps.</li>
-        </ul>
+            <ul>
+              <li><strong>Primary flow:</strong> 01 Source &amp; Research -&gt; 02 Script (facts); 02 Script -&gt; 03 A-Roll: Voice (script); 03 A-Roll: Voice -&gt; 04 Edit Flow (audio timing); 04 Edit Flow -&gt; 06 A-Roll: Host (host cues); 04 Edit Flow -&gt; 07 Cutaways (cut cues); 04 Edit Flow -&gt; 09 Overlays (overlay cues); 07 Cutaways -&gt; 08 SFX (visual cues); 05 Music &amp; Mix -&gt; 10 Final Video &amp; QA (master mix); 06 A-Roll: Host -&gt; 10 Final Video &amp; QA (host video); 07 Cutaways -&gt; 10 Final Video &amp; QA (cutaways); 09 Overlays -&gt; 10 Final Video &amp; QA (overlays).</li>
+              <li><strong>Cross-cutting feeds:</strong> 04 Edit Flow -&gt; 05 Music &amp; Mix (edit cuts); 03 A-Roll: Voice -&gt; 05 Music &amp; Mix (voice track); 03 A-Roll: Voice -&gt; 06 A-Roll: Host (voice sync); 03 A-Roll: Voice -&gt; 09 Overlays (transcript); 01 Source &amp; Research -&gt; 07 Cutaways (source visuals); 01 Source &amp; Research -&gt; 09 Overlays (sources); 02 Script -&gt; 09 Overlays (captions); 08 SFX -&gt; 05 Music &amp; Mix (sfx track); 07 Cutaways -&gt; 05 Music &amp; Mix (pacing cues).</li>
+            </ul>
+          </div>
+        </details>
 
-        <h3 id="export">Export</h3>
-        <p class="doc-lead">Publish straight to your audience, or hand a clean edit to your video editor.</p>
 
-        <h4 id="presets">Publish yourself</h4>
-        <p>See the <mark>predicted file size before you click Export</mark>. Pick where the video is going (including Quick Share clips capped under Slack, WhatsApp, or email limits, e.g., &le; 25 MB) and export with your logos, intro, outro, chapters, balanced audio, and captions. Keep editing while it finishes in the background, or pause and resume anytime.</p>
-        <figure class="doc-figure">
-          <img src="/images/vasu/export-for-yourself.jpg" alt="Exporting a finished video with plain-English presets and predicted file sizes in Vasu" loading="lazy" decoding="async" />
-        </figure>
-
-        <h4 id="pro-handover">Hand over to your video editor</h4>
-        <p>Do the story cut yourself in minutes, then hand off untouched camera originals and an editable sequence (not just a flattened video) straight to your editor's favorite app, complete with clip handles, speaker markers, cue sheets, and separate audio stems.</p>
-        <div class="doc-chips">
-          <span class="doc-chip">FCPXML</span>
-          <span class="doc-chip">Premiere XML</span>
-          <span class="doc-chip">OTIO</span>
-          <span class="doc-chip">CMX 3600 EDL</span>
-          <span class="doc-chip">0.5s&ndash;3s Clip Handles</span>
-          <span class="doc-chip">48 kHz / 24-bit WAV Stems</span>
-          <span class="doc-chip">Markers &amp; CSV Cue Sheets</span>
-        </div>
-        <div class="doc-nle-icons" aria-label="Supported professional video editors">
-          <img src="/images/vasu/logos/final-cut-pro.svg" alt="Final Cut Pro" width="36" height="36" />
-          <img src="/images/vasu/logos/premiere-pro.svg" alt="Adobe Premiere Pro" width="36" height="36" />
-          <img src="/images/vasu/logos/davinci-resolve.svg" alt="DaVinci Resolve" width="36" height="36" />
-        </div>
-        <figure class="doc-figure">
-          <img src="/images/vasu/export-for-editor.jpg" alt="Handing off an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve from Vasu" loading="lazy" decoding="async" />
-        </figure>
-
-        <h2 id="faq">Frequently Asked Questions</h2>
-        
-
-        <h3 id="faqs-architecture">FAQs on Architecture</h3>
-
-        <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
-        <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, I soon realized that most everyday laptops won't run local models.</p>
-
-        <h4 id="pro-standards">Is Vasu built for Broadcast &amp; Pro Editors?</h4>
-        <p class="doc-lead">Simple enough for a host to use in five minutes. Engineered to pass broadcast QC and survive real post-production pipelines.</p>
-        <ul class="doc-yes-list">
-          <li><span><strong>Camera-Original Conform (Zero Generation Loss):</strong> Edit on fast local proxies; final exports conform directly from your untouched camera originals in a single encode pass, preserving 10-bit HDR (PQ/HLG), ProRes 422 HQ, and broadcast legal levels.</span><span class="doc-yes-badge">YES!</span></li>
-          <li><span><strong>Frame-Locked Timing (Zero A/V Drift):</strong> Exact rational frame-rate math across 23.976, 24, 29.97, 59.94 fps, and variable frame-rate phone/screen recordings, plus 23.976 &harr; 24 fps broadcast pull-up/pull-down.</span><span class="doc-yes-badge">YES!</span></li>
-          <li><span><strong>Broadcast Audio &amp; Invisible Edit Seams:</strong> EBU R128 (&minus;23 LUFS) and ATSC A/85 (&minus;24 LKFS) loudness compliance with a &minus;1.0 dBTP true-peak ceiling, stem separation, acoustic silence-boundary snapping, and independent voice/music crossfades so text-based cuts never click or sound abrupt.</span><span class="doc-yes-badge">YES!</span></li>
-          <li><span><strong>Non-Destructive Graphics &amp; Clean Masters:</strong> Export a textless Clean Master alongside platform cuts, or hand over editable graphics tracks, with zero-collision layout across English and Indic scripts and platform safe-zone guardrails.</span><span class="doc-yes-badge">YES!</span></li>
-          <li><span><strong>Built for Multi-Hour 4K Reliability:</strong> Native Apple Silicon speed, pre-export file-size and disk checks, pause &amp; resume background renders, automatic crash recovery, and zero cloud video uploads.</span><span class="doc-yes-badge">YES!</span></li>
-        </ul>
-        
-        
+        <script src="/scripts/vasu-flow.js"></script>
+        <script>
+          window.VasuFlow.mount(document.getElementById('flow-stage'), {
+            mode: 'interactive',
+            showModes: false,
+            showSub: false,
+            showVisuals: false
+          });
+        </script>

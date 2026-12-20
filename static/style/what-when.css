@@ -7,12 +7,26 @@
    Follows website-parrikh/constitution.md (Inter, light + Tokyo Night dark).
    ============================================================ */
 
+.ww-page {
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+.ww-page .blog-title-h1 {
+  max-width: 1180px;
+  margin-left: 0;
+  margin-right: 0;
+}
+
 .ww-section {
   max-width: 1180px;
+  margin-inline: auto;
 }
 
 .ww-section > .doc-lead {
   max-width: var(--reading-width);
+  margin-left: 0;
+  margin-right: 0;
   margin-bottom: 14px;
 }
 
@@ -67,7 +81,7 @@
 
 .ww-cadence-note {
   max-width: var(--reading-width);
-  margin: -6px 0 16px;
+  margin: -6px 0 16px 0;
   font-size: 13px;
   color: var(--ww-text-muted);
 }

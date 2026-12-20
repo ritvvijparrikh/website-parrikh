@@ -56,18 +56,22 @@
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
 {{- end }}
 {{- $ogImagePath := .Params.image -}}
+{{- $isLogoFallback := false -}}
 {{- if not $ogImagePath -}}
   {{- $imgMatches := findRESubmatch `<img[^>]+src=["']([^"']+)["']` .RawContent 1 -}}
   {{- if $imgMatches -}}
     {{- $ogImagePath = index (index $imgMatches 0) 1 -}}
+  {{- else if .Params.logo -}}
+    {{- $ogImagePath = .Params.logo -}}
+    {{- $isLogoFallback = true -}}
   {{- end -}}
 {{- end -}}
-{{- $ogImage := ($ogImagePath | default .Params.logo | default "/images/home-desk.jpg") | absURL -}}
+{{- $ogImage := ($ogImagePath | default "/images/home-desk.jpg") | absURL -}}
 <meta property="og:image" content="{{ $ogImage }}">
 <meta property="og:image:alt" content="{{ $title }}">
 
 <!-- Twitter / X Card -->
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="{{ if $isLogoFallback }}summary{{ else }}summary_large_image{{ end }}">
 <meta name="twitter:site" content="@ritvvijparrikh">
 <meta name="twitter:creator" content="@ritvvijparrikh">
 <meta name="twitter:title" content="{{ $title }}">
@@ -108,7 +112,9 @@
   "url" (printf "%sritvvij-parrikh/" .Site.BaseURL)
   "image" (printf "%sritvvij-parrikh/assets/ritvvij-parrikh.jpg" .Site.BaseURL)
   "knowsAbout" (slice
-    "AI-native video editing"
+    "Deterministic AI harnesses"
+    "AI-native video production"
+    "Broadcast motion graphics"
     "Always-on deep research"
     "Editorial judgment systems"
     "Digital media strategy"
@@ -136,11 +142,13 @@
 {{- $graph := slice $person $website -}}
 {{- if .IsHome -}}
   {{- $homeProjects := slice
-    (dict "@type" "ListItem" "position" 1 "name" "Vasu: AI-Native Video Editor for Writers" "url" (printf "%sprojects/vasu/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 2 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/motion-graphics/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 3 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/cerebro/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 4 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 5 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 1 "name" "Vasu: Deterministic AI-Native Video Production Harness" "url" (printf "%sprojects/vasu/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 2 "name" "Paths to video at scale" "url" (printf "%sprojects/vasu/paths/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 3 "name" "Vasu Features: Read & Cut, Packaging, and Broadcast Export" "url" (printf "%sprojects/vasu/features/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 4 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/features/motion-graphics/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 5 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/cerebro/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 6 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 7 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
   -}}
   {{- $homePage := dict
     "@type" "WebPage"
@@ -160,7 +168,6 @@
     "@type" $schemaType
     "@id" (printf "%s#main" $canonical)
     "name" .Title
-    "headline" .Title
     "description" $desc
     "url" $canonical
     "inLanguage" "en-US"
@@ -170,6 +177,12 @@
     "image" $ogImage
     "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
   -}}
+  {{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+    {{- $pageSchema = merge $pageSchema (dict "headline" .Title) -}}
+  {{- end -}}
+  {{- if in (slice "WebPage" "BlogPosting" "Article") $schemaType -}}
+    {{- $pageSchema = merge $pageSchema (dict "speakable" (dict "@type" "SpeakableSpecification" "cssSelector" (slice ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type"))) -}}
+  {{- end -}}
   {{- with .Keywords -}}
     {{- $pageSchema = merge $pageSchema (dict "keywords" (delimit . ", ")) -}}
   {{- end -}}
@@ -236,6 +249,12 @@
     {{- if not .Params.omit_default_offer -}}
       {{- $offerDesc := .Params.offer_description | default "Early Collaborator access and roadmap-aligned co-building" -}}
       {{- $appSchema = merge $appSchema (dict "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD" "description" $offerDesc)) -}}
+    {{- end -}}
+    {{- with .Params.application_sub_category -}}
+      {{- $appSchema = merge $appSchema (dict "applicationSubCategory" .) -}}
+    {{- end -}}
+    {{- with .Params.software_requirements -}}
+      {{- $appSchema = merge $appSchema (dict "softwareRequirements" .) -}}
     {{- end -}}
     {{- with .Params.feature_list -}}
       {{- $appSchema = merge $appSchema (dict "featureList" .) -}}

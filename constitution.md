@@ -4,7 +4,7 @@ Rules that every page and data entry under `projects/` MUST follow.
 
 ## 1. Visual System & Typography
 - Use `./../style/style.css` (spacing scale, grey ramp, hairlines, and `--reading-width: 960px`).
-- Use **Inter** as the primary font (loaded via Google Fonts).
+- Use **Newsreader** (optical-sized editorial serif) for editorial headings (`H1`–`H5`, pull-quotes) and **Inter** as the primary body, kicker (`H6`), and UI font (both loaded via Google Fonts).
 - Cap all inline images proportionally in both width and height (`max-width: min(100%, var(--photo-max))` and `max-height: var(--photo-max)`).
 - Every HTML page MUST include the top notice banner immediately inside `<body>`: `<div class="audience-notice" role="note"><strong>Assumed Audience:</strong> This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.</div>`.
 
