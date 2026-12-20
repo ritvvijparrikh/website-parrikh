@@ -37,6 +37,8 @@ faqs:
     a: "Yes. Vasu conforms directly from camera originals in a single encode pass (preserving 10-bit HDR PQ/HLG and ProRes 422 HQ), enforces exact rational frame-rate math across CFR and VFR sources, complies with EBU R128 (-23 LUFS) and ATSC A/85 (-24 LKFS) loudness at -1.0 dBTP, exports textless Clean Masters, and runs locally on Apple Silicon with zero cloud video uploads."
 ---
 
+<p>Vasu combines an interactive Apple Silicon Mac editor for footage (<a href="#read-n-cut">Read &amp; Cut</a>, <a href="#package">Package</a>, <a href="#export">Export</a>) with deterministic research, scripting, and <a href="/projects/vasu/features/motion-graphics/">motion graphics</a> blocks across all <a href="/projects/vasu/#flows">10 stages of production</a>.</p>
+
 <h2 id="read-n-cut">Read &amp; Cut</h2>
 <p class="doc-lead">An hour of footage. Four keys. Edit video the way you think: in words.</p>
 <div class="doc-rnc-demo" data-vasu-three-box></div>
@@ -73,6 +75,14 @@ faqs:
   <li><strong>Zero-Collision Captions:</strong> Highlighted captions in English and Hindi step cleanly above lower thirds so nothing ever overlaps.</li>
 </ul>
 
+<h2 id="research-and-visuals">Research, Script &amp; Motion Graphics</h2>
+<p class="doc-lead">Beyond cutting footage: turn articles, reports, and verified data into evidence-backed visuals synced to your narration.</p>
+<ul>
+  <li><strong>Source-Verified Research &amp; Scripts:</strong> Anchor every claim, quote, and caveat to primary sources before voiceover or filming begins, blocking AI hallucinations and drift.</li>
+  <li><strong>Deterministic Charts, Maps &amp; Proof:</strong> Compile publication-grade data visualizations, highlighted excerpts, and visual explainers for both 16:9 widescreen and 9:16 vertical without brittle prompt retries (<a href="/projects/vasu/features/motion-graphics/">explore Vasu Motion Graphics &rarr;</a>).</li>
+  <li><strong>Flexible Production Wiring:</strong> Mix filmed A-roll, human voiceover, or zero-camera explainers across <a href="/projects/vasu/paths/">7 end-to-end production paths</a>.</li>
+</ul>
+
 <h2 id="export">Export</h2>
 <p class="doc-lead">Publish straight to your audience, or hand a clean edit to your video editor.</p>
 
@@ -107,14 +117,18 @@ faqs:
 <h3 id="faqs-architecture">FAQs on Architecture</h3>
 
 <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
-<p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, I soon realized that most everyday laptops won't run local models.</p>
+<p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, most everyday work laptops cannot run heavy local LLMs smoothly. Instead, Vasu runs the heavy video and audio engine deterministically on your Mac (zero cloud video egress) and routes only the lightweight 10% decision layer to your existing cloud LLM subscription.</p>
 
 <h4 id="pro-standards">Is Vasu built for Broadcast &amp; Pro Editors?</h4>
 <p class="doc-lead">Simple enough for a host to use in five minutes. Engineered to pass broadcast QC and survive real post-production pipelines.</p>
 <ul class="doc-yes-list">
-  <li><span><strong>Camera-Original Conform (Zero Generation Loss):</strong> Edit on fast local proxies; final exports conform directly from your untouched camera originals in a single encode pass, preserving 10-bit HDR (PQ/HLG), ProRes 422 HQ, and broadcast legal levels.</span><span class="doc-yes-badge">YES!</span></li>
-  <li><span><strong>Frame-Locked Timing (Zero A/V Drift):</strong> Exact rational frame-rate math across 23.976, 24, 29.97, 59.94 fps, and variable frame-rate phone/screen recordings, plus 23.976 &harr; 24 fps broadcast pull-up/pull-down.</span><span class="doc-yes-badge">YES!</span></li>
-  <li><span><strong>Broadcast Audio &amp; Invisible Edit Seams:</strong> EBU R128 (&minus;23 LUFS) and ATSC A/85 (&minus;24 LKFS) loudness compliance with a &minus;1.0 dBTP true-peak ceiling, stem separation, acoustic silence-boundary snapping, and independent voice/music crossfades so text-based cuts never click or sound abrupt.</span><span class="doc-yes-badge">YES!</span></li>
-  <li><span><strong>Non-Destructive Graphics &amp; Clean Masters:</strong> Export a textless Clean Master alongside platform cuts, or hand over editable graphics tracks, with zero-collision layout across English and Indic scripts and platform safe-zone guardrails.</span><span class="doc-yes-badge">YES!</span></li>
-  <li><span><strong>Built for Multi-Hour 4K Reliability:</strong> Native Apple Silicon speed, pre-export file-size and disk checks, pause &amp; resume background renders, automatic crash recovery, and zero cloud video uploads.</span><span class="doc-yes-badge">YES!</span></li>
+  <li><span><strong>Camera-Original Conform (Zero Generation Loss):</strong> Edit on fast local proxies; final exports conform directly from your untouched camera originals in a single encode pass, preserving 10-bit HDR (PQ/HLG), ProRes 422 HQ, and broadcast legal levels.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
+  <li><span><strong>Frame-Locked Timing (Zero A/V Drift):</strong> Exact rational frame-rate math across 23.976, 24, 29.97, 59.94 fps, and variable frame-rate phone/screen recordings, plus 23.976 &harr; 24 fps broadcast pull-up/pull-down.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
+  <li><span><strong>Broadcast Audio &amp; Invisible Edit Seams:</strong> EBU R128 (&minus;23 LUFS) and ATSC A/85 (&minus;24 LKFS) loudness compliance with a &minus;1.0 dBTP true-peak ceiling, stem separation, acoustic silence-boundary snapping, and independent voice/music crossfades so text-based cuts never click or sound abrupt.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
+  <li><span><strong>Non-Destructive Graphics &amp; Clean Masters:</strong> Export a textless Clean Master alongside platform cuts, or hand over editable graphics tracks, with zero-collision layout across English and Indic scripts and platform safe-zone guardrails.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
+  <li><span><strong>Built for Multi-Hour 4K Reliability:</strong> Native Apple Silicon speed, pre-export file-size and disk checks, pause &amp; resume background renders, automatic crash recovery, and zero cloud video uploads.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
 </ul>
+
+<div style="max-width: var(--prose-width); margin: 28px auto 0; padding: 16px 18px; border: 1px solid #e2e2e2; border-radius: 8px; background: #fafafa; font-size: 14px; line-height: 1.55; box-sizing: border-box;">
+  <strong>Want to test Vasu on your own footage or research brief?</strong> Join our <a href="/projects/vasu/collaborate/">Early Collaborator program</a>, or see how these blocks wire together across <a href="/projects/vasu/paths/">7 real-world production paths</a>.
+</div>
