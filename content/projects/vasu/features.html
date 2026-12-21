@@ -119,16 +119,6 @@ faqs:
 <h4 id="why-not-local-models">Why not run LLMs locally?</h4>
 <p>The first version of Vasu (Nov 17 in <a href="/projects/vasu/changelog/">Changelog</a>) ran everything on local models. However, most everyday work laptops cannot run heavy local LLMs smoothly. Instead, Vasu runs the heavy video and audio engine deterministically on your Mac (zero cloud video egress) and routes only the lightweight 10% decision layer to your existing cloud LLM subscription.</p>
 
-<h4 id="pro-standards">Is Vasu built for Broadcast &amp; Pro Editors?</h4>
-<p class="doc-lead">Simple enough for a host to use in five minutes. Engineered to pass broadcast QC and survive real post-production pipelines.</p>
-<ul class="doc-yes-list">
-  <li><span><strong>Camera-Original Conform (Zero Generation Loss):</strong> Edit on fast local proxies; final exports conform directly from your untouched camera originals in a single encode pass, preserving 10-bit HDR (PQ/HLG), ProRes 422 HQ, and broadcast legal levels.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
-  <li><span><strong>Frame-Locked Timing (Zero A/V Drift):</strong> Exact rational frame-rate math across 23.976, 24, 29.97, 59.94 fps, and variable frame-rate phone/screen recordings, plus 23.976 &harr; 24 fps broadcast pull-up/pull-down.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
-  <li><span><strong>Broadcast Audio &amp; Invisible Edit Seams:</strong> EBU R128 (&minus;23 LUFS) and ATSC A/85 (&minus;24 LKFS) loudness compliance with a &minus;1.0 dBTP true-peak ceiling, stem separation, acoustic silence-boundary snapping, and independent voice/music crossfades so text-based cuts never click or sound abrupt.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
-  <li><span><strong>Non-Destructive Graphics &amp; Clean Masters:</strong> Export a textless Clean Master alongside platform cuts, or hand over editable graphics tracks, with zero-collision layout across English and Indic scripts and platform safe-zone guardrails.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
-  <li><span><strong>Built for Multi-Hour 4K Reliability:</strong> Native Apple Silicon speed, pre-export file-size and disk checks, pause &amp; resume background renders, automatic crash recovery, and zero cloud video uploads.</span><span class="doc-yes-badge">&#10003; Built-in</span></li>
-</ul>
-
 <div style="max-width: var(--prose-width); margin: 28px auto 0; padding: 16px 18px; border: 1px solid #e2e2e2; border-radius: 8px; background: #fafafa; font-size: 14px; line-height: 1.55; box-sizing: border-box;">
   <strong>Want to test Vasu on your own footage or research brief?</strong> Join our <a href="/projects/vasu/collaborate/">Early Collaborator program</a>, or see how these blocks wire together across <a href="/projects/vasu/paths/">7 real-world production paths</a>.
 </div>
