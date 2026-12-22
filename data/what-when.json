@@ -577,7 +577,7 @@
           "items": [
             {
               "title": "Cerebro: Always-on, customizable Deep Research",
-              "url": "/projects/cerebro/",
+              "url": "/projects/vasu/features/researcher-agent/",
               "cat": "project",
               "cat_label": "Project",
               "series": "Cerebro",
@@ -7242,7 +7242,7 @@
       "cat_label": "Project",
       "series": "Cerebro",
       "title": "Cerebro: Always-on, customizable Deep Research",
-      "url": "/projects/cerebro/"
+      "url": "/projects/vasu/features/researcher-agent/"
     },
     {
       "date": "2026-12-13",

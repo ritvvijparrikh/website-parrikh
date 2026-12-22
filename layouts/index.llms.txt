@@ -36,7 +36,7 @@
 - [How to Use AI in Video Without Making AI Slop]({{ "projects/vasu/how-to-avoid-ai-slop/" | absURL }}): Three-layer production breakdown separating 90% Deterministic Code, ~8% Probabilistic Intelligence, and ~2% opt-in Generative Media.
 - [How to Scale Video With AI Without Sounding Like Your Competitors]({{ "projects/vasu/keep-your-brand-voice-with-ai-video/" | absURL }}): Left-Brain shared broadcast craft vs. Right-Brain private brand books, human craft across seven roles, taste learning roadmap, and exclusive custom development.
 - [YouTube Monetization Tradeoffs]({{ "projects/vasu/youtube-monetization-tradeoffs/" | absURL }}): Objective YouTube Partner Program monetization reference covering enforcement mechanics, 2027 thresholds, Do Nots, Dos, Grey Zones (Maybes), 5-Point Revenue Audit, and Appeal Protocol.
-- [Paths to video at scale]({{ "projects/vasu/paths/" | absURL }}): Seven real-world production workflows through Vasu for footage, podcasts, articles, research, and pro editor hand-offs.
+- [Customize Editorial Workflow]({{ "projects/vasu/customize-editorial-workflow/" | absURL }}): Seven real-world production workflows through Vasu for footage, podcasts, articles, research, and pro editor hand-offs.
 - [Vasu Features]({{ "projects/vasu/features/" | absURL }}): Read & Cut text-based editing, automated Show Packaging, Broadcast QC, and Pro NLE Hand-Off (Premiere XML, FCPXML, OTIO, EDL, 24-bit WAV stems).
 - [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/features/motion-graphics/" | absURL }}): Motion graphics and charts as full visual stories or drop-in B-roll, compiled deterministically in 16:9 and 9:16.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): Co-design Vasu with your team's real video bottlenecks via the Early Collaborator program.
@@ -45,7 +45,7 @@
 - [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): Day-by-day log of user-facing features and improvements shipped in Vasu.
 
 ### Cerebro (Always-On, Customizable Deep Research)
-- [Cerebro: Always-on, customizable Deep Research]({{ "projects/cerebro/" | absURL }}): Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
+- [Cerebro: Always-on, customizable Deep Research]({{ "projects/vasu/features/researcher-agent/" | absURL }}): Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
 
 ### HawaKal (Delhi-NCR Air Quality Forecast)
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.

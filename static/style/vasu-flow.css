@@ -1,4 +1,4 @@
-/* Shared Vasu Production Flow Diagram (used by /projects/vasu/flow/ and /projects/vasu/paths/) */
+/* Shared Vasu Production Flow Diagram (used by /projects/vasu/flow/ and /projects/vasu/customize-editorial-workflow/) */
 
 .essay-page:has(.flow-stage) {
   max-width: 920px !important;
