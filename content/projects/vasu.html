@@ -76,6 +76,20 @@ weight: 10
   <li><strong>What it is:</strong> A <strong>deterministic video production harness</strong> on your existing Claude, ChatGPT, Gemini, or Antigravity subscription.</li>
   <li><strong>Zero lock-in, low risk:</strong> Runs locally on your Apple Silicon Mac with untouched camera originals, full human sign-off on every edit, and open Premiere Pro, Final Cut Pro, and DaVinci Resolve hand-offs.</li>
 </ul>
+
+<p>Claude, ChatGPT, and Gemini are the horses; a harness is what lets you control them better, channeling raw power into steady, steerable, repeatable work.</p>
+
+<link rel="stylesheet" href="/style/vasu-harness.css" />
+<figure class="doc-figure vasu-harness-fig">
+  <div id="vasu-harness-stage"></div>
+</figure>
+<script src="/scripts/vasu-harness.js"></script>
+<script>
+  if (window.VasuHarness) {
+    window.VasuHarness.mount(document.getElementById('vasu-harness-stage'), { autoplay: true });
+  }
+</script>
+
 <h2 id="why-llms-alone-arent-enough">Why using Claude, ChatGPT, or Gemini directly to edit videos isn't enough</h2>
 <p>Many AI-native teams use Claude, ChatGPT, or Gemini to edit videos along with skills: Remotion, HyperFrames, FFmpeg, etc. They are impressive for a clever one-off video. However, risking a real channel or flagship series on raw agents breaks down in five predictable ways:</p>
 
