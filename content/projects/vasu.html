@@ -33,7 +33,7 @@ faqs:
   - q: "How can organizations or creators collaborate on Vasu?"
     a: "Organizations and creators where video is a priority can collaborate directly via /projects/vasu/collaborate/ for roadmap-aligned zero-cost custom development, flat-fee unlimited monthly pricing, and third-party AI strictly at cost."
   - q: "If multiple organizations use Vasu, how do we make sure our videos do not look and sound like everyone else's?"
-    a: "Vasu separates Left Brain technical craft (shared audio cleanup, transcript accuracy, and video polish) from Right Brain editorial taste and brand identity. Every organization gets a free self-learning taste amplifier that learns how your editors cut within each project, plus free out-of-the-box visual components, with optional one-time customization for bespoke brand visuals and optional custom development for specialized prompts."
+    a: "Vasu separates Left-Brain technical craft (shared broadcast plumbing that is safer and cheaper to pool across publications than to reinvent alone) from Right-Brain editorial taste and brand identity (which stays strictly private and never touches another organization). Every team gets a reversible, inspectable way to encode its own taste per show plus clean out-of-the-box visual components, with optional bespoke brand visuals and custom workflows exclusively owned by your organization."
   - q: "Why a desktop app instead of a browser tool?"
     a: "Cloud-first 'agentic video editors' are built for beginners working with tiny clips. On real shoots that generate tens of gigabytes or terabytes of raw camera footage, uploading everything to a browser platform is physically impractical over normal bandwidth and deadlines. Vasu runs locally as a lightweight desktop app on your own machine with zero cloud video uploads, keeping untouched camera originals on disk while generating fast local proxies."
   - q: "How long does it take to go from a raw recording to a finished cut?"
@@ -41,7 +41,7 @@ faqs:
   - q: "Does it handle multi-speaker interviews and podcasts?"
     a: "Yes. Vasu separates transcripts by speaker so you can review, trim, and tighten interviews, panels, and podcasts without manually scrubbing timelines."
   - q: "How is Vasu different from general-purpose AI chat tools?"
-    a: "Claude, ChatGPT, and Gemini alone struggle with broadcast skill (like mid-syllable cuts), verification, visual drift by Episode 20 because taste dies in chats, endless back-and-forth, unbounded retry costs, and ad-hoc workflows. Vasu uses the same deterministic blocks, some intelligence with guardrails, and different wiring for each team and format."
+    a: "Claude, ChatGPT, Gemini, and coding agents like Antigravity can script an impressive Episode 1 prototype, yet on their own they struggle with broadcast skill (like mid-syllable cuts), verification, visual drift by Episode 20 because taste dies in chats, endless back-and-forth, unbounded retry costs, and fragile ad-hoc glue code. Vasu wraps your existing subscription in a deterministic, reversible production harness using repeatable local blocks, bounded intelligence with guardrails, and custom wiring for each team and format."
   - q: "Does Vasu replace professional video editors like Premiere Pro or Final Cut Pro?"
     a: "No. Experienced editors do not need AI to replace their creative cut; they need it to compress days of assistant-editor prep (ingest, proxies, sorting retakes, first-pass selects, audio cleanup, and aspect-ratio packaging) into minutes. Publish directly for fast turnarounds, or hand off an editable timeline (Premiere XML, FCPXML, OTIO, EDL with clip handles and 24-bit WAV stems) so pro editors jump straight to creative pacing, stylization, graphics, sound, and color."
   - q: "How do writers stay in control of cuts, captions, spelling, and framing?"
@@ -69,35 +69,97 @@ weight: 10
 <p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/">Features</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/paths/">Paths</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
 
 <h2>AI-native video production for people with real things to say</h2>
-<p>
-  Turn raw recordings and research into source-verified, human-approved broadcast video. Built to block AI slop.
-</p>
-<p><strong>Built for:</strong> CXOs, domain experts, policy-makers, and writers making high-stakes video.</p>
-<p><strong>Claude, ChatGPT, and Gemini are impressive at scripting and coding video edits.</strong> On their own, you'll still struggle with:</p>
+<p>Turn recordings and research into source-verified, human-approved broadcast video.</p> 
+
 <ul>
-  <li><strong>Skill:</strong> Agents follow literally and miss obvious nuances, e.g., mid-syllable cuts.</li>
-  <li><strong>Verification:</strong> One wrong number or missing caveat hurts credibility.</li>
-  <li><strong>Polish:</strong> Episode 1 looks sharp; by Episode 20, quality drifts. Taste dies in chats.</li>
-  <li><strong>Time:</strong> Endless back-and-forth with chat threads or producers.</li>
-  <li><strong>Token Cost:</strong> Unbounded retries and rework blow up cost per video.</li>
-  <li><strong>Workflow:</strong> Every series is glued together ad hoc.</li>
+  <li><strong>Built for:</strong> CXOs, experts, and publishers making high-stakes video where one wrong detail hurts credibility.</li>
+  <li><strong>What it is:</strong> A <strong>deterministic video production harness</strong> on your existing Claude, ChatGPT, Gemini, or Antigravity subscription.</li>
+  <li><strong>Zero lock-in, low risk:</strong> Runs locally on your Apple Silicon Mac with untouched camera originals, full human sign-off on every edit, and open Premiere Pro, Final Cut Pro, and DaVinci Resolve hand-offs.</li>
+</ul>
+<h2 id="why-llms-alone-arent-enough">Why using Claude, ChatGPT, or Gemini directly to edit videos isn't enough</h2>
+<p>Many AI-native teams use Claude, ChatGPT, or Gemini to edit videos along with skills: Remotion, HyperFrames, FFmpeg, etc. They are impressive for a clever one-off video. However, risking a real channel or flagship series on raw agents breaks down in five predictable ways:</p>
+
+<h3 id="inconsistent-quality">Inconsistent Quality</h3>
+<p>Episode 1 looks sharp; by Episode 20, quality drifts. <strong>Taste dies in chats.</strong></p>
+<ul>
+  <li><strong>Skills Are Suggestions, Not Guarantees:</strong> An LLM still has to "think" to pick the right skill and flags. Output varies with the model, thinking level, and session length.</li>
+  <li><strong>Literal Execution Misses Craft Nuance:</strong> Agents follow instructions literally and miss subtle broadcast details, such as mid-syllable cuts or awkward pauses.</li>
+  <li><strong>Code-to-Video Skills Are Motion Renderers, Not Footage Editors:</strong> Remotion and HyperFrames excel at rendering HTML or React motion graphics into flattened files, not cutting raw multi-speaker shoots with stem-aware acoustic edit seams, live vocal cleanup, or editable Premiere/Final Cut XML hand-offs with clip handles.</li>
+  <li><strong>Cross-Episode State &amp; Editorial Governance:</strong> Chats and prompts do not carry Episode 1 to Episode 20 memory for team-wide brand lock, encoded taste, recurring guests, or compliance proof.</li>
 </ul>
 
-<p>Vasu is a <strong>deterministic video production harness</strong> on your existing Claude, ChatGPT, or Gemini subscription.</p>
-
-
-<p><strong>How Vasu cuts cost per video:</strong> Our ambition is to bring per-hour LLM cost of raw footage down to &#8377;150 to &#8377;1,000 (~$2 to $12).</p>
+<h3 id="wasted-tokens">Wasted Tokens</h3>
+<p>Every time you use Claude, ChatGPT, or Gemini to edit a video, it generates code and commands on the fly to drive those skills:</p>
 <ul>
-  <li><strong>Assistant-editor prep in minutes, not days:</strong> One sharp article takes a writer; video needs 5 more roles (Researcher, Producer, Anchor, Video Editor, Motion Designer) plus days of tedious footage prep, selects, and assembly work teams routinely hire extra hands just to clear. Vasu automates that mechanical drudgery so experienced editors spend their week on creative cuts, stylization, and finishing (either inside Vasu or handed straight to pro NLEs via XML, FCPXML, OTIO, and EDL with clip handles).</li>
-  <li><strong>Zero cloud video uploads (built for real footage):</strong> Most cloud "agentic video editors" are built for beginners with small clips. Real shoots generate tens of gigabytes or terabytes of raw camera footage that cannot practically be uploaded over office bandwidth. Vasu runs locally on Apple Silicon Mac laptops with fast local proxies and zero cloud video uploads or cloud render fees.</li>
-  <li><strong>Targeted AI, not brute force:</strong> We strictly use AI for high-leverage decisions that require intelligence. 90% runs deterministically.</li>
-  <li><strong>No AI markup:</strong> Optional extras (Google AI Studio, Google Cloud APIs, voice, or avatar tools) are billed strictly at cost.</li>
-  <li><strong>Broadcast chops included:</strong> Frame-locked VFR, pixel-perfect charts, ProRes 422 HQ, and broadcast loudness come standard.</li>
+  <li><strong>Repetitive Plumbing Burn:</strong> You pay tokens over and over to regenerate the exact same media, timing, and packaging glue code.</li>
+  <li><strong>Vibe-Coded Retry Loops:</strong> Because those scripts are vibe-coded from scratch, subtle bugs trigger unbounded fix-and-retry loops that blow up cost per video.</li>
 </ul>
 
-<p id="uniqueness-across-organizations"><strong>I want my styleguide and guardrails.</strong>
-  Vasu automates <strong>Left-Brain</strong> shared craft (broadcast loudness, acoustic cut boundaries, frame-locked timing, safe zones, caption collision checks, clean out-of-the-box visuals, and proof-of-craft archiving) while keeping <strong>Right-Brain</strong> taste, voice, thesis, brand visuals, and editorial sign-off strictly yours. Platforms penalize zero-human templates and reward human-led formats. Read <a href="/projects/vasu/keep-your-brand-voice-with-ai-video/">How to Scale Video With AI Without Sounding Like Your Competitors &rarr;</a>, <a href="/projects/vasu/how-to-avoid-ai-slop/">How to Use AI in Video Without Making AI Slop &rarr;</a>, and <a href="/projects/vasu/youtube-monetization-tradeoffs/">YouTube Monetization Trade-Offs &rarr;</a>
-</p>
+<h3 id="wasted-time">Wasted Time</h3>
+<p>What looks fast on a 60-second demo turns into slow supervision across real episodes:</p>
+<ul>
+  <li><strong>Constant Supervision:</strong> You sit waiting while the agent thinks, generates code, hits errors, and retries.</li>
+  <li><strong>Endless Back-and-Forth:</strong> Simple editorial tweaks turn into long chat threads instead of direct, instant cuts.</li>
+  <li><strong>Ad-Hoc Glue Per Series:</strong> Every new show or format gets stitched together from scratch instead of running on a repeatable broadcast workflow.</li>
+</ul>
+
+<h3 id="verification-gaps">Verification Gaps</h3>
+<p>For high-stakes publications and executives, one wrong number or dropped caveat damages credibility:</p>
+<ul>
+  <li><strong>LLMs Should Not Grade Their Own Homework:</strong> Asking a chat model to verify its own quotes, chart figures, or factual caveats leaves silent hallucinations and drift unchecked.</li>
+  <li><strong>No Built-In Proof Trail:</strong> Ad-hoc chat workflows leave no structured source audit or Day-1 local production archive if a legal desk, stakeholder, or platform review questions an episode.</li>
+</ul>
+
+<h3 id="competitive-compromise">Competitive Compromise</h3>
+<p>Directly using ChatGPT, Claude, or Gemini for video editing is cheap in the short term but creates a strategic competitive risk:</p>
+<ul>
+  <li><strong>Zero Moat From Prompts Alone:</strong> All your competitors use Claude, ChatGPT, or Gemini too. If you can one-shot prompt your way to a clean cut, so can they.</li>
+  <li><strong>Workflows Walk Out the Door:</strong> When a producer or editor leaves for another firm, ad-hoc prompts and chat habits leave with them instead of staying encoded as company-owned house taste and private brand workflows.</li>
+</ul>
+
+<h2 id="how-vasu-helps">How Vasu helps</h2>
+<p><strong>Vasu solves all five</strong> by wrapping your existing Claude, ChatGPT, Gemini, or Antigravity subscription in a deterministic video production harness: 90% runs locally on your Mac in pre-tested code, mechanical drudgery disappears, and your team encodes its own taste permanently under full human sign-off.</p>
+<figure class="doc-figure video-wide">
+  <blockquote class="twitter-tweet" data-align="center" data-width="1280" data-media-max-width="1280">
+    <p lang="en" dir="ltr">Dr. Doom and the Case for Investing in Harnesses. <a href="https://x.com/ritvvijparrikh/status/2134650117882077294">Watch on X</a></p>
+    - Ritvvij Parrikh (@ritvvijparrikh) <a href="https://twitter.com/ritvvijparrikh/status/2134650117882077294">December 20, 2026</a>
+  </blockquote>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <figcaption>Watch the short breakdown on why deterministic harnesses outperform raw prompting (read the full essay: <a href="/ritvvij-parrikh/blogs/dr-doom-and-the-case-for-investing-in-harnesses/">Dr. Doom and the Case for Investing in Harnesses</a>).</figcaption>
+</figure>
+<style>
+  .doc-section > figure.video-wide {
+    width: 100%;
+    max-width: var(--reading-width);
+    margin: 1.5rem auto 2rem;
+    box-sizing: border-box;
+  }
+  .doc-section > figure.video-wide .twitter-tweet,
+  .doc-section > figure.video-wide .twitter-tweet-rendered,
+  .doc-section > figure.video-wide iframe {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+</style>
+<p>Our ambition is to bring per-hour LLM cost of raw footage down to &#8377;150 to &#8377;1,000 (~$2 to $12).</p>
+<ul>
+  <li><strong>Fewer roles needed:</strong> One sharp article takes a writer; video needs 5 more roles (Researcher, Producer, Anchor, Video Editor, Motion Designer). Vasu lets a writer cut and publish a clean, broadcast-ready video, or hand an editable timeline straight to a pro editor.</li>
+  <li><strong>Less drudgery per person:</strong> Vasu automates repetitive mechanical prep so your video team spends its week on craft, pacing, and story quality.</li>
+  <li><strong>Broadcast chops &amp; open NLE exits:</strong> Frame-locked VFR, pixel-perfect charts, ProRes 422 HQ, broadcast loudness, and editable Premiere XML, FCPXML, OTIO, and EDL timelines with clip handles come standard.</li>
+  <li><strong>Institutional taste stays with your company:</strong> Encode your private brand lock, show style, and cutting preferences inside your workspace (never in one person's chat history) so Episode 20 holds your standard even when team members move on.</li>
+  <li><strong>Source-verified &amp; human-approved:</strong> Start conservatively with full human sign-off on every edit, verified source links, and a Day-1 local proof-of-craft archive ready for any stakeholder or platform review.</li>
+  <li><strong>Local-first with zero cloud video uploads:</strong> Real raw camera footage runs into gigabytes that take hours to upload and drive up cloud bills. Vasu runs locally on Apple Silicon Macs with untouched camera originals.</li>
+  <li><strong>90% deterministic lower token spend:</strong> 90% of what Vasu does runs deterministic code on your laptop. LLMs are only called for high-leverage decisions that require intelligence.</li>
+  <li><strong>No AI markup:</strong> Optional extras (Google AI Studio, Google Cloud APIs, voice, or avatar tools) are billed strictly at cost plus GST.</li>
+</ul>
+<p id="uniqueness-across-organizations"><strong>Three deeper guides on how Vasu helps adopt AI without risk:</strong></p>
+<ul>
+  <li><strong>Avoiding AI slop:</strong> <a href="/projects/vasu/how-to-avoid-ai-slop/">How to Use AI in Video Without Making AI Slop &rarr;</a></li>
+  <li><strong>Brand voice &amp; shared Left-Brain ROI:</strong> <a href="/projects/vasu/keep-your-brand-voice-with-ai-video/">How to Scale Video With AI Without Sounding Like Your Competitors &rarr;</a></li>
+  <li><strong>YouTube monetization &amp; policy safety:</strong> <a href="/projects/vasu/youtube-monetization-tradeoffs/">YouTube Monetization Tradeoffs &rarr;</a></li>
+</ul>
 
         <h2 id="flows">Paths to video at scale</h2>
         <link rel="stylesheet" href="/style/vasu-flow.css" />
