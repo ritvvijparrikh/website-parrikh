@@ -4,23 +4,13 @@
 <section class="doc-section" id="{{ .Params.doc_id | default "section-index" }}">
   {{ .Content }}
   {{- if .Pages }}
-    {{- $vasuPages := slice }}
     {{- $hawaKalPages := slice }}
     {{- range .Pages.ByWeight }}
       {{- if not .Params.noindex }}
-      {{- if and (or (strings.HasPrefix .RelPermalink "/projects/vasu/") (strings.HasPrefix .RelPermalink "/project/vasu/")) (ne .RelPermalink "/projects/vasu/") (ne .RelPermalink "/projects/vasu/features/motion-graphics/") (ne .RelPermalink "/projects/vasu/features/researcher-agent/") }}
-        {{- $vasuPages = $vasuPages | append . }}
-      {{- else if strings.HasPrefix .RelPermalink "/projects/hawa-kal" }}
+      {{- if strings.HasPrefix .RelPermalink "/projects/hawa-kal" }}
         {{- $hawaKalPages = $hawaKalPages | append . }}
       {{- end }}
       {{- end }}
-    {{- end }}
-    {{- if $vasuPages }}
-    <ul class="blog-list">
-      {{- range $vasuPages }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
-      {{- end }}
-    </ul>
     {{- end }}
     {{- if $hawaKalPages }}
     <h2>Other</h2>
