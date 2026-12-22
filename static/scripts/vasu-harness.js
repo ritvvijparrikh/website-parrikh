@@ -160,18 +160,19 @@
       addHarnessItem(DATA.frontOrder[fi], gHarnessFront);
     }
 
-    // 4-beat realistic heavy draft walk leg kinematics (phase in [0, 1))
+    // 4-beat realistic forward heavy draft walk kinematics (horse faces +X right;
+    // in SVG +deg is clockwise = backward, -deg is counter-clockwise = forward!)
     function walkLeg(phase, ampDeg, liftPx) {
       var p = ((phase % 1) + 1) % 1;
-      // 0..0.60 = weight-bearing ground stance (front +amp -> back -amp, hoof flat on ground!)
-      // 0.60..1.0 = forward swing recovery (back -amp -> front +amp, hoof lifts cleanly!)
+      // 0..0.60 = weight-bearing ground stance: hoof planted on ground pushing BACKWARD (-ampDeg -> +ampDeg)
+      // 0.60..1.0 = air recovery swing: hoof lifts off ground and reaches FORWARD (+ampDeg -> -ampDeg)
       if (p < 0.60) {
         var u = p / 0.60;
-        return { deg: ampDeg * (1 - 2 * u), lift: 0 };
+        return { deg: ampDeg * (-1 + 2 * u), lift: 0 };
       } else {
         var w = (p - 0.60) / 0.40;
         return {
-          deg: ampDeg * (-1 + 2 * smoothstep(w)),
+          deg: ampDeg * (1 - 2 * smoothstep(w)),
           lift: -Math.sin(w * Math.PI) * liftPx
         };
       }
@@ -325,8 +326,10 @@
         headDeg = 2.0 + Math.sin(ph * Math.PI * 4 - 0.9) * 1.8 * walkAmp;
         tailDeg = Math.sin(ph * Math.PI * 2) * 3.5 * walkAmp;
 
-        // Constant steady ground speed moving leftward beneath planted hooves!
-        trackScroll = ws * 124;
+        // Exact hoof-locked ground speed moving leftward beneath planted hooves (zero foot slip!)
+        var legLen = Math.max(120, pv.groundY - pv.rf[1]);
+        var stanceSpeed = strideRate * (2 * legLen * Math.sin(15.5 * Math.PI / 180)) / 0.60;
+        trackScroll = ws * stanceSpeed;
       } else {
         // === CLEAN RESET TRANSITION ===
         var r = smoothstep((s - 11.7) / 0.9);
