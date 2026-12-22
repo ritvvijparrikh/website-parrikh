@@ -41,28 +41,22 @@ faqs:
 
 <p class="doc-lead"><strong>No one rejects AI because they love tedious cleanup. They reject AI because they refuse to put their credibility behind AI slop.</strong></p>
 
-<p>All code in Vasu is split into three categories:</p>
+<p>AI slop happens when teams rely on unchecked probabilistic and generative software to do precision engineering work. Vasu takes the lower-risk path by separating production into three strict layers:</p>
 <ul>
-  <li><strong>Deterministic:</strong> Math, rules &amp; broadcast nuance encoded into code that works.</li>
-  <li><strong>Probabilistic:</strong> Intelligence outsourced to Claude, ChatGPT, Gemini, etc.</li>
-  <li><strong>Generative:</strong> AI generates videos, voiceover, etc. Needs strict human oversight.</li>
+  <li><strong>90% Deterministic Code:</strong> Frame math, broadcast rules, and subtle editing nuances encoded into pre-tested software that runs identically every time. Zero hallucination, zero visual drift, and zero prompt retries.</li>
+  <li><strong>~8% Probabilistic Intelligence:</strong> On-device media perception (speech alignment, stem separation, speaker labeling) plus targeted reasoning routed to your existing Claude, ChatGPT, or Gemini subscription, always boxed behind deterministic guardrails and instant human override.</li>
+  <li><strong>~2% Generative Media:</strong> AI-generated avatars, voiceovers, and images run only when you explicitly choose them, never by default, and always under strict human oversight and sign-off.</li>
 </ul>
-<p>AI slop happens due to uncontrolled reliance on probabilistic and generative software.</p> 
-<p>Vasu takes the lower-risk path: 90% of the code is deterministic. This code has zero hallucination, zero visual drift, zero prompt retries. Probablistic code is strictly behind guardrails and human review. Generative is only used if you want it.</p>
 
+<h2 id="deterministic-bucket">1. 90% Deterministic Code</h2>
 
-
-
-
-<h2 id="deterministic-bucket">90% Deterministic Code</h2>
-
-<p>A job belongs in the <strong>Deterministic</strong> bucket whenever creative improvisation is a bug, not a feature. Nobody wants a model "guessing" frame rates, loudness ceilings, title-safe margins, edit seams, or the numbers on a financial chart. <strong>Why an LLM or coding agent alone misses this:</strong> raw prompts and ad-hoc edit scripts follow instructions literally, so subtle broadcast nuances (mid-syllable cuts, variable-frame-rate drift on phone shoots, caption-over-lower-third collisions, or single-pass HDR conform across gigabytes of untouched local footage) fail quietly or trap your team maintaining brittle glue code. Deterministic software executes exact broadcast tolerances every single time, making it predictable, auditable, and reliable under real deadlines.</p>
+<p><strong>How this reduces AI slop:</strong> Every mechanical broadcast job runs locally on your Apple Silicon Mac in pre-tested code (with untouched camera originals and zero cloud video uploads), eliminating visual drift, generation loss, A/V sync errors, and prompt retries automatically.</p>
 
 <h3 id="deterministic-media-timing">1.1 Media, Timing &amp; Camera-Original Conform</h3>
 <ul>
   <li><strong>Camera-Original Conform (Zero Generation Loss):</strong> Edit on fast local proxies while untouched camera originals stay on your Mac; final exports conform directly from originals in a single encode pass, preserving 10-bit HDR (PQ/HLG) or Rec.709 SDR, ProRes 422 HQ, and broadcast legal levels.</li>
   <li><strong>Frame-Locked Timing (Zero A/V Drift):</strong> Exact rational frame-rate math across 23.976, 24, 29.97, 59.94 fps, and variable frame-rate phone or screen recordings, plus 23.976 &harr; 24 fps broadcast pull-up/pull-down and opt-in black-bar auto-cropping.</li>
-  <li><strong>Multi-Hour 4K Reliability &amp; Pro Hand-Off:</strong> Pre-export file-size predictions, target-size Quick Share caps (&le; 25 MB), pause and resume background renders, automatic crash recovery, textless Clean Masters, discrete M&amp;E (Music &amp; Effects) 48 kHz / 24-bit WAV stems, alpha-channel B-roll clips, W3C TTML/IMSC1 broadcast captions, and editable timelines (Premiere XML, FCPXML, OTIO, CMX 3600 EDL) with 0.5s to 3s clip handles.</li>
+  <li><strong>Multi-Hour 4K Reliability &amp; Pro Hand-Off:</strong> Pre-export file-size predictions, target-size Quick Share caps (&le; 25 MB), pause and resume background renders, automatic crash recovery, textless Clean Masters, discrete M&amp;E (Music &amp; Effects) 48 kHz / 24-bit WAV stems, alpha-channel B-roll clips, W3C TTML/IMSC1 broadcast captions, and editable timelines (Premiere XML, FCPXML, OTIO, CMX 3600 EDL with 0.5s to 3s clip handles) for Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve with zero lock-in.</li>
 </ul>
 
 <h3 id="deterministic-editing-packaging">1.2 Invisible Seams, Show Packaging &amp; Motion Graphics</h3>
@@ -82,116 +76,109 @@ faqs:
 
 <p><strong>Note on the Deterministic Handoff:</strong> Every deterministic <em>engine</em> is Left-Brain shared craft, yet those engines execute your private Right-Brain inputs. Your logos, custom fonts, color palette, motion plates, editorial cuts, and series style rules stay private to your team, while deterministic engineering renders them reliably on every episode.</p>
 
-<h2 id="probabilistic-bucket">2. What is Probabilistic?</h2>
+<h2 id="probabilistic-bucket">2. ~8% Probabilistic Intelligence</h2>
 
-<p>Some post-production and editorial-review jobs cannot be solved with simple arithmetic alone: separating a human voice from background noise, distinguishing speakers in a lively panel, aligning spoken words accurately, or flagging weak script passages before recording. These tasks belong in the <strong>Probabilistic</strong> bucket.</p>
+<p><strong>How this reduces AI slop:</strong> Probabilistic models analyze your real recordings and run bounded editorial checks to filter low-signal noise, weak pacing, and unsupported claims early, without fabricating facts, faces, or pixels, and always behind instant human override.</p>
 
-<p>Crucially, Probabilistic blocks are <strong>analytical and assistive, not open-ended generative</strong>. <strong>Why an LLM alone misses this:</strong> a text-centric model reading a transcript cannot hear room echo, overlapping voices, subtle vocal delivery differences across retakes, or exact speech timing on real multi-gigabyte recordings. Local perception models analyze your real media directly on your Mac without cloud uploads, paired with <strong>instant, deterministic human override</strong> instead of slow chat back-and-forth.</p>
 
-<h3 id="probabilistic-audio-speech">2.1 On-Device Media Perception</h3>
+
+<h3 id="probabilistic-audio">2.1 Local Models</h3>
 <ul>
-  <li><strong>Voice &amp; Background Stem Separation:</strong> Separates spoken dialogue from music and room noise locally so real human recordings can be cleaned, balanced, and crossfaded cleanly without synthetic vocal artifacts.</li>
-  <li><strong>Multilingual Speech Alignment:</strong> Transcribes and word-aligns English and nine Indian languages (Hindi, Marathi, Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam, and Punjabi), including mid-sentence code-switching, anchoring every cut, caption, and graphic to natural speech timing.</li>
-  <li><strong>Speaker Separation &amp; Cast Memory:</strong> Identifies individual speakers and overlapping conversation in interviews and panels while remembering recurring hosts and guests across episodes, with one-click human correction anytime.</li>
-  <li><strong>Audio Hygiene Detection:</strong> Spots room echo, background noise, electrical hum, clicks, and uneven levels automatically to drive non-destructive, bypassable studio cleanup.</li>
+  <li>Voice &amp; Background Stem Separation.</li>
+  <li>On-device speech-activity detection (locating speech regions before transcription) and local word-level alignment for voiceover workflows.</li>
+  <li>Speaker Separation &amp; Cast Memory (identifying speakers, overlapping crosstalk, and recurring hosts or guests across episodes).</li>
+  <li>Spots room echo, background noise, electrical hum, clicks, and uneven levels automatically to drive non-destructive, bypassable studio cleanup.</li>
 </ul>
 
-<h3 id="probabilistic-editorial-critics">2.2 Bounded Editorial &amp; Research Review</h3>
+<h3 id="probabilistic-stt">2.2 Off-the-shelf AI APIs</h3>
+<p>Google Cloud Speech-to-Text (chirp_3):</p>
 <ul>
-  <li><strong>Research Screening &amp; Signal Ranking:</strong> Filters out PR spin, synthetic filler, and off-topic noise from raw reporting while keeping every exclusion inspectable so human researchers stay in control of the evidence.</li>
-  <li><strong>Multi-Take Delivery Ranking:</strong> Groups repeated retakes of the same line and surfaces the clearest human delivery automatically while keeping every alternate take visible and reversible in text.</li>
-  <li><strong>Pre-Recording Script &amp; Craft Checks:</strong> Flags flat pacing, vague unsupported claims, repetitive phrasing, weak openings, and tonal mismatches early so human producers tighten the story before recording.</li>
-  <li><strong>Balanced Host &amp; Evidence Pacing:</strong> Helps balance on-camera host moments with visual proof so cutaways support the argument naturally instead of covering key evidence or feeling mechanically timed.</li>
+  <li>Transcribes English and nine Indian languages (Hindi, Marathi, Bengali, Gujarati, Tamil, Telugu, Kannada, Malayalam, and Punjabi).</li>
+  <li>Millisecond-precise speech and transcript alignment.</li>
 </ul>
 
-<h3 id="probabilistic-hybrid-bridges">2.3 Instant Human Control Over Every Suggestion</h3>
+<h3 id="probabilistic-editorial-critics">2.3 Vasu's Judgement Agents</h3>
+<p>We reuse your existing Claude, ChatGPT, or Gemini subscription for most. For some, we need Google Cloud.</p>
+
+<h4 id="worker-researcher-agent">2.3.1 Researcher Agent</h4>
 <ul>
-  <li><strong>Text-Based Editing (Read &amp; Cut):</strong> Speech alignment powers instant document-style editing: deleting a sentence, leaving inline review notes, pulling a cold-open trailer or vertical Short, fixing a caption spelling, or bleeping sensitive details executes exact, reversible timeline edits with zero render wait.</li>
-  <li><strong>Inspectable Per-Show Preferences:</strong> Repeated mechanical cleanup and spelling choices can be remembered cleanly per show so routine prep shrinks over time, while every remembered rule stays inspectable, undoable, or skippable for a one-off creative exception.</li>
+  <li>Gathers relevant reporting across sources and clusters related stories into clear topic threads.</li>
+  <li>Filters out PR spin, synthetic filler, and off-topic noise using closed-set editorial quality rules while keeping every exclusion inspectable so human researchers stay in control of the evidence.</li>
+  <li>Separates core evidence from supporting context and off-topic drift, ranks verbatim quote and statistic anchors, audits research clusters for real narrative depth before drafting, and gates weak or duplicate story topics early.</li>
+  <li>Breaks complex reporting into discrete verifiable claims and runs grounded web verification before drafting begins.</li>
 </ul>
 
-<h2 id="generative-bucket">3. What is Generative?</h2>
-
-<p><strong>Generative</strong> models are the only layer that drafts new material: outlines, script variations, trailer ideas, or opt-in studio speech. Generative AI delivers real creative leverage here, and it is also the exact layer where AI slop starts whenever guardrails or human judgement disappear. <strong>Why a harness makes Claude, ChatGPT, Gemini, or Antigravity far safer here:</strong> instead of wasting tokens and human hours fighting formatting, cut seams, or layout retries, your LLM focuses strictly on high-leverage editorial thinking inside source-verified, human-approved rails.</p>
-
-<h3 id="generative-what-works">3.1 Where Generative AI Helps Serious Teams</h3>
+<h4 id="worker-producer-agent">2.3.2 Producer Agent</h4>
 <ul>
-  <li><strong>Source-Bound Research Synthesis:</strong> Organizing verified primary reporting, competing viewpoints, and supporting examples into structured briefs where every claim stays linked to real sources.</li>
-  <li><strong>Variety-Aware Story &amp; Hook Exploration:</strong> Helping human writers test cold-open hooks, tighten spoken cadence, and keep recurring series fresh across episodes so a consistent format never hardens into a repetitive template.</li>
-  <li><strong>Trailer &amp; Vertical Short Proposals:</strong> Suggesting compelling 20 to 45 second cold-open trailers and standalone vertical Shorts from long recordings for human editors to trim, reorder, or reject.</li>
-  <li><strong>Opt-In, Consent-Locked Voice Workflows:</strong> Supporting multilingual reach or studio consistency on human-authored scripts with a private, consent-verified host voice (and strictly opt-in host cutaways, off by default) rather than generic public AI voices heard across clone channels.</li>
+  <li>Selects varied episode structures with channel-level awareness so a recurring format never hardens into a repetitive template.</li>
+  <li>Compares candidate cold-open hooks and signature turning-point lines head to head so human producers pick sharp authored phrasing over generic filler.</li>
+  <li>Scores beat-by-beat vocal cadence, deliberate pauses, and music-bed pacing to fit each story.</li>
+  <li>Runs a whole-script coherence and anti-slop craft review before recording to catch weak openings, repetitive phrasing, tonal shifts, or unsupported claims early.</li>
 </ul>
 
-<h3 id="generative-how-slop-happens">3.2 How AI Slop Happens (Misusing the Generative Bucket)</h3>
+<h4 id="worker-motion-designer-agent">2.3.3 Motion Designer Agent</h4>
+<ul>
+  <li>Classifies where visual cutaways and shot changes belong across the spoken timeline.</li>
+  <li>Selects the right visual treatment for each beat and matches primary documentary excerpts or data charts cleanly to the exact spoken facts without improvising visuals.</li>
+  <li>Scores where on-camera host moments belong across an episode so host cutaways support the story naturally without covering key visual proof.</li>
+</ul>
+
+<h4 id="worker-video-editor-agent">2.3.4 Video Editor Agent</h4>
+<ul>
+  <li>Evaluates conversational fluff, cluttered tangents, and profanity or privacy bleeps directly alongside the real spoken audio.</li>
+  <li>Ranks vocal delivery across repeated human retakes to surface the cleanest take and flags subtle speech-window audio issues before cleanup.</li>
+  <li>Double-checks proposed cuts for semantic meaning, smooth acoustic seams, pacing tightness, and unbroken post-cut coherence so trimming a line never leaves a dangling reference or abrupt splice.</li>
+  <li>Leaves automated inline review comments for B-roll opportunities and manual audio warnings, and scores standalone vertical Shorts blocks from long recordings.</li>
+</ul>
+
+<h3 id="probabilistic-hybrid-bridges">2.4 Instant Human Control Over Every Suggestion</h3>
+<ul>
+  <li><strong><a href="/projects/vasu/features/#read-n-cut">Text-Based Editing (Read &amp; Cut)</a>:</strong> Review every cut on Day 1 in familiar sentences, leave inline comments, pull vertical Shorts, and accept, reject, or undo any suggestion instantaneously with zero render wait.</li>
+  <li><strong>Post-Export Taste &amp; Preference Learning:</strong> Vasu never invents AI taste on your behalf. Instead, it learns from your editors' accepted cuts, rejected suggestions, and caption spelling fixes after export so your team encodes its own taste into inspectable, reversible, or skippable per-show rules.</li>
+</ul>
+
+<h2 id="generative-bucket">3. ~2% Generative Media</h2>
+
+<p><strong>How this reduces AI slop:</strong> Generative AI stays boxed into strictly opt-in media and human-in-the-loop drafting inside verified rails, stopping runaway retry token costs and generic autopilot output while thesis, fact sign-off, and final cut remain strictly human.</p>
+
+<h3 id="off-the-shelf-ai-apis">3.1 Off-the-shelf AI APIs</h3>
+
+<h4 id="gen-anchor-agent">3.1.1 Anchor Agent (Strictly Opt-In)</h4>
+<ul>
+  <li><strong>AI Avatar:</strong> HeyGen.</li>
+  <li><strong>Text to Speech (TTS):</strong> Google Cloud Text-to-Speech.</li>
+  <li><strong>Voice Clones:</strong> ElevenLabs or Fish Audio.</li>
+</ul>
+
+<h3 id="generative-what-works">3.2 Vasu's Generative Role Agents (Strictly Human-in-the-Loop)</h3>
+
+<h4 id="gen-researcher-agent">3.2.1 Researcher Agent</h4>
+<ul>
+  <li><strong>Source-Bound Research Synthesis:</strong> Organizes verified primary reporting, competing viewpoints, and concrete examples into structured briefs using your existing Claude, ChatGPT, Gemini, or Antigravity subscription, keeping every claim linked to real audited sources.</li>
+</ul>
+
+<h4 id="gen-producer-agent">3.2.2 Producer Agent</h4>
+<ul>
+  <li><strong>Variety-Aware Story, Script &amp; Hook Drafting:</strong> Helps human writers draft structured episode blueprints and spoken scripts, test competing cold-open hooks, and tighten spoken cadence across episodes so a consistent format never hardens into a repetitive template.</li>
+</ul>
+
+<h4 id="gen-motion-designer-agent">3.2.3 Motion Designer Agent</h4>
+<ul>
+  <li><strong>Storyboard &amp; Visual Copy Authoring:</strong> Drafts structured storyboards and concise on-screen editorial copy (charts, callouts, and source excerpts) inside Vasu's deterministic layout system, validated automatically before rendering so visual drift never slips through.</li>
+</ul>
+
+<h4 id="gen-video-editor-agent">3.2.4 Video Editor Agent</h4>
+<ul>
+  <li><strong>Trailer &amp; Vertical Short Proposals:</strong> Suggests compelling 20 to 45 second cold-open trailers and standalone vertical Shorts from long recordings for human editors to trim, reorder, or reject directly in <a href="/projects/vasu/features/#read-n-cut">Read &amp; Cut</a>.</li>
+</ul>
+
+<h3 id="generative-how-slop-happens">3.3 How AI Slop Happens (Misusing the Generative Bucket)</h3>
+<p>If any video tool relies on open-ended Generative AI where Deterministic code or bounded Probabilistic review belongs, you are paying for slop and unpredictability:</p>
 <ul>
   <li><strong>Using Generative AI for Deterministic Jobs:</strong> Asking a generative video or image model to draw legible charts, spell names accurately, hold brand typography, respect safe zones, or keep audio-video sync guarantees visual drift and endless retries.</li>
   <li><strong>Removing the Human From the Loop:</strong> Wiring generative prompts straight into autonomous "agentic uploading" pipelines (auto-ideate, auto-script, auto-render, auto-publish) strips out editorial taste, recycles one plot skeleton, and invites platform demonetization or removal.</li>
   <li><strong>Letting AI Rubber-Stamp Its Own Drafts:</strong> Automated checks verify hygiene, not meaning. Only a real human watching the cut like a skeptical viewer can judge whether an episode genuinely earns ten minutes of attention.</li>
   <li><strong>Replacing Accountable Human Authority:</strong> Using fake synthetic experts or generic narrators on high-stakes topics (such as health, finance, or journalism) erodes audience trust and violates platform authenticity standards.</li>
 </ul>
-
-<h2 id="three-bucket-map">4. The 3-Bucket Production Map</h2>
-
-<p>Use this map to audit any video tool or internal workflow. If a tool relies on open-ended Generative AI on a row that belongs in Deterministic or Probabilistic, you are paying for slop and unpredictability.</p>
-
-<div class="doc-compare-table-wrap">
-  <table class="doc-compare-table">
-    <thead>
-      <tr>
-        <th style="width: 32%;">Production Stage</th>
-        <th style="width: 24%;">Bucket</th>
-        <th style="width: 44%;">Why It Prevents AI Slop</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><strong>Media Ingest, Frame-Locked Timing &amp; Export Conform</strong></td>
-        <td>Deterministic</td>
-        <td>Local proxies, exact rational frame math, single-pass camera-original HDR/ProRes conform, Clean Masters, and editable pro NLE timelines eliminate drift and generation loss.</td>
-      </tr>
-      <tr>
-        <td><strong>Audio Restoration, Mixing &amp; Broadcast Loudness</strong></td>
-        <td>Deterministic + Local Perception</td>
-        <td>Studio vocal cleanup, invisible acoustic cut seams, copyright-clean sound design, fast music swaps, and EBU R128 / ATSC A/85 loudness keep edits natural and broadcast-safe.</td>
-      </tr>
-      <tr>
-        <td><strong>Show Packaging, Brand Lock &amp; Motion Graphics</strong></td>
-        <td>Deterministic</td>
-        <td>Brand books, smart lower thirds, zero-collision English and Indic captions, accurate charts, maps, and native 16:9 / 9:16 layouts render cleanly with zero prompt drift.</td>
-      </tr>
-      <tr>
-        <td><strong>Pre-Export Visual, Provenance &amp; Broadcast QC</strong></td>
-        <td>Deterministic</td>
-        <td>Verifies real source links, likeness consent, visual legibility, safe zones, and broadcast audio/video tolerances before an episode ever publishes.</td>
-      </tr>
-      <tr>
-        <td><strong>Speech Alignment, Speaker Labeling &amp; Take Selection</strong></td>
-        <td>Probabilistic (Local ML)</td>
-        <td>Runs locally on your real recordings to enable instant text-based editing, retake comparison, and recurring cast memory with one-click human override.</td>
-      </tr>
-      <tr>
-        <td><strong>Research Screening &amp; Editorial Craft Review</strong></td>
-        <td>Probabilistic (Bounded)</td>
-        <td>Filters low-signal noise and flags pacing, clarity, or repetition issues before recording without fabricating facts or overriding editorial voice.</td>
-      </tr>
-      <tr>
-        <td><strong>Read &amp; Cut Editing &amp; Per-Show Preferences</strong></td>
-        <td>Deterministic Execution + Human Rules</td>
-        <td>Document-style cuts, inline comments, Shorts extraction, and inspectable per-show cleanup preferences deliver repeatable speed while every edit stays reversible.</td>
-      </tr>
-      <tr>
-        <td><strong>Research Synthesis, Drafting &amp; Opt-In Studio Voice</strong></td>
-        <td>Generative (Human-in-the-Loop)</td>
-        <td>Accelerates human writers and producers on briefs, hooks, and opt-in voice workflows while thesis, fact sign-off, and final cut remain strictly human.</td>
-      </tr>
-    </tbody>
-  </table>
-</div>
-
-<h2 id="how-vasu-enforces-the-three-layers">5. How Vasu Enforces All Three Layers</h2>
-
-<p>Vasu is built for cautious, high-standards teams as a <strong>deterministic video production harness on your existing Claude, ChatGPT, Gemini, or Antigravity subscription</strong>. We never ask you to gamble your reputation on black-box autopilot or invent AI taste on your behalf. Roughly 90% of the mechanical drudgery runs locally on your Apple Silicon Mac (with untouched camera originals, fast local proxies, and <strong>zero cloud video uploads</strong>) through <strong>Deterministic</strong> media, audio, packaging, graphics, and QC engines paired with <strong>Probabilistic</strong> on-device perception. <strong>Generative</strong> AI stays boxed into targeted ~10% high-leverage intelligence under explicit human sign-off, stopping runaway retry token costs while letting your team <strong>encode its own taste</strong> into reversible, inspectable show rules.</p>
-
-<p>You can adopt Vasu conservatively with zero lock-in: review every cut on Day 1, publish directly when you want speed, or hand off clean, editable timelines (Premiere XML, FCPXML, OTIO, and EDL with clip handles and 24-bit WAV stems) to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve whenever senior editors want full finishing control.</p>
 
 <p>Explore the rest of the Vasu framework: start from the <a href="/projects/vasu/">Vasu overview</a>, read <a href="/projects/vasu/keep-your-brand-voice-with-ai-video/">How to Scale Video With AI Without Sounding Like Your Competitors</a> for the Left-Brain vs. Right-Brain boundary, review <a href="/projects/vasu/youtube-monetization-tradeoffs/">YouTube Monetization Tradeoffs</a> for platform compliance rules, browse the <a href="/projects/vasu/paths/">7 production paths through Vasu</a>, or apply through our <a href="/projects/vasu/collaborate/">Early Collaborator program</a>.</p>
