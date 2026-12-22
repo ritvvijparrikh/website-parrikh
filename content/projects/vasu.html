@@ -68,7 +68,7 @@ faqs:
     a: "Mac for now. We are committed to building a Windows app that works smoothly on 16 GB RAM laptops."
 weight: 10
 ---
-<p class="doc-sublinks"><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/">Features</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/paths/">Paths</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/motion-graphics/">Motion Graphics</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
+<p><a href="/projects/vasu/collaborate/">Apply to become an Early Collaborator</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/features/">Features</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/changelog/">Changelog</a> <span aria-hidden="true" style="margin: 0 0.5rem; font-size: 1.25em; font-weight: 700; vertical-align: middle;">&bull;</span> <a href="/projects/vasu/roadmap/">Roadmap</a></p>
 
 <h2>AI-native video production for people with real things to say</h2>
 <p>Turn recordings and research into source-verified, human-approved broadcast video.</p> 
@@ -205,55 +205,10 @@ weight: 10
   <li><a href="/projects/vasu/how-to-avoid-ai-slop/">How to Use AI in Video Without Making AI Slop &rarr;</a></li>
   <li><a href="/projects/vasu/keep-your-brand-voice-with-ai-video/">How to Scale Video With AI Without Sounding Like Your Competitors &rarr;</a></li>
   <li><a href="/projects/vasu/youtube-monetization-tradeoffs/">YouTube Monetization Tradeoffs &rarr;</a></li>
+  <li>Production at scale reuses the <mark>same deterministic blocks, targeted intelligence with guardrails, and custom wiring</mark> for each team and format. <a href="/projects/vasu/paths/">7 Real-World Paths Through Vasu &rarr;</a></li>
 </ul>
 
-        <h2 id="flows">Customize paths in Vasu to your needs</h2>
-        <link rel="preload" href="/style/vasu-flow.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-        <noscript><link rel="stylesheet" href="/style/vasu-flow.css" /></noscript>
-        <p class="doc-lead flow-lead">Production at scale reuses the <mark>same deterministic blocks, targeted intelligence with guardrails, and custom wiring</mark> for each team and format. <a href="/projects/vasu/paths/">See 7 real-world paths through Vasu &rarr;</a></p>
-
-        <div id="flow-stage"></div>
-
-        <details class="flow-agent-spec">
-          <summary>Plain-text dependency reference (for readers &amp; AI agents)</summary>
-          <div class="flow-agent-spec-body">
-            <p><strong>Overview:</strong> Vasu organizes video production into a 10-stage directed flow. Stages 01 through 04 establish facts, script, spoken audio, and edit timing. Stages 05 through 09 run in parallel (music and mix, host A-roll, B-roll cutaways with sound effects, and captions/overlays). Stage 10 composites all active tracks into the final deliverable and runs broadcast quality checks.</p>
-
-            <ol>
-              <li><strong>01 Source &amp; Research</strong> (Facts, proof &amp; data, citations). Modes: Web Research, Article / Blog, PDF / Book, Data, Off. Outputs: facts to 02 Script; source visuals to 07 Cutaways; sources to 09 Overlays.</li>
-              <li><strong>02 Script</strong> (Spoken script &amp; captions). Inputs: facts from 01 Source &amp; Research. Outputs: script to 03 A-Roll: Voice; captions to 09 Overlays.</li>
-              <li><strong>03 A-Roll: Voice</strong> (Spoken audio spine). Modes: Video Recording, Human Mic, Voice Clone, AI TTS. Inputs: script from 02 Script (optional when starting directly from a recording). Outputs: audio timing to 04 Edit Flow; voice track to 05 Music &amp; Mix; voice sync to 06 A-Roll: Host; transcript to 09 Overlays.</li>
-              <li><strong>04 Edit Flow</strong> (Times host shots, cuts &amp; graphics to audio). Inputs: audio timing from 03 A-Roll: Voice. Outputs: edit cuts to 05 Music &amp; Mix; host cues to 06 A-Roll: Host; cut cues to 07 Cutaways; overlay cues to 09 Overlays.</li>
-              <li><strong>05 Music &amp; Mix</strong> (Background music, leveling &amp; mix). Inputs: voice track from 03 A-Roll: Voice; edit cuts from 04 Edit Flow; pacing cues from 07 Cutaways; sfx track from 08 SFX. Outputs: master mix to 10 Final Video &amp; QA.</li>
-              <li><strong>06 A-Roll: Host</strong> (On-camera host track). Modes: Full Shoot, Studio Clips, AI Avatar, Off. Inputs: voice sync from 03 A-Roll: Voice; host cues from 04 Edit Flow. Outputs: host video to 10 Final Video &amp; QA.</li>
-              <li><strong>07 Cutaways</strong> (B-Roll &amp; motion graphics). Inputs: source visuals from 01 Source &amp; Research; cut cues from 04 Edit Flow. Outputs: visual cues to 08 SFX; pacing cues to 05 Music &amp; Mix; cutaways to 10 Final Video &amp; QA.</li>
-              <li><strong>08 SFX</strong> (Sound effects). Inputs: visual cues from 07 Cutaways. Outputs: sfx track to 05 Music &amp; Mix.</li>
-              <li><strong>09 Overlays</strong> (Captions, lower-thirds &amp; citations). Inputs: sources from 01 Source &amp; Research; captions from 02 Script; transcript from 03 A-Roll: Voice; overlay cues from 04 Edit Flow. Outputs: overlays to 10 Final Video &amp; QA.</li>
-              <li><strong>10 Final Video &amp; QA</strong> (Final master + broadcast quality checks). Modes: 16:9 + 9:16, Shorts &amp; Trailer, Quick Share, Pro NLE (XML/WAV). Inputs: master mix from 05 Music &amp; Mix; host video from 06 A-Roll: Host; cutaways from 07 Cutaways; overlays from 09 Overlays.</li>
-            </ol>
-
-            <ul>
-              <li><strong>Primary flow:</strong> 01 Source &amp; Research -&gt; 02 Script (facts); 02 Script -&gt; 03 A-Roll: Voice (script); 03 A-Roll: Voice -&gt; 04 Edit Flow (audio timing); 04 Edit Flow -&gt; 06 A-Roll: Host (host cues); 04 Edit Flow -&gt; 07 Cutaways (cut cues); 04 Edit Flow -&gt; 09 Overlays (overlay cues); 07 Cutaways -&gt; 08 SFX (visual cues); 05 Music &amp; Mix -&gt; 10 Final Video &amp; QA (master mix); 06 A-Roll: Host -&gt; 10 Final Video &amp; QA (host video); 07 Cutaways -&gt; 10 Final Video &amp; QA (cutaways); 09 Overlays -&gt; 10 Final Video &amp; QA (overlays).</li>
-              <li><strong>Cross-cutting feeds:</strong> 04 Edit Flow -&gt; 05 Music &amp; Mix (edit cuts); 03 A-Roll: Voice -&gt; 05 Music &amp; Mix (voice track); 03 A-Roll: Voice -&gt; 06 A-Roll: Host (voice sync); 03 A-Roll: Voice -&gt; 09 Overlays (transcript); 01 Source &amp; Research -&gt; 07 Cutaways (source visuals); 01 Source &amp; Research -&gt; 09 Overlays (sources); 02 Script -&gt; 09 Overlays (captions); 08 SFX -&gt; 05 Music &amp; Mix (sfx track); 07 Cutaways -&gt; 05 Music &amp; Mix (pacing cues).</li>
-            </ul>
-          </div>
-        </details>
-
+      
         <div style="max-width: var(--prose-width); margin: 28px auto 0; padding: 16px 18px; border: 1px solid #e2e2e2; border-radius: 8px; background: #fafafa; font-size: 14px; line-height: 1.55; box-sizing: border-box;">
-          <strong>Ready to wire Vasu for your team?</strong> Bring a real recording, article, or research brief through our <a href="/projects/vasu/collaborate/">Early Collaborator program</a>, or explore <a href="/projects/vasu/features/">Features</a> and <a href="/projects/vasu/paths/">7 real-world production paths</a>.
+          <strong>Ready to wire Vasu for your team?</strong> Bring a real recording, article, or research brief through our <a href="/projects/vasu/collaborate/">Early Collaborator program</a>, or explore <a href="/projects/vasu/features/">Features</a>.
         </div>
-
-
-        <script defer src="/scripts/vasu-flow.js"></script>
-        <script>
-          document.addEventListener('DOMContentLoaded', function () {
-            if (window.VasuFlow) {
-              window.VasuFlow.mount(document.getElementById('flow-stage'), {
-                mode: 'interactive',
-                showModes: false,
-                showSub: false,
-                showVisuals: false
-              });
-            }
-          });
-        </script>
