@@ -4,8 +4,19 @@ date: 2026-07-16
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "The most expensive sentence in applied machine learning is not written in"
+description: "Why an ML plateau is a diagnosis of exclusion: run a cheap-to-expensive differential across metrics, cohorts, loops, and capacity before cutting spend."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/the-differential-diagnosis-of-a-stalled-ml/cover.jpg"
+keywords:
+  - "stalled machine learning diagnosis"
+  - "ML plateau diagnosis of exclusion"
+  - "model degradation vs model stall"
+  - "ML retrain reproducibility audit"
+  - "data ceiling vs model capacity"
+faqs:
+  - q: "How does a stalled machine learning system differ from a degrading one?"
+    a: "A degrading model was working and got worse without pipeline code changes, usually pointing to an unflagged redesign or an open feedback loop. A stalled model sees rising investment in data, retrains, or features while metrics stay flat, pointing to a data or capacity ceiling, pipeline variance, or offsetting cohort shifts."
+  - q: "What order of tests should teams run before declaring that an ML model has plateaued?"
+    a: "Run cheap tests before expensive ones: confirm metric definitions did not shift (Step 0), decompose aggregates by cohort (Step 1), verify retrain reproducibility on a pinned snapshot (Step 2), audit the feedback loop (Step 3), train on nested data subsets to test information growth (Step 4), and only then test a larger model class offline (Step 5) before declaring a scoped plateau (Step 6)."
 ---
 <p class="doc-lead">Published July 16, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

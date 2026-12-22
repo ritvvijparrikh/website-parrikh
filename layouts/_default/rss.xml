@@ -1,0 +1,35 @@
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>{{ .Site.Title }} | {{ .Site.Params.author }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ .Site.Params.description }}</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    {{- if not .Date.IsZero }}
+    <lastBuildDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</lastBuildDate>
+    {{- end }}
+    {{- with .OutputFormats.Get "RSS" }}
+    {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
+    {{- end }}
+    {{- $pages := where .Site.RegularPages "Params.noindex" "ne" true }}
+    {{- range first 50 $pages.ByDate.Reverse }}
+    {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) }}
+    {{- if and (not .Params.changelog_year) (not $extCanon) }}
+    <item>
+      <title>{{ .Title | htmlUnescape }}</title>
+      <link>{{ .Permalink }}</link>
+      {{- if not .Date.IsZero }}
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
+      {{- end }}
+      <dc:creator>{{ $.Site.Params.author }}</dc:creator>
+      {{- if and .Parent (not .Parent.IsHome) }}
+      <category>{{ .Parent.LinkTitle | htmlUnescape }}</category>
+      {{- end }}
+      <guid isPermaLink="true">{{ .Permalink }}</guid>
+      <description>{{ (.Description | default (.Summary | plainify)) | htmlUnescape }}</description>
+    </item>
+    {{- end }}
+    {{- end }}
+  </channel>
+</rss>

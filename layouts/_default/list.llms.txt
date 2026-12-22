@@ -1,0 +1,34 @@
+{{- if .Params.noindex -}}
+# Unlisted Section
+
+This section is unlisted and excluded from search indexing and AI agent retrieval.
+{{- else -}}
+# {{ .Title | htmlUnescape }}
+
+> Plain-text AI-agent index for {{ .Permalink }}
+> Author: {{ .Site.Params.author }} ({{ "ritvvij-parrikh/" | absURL }})
+{{- with .Description }}
+> Summary: {{ . | htmlUnescape }}
+{{- end }}
+
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
+
+## Pages in {{ .Title | htmlUnescape }}
+{{- range .Pages.ByWeight }}
+{{- if not .Params.noindex }}
+- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with .Description }}: {{ . | htmlUnescape }}{{ end }} | Plain text: {{ printf "%sllms.txt" .Permalink }}
+{{- end }}
+{{- end }}
+{{- with .Params.faqs }}
+
+## Key Questions & Answers
+{{- range . }}
+- **Q:** {{ .q | htmlUnescape }}
+  **A:** {{ .a | htmlUnescape }}
+{{- end }}
+{{- end }}
+
+## Related Discovery
+- Site Index: {{ "llms.txt" | absURL }}
+- Full Site Corpus: {{ "llms-full.txt" | absURL }}
+{{- end }}

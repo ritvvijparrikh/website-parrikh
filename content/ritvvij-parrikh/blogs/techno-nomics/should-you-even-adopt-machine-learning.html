@@ -4,8 +4,19 @@ date: 2026-07-13
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "When companies look at Machine Learning, they usually rush to two extremes: defensive skepticism or blind compliance. Let us skip the hype or fear and..."
+description: "When to say no to Machine Learning: screen proposals against deterministic rules, spatial training gaps, low decision volume, and non-stationarity."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/should-you-even-adopt-machine-learning/cover.jpg"
+keywords:
+  - "when to adopt machine learning"
+  - "deterministic rules vs ML"
+  - "out-of-distribution generalization failures"
+  - "non-stationarity in ML models"
+  - "machine learning feasibility framework"
+faqs:
+  - q: "When are deterministic rule engines better than machine learning?"
+    a: "When business logic is already known and expressible as rigid parameters, such as GST calculation, TDS compliance, KYC verification, or disclosure triggers, there is no hidden pattern to discover. A rule engine is cheaper to build, free to run, and fully auditable."
+  - q: "Why do spatial and temporal data gaps cause machine learning proposals to fail?"
+    a: "ML interpolates well inside seen distributions but fails unreliably on rare high-exposure tail events, out-of-distribution scenarios, and low-volume decisions. Temporally, non-stationarity means reality shifts continuously while trained models stay frozen, leaking P&L value between retrains."
 ---
 <p class="doc-lead">Published July 13, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

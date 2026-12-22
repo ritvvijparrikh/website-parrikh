@@ -4,8 +4,19 @@ date: 2026-07-18
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "Earlier I argued that the feedback loop, not the model, is the compounding asset. But a perfectly closed loop can still starve. If the model only ever..."
+description: "How to budget and route ML exploration like R&D so closed feedback loops discover new winners instead of starving on popularity bias and stale inventory."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/cover.png"
+keywords:
+  - "machine learning exploration vs exploitation"
+  - "recommender system cold start"
+  - "multi-armed bandits in production"
+  - "epsilon-greedy UCB Thompson sampling"
+  - "ML feedback loop popularity bias"
+faqs:
+  - q: "When is it safe to spend production impressions on machine learning exploration?"
+    a: "On-policy exploration is safe only when three conditions hold together: the average cost of a wrong impression is smaller than the information gained, impression volume is high enough to make aggregate cost predictable, and worst-case downside is bounded with no fat-tail losses."
+  - q: "How should teams measure the return on ML exploration instead of headline CTR?"
+    a: "Treat exploration as an R&D budget line and grade it on discovery metrics: time-to-first-reliable-signal for new items, catalog coverage, tail impression share, graduation rate into the exploit pool, and downstream user and supplier retention."
 ---
 <p class="doc-lead">Published July 18, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

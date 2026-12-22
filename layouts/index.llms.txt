@@ -32,21 +32,29 @@
 ## Projects
 
 ### Vasu (Deterministic AI-Native Video Production Harness)
-- [Vasu]({{ "projects/vasu/" | absURL }}): AI-native video production for people with real things to say. Same deterministic blocks, some intelligence with guardrails, and different wiring for each team and format.
-- [Paths to video at scale]({{ "projects/vasu/paths/" | absURL }}): Seven real-world production workflows through Vasu showing why neither Claude, ChatGPT, or Gemini alone nor rigid off-the-shelf tools work at scale.
+- [Vasu]({{ "projects/vasu/" | absURL }}): Deterministic video production harness on your existing Claude, ChatGPT, Gemini, or Antigravity subscription. Runs 90% locally on Apple Silicon Macs with untouched camera originals, full human sign-off, and open NLE exits.
+- [How to Use AI in Video Without Making AI Slop]({{ "projects/vasu/how-to-avoid-ai-slop/" | absURL }}): Three-layer production breakdown separating 90% Deterministic Code, ~8% Probabilistic Intelligence, and ~2% opt-in Generative Media.
+- [How to Scale Video With AI Without Sounding Like Your Competitors]({{ "projects/vasu/keep-your-brand-voice-with-ai-video/" | absURL }}): Left-Brain shared broadcast craft vs. Right-Brain private brand books, human craft across seven roles, taste learning roadmap, and exclusive custom development.
+- [YouTube Monetization Tradeoffs]({{ "projects/vasu/youtube-monetization-tradeoffs/" | absURL }}): Objective YouTube Partner Program monetization reference covering enforcement mechanics, 2027 thresholds, Do Nots, Dos, Grey Zones (Maybes), 5-Point Revenue Audit, and Appeal Protocol.
+- [Paths to video at scale]({{ "projects/vasu/paths/" | absURL }}): Seven real-world production workflows through Vasu for footage, podcasts, articles, research, and pro editor hand-offs.
 - [Vasu Features]({{ "projects/vasu/features/" | absURL }}): Read & Cut text-based editing, automated Show Packaging, Broadcast QC, and Pro NLE Hand-Off (Premiere XML, FCPXML, OTIO, EDL, 24-bit WAV stems).
-- [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/features/motion-graphics/" | absURL }}): Motion graphics and charts as full visual stories or drop-in B-roll, compiled deterministically instead of fragile LLM trial-and-error.
+- [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/features/motion-graphics/" | absURL }}): Motion graphics and charts as full visual stories or drop-in B-roll, compiled deterministically in 16:9 and 9:16.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): Co-design Vasu with your team's real video bottlenecks via the Early Collaborator program.
 - [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): Adaptive per-series taste learning, Windows desktop support (16 GB RAM), and deeper regional language coverage.
-- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): Chronological log of Vasu milestones, essays, and releases.
+- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): Chronological log of Vasu milestones, iterations, and releases.
 - [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): Day-by-day log of user-facing features and improvements shipped in Vasu.
-- [Why I'm building Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Origin essay on building lean, deterministic, invisible AI for video production.
 
 ### Cerebro (Always-On, Customizable Deep Research)
-- [Cerebro: Always-on, customizable Deep Research]({{ "projects/cerebro/" | absURL }}): Attention is scarce. Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
+- [Cerebro: Always-on, customizable Deep Research]({{ "projects/cerebro/" | absURL }}): Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
 
 ### HawaKal (Delhi-NCR Air Quality Forecast)
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
+
+## Featured Essays
+- [Build the machine that builds the machine that builds the...]({{ "ritvvij-parrikh/blogs/build-the-machine/" | absURL }}): Six-layer AI product architecture separating four shared Left-Brain layers, one private Right-Brain studio layer, and human final craft.
+- [Dr. Doom and the Case for Investing in Harnesses]({{ "ritvvij-parrikh/blogs/dr-doom-and-the-case-for-investing-in-harnesses/" | absURL }}): Why deterministic harnesses around frontier LLMs outperform raw prompting and create durable competitive moats.
+- [AI Usage Prices Fell 84%. Why Are Half of Corporate AI Budgets Still Over Plan?]({{ "ritvvij-parrikh/blogs/ai-usage-prices-fell-84-percent/" | absURL }}): Why token price deflation still produces enterprise budget overruns through unbounded agent retries and missing governance.
+- [Starting Vasu]({{ "ritvvij-parrikh/blogs/starting-vasu/" | absURL }}): Origin essay on building lean, deterministic, invisible AI for video production.
 
 ## Writing Series
 - [Algorithmic Flywheels]({{ "ritvvij-parrikh/blogs/algorithmic-flywheels/" | absURL }}): Essays on digital media strategy, algorithmic distribution, newsroom product models, and AI in journalism.
@@ -57,12 +65,13 @@
 
 ## AI Corpus & Feeds
 - Full text corpus: {{ "llms-full.txt" | absURL }}
+- Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 
 ## All Pages
 {{ range .Site.RegularPages.ByWeight }}
 {{- if not .Params.noindex }}
-- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }}
+- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with .Description }}: {{ . | htmlUnescape }}{{ end }}
 {{- end }}
 {{- end }}

@@ -63,6 +63,10 @@ User-agent: Google-CloudVertexBot
 Disallow: /projects/vasu/*-alternative/
 Allow: /
 
+User-agent: GoogleOther
+Disallow: /projects/vasu/*-alternative/
+Allow: /
+
 User-agent: Applebot
 Disallow: /projects/vasu/*-alternative/
 Allow: /

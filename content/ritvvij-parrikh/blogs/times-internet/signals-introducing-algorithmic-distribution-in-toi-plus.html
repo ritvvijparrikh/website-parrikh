@@ -3,10 +3,21 @@ title: "Signals: Introducing algorithmic distribution in TOI Plus"
 date: 2023-03-20
 schema_type: "BlogPosting"
 canonical_url: "https://tech.timesinternet.in/signals-1-a74eeaaa7fad"
-description: "Most modern Internet platforms - Twitter, Facebook, YouTube, Instagram, and Google News - have a clear deal with their audiences. When available, users..."
+description: "How TOI Plus built V1 of Signals algorithmic distribution using taxonomy trees, conversion and retention scores, and Spark JSONs for 9.66% app CTR."
 image: "/ritvvij-parrikh/blogs/times-internet/assets/signals-introducing-algorithmic-distribution-in-toi-plus/cover.png"
 collapsible: true
 doc_id: "blog-post"
+keywords:
+  - "Signals algorithmic distribution"
+  - "TOI Plus news recommendations"
+  - "Read Next Up Next news widgets"
+  - "freshness decay story ranking"
+  - "newsroom personalization MVP"
+faqs:
+  - q: "How did version 1 of Signals rank stories for TOI Plus readers without a full ML recommender?"
+    a: "It combined TOI Plus's granular taxonomy as a topic-similarity proxy with Signals conversion-worthiness (for non-subscribers) or retention-worthiness (for subscribers) and an exponential freshness score, pre-computed via Spark as JSONs per taxonomy node."
+  - q: "What click-through rates did Signals V1 achieve on browser and Android?"
+    a: "Between August and December 2022, TOI Plus subscribers achieved 8.44% CTR across Read Next and Up Next on browser and 9.66% on the Android app, while non-subscribers reached 2.88% on browser and 3.84% on Android."
 ---
 <p class="doc-lead">Originally published in <a href="https://tech.timesinternet.in/signals-1-a74eeaaa7fad" target="_blank" rel="noopener">Times Internet Tech</a> on March 20, 2023.</p>
 <figure class="doc-figure">

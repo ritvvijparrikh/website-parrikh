@@ -1,21 +1,29 @@
-{{- $title := .Title -}}
-{{- if not .IsHome -}}
-  {{- if and .Parent (not .Parent.IsHome) -}}
-    {{- $title = printf "%s | %s | %s" .Title .Parent.LinkTitle .Site.Title -}}
-  {{- else -}}
-    {{- $title = printf "%s | %s" .Title .Site.Title -}}
+{{- $baseTitle := .Params.seo_title | default .Title -}}
+{{- $title := $baseTitle -}}
+{{- if .IsHome -}}
+  {{- $title = .Params.seo_title | default "Ritvvij Parrikh | Vasu, Cerebro, HawaKal & AI Writings" -}}
+{{- else if not (strings.Contains $baseTitle (printf "| %s" .Site.Title)) -}}
+  {{- if strings.Contains $baseTitle "|" -}}
+    {{- if le (len $baseTitle) 52 -}}
+      {{- $title = printf "%s | %s" $baseTitle .Site.Title -}}
+    {{- end -}}
+  {{- else if le (len $baseTitle) 54 -}}
+    {{- $title = printf "%s | %s" $baseTitle .Site.Title -}}
   {{- end -}}
 {{- end -}}
 {{- $desc := .Description | default .Site.Params.description -}}
 {{- $canonical := .Params.canonical_url | default .Permalink -}}
 {{- $ogType := "website" -}}
 {{- if eq .Params.schema_type "BlogPosting" }}{{ $ogType = "article" }}{{ end -}}
+{{- if eq .Params.schema_type "ProfilePage" }}{{ $ogType = "profile" }}{{ end -}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
 {{- with .Keywords }}
 <meta name="keywords" content="{{ delimit . ", " }}">
 {{- end }}
 <meta name="author" content="{{ .Site.Params.author }}">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1a1b26" media="(prefers-color-scheme: dark)">
 {{- $noIndex := or .Site.Params.noindex .Params.noindex -}}
 {{- if $noIndex }}
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noai, noimageai">
@@ -50,10 +58,15 @@
 {{- if not .Date.IsZero }}
 <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
 {{- end }}
-{{- if not .Lastmod.IsZero }}
-<meta property="article:modified_time" content="{{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- $modTime := .Lastmod -}}
+{{- if $modTime.IsZero }}{{- $modTime = .Date -}}{{- end -}}
+{{- if not $modTime.IsZero }}
+<meta property="article:modified_time" content="{{ $modTime.Format "2006-01-02T15:04:05Z07:00" }}">
 {{- end }}
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
+{{- if and .Parent (not .Parent.IsHome) (ne .Parent.LinkTitle "Blogs") }}
+<meta property="article:section" content="{{ .Parent.LinkTitle }}">
+{{- end }}
 {{- end }}
 {{- $ogImagePath := .Params.image -}}
 {{- $isLogoFallback := false -}}
@@ -88,9 +101,11 @@
 {{- with .Site.Home.OutputFormats.Get "RSS" }}
 <link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }} RSS" href="{{ .Permalink }}">
 {{- end }}
+{{- if not $noIndex }}
 {{- with .OutputFormats.Get "LLMS" }}
 {{- if not $.IsHome }}
 <link rel="alternate" type="text/plain" title="{{ $.Title }} (Plain Text for AI Agents)" href="{{ .Permalink }}">
+{{- end }}
 {{- end }}
 {{- end }}
 {{- with .Site.Home.OutputFormats.Get "LLMS" }}
@@ -104,17 +119,21 @@
 <!-- AEO / GEO: JSON-LD Entity Graph -->
 {{- $personId := printf "%s#person" .Site.BaseURL -}}
 {{- $websiteId := printf "%s#website" .Site.BaseURL -}}
+{{- $speakable := dict "@type" "SpeakableSpecification" "cssSelector" (slice "h1" ".doc-title-h1" ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type") -}}
 {{- $person := dict
   "@type" "Person"
   "@id" $personId
   "name" .Site.Params.author
   "jobTitle" "Founder & Product Builder"
+  "description" "Founder and product builder working across deterministic AI harnesses, AI-native video production, deep research systems, and digital media strategy."
   "url" (printf "%sritvvij-parrikh/" .Site.BaseURL)
   "image" (printf "%sritvvij-parrikh/assets/ritvvij-parrikh.jpg" .Site.BaseURL)
   "knowsAbout" (slice
     "Deterministic AI harnesses"
     "AI-native video production"
+    "Broadcast video engineering"
     "Broadcast motion graphics"
+    "YouTube monetization compliance"
     "Always-on deep research"
     "Editorial judgment systems"
     "Digital media strategy"
@@ -133,6 +152,7 @@
   "@type" "WebSite"
   "@id" $websiteId
   "name" .Site.Title
+  "alternateName" "Ritvvij Parrikh"
   "url" .Site.BaseURL
   "description" .Site.Params.description
   "inLanguage" "en-US"
@@ -143,124 +163,36 @@
 {{- if .IsHome -}}
   {{- $homeProjects := slice
     (dict "@type" "ListItem" "position" 1 "name" "Vasu: Deterministic AI-Native Video Production Harness" "url" (printf "%sprojects/vasu/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 2 "name" "Paths to video at scale" "url" (printf "%sprojects/vasu/paths/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 3 "name" "Vasu Features: Read & Cut, Packaging, and Broadcast Export" "url" (printf "%sprojects/vasu/features/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 4 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/features/motion-graphics/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 5 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/cerebro/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 6 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 7 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 2 "name" "How to Use AI in Video Without Making AI Slop" "url" (printf "%sprojects/vasu/how-to-avoid-ai-slop/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 3 "name" "How to Scale Video With AI Without Sounding Like Your Competitors" "url" (printf "%sprojects/vasu/keep-your-brand-voice-with-ai-video/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 4 "name" "YouTube Monetization Tradeoffs" "url" (printf "%sprojects/vasu/youtube-monetization-tradeoffs/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 5 "name" "Paths to video at scale" "url" (printf "%sprojects/vasu/paths/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 6 "name" "Vasu Features: Read & Cut, Packaging, and Broadcast Export" "url" (printf "%sprojects/vasu/features/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 7 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/features/motion-graphics/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 8 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/cerebro/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 9 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 10 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
   -}}
   {{- $homePage := dict
     "@type" "WebPage"
     "@id" (printf "%s#main" $canonical)
-    "name" .Title
+    "name" $title
     "description" $desc
     "url" $canonical
     "inLanguage" "en-US"
     "isPartOf" (dict "@id" $websiteId)
     "about" (dict "@id" $personId)
-    "mainEntity" (dict "@type" "ItemList" "name" "Projects by Ritvvij Parrikh" "itemListElement" $homeProjects)
+    "speakable" $speakable
+    "mainEntity" (dict "@type" "ItemList" "name" "Projects and Guides by Ritvvij Parrikh" "itemListElement" $homeProjects)
   -}}
+  {{- if not .Lastmod.IsZero -}}
+    {{- $homePage = merge $homePage (dict "dateModified" (.Lastmod.Format "2006-01-02")) -}}
+  {{- end -}}
   {{- $graph = $graph | append $homePage -}}
 {{- else -}}
   {{- $schemaType := .Params.schema_type | default "WebPage" -}}
-  {{- $pageSchema := dict
-    "@type" $schemaType
-    "@id" (printf "%s#main" $canonical)
-    "name" .Title
-    "description" $desc
-    "url" $canonical
-    "inLanguage" "en-US"
-    "isPartOf" (dict "@id" $websiteId)
-    "author" (dict "@id" $personId)
-    "publisher" (dict "@id" $personId)
-    "image" $ogImage
-    "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
-  -}}
-  {{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
-    {{- $pageSchema = merge $pageSchema (dict "headline" .Title) -}}
-  {{- end -}}
-  {{- if in (slice "WebPage" "BlogPosting" "Article") $schemaType -}}
-    {{- $pageSchema = merge $pageSchema (dict "speakable" (dict "@type" "SpeakableSpecification" "cssSelector" (slice ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type"))) -}}
-  {{- end -}}
-  {{- with .Keywords -}}
-    {{- $pageSchema = merge $pageSchema (dict "keywords" (delimit . ", ")) -}}
-  {{- end -}}
-  {{- if eq $schemaType "BlogPosting" -}}
-    {{- $pageSchema = merge $pageSchema (dict "wordCount" (countwords .Content)) -}}
-  {{- end -}}
-  {{- if eq $schemaType "ProfilePage" -}}
-    {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@id" $personId)) -}}
-  {{- end -}}
-  {{- if eq $schemaType "CollectionPage" -}}
-    {{- $listItems := slice -}}
-    {{- if .Params.changelog_year -}}
-      {{- $yr := int .Params.changelog_year -}}
-      {{- with index hugo.Data "what-when" -}}
-        {{- with .entries -}}
-          {{- $yrEntries := where . "year" $yr -}}
-          {{- range $i, $entry := first 30 $yrEntries -}}
-            {{- $listItems = $listItems | append (dict
-              "@type" "ListItem"
-              "position" (add $i 1)
-              "item" (dict
-                "@type" "CreativeWork"
-                "name" $entry.title
-                "datePublished" $entry.date
-                "url" ($entry.url | absURL)
-              )
-            ) -}}
-          {{- end -}}
-          {{- if gt (len $listItems) 0 -}}
-            {{- $pageSchema = merge $pageSchema (dict
-              "about" (dict "@id" $personId)
-              "mainEntity" (dict
-                "@type" "ItemList"
-                "name" (printf "Ritvvij Parrikh Changelog (%d)" $yr)
-                "numberOfItems" (len $yrEntries)
-                "itemListOrder" "https://schema.org/ItemListOrderDescending"
-                "itemListElement" $listItems
-              )
-            ) -}}
-          {{- end -}}
-        {{- end -}}
-      {{- end -}}
-    {{- else -}}
-      {{- $idx := 1 -}}
-      {{- range .Pages.ByWeight -}}
-        {{- if not .Params.noindex -}}
-          {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" $idx "name" .Title "url" .Permalink) -}}
-          {{- $idx = add $idx 1 -}}
-        {{- end -}}
-      {{- end -}}
-      {{- if gt (len $listItems) 0 -}}
-        {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@type" "ItemList" "itemListElement" $listItems)) -}}
-      {{- end -}}
-    {{- end -}}
-  {{- end -}}
-  {{- if eq $schemaType "SoftwareApplication" -}}
-    {{- $appCat := .Params.app_category | default "MultimediaApplication" -}}
-    {{- $appOS := .Params.operating_system | default "macOS" -}}
-    {{- $appSchema := dict
-      "applicationCategory" $appCat
-      "operatingSystem" $appOS
-      "creator" (dict "@id" $personId)
-    -}}
-    {{- if not .Params.omit_default_offer -}}
-      {{- $offerDesc := .Params.offer_description | default "Early Collaborator access and roadmap-aligned co-building" -}}
-      {{- $appSchema = merge $appSchema (dict "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD" "description" $offerDesc)) -}}
-    {{- end -}}
-    {{- with .Params.application_sub_category -}}
-      {{- $appSchema = merge $appSchema (dict "applicationSubCategory" .) -}}
-    {{- end -}}
-    {{- with .Params.software_requirements -}}
-      {{- $appSchema = merge $appSchema (dict "softwareRequirements" .) -}}
-    {{- end -}}
-    {{- with .Params.feature_list -}}
-      {{- $appSchema = merge $appSchema (dict "featureList" .) -}}
-    {{- end -}}
-    {{- $pageSchema = merge $pageSchema $appSchema -}}
-  {{- end -}}
+  {{- $pubDate := "" -}}
+  {{- $modDate := "" -}}
   {{- if .Params.changelog_year -}}
     {{- $yr := int .Params.changelog_year -}}
     {{- with index hugo.Data "what-when" -}}
@@ -269,23 +201,149 @@
           {{- $matchedRows := where . "year" $yr -}}
           {{- if gt (len $matchedRows) 0 -}}
             {{- $yrRow := index $matchedRows 0 -}}
-            {{- $pageSchema = merge $pageSchema (dict "datePublished" $yrRow.first_date "dateModified" $yrRow.last_date) -}}
+            {{- $pubDate = $yrRow.first_date -}}
+            {{- $modDate = $yrRow.last_date -}}
           {{- end -}}
         {{- end -}}
       {{- end -}}
     {{- end -}}
   {{- else -}}
     {{- if not .Date.IsZero -}}
-      {{- $pageSchema = merge $pageSchema (dict "datePublished" (.Date.Format "2006-01-02")) -}}
+      {{- $pubDate = .Date.Format "2006-01-02" -}}
     {{- end -}}
     {{- if not .Lastmod.IsZero -}}
-      {{- $pageSchema = merge $pageSchema (dict "dateModified" (.Lastmod.Format "2006-01-02")) -}}
+      {{- $modDate = .Lastmod.Format "2006-01-02" -}}
+    {{- else if not .Date.IsZero -}}
+      {{- $modDate = .Date.Format "2006-01-02" -}}
     {{- end -}}
   {{- end -}}
-  {{- with .Params.image -}}
-    {{- $pageSchema = merge $pageSchema (dict "image" (. | absURL)) -}}
+
+  {{- if eq $schemaType "SoftwareApplication" -}}
+    {{- $appId := printf "%s#software" $canonical -}}
+    {{- $webPage := dict
+      "@type" "WebPage"
+      "@id" (printf "%s#main" $canonical)
+      "name" .Title
+      "description" $desc
+      "url" $canonical
+      "inLanguage" "en-US"
+      "isPartOf" (dict "@id" $websiteId)
+      "author" (dict "@id" $personId)
+      "publisher" (dict "@id" $personId)
+      "image" $ogImage
+      "speakable" $speakable
+      "mainEntity" (dict "@id" $appId)
+    -}}
+    {{- if $pubDate -}}{{- $webPage = merge $webPage (dict "datePublished" $pubDate) -}}{{- end -}}
+    {{- if $modDate -}}{{- $webPage = merge $webPage (dict "dateModified" $modDate) -}}{{- end -}}
+    {{- with .Keywords -}}{{- $webPage = merge $webPage (dict "keywords" (delimit . ", ")) -}}{{- end -}}
+    {{- $graph = $graph | append $webPage -}}
+
+    {{- $appCat := .Params.app_category | default "MultimediaApplication" -}}
+    {{- $appOS := .Params.operating_system | default "macOS" -}}
+    {{- $appSchema := dict
+      "@type" "SoftwareApplication"
+      "@id" $appId
+      "name" .Title
+      "description" $desc
+      "url" $canonical
+      "image" $ogImage
+      "applicationCategory" $appCat
+      "operatingSystem" $appOS
+      "author" (dict "@id" $personId)
+      "creator" (dict "@id" $personId)
+      "publisher" (dict "@id" $personId)
+    -}}
+    {{- if not .Params.omit_default_offer -}}
+      {{- $offerDesc := .Params.offer_description | default "Early Collaborator access and roadmap-aligned co-building" -}}
+      {{- $appSchema = merge $appSchema (dict "offers" (dict "@type" "Offer" "price" "0" "priceCurrency" "USD" "description" $offerDesc)) -}}
+    {{- end -}}
+    {{- with .Params.application_sub_category -}}{{- $appSchema = merge $appSchema (dict "applicationSubCategory" .) -}}{{- end -}}
+    {{- with .Params.software_requirements -}}{{- $appSchema = merge $appSchema (dict "softwareRequirements" .) -}}{{- end -}}
+    {{- with .Params.feature_list -}}{{- $appSchema = merge $appSchema (dict "featureList" .) -}}{{- end -}}
+    {{- $graph = $graph | append $appSchema -}}
+  {{- else -}}
+    {{- $pageSchema := dict
+      "@type" $schemaType
+      "@id" (printf "%s#main" $canonical)
+      "name" .Title
+      "description" $desc
+      "url" $canonical
+      "inLanguage" "en-US"
+      "isPartOf" (dict "@id" $websiteId)
+      "author" (dict "@id" $personId)
+      "publisher" (dict "@id" $personId)
+      "image" $ogImage
+      "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
+    -}}
+    {{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+      {{- $pageSchema = merge $pageSchema (dict "headline" .Title "wordCount" (countwords .Content)) -}}
+      {{- if and .Parent (not .Parent.IsHome) (ne .Parent.LinkTitle "Blogs") -}}
+        {{- $pageSchema = merge $pageSchema (dict "articleSection" .Parent.LinkTitle) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if in (slice "WebPage" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+      {{- $pageSchema = merge $pageSchema (dict "speakable" $speakable) -}}
+    {{- end -}}
+    {{- with .Keywords -}}
+      {{- $pageSchema = merge $pageSchema (dict "keywords" (delimit . ", ")) -}}
+    {{- end -}}
+    {{- with .Params.geo_place -}}
+      {{- $pageSchema = merge $pageSchema (dict "about" (dict "@type" "Place" "name" .name "geo" (dict "@type" "GeoCoordinates" "latitude" .latitude "longitude" .longitude))) -}}
+    {{- end -}}
+    {{- if eq $schemaType "ProfilePage" -}}
+      {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@id" $personId)) -}}
+    {{- end -}}
+    {{- if eq $schemaType "CollectionPage" -}}
+      {{- $listItems := slice -}}
+      {{- if .Params.changelog_year -}}
+        {{- $yr := int .Params.changelog_year -}}
+        {{- with index hugo.Data "what-when" -}}
+          {{- with .entries -}}
+            {{- $yrEntries := where . "year" $yr -}}
+            {{- range $i, $entry := first 30 $yrEntries -}}
+              {{- $listItems = $listItems | append (dict
+                "@type" "ListItem"
+                "position" (add $i 1)
+                "item" (dict
+                  "@type" "CreativeWork"
+                  "name" $entry.title
+                  "datePublished" $entry.date
+                  "url" ($entry.url | absURL)
+                )
+              ) -}}
+            {{- end -}}
+            {{- if gt (len $listItems) 0 -}}
+              {{- $pageSchema = merge $pageSchema (dict
+                "about" (dict "@id" $personId)
+                "mainEntity" (dict
+                  "@type" "ItemList"
+                  "name" (printf "Ritvvij Parrikh Changelog (%d)" $yr)
+                  "numberOfItems" (len $yrEntries)
+                  "itemListOrder" "https://schema.org/ItemListOrderDescending"
+                  "itemListElement" $listItems
+                )
+              ) -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+      {{- else -}}
+        {{- $idx := 1 -}}
+        {{- range .Pages.ByWeight -}}
+          {{- if not .Params.noindex -}}
+            {{- $listItems = $listItems | append (dict "@type" "ListItem" "position" $idx "name" .Title "url" .Permalink) -}}
+            {{- $idx = add $idx 1 -}}
+          {{- end -}}
+        {{- end -}}
+        {{- if gt (len $listItems) 0 -}}
+          {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@type" "ItemList" "itemListElement" $listItems)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if $pubDate -}}{{- $pageSchema = merge $pageSchema (dict "datePublished" $pubDate) -}}{{- end -}}
+    {{- if $modDate -}}{{- $pageSchema = merge $pageSchema (dict "dateModified" $modDate) -}}{{- end -}}
+    {{- $graph = $graph | append $pageSchema -}}
   {{- end -}}
-  {{- $graph = $graph | append $pageSchema -}}
 
   {{- $crumbs := slice -}}
   {{- $pos := 1 -}}
@@ -316,7 +374,7 @@
       "acceptedAnswer" (dict "@type" "Answer" "text" .a)
     ) -}}
   {{- end -}}
-  {{- $graph = $graph | append (dict "@type" "FAQPage" "mainEntity" $qas) -}}
+  {{- $graph = $graph | append (dict "@type" "FAQPage" "@id" (printf "%s#faq" $canonical) "isPartOf" (dict "@id" (printf "%s#main" $canonical)) "mainEntity" $qas) -}}
 {{- end -}}
 {{- $ld := dict "@context" "https://schema.org" "@graph" $graph -}}
 <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>

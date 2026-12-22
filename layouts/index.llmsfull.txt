@@ -1,6 +1,16 @@
 # {{ .Site.Title }}: Full Site Corpus
 
 > Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
+{{- with site.GetPage "/ritvvij-parrikh" }}
+---
+## {{ .Title | htmlUnescape }} (Author Profile)
+URL: {{ .Permalink }}
+{{- with .Description }}
+Summary: {{ . | htmlUnescape }}
+{{- end }}
+
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
+{{- end }}
 {{- with site.GetPage "/ritvvij-parrikh/changelog" }}
 {{- with index hugo.Data "what-when" }}
 ---
@@ -20,7 +30,7 @@ Plain Text: {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 {{- end }}
 {{- end }}
 
-### Weekly Summary Log (All 61 Active Weeks)
+### Weekly Summary Log ({{ len .weeks }} Active Weeks)
 {{- range .weeks }}
 - {{ .id }} ({{ .label }}): {{ .headline }}. {{ .summary }} ({{ .entry_count }} entries, {{ .active_days }} active days)
 {{- end }}
@@ -28,8 +38,8 @@ Plain Text: {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 
 ### Key Questions & Answers
 {{- range . }}
-- Q: {{ .q }}
-  A: {{ .a }}
+- Q: {{ .q | htmlUnescape }}
+  A: {{ .a | htmlUnescape }}
 {{- end }}
 {{- end }}
 {{- end }}
@@ -39,11 +49,14 @@ Plain Text: {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 ---
 ## {{ .Title | htmlUnescape }}
 URL: {{ .Permalink }}
+Plain Text: {{ printf "%sllms.txt" .Permalink }}
 {{- if not .Date.IsZero }}
 Date: {{ .Date.Format "2006-01-02" }}
 {{- end }}
-{{- if not .Lastmod.IsZero }}
-Last Updated: {{ .Lastmod.Format "2006-01-02" }}
+{{- $lm := .Lastmod -}}
+{{- if $lm.IsZero }}{{- $lm = .Date -}}{{- end -}}
+{{- if not $lm.IsZero }}
+Last Updated: {{ $lm.Format "2006-01-02" }}
 {{- end }}
 {{- with .Description }}
 Summary: {{ . | htmlUnescape }}
@@ -52,7 +65,7 @@ Summary: {{ . | htmlUnescape }}
 Topics: {{ delimit . ", " }}
 {{- end }}
 
-{{ .Plain | htmlUnescape }}
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
 {{- with .Params.faqs }}
 
 ### Key Questions & Answers

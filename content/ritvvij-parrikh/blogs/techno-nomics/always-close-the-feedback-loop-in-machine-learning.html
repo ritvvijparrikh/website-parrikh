@@ -4,8 +4,19 @@ date: 2026-07-11
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "The last piece ended on an uncomfortable accounting note: sometimes a trained model is CapEx with a brutally short useful life. This raises the question:..."
+description: "Why trained ML models depreciate fast while closed feedback loops compound: log proposals, exposure, outcomes, and attribution to stop silent decay."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/always-close-the-feedback-loop-in-machine-learning/cover.png"
+keywords:
+  - "machine learning feedback loop"
+  - "ML model silent decay"
+  - "exposure logging and attribution"
+  - "closed-loop retraining"
+  - "revealed vs declared preference"
+faqs:
+  - q: "Why is the feedback loop a more durable moat than ML model weights?"
+    a: "Model weights depreciate quickly, papers publish, and competitors can license the same foundation models. Years of exposure-corrected, deviation-logged interaction data can only be accumulated by closing the feedback loop early."
+  - q: "What four signals must be instrumented to close a machine learning feedback loop?"
+    a: "Teams must log Proposal (the model's full ranked list), Exposure (what the user actually saw and in what position), Observation (post-click outcomes rather than clicks alone), and Attribution (whether and when the predicted outcome occurred). This lets future retraining distinguish an item the user rejected from one they never saw."
 ---
 <p class="doc-lead">Published July 11, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

@@ -4,8 +4,19 @@ date: 2026-07-05
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "All business data is born in real time. Every click, every sale, every inventory movement happens at a specific microsecond. That fact seduces teams into..."
+description: "Choosing event streaming versus batch processing is a commercial decision: six levers covering volume, reliability, latency cost, audit, and governance."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/cover.jpg"
+keywords:
+  - "event streaming vs batch processing"
+  - "data engineering cost governance"
+  - "data contracts and dead-letter queues"
+  - "at-least-once delivery and idempotency"
+  - "streaming latency and egress economics"
+faqs:
+  - q: "When should an organization avoid building an event streaming pipeline?"
+    a: "Avoid streaming when a data feed has only one downstream consumer, where an append-only database table handles spikes and history replay with far less operational overhead. Also avoid real-time ingestion when consumers only read hourly or monthly and micro-batching or scheduled batch achieves the same outcome at lower cost."
+  - q: "Why does requesting both real-time speed and zero data loss dramatically increase streaming costs?"
+    a: "Cost does not scale linearly across latency and reliability; it multiplies when you demand speed and certainty together. Achieving both requires at-least-once delivery, downstream idempotency, hourly reconciliation, dead-letter queues, continuous lag alerting, and strict data contracts."
 ---
 <p class="doc-lead">Published July 5, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

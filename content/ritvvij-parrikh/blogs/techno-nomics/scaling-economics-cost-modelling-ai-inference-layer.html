@@ -4,8 +4,20 @@ date: 2026-07-09
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "For the past two decades, the marginal cost of serving software was treated as essentially free. The deployment of mass-scale B2C inference layers has..."
+description: "How to model the P&L of an AI inference layer: split CapEx from variable COGS, align units of value, price latency as capacity, and govern caching levers."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/scaling-economics-cost-modelling-ai-inference-layer/cover.jpg"
+keywords:
+  - "AI inference cost modeling"
+  - "AI unit economics and COGS"
+  - "latency as infrastructure capacity"
+  - "inference caching and pre-computation"
+  - "offensive vs defensive AI spend"
+  - "cloud cost governance for ML"
+faqs:
+  - q: "How should leaders split cloud costs when building an AI inference P&L?"
+    a: "Separate fixed CapEx (model training runs, fine-tuning compute, data labeling, and pipeline engineering amortized over a short useful life) from variable COGS (CPU/GPU prediction calls, third-party API token fees, pipeline volume, and real-time in-memory lookups), measured in the exact unit of value the product monetizes."
+  - q: "Why does the article call inference latency a financial line item?"
+    a: "Doubling per-request latency halves effective throughput per concurrent processing slot, forcing infrastructure capacity and server costs to double even without a single additional user. Shaving milliseconds off response time acts as free capacity bought with engineering effort."
 ---
 <p class="doc-lead">Published July 9, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

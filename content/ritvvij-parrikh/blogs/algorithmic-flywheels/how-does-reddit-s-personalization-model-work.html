@@ -4,7 +4,18 @@ date: 2024-12-27
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "In the previous post, we discussed how X or Twitter’s Personalization Model works. This post will attempt to juxtapose Reddit’s personalization model..."
+description: "A six-stage breakdown of Reddit's post-level personalization architecture, comparing its multi-task scoring and diversity re-ranking with X's feed model."
+keywords:
+  - "Reddit personalization model"
+  - "recommender system architecture"
+  - "multi-task ranking models"
+  - "feed candidate generation and re-ranking"
+  - "Reddit vs X algorithms"
+faqs:
+  - q: "What fundamental shift did Reddit make to its feed architecture in July 2021?"
+    a: "Reddit moved from recommending whole subreddits with static Hot, New, or Top rules to recommending individual posts directly in a personalized feed, changing its core primitive from community to post."
+  - q: "How do Reddit's scoring and re-ranking stages balance engagement with variety?"
+    a: "Multi-task ML models score posts on click, comment, vote, video watch, and join/leave probabilities, and the re-ranking stage uses sampling to space out similar posts and surface diverse or niche subreddits."
 ---
 <p class="doc-lead">Published December 27, 2024 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
 

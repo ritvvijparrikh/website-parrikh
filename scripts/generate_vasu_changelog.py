@@ -30,6 +30,8 @@ OUT_PATH = ROOT / "content" / "projects" / "vasu" / "commits.html"
 REPOS = [
     ("TheHumaneClub", "vasu"),
     ("TheHumaneClub", "VideoEditorOnRust"),
+    ("TheHumaneClub", "AnchorOnRust"),
+    ("TheHumaneClub", "ProducerOnRust"),
     ("TheHumaneClub", "LaunchpadOnRust"),
     ("TheHumaneClub", "RustOnRails"),
     ("TheHumaneClub", "MotionGraphicsOnJS"),
@@ -47,9 +49,10 @@ INTERNAL_SKIP_RE = re.compile(
 # Forbidden internal terms per website-parrikh/constitution.md (Section 5).
 SANITIZE_REPLACEMENTS = [
     (r"\b(UniFFI|VasuBindings|VasuEngine|VasuApp|VasuDLS|ReadNCut|VideoPlayerKit|AmbientLightKit)\b", ""),
-    (r"\b(VideoEditorOnRust|LaunchpadOnRust|RustOnRails|MotionGraphicsOnJS)\b", ""),
-    (r"\b(Supabase|PostHog|CoreML|Codex|Gemini|Chirp\s*3|Silero|Whisper|Parakeet|GoogleDecisions|NoulCriteria|Supernormal|PykCharts)\b", ""),
-    (r"\b(Stage\s*\d+[A-Z]?|Tier\s*\d+(/\d+)?|Phase\s*\d+(/\d+)?|PATCH-\d+|Wave\s*\d+(\.\d+)?)\b", ""),
+    (r"\b(VideoEditorOnRust|AnchorOnRust|ProducerOnRust|LaunchpadOnRust|RustOnRails|MotionGraphicsOnJS)\b", ""),
+    (r"\b(Supabase|PostHog|CoreML|Codex|Gemini|Chirp\s*3|Silero|Whisper|Parakeet|GoogleDecisions|NoulCriteria|Supernormal|PykCharts|Datawrapper|HeyGen|Fish\s*Audio|Chromium|Iced)\b", ""),
+    (r"\b(economictimes\.com_ai|economictimes_ai|ET\s+AI@Work|AnchorFace|AIavatar)\b", ""),
+    (r"\b(Stage\s*\d+[A-Z]?|Tier\s*\d+(/\d+)?|Phase\s*\d+(/\d+)?|Chunk\s*\d+|PATCH-\d+|Wave\s*\d+(\.\d+)?)\b", ""),
     (r"\b(RPC|FFI|SQL|AVPlayer|MainActor|LOC|STT|LLM|NLP|OCR|CLI|VB01|HKDF|AES)\b", ""),
     (r"[—–]", ", "),
     (r"\s{2,}", " "),
@@ -149,7 +152,7 @@ title: "Commits to Vasu"
 logo: "/logo/vasu-logo.png"
 logo_alt: "Vasu"
 heading: "Commits to Vasu"
-description: "A crisp, day-by-day log of user-facing features and improvements shipped in Vasu."
+description: "Day-by-day record of user-facing features, audio and motion graphics upgrades, and reliability improvements shipped in Vasu."
 schema_type: "WebPage"
 lastmod: {latest_date}
 doc_id: "vasu-commits-doc"
@@ -163,6 +166,14 @@ breadcrumbs:
     url: "/projects/"
   - title: "Vasu"
     url: "/projects/vasu/"
+keywords:
+  - "Vasu daily commits"
+  - "Vasu shipping log"
+  - "AI video editor updates"
+  - "Vasu feature changelog"
+faqs:
+  - q: "How is the Commits to Vasu page generated?"
+    a: "It summarizes daily user-facing features and reliability upgrades shipped across Vasu's audio, motion graphics, editing, and export systems in chronological order."
 weight: 20
 ---
 <p class="doc-lead">A day-by-day record of user-facing features and improvements shipped in <a href="/projects/vasu/">Vasu</a>, built automatically from daily commits.</p>

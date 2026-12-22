@@ -3,10 +3,21 @@ title: "Has that paywalled story done well?"
 date: 2022-05-10
 schema_type: "BlogPosting"
 canonical_url: "https://next.timesofindia.com/editorial-analytics-9565305ef42"
-description: "Has that story done well? Can it do better? Are there topics people prefer to read more than others? Should we commission more stories on those topics?..."
+description: "How TOI Plus built Signals to score paywalled stories using 14-day moving averages, percentile normalization, and Net Conversion and Retention Scores."
 image: "/ritvvij-parrikh/blogs/times-internet/assets/has-that-paywalled-story-done-well/cover.png"
 collapsible: true
 doc_id: "blog-post"
+keywords:
+  - "paywalled story analytics"
+  - "Signals editorial analytics"
+  - "TOI Plus conversion vs retention"
+  - "subscription news metrics"
+  - "moving average story scoring"
+faqs:
+  - q: "How does the Signals algorithm normalize noisy news traffic to rate paywalled stories?"
+    a: "Signals benchmarks each story against a 14-day moving average and standard deviation bands (High, Medium, Low), then converts Interest, Conversion, and Retention metrics into 1 to 100 percentile scores combined into Net Conversion and Net Retention Scores."
+  - q: "What audience behavior insight did Signals reveal about TOI Plus paywalled stories?"
+    a: "Signals showed that the topics persuading non-subscribers to convert are different from the topics subscribers read afterward, and that high-converting stories do not correlate with high comment engagement."
 ---
 <p class="doc-lead">Originally published in <a href="https://next.timesofindia.com/editorial-analytics-9565305ef42" target="_blank" rel="noopener">TOI Next (Times Internet)</a> on May 10, 2022.</p>
 <figure class="doc-figure">

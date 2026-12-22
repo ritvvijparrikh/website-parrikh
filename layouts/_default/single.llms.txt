@@ -1,0 +1,39 @@
+{{- if .Params.noindex -}}
+# Unlisted Page
+
+This page is unlisted and excluded from search indexing and AI agent retrieval.
+{{- else -}}
+# {{ .Title | htmlUnescape }}
+
+> Plain-text AI-agent edition of {{ .Permalink }}
+> Canonical URL: {{ .Params.canonical_url | default .Permalink }}
+{{- if not .Date.IsZero }}
+> Published: {{ .Date.Format "2006-01-02" }}
+{{- end }}
+{{- $lm := .Lastmod -}}
+{{- if $lm.IsZero }}{{- $lm = .Date -}}{{- end -}}
+{{- if not $lm.IsZero }}
+> Last Updated: {{ $lm.Format "2006-01-02" }}
+{{- end }}
+> Author: {{ .Site.Params.author }} ({{ "ritvvij-parrikh/" | absURL }})
+{{- with .Description }}
+> Summary: {{ . | htmlUnescape }}
+{{- end }}
+{{- with .Keywords }}
+> Topics: {{ delimit . ", " }}
+{{- end }}
+
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
+{{- with .Params.faqs }}
+
+## Key Questions & Answers
+{{- range . }}
+- **Q:** {{ .q | htmlUnescape }}
+  **A:** {{ .a | htmlUnescape }}
+{{- end }}
+{{- end }}
+
+## Related Discovery
+- Site Index: {{ "llms.txt" | absURL }}
+- Full Site Corpus: {{ "llms-full.txt" | absURL }}
+{{- end }}

@@ -3,10 +3,21 @@ title: "Evals to Improve Consistency in LLM-based Classification"
 date: 2025-10-28
 schema_type: "BlogPosting"
 canonical_url: "https://www.linkedin.com/pulse/evals-improve-consistency-llm-based-classification-timesinternet-9gnwc/"
-description: "LLMs are powerful but inherently non-deterministic. Their variability can introduce engineering and product risks. In sensitive areas like news..."
+description: "How Times Internet built systematic LLM classification evals using 16 decomposed variables, enum tool calls, flip-rate checks, and deterministic gates."
 image: "/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/cover.png"
 collapsible: true
 doc_id: "blog-post"
+keywords:
+  - "LLM classification evals"
+  - "prompt consistency and flip rate"
+  - "Editorial Judgement Agent evaluation"
+  - "hierarchical prompt decomposition"
+  - "deterministic AI fallbacks"
+faqs:
+  - q: "How did decomposing the Editorial Judgement Agent improve LLM classification reliability?"
+    a: "Splitting a monolithic prompt into more than 16 discrete, observable variables arranged in a sequential pipeline localized failures, reduced variance, produced auditable reasoning traces, and enforced approved outputs via enum tool calls."
+  - q: "How does the team measure consistency and quality in subjective news classification?"
+    a: "Each variable and valid value is scored against labeled data as Accurate, Acceptable, or Not acceptable, while rerun stability is tracked using flip rate, acceptable flip rate, and temperature sweeps."
 ---
 <p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/evals-improve-consistency-llm-based-classification-timesinternet-9gnwc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on October 28, 2025.</p>
 <figure class="doc-figure">

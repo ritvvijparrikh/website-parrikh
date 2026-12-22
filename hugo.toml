@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Ritvvij Parrikh"
-  description = "Agent-first writings, projects, and technical documentation by Ritvvij Parrikh."
+  description = "Agent-first writings, projects, and technical documentation by Ritvvij Parrikh: Vasu, Cerebro, HawaKal, and essays on AI systems."
   noindex = false
 
 [security]
@@ -34,3 +34,5 @@ disableKinds = ["taxonomy", "term"]
 
 [outputs]
   home = ["HTML", "RSS", "LLMS", "LLMSFULL"]
+  section = ["HTML", "LLMS"]
+  page = ["HTML", "LLMS"]

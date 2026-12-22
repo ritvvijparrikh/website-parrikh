@@ -4,8 +4,19 @@ date: 2026-07-07
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "If your model is getting worse and nobody touched the training pipeline, where do you look? Most teams check the data science layer first. Half the time,..."
+description: "How UI/UX, brand, and marketing choices silently corrupt ML training data, and how a Cross-Functional Signal Contract protects exposure, labels, and models."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/signal-creation-design-and-marketing-shapes-machine-learning-integrity/cover.jpg"
+keywords:
+  - "ML signal creation and design bias"
+  - "Cross-Functional Signal Contract"
+  - "position bias and layout geometry"
+  - "instrumentation as product design"
+  - "training data generation vs recording"
+faqs:
+  - q: "What is the difference between a recording problem and a generation problem in ML data quality?"
+    a: "A recording problem happens when a clean signal existed but the pipeline captured it wrongly or incompletely, which can be fixed with logging fixes and replay. A generation problem happens when UI design or marketing distorts or omits the signal at creation, which no data pipeline can repair after the fact."
+  - q: "What low-cost practices protect ML integrity during product redesigns?"
+    a: "Teams can log layout geometry (slot type, position, card size, fold state), add explicit negative affordances like dislike buttons, version event definitions and layout changes with flags and dates, separate signal namespaces by surface, and gate redesigns with a signal impact review."
 ---
 <p class="doc-lead">Published July 7, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

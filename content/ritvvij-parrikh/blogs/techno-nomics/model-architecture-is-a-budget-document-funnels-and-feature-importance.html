@@ -4,8 +4,19 @@ date: 2026-07-15
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "Why ML model architecture is a budget document: how funnels and feature importance reveal where data spend and compute actually drive outcomes."
+description: "Why production ML uses multi-stage funnels and 80/20 feature pruning to control compute budgets, localize failures, and tie architecture to P&L outcomes."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/model-architecture-is-a-budget-document-funnels-and-feature-importance/cover.jpg"
+keywords:
+  - "ML funnel architecture"
+  - "candidate generation vs re-ranking"
+  - "feature importance cost optimization"
+  - "recommender system mixers"
+  - "ML infrastructure budget governance"
+faqs:
+  - q: "Why do production machine learning systems use a multi-stage funnel instead of one model?"
+    a: "A funnel uses progressively smaller candidate sets and richer features at each stage, from cheap hard filters and candidate generation down to heavy re-ranking. Upstream stages optimize for recall so the right items survive, while expensive downstream stages optimize for precision only on candidates worth the compute."
+  - q: "How does feature importance act as a cost-control tool in ML?"
+    a: "Feature importance applies the Pareto principle to identify the roughly 20 percent of inputs driving 80 percent of accuracy, pruning leaky, empty, or redundant correlated columns. Keeping cheap batch-computed features instead of costly low-latency lookups eliminates unnecessary infrastructure and pipeline maintenance."
 ---
 <p class="doc-lead">Published July 15, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

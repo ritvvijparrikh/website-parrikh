@@ -4,8 +4,19 @@ date: 2026-07-06
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "Put a growth lead and a risk lead in a room and ask what the model should optimize for. You will not get the same answer twice. Much of what gets called..."
+description: "Why ML accuracy matters less than business cost: practical executive checklists for governing reward functions, loss penalties, and model risk."
 image: "/ritvvij-parrikh/blogs/techno-nomics/assets/from-signal-to-model-reward-loss-risk/cover.jpg"
+keywords:
+  - "ML reward function design"
+  - "loss function business risk"
+  - "AI product management governance"
+  - "proxy metrics in machine learning"
+  - "classification and regression checklists"
+faqs:
+  - q: "Why can a machine learning model hit its accuracy target and still hurt the business?"
+    a: "Models faithfully optimize whatever reward function, loss penalty, and feature set they are given. If the team optimizes a gamed proxy like clicks instead of post-click business value, or ignores asymmetric error costs, high mathematical accuracy simply scales the wrong strategy."
+  - q: "What should business leaders inspect instead of just a model's accuracy score?"
+    a: "Leaders should audit whether the reward metric matches true business value, whether loss penalties reflect reversible versus permanent errors, whether features act as unsafe proxies, and whether training data includes rejected outcomes rather than only approved ones."
 ---
 <p class="doc-lead">Published July 6, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

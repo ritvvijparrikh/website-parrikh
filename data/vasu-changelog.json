@@ -2,6 +2,48 @@
   "generated_from": "git",
   "days": [
     {
+      "date": "2026-12-21",
+      "entries": [
+        "Added opt-in voice synthesis and personal voice-clone support alongside mood-matched lip-synced host inserts (off by default behind explicit consent controls).",
+        "Added a full-bleed editorial media still plate component for crisp photographic and archival cutaway moments.",
+        "Updated visual catalog and direction manifests to support seamless voice and on-camera anchor inserts across episodes."
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "entries": [
+        "Expanded Vasu's Motion Graphics catalog to 48 verified visual components with editorial transitions, framing polish, and broadcast-compliant encoding.",
+        "Added post-visual host cutaway placement that inserts sparse on-camera moments only where they support the story without covering visual proof, strictly opt-in and off by default.",
+        "Enabled automatic pre-render layout and blank-frame visual QA gates alongside parallel host-take batch processing and optical quality checks."
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "entries": [
+        "Added six new publication-grade chart components, offline India regional atlases with official Survey of India boundaries, single-file private brand theming, and brand-specific style, sound, and broadcast loudness profiles.",
+        "Upgraded motion grammar across visual components with smooth damped physics, a protected bottom safe-area strip, standalone pre-roll disclaimers, and external caption delivery without burned-in clutter.",
+        "Added EBU R128 loudness-range verification, automated pre-render visual QA and dud-frame detection, and canonical script reconciliation for tighter word-level alignment.",
+        "Hardened desktop playback, overlay rendering, and native app packaging for long-form reliability."
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "entries": [
+        "Launched the five-stage local production orchestrator running on your existing AI coding-agent subscription for end-to-end research, scripting, audio, storyboarding, and rendering.",
+        "Replaced legacy press clippings with unified single and side-by-side primary-source article components featuring smooth top-to-highlight scrolling and crisp source branding.",
+        "Upgraded automated shot cutting, primary-evidence and structured-data visual selection, and storyboard assembly on unified component schemas.",
+        "Wired EBU R128 broadcast loudness metering directly into the voiceover and audio mixing pipeline."
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "entries": [
+        "Launched the host-anchor studio engine supporting multi-part voiceover synthesis, local caching, prosody audits, chunk-level alignment, and strict likeness consent controls.",
+        "Launched the episode production engine with automated script hygiene linting, anti-slop craft reviews, and channel-level variety memory so recurring shows stay fresh across episodes.",
+        "Added automated thumbnail compilation, 18 cinema-grade visual transitions, Devanagari typography support, official Survey of India map compliance, and non-repeating visual planning."
+      ]
+    },
+    {
       "date": "2026-12-15",
       "entries": [
         "Launched standalone B-roll rendering and automated broadcast audio mixing with sidechain-ducked music beds, deliberate silence pockets, room tone, and loudness compliance.",

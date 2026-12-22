@@ -4,7 +4,18 @@ date: 2024-12-24
 collapsible: true
 doc_id: "blog-post"
 schema_type: "BlogPosting"
-description: "Every major Big Tech product you use is powered by a recommender model. This blog series will help you build a clear understanding of how recommender..."
+description: "How X's open-sourced recommender model narrows 500 million daily tweets into a personalized feed across six stages, from SimClusters to weighted scoring."
+keywords:
+  - "X personalization algorithm"
+  - "Twitter recommender system"
+  - "SimClusters and GraphJet"
+  - "six-stage recommender pipeline"
+  - "For You feed ranking"
+faqs:
+  - q: "How does X's candidate generation stage avoid echo chambers when selecting tweets?"
+    a: "X splits its roughly 1,500 session candidates evenly, sourcing 50% from accounts a user follows and 50% out-of-network via second-degree friend graphs and roughly 100,000 SimClusters communities."
+  - q: "How does X rank candidate tweets in its real-time scoring stage?"
+    a: "Deep learning models estimate probabilities for multiple engagement actions such as likes, replies, retweets, shares, and bookmarks, then combine them using a weighted average to sort the feed."
 ---
 <p class="doc-lead">Published December 24, 2024 in <a href="/ritvvij-parrikh/blogs/algorithmic-flywheels/">Algorithmic Flywheels</a>.</p>
 

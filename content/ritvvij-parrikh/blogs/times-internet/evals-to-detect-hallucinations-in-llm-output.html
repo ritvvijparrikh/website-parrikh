@@ -3,10 +3,21 @@ title: "Evals to detect hallucinations in LLM output"
 date: 2025-09-10
 schema_type: "BlogPosting"
 canonical_url: "https://www.linkedin.com/pulse/evals-detect-hallucinations-llm-output-timesinternet-dfemc/"
-description: "Large Language Models (LLMs) are moving fast, but trust in their outputs hasn’t caught up. LLMs sometimes “hallucinate,” creating answers that look..."
+description: "A multi-signal LLM hallucination detection framework combining similarity heuristics, NLI, numeric, entity, and temporal anchors, and style signals."
 image: "/ritvvij-parrikh/blogs/times-internet/assets/evals-to-detect-hallucinations-in-llm-output/cover.png"
 collapsible: true
 doc_id: "blog-post"
+keywords:
+  - "LLM hallucination detection evals"
+  - "Natural Language Inference NLI"
+  - "factual grounding anchors"
+  - "AI evaluation framework journalism"
+  - "separating style from factual error"
+faqs:
+  - q: "Why are similarity heuristics alone insufficient for detecting LLM hallucinations?"
+    a: "Text similarity does not equal truth: a sentence can look nearly identical yet invert meaning (such as changing 2 percentage points to 2%), or be heavily paraphrased while staying faithful. Similarity should retrieve candidate evidence so NLI and anchor checks can judge faithfulness."
+  - q: "What core layers make up the multi-signal hallucination detection framework?"
+    a: "The framework combines lexical and semantic similarity for evidence retrieval, sentence and claim-level NLI, strict fact anchors (numeric coherence, entity similarity, and temporal consistency), and style signals that prevent metaphors or hedging from triggering false positives."
 ---
 <p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/evals-detect-hallucinations-llm-output-timesinternet-dfemc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on September 10, 2025.</p>
 <figure class="doc-figure">
