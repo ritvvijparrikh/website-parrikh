@@ -15,10 +15,12 @@ feature_list:
   - "Camera-original conform for 10-bit HDR and ProRes 422 HQ plus Premiere XML, FCPXML, OTIO, and EDL hand-off"
   - "Deterministic motion graphics, data charts, and documentary proof synced to narration"
 date: 2026-11-05
-lastmod: 2026-12-21
+lastmod: 2026-12-22
 keywords:
   - "Vasu"
   - "deterministic video production harness"
+  - "AI video editing harness"
+  - "Claude ChatGPT Gemini video editing"
   - "AI-native video production"
   - "transcript-based video editing"
   - "automated video packaging and captions"
@@ -77,18 +79,28 @@ weight: 10
   <li><strong>Zero lock-in, low risk:</strong> Runs locally on your Apple Silicon Mac with untouched camera originals, full human sign-off on every edit, and open Premiere Pro, Final Cut Pro, and DaVinci Resolve hand-offs.</li>
 </ul>
 
-<p>Claude, ChatGPT, and Gemini are the horses; a harness is what lets you control them better, channeling raw power into steady, steerable, repeatable work.</p>
-
-<link rel="stylesheet" href="/style/vasu-harness.css" />
+<style>
+  .doc-figure.vasu-harness-fig{width:100%;max-width:var(--reading-width,960px);margin:10px auto 28px;box-sizing:border-box}
+  .vh-root{background:transparent;border:0;padding:0;box-sizing:border-box;contain:layout style;font-family:var(--font-sans,'Inter',-apple-system,BlinkMacSystemFont,sans-serif)}
+  .vh-phase-label{display:flex;align-items:flex-end;justify-content:center;max-width:var(--prose-width,640px);min-height:2.9em;margin:0 auto 4px;text-align:center;text-wrap:balance;font-size:14.5px;font-weight:500;line-height:1.4;color:#000;letter-spacing:-.005em}
+  .vh-canvas-box{width:100%;aspect-ratio:1040/640;overflow:hidden;background:transparent}
+  .vh-svg{display:block;width:100%;height:auto;user-select:none}
+  .vh-mask{fill:#fff;stroke:#fff;stroke-width:.6;stroke-linejoin:round}
+  .vh-contour,.vh-crease{stroke:#000}
+  .vh-guide{fill:none;stroke:#999;stroke-width:.7;stroke-dasharray:4 4;stroke-linecap:round}
+  .vh-ground-line{stroke:#000;stroke-width:.9;stroke-linecap:round}
+  .vh-tick{stroke:#000;stroke-width:.8;stroke-linecap:round}
+  .vh-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+  :root[data-theme="dark"] .vh-mask{fill:#1a1b26;stroke:#1a1b26}
+  :root[data-theme="dark"] .vh-contour,:root[data-theme="dark"] .vh-crease,:root[data-theme="dark"] .vh-ground-line,:root[data-theme="dark"] .vh-tick{stroke:#fff}
+  :root[data-theme="dark"] .vh-guide{stroke:#666e8f}
+  :root[data-theme="dark"] .vh-phase-label{color:#fff}
+</style>
 <figure class="doc-figure vasu-harness-fig">
-  <div id="vasu-harness-stage"></div>
+  <div id="vasu-harness-stage" class="vh-root"><div class="vh-phase-label" aria-hidden="true"></div><div class="vh-canvas-box"></div></div>
+  <figcaption class="vh-sr-only">Visual analogy: Claude, ChatGPT, and Gemini editing video without a harness behave like an unharnessed horse, powerful yet erratic. Applying a deterministic production harness channels that raw power into steady, steerable, repeatable work.</figcaption>
 </figure>
-<script src="/scripts/vasu-harness.js"></script>
-<script>
-  if (window.VasuHarness) {
-    window.VasuHarness.mount(document.getElementById('vasu-harness-stage'), { autoplay: true });
-  }
-</script>
+<script defer src="/scripts/vasu-harness.js?v=2"></script>
 
 <h2 id="why-llms-alone-arent-enough">Why using Claude, ChatGPT, or Gemini directly to edit videos isn't enough</h2>
 <p>Many AI-native teams use Claude, ChatGPT, or Gemini to edit videos along with skills: Remotion, HyperFrames, FFmpeg, etc. They are impressive for a clever one-off video. However, risking a real channel or flagship series on raw agents breaks down in five predictable ways:</p>
@@ -133,14 +145,33 @@ weight: 10
 
 <h2 id="how-vasu-helps">How Vasu helps</h2>
 <p><strong>Vasu solves all five</strong> by wrapping your existing Claude, ChatGPT, Gemini, or Antigravity subscription in a deterministic video production harness: 90% runs locally on your Mac in pre-tested code, mechanical drudgery disappears, and your team encodes its own taste permanently under full human sign-off.</p>
-<figure class="doc-figure video-wide">
+<figure class="doc-figure video-wide" id="vasu-tweet-embed">
   <blockquote class="twitter-tweet" data-align="center" data-width="1280" data-media-max-width="1280">
     <p lang="en" dir="ltr">Dr. Doom and the Case for Investing in Harnesses. <a href="https://x.com/ritvvijparrikh/status/2134650117882077294">Watch on X</a></p>
     - Ritvvij Parrikh (@ritvvijparrikh) <a href="https://twitter.com/ritvvijparrikh/status/2134650117882077294">December 20, 2026</a>
   </blockquote>
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
   <figcaption>Watch the short breakdown on why deterministic harnesses outperform raw prompting (read the full essay: <a href="/ritvvij-parrikh/blogs/dr-doom-and-the-case-for-investing-in-harnesses/">Dr. Doom and the Case for Investing in Harnesses</a>).</figcaption>
 </figure>
+<script>
+  (function(){
+    var f=document.getElementById('vasu-tweet-embed');
+    if(!f)return;
+    var loaded=false;
+    function loadX(){
+      if(loaded)return;
+      loaded=true;
+      var s=document.createElement('script');
+      s.async=true;
+      s.src='https://platform.twitter.com/widgets.js';
+      s.charset='utf-8';
+      document.body.appendChild(s);
+    }
+    if('IntersectionObserver' in window){
+      var io=new IntersectionObserver(function(e){if(e[0]&&e[0].isIntersecting){io.disconnect();loadX();}},{rootMargin:'400px'});
+      io.observe(f);
+    }else{loadX();}
+  })();
+</script>
 <style>
   .doc-section > figure.video-wide {
     width: 100%;
@@ -176,7 +207,8 @@ weight: 10
 </ul>
 
         <h2 id="flows">Customize paths in Vasu to your needs</h2>
-        <link rel="stylesheet" href="/style/vasu-flow.css" />
+        <link rel="preload" href="/style/vasu-flow.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+        <noscript><link rel="stylesheet" href="/style/vasu-flow.css" /></noscript>
         <p class="doc-lead flow-lead">Production at scale reuses the <mark>same deterministic blocks, targeted intelligence with guardrails, and custom wiring</mark> for each team and format. <a href="/projects/vasu/paths/">See 7 real-world paths through Vasu &rarr;</a></p>
 
         <div id="flow-stage"></div>
@@ -211,12 +243,16 @@ weight: 10
         </div>
 
 
-        <script src="/scripts/vasu-flow.js"></script>
+        <script defer src="/scripts/vasu-flow.js"></script>
         <script>
-          window.VasuFlow.mount(document.getElementById('flow-stage'), {
-            mode: 'interactive',
-            showModes: false,
-            showSub: false,
-            showVisuals: false
+          document.addEventListener('DOMContentLoaded', function () {
+            if (window.VasuFlow) {
+              window.VasuFlow.mount(document.getElementById('flow-stage'), {
+                mode: 'interactive',
+                showModes: false,
+                showSub: false,
+                showVisuals: false
+              });
+            }
           });
         </script>
