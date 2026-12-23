@@ -1,0 +1,102 @@
+---
+title: "Recording to Video"
+date: 2026-12-24
+lastmod: 2026-12-24
+schema_type: "BlogPosting"
+description: "Work-in-progress release plan for turning a raw recording into a finished, publish-ready video with a staged-gate pipeline."
+collapsible: false
+doc_id: "vasu-blog-post"
+vasu_entry_type: "milestone"
+breadcrumbs:
+  - title: "Projects"
+    url: "/ritvvij-parrikh/projects/"
+  - title: "Vasu"
+    url: "/projects/vasu/"
+  - title: "Changelog"
+    url: "/projects/vasu/changelog/"
+---
+<p style="color:gray">December 24, 2026 (Work in Progress)</p>
+<p>Release checklist for taking a raw recording all the way to a finished, publish-ready video with explicit, cost-aware stages.</p>
+
+<h2>1. Staged-Gate Pipeline (Zero Auto-Burn)</h2>
+<ul>
+  <li><input type="checkbox" disabled> Stop auto-running paid stages on video open; run local prep only by default.</li>
+  <li><input type="checkbox" disabled> <strong>Gate 0 (Local Prep):</strong> Automatic local ingest, audio extraction, waveform peaks, audio hygiene checks, and vocal prosody analysis.</li>
+  <li><input type="checkbox" disabled> <strong>Gate 1 (Transcribe):</strong> Explicit Transcribe gate with upfront cost and time estimates; heard transcript stays immutable once saved.</li>
+  <li><input type="checkbox" disabled> <strong>Gate 2 (Read &amp; Edit AI):</strong> Explicit Suggest Edits gate for cuts, retakes, bleeps, spelling, and chapters; never auto-reruns after user edits.</li>
+  <li><input type="checkbox" disabled> <strong>Gate 3 (Cutaways Plan &amp; Local Render):</strong>
+    <ul>
+      <li><input type="checkbox" disabled> Run cutaway planning only on the kept, post-cut transcript.</li>
+      <li><input type="checkbox" disabled> Automatically render approved cutaway cards locally with per-beat caching so editing one card re-renders only that beat.</li>
+    </ul>
+  </li>
+  <li><input type="checkbox" disabled> <strong>Gate 4 (Package &amp; Distribute):</strong> Independent micro-gates for overlays, bumpers, cold-open trailer, music/SFX, and shorts so running one never touches earlier gates.</li>
+  <li><input type="checkbox" disabled> <strong>Gate 5 (Export &amp; QA):</strong> Local export, broadcast quality checks, and fast audio-only remuxing without re-rendering video.</li>
+  <li><input type="checkbox" disabled> <strong>Stage Rail &amp; Out-of-Date Handling:</strong>
+    <ul>
+      <li><input type="checkbox" disabled> Show per-stage status (Not run, Running, Ready, Out of date, Failed).</li>
+      <li><input type="checkbox" disabled> Deterministically retarget cutaway and overlay timestamps on small edits without spending API tokens.</li>
+      <li><input type="checkbox" disabled> Mark stages Out of date only when underlying content meaningfully changes, and require an explicit Refresh click.</li>
+    </ul>
+  </li>
+</ul>
+
+<h2>2. Team &amp; Project Settings</h2>
+<ul>
+  <li><input type="checkbox" disabled> Team functionality and workspace controls.</li>
+  <li><input type="checkbox" disabled> <strong>Team &gt; Settings:</strong>
+    <ul>
+      <li><input type="checkbox" disabled> "When adding a video" automation preference (Stop after local prep, Auto-transcribe, or Auto-run through Suggest Edits).</li>
+      <li><input type="checkbox" disabled> BYOK (Bring Your Own Key) configuration and transparent rate estimates.</li>
+    </ul>
+  </li>
+  <li><input type="checkbox" disabled> <strong>Project &gt; Settings:</strong> Per-project configuration and defaults.</li>
+</ul>
+
+<h2>3. Read &amp; Edit</h2>
+<ul>
+  <li><input type="checkbox" disabled> Support Video, Voice Over, and Script workflows.</li>
+  <li><input type="checkbox" disabled> AI Copy Edit and Editorial Decisions (cuts, retakes, bleeps, spelling).</li>
+  <li><input type="checkbox" disabled> Chapters creation and editing.</li>
+  <li><input type="checkbox" disabled> Reorder sections by moving blocks up and down.</li>
+</ul>
+
+<h2>4. Listen &amp; Edit</h2>
+<ul>
+  <li><input type="checkbox" disabled> Check pacing (WPM), chapter structure, retention cadence, and vocal pitch/pause monotony before or after recording.</li>
+  <li><input type="checkbox" disabled> Run pure-audio pitch and pause prosody analysis directly on recorded human speech.</li>
+</ul>
+
+<h2>5. Cutaways &amp; Motion Graphics</h2>
+<ul>
+  <li><input type="checkbox" disabled> Dump evidence and mark B-roll moments.</li>
+  <li><input type="checkbox" disabled> Pre-roll and end-roll bumpers.</li>
+  <li><input type="checkbox" disabled> Score which moments should stay on the speaker's face (intro, outro, chapter turns, emotional stakes) versus where a cutaway should cover the speaker.</li>
+  <li><input type="checkbox" disabled> Motion graphics B-roll generation and teardown visual integration.</li>
+  <li><input type="checkbox" disabled> Scene, shot, beat, and jump-cut detection for shot-aware logo swaps and aligning cutaways to natural camera cuts.</li>
+</ul>
+
+<h2>6. Package</h2>
+<ul>
+  <li><input type="checkbox" disabled> Cold-Open Trailer.</li>
+  <li><input type="checkbox" disabled> Overlays: Captions, top-corner logo, and show logo.</li>
+  <li><input type="checkbox" disabled> Sound Design and Music.</li>
+</ul>
+
+<h2>7. Distribute</h2>
+<ul>
+  <li><input type="checkbox" disabled> Shorts creation and vertical export.</li>
+</ul>
+
+<h2>8. Export &amp; Automated QA</h2>
+<ul>
+  <li><input type="checkbox" disabled> Broadcast QC and jump-cut seam checks (flag flash cuts, black frames, exposure clipping, and jarring jump cuts with cutaway suggestions).</li>
+  <li><input type="checkbox" disabled> Optical camera audit (flag frozen frames, clipped backgrounds, luma clashes, and out-of-focus shots).</li>
+  <li><input type="checkbox" disabled> Motion graphics visual QA (prevent static dead air, strobing, and layout or contrast issues).</li>
+  <li><input type="checkbox" disabled> Expose pro delivery options in Export: discrete 3-track ProRes master (Mix, Vocals, Music) and M&amp;E (Music &amp; Effects) stem export.</li>
+</ul>
+
+<h2>Shipped Updates</h2>
+<ul>
+  <li><input type="checkbox" checked disabled> Renamed Add Video to New Video (shortcut N) and added the Start a new video page with the Raw Recording to Video workflow card (shortcut 1) and an upcoming Research or Script to Video card. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/vasu/commit/0b94648e18b6d50c22dbdd98d6bc5ba94695811d" target="_blank" rel="noopener" data-repo="vasu" title="vasu@0b94648e" style="color: inherit;">0b94648e</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/7e2203f97961bca23237b499ff50c2ed6bb0dfaf" target="_blank" rel="noopener" data-repo="vasu" title="vasu@7e2203f9" style="color: inherit;">7e2203f9</a>)</span></li>
+</ul>

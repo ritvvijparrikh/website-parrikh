@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-24",
   "years": [
     2026,
     2025,
@@ -10,20 +10,20 @@
   ],
   "cadence": {
     "span_start": "2021-09-03",
-    "span_end": "2026-12-22",
-    "total_entries": 111,
-    "active_days": 102,
+    "span_end": "2026-12-24",
+    "total_entries": 112,
+    "active_days": 103,
     "active_weeks": 63,
     "active_months": 28,
     "years_active": 6,
     "categories": {
       "projects": 0,
-      "milestones": 20,
+      "milestones": 21,
       "builds": 0,
       "essays": 91
     },
     "streaks": {
-      "current_daily": 6,
+      "current_daily": 1,
       "longest_daily": 6,
       "longest_daily_start": "2026-12-17",
       "longest_daily_end": "2026-12-22",
@@ -44,14 +44,14 @@
       },
       "last_45d": {
         "window_days": 45,
-        "active_days": 19,
-        "entries": 23,
+        "active_days": 20,
+        "entries": 24,
         "projects_launched": []
       },
       "last_90d": {
         "window_days": 90,
-        "active_days": 21,
-        "entries": 25,
+        "active_days": 22,
+        "entries": 26,
         "projects_launched": []
       }
     },
@@ -59,12 +59,12 @@
       {
         "year": 2026,
         "first_date": "2026-01-01",
-        "last_date": "2026-12-22",
-        "entries": 48,
-        "active_days": 41,
+        "last_date": "2026-12-24",
+        "entries": 49,
+        "active_days": 42,
         "active_weeks": 18,
         "projects": 0,
-        "milestones": 20,
+        "milestones": 21,
         "builds": 0,
         "essays": 28
       },
@@ -129,7 +129,7 @@
         "essays": 5
       }
     ],
-    "summary_sentence": "Last shipped 2026-12-22. 111 public entries shipped across 102 active days and 63 weeks (2021 to 2026), including a 6-day current streak (16 of the last 30 days active, 20 updates across 0 launched projects, 0 daily builds, and 91 essays)."
+    "summary_sentence": "Last shipped 2026-12-24. 112 public entries shipped across 103 active days and 63 weeks (2021 to 2026), including a 1-day current streak (16 of the last 30 days active, 20 updates across 0 launched projects, 0 daily builds, and 91 essays)."
   },
   "weeks": [
     {
@@ -141,10 +141,10 @@
       "is_first_of_year": true,
       "is_current": true,
       "month_vert": "Dec 2026",
-      "active_days": 2,
-      "entry_count": 3,
-      "headline": "Voice Cloning and Still Plates",
-      "summary": "3 updates shipped this week.",
+      "active_days": 3,
+      "entry_count": 4,
+      "headline": "Recording to Video",
+      "summary": "4 updates shipped this week.",
       "columns": [
         {
           "iso": "2026-12-21",
@@ -180,7 +180,7 @@
           "iso": "2026-12-22",
           "dow": "TUE",
           "dom": 22,
-          "is_latest": true,
+          "is_latest": false,
           "is_quiet": false,
           "day_label": "",
           "committed_code": true,
@@ -192,7 +192,7 @@
               "cat_label": "Code",
               "series": "Vasu Changelog",
               "date": "2026-12-22",
-              "circled": true
+              "circled": false
             }
           ],
           "overflow_items": []
@@ -212,11 +212,21 @@
           "iso": "2026-12-24",
           "dow": "THU",
           "dom": 24,
-          "is_latest": false,
-          "is_quiet": true,
+          "is_latest": true,
+          "is_quiet": false,
           "day_label": "",
           "committed_code": false,
-          "items": [],
+          "items": [
+            {
+              "title": "Recording to Video",
+              "url": "/projects/vasu/changelog/2026-12-24-recording-to-video/",
+              "cat": "milestone",
+              "cat_label": "Code",
+              "series": "Vasu Changelog",
+              "date": "2026-12-24",
+              "circled": true
+            }
+          ],
           "overflow_items": []
         },
         {
@@ -27089,6 +27099,15 @@
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-24",
+      "year": 2026,
+      "cat": "milestone",
+      "cat_label": "Code",
+      "series": "Vasu Changelog",
+      "title": "Recording to Video",
+      "url": "/projects/vasu/changelog/2026-12-24-recording-to-video/"
+    },
     {
       "date": "2026-12-22",
       "year": 2026,

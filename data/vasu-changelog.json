@@ -1,11 +1,11 @@
 {
   "since": "2026-11-05",
   "since_human": "November 5, 2026",
-  "latest_date": "2026-12-22",
+  "latest_date": "2026-12-24",
   "total_releases": 10,
   "total_commits": 1885,
   "repo_count": 8,
-  "total_entries": 21,
+  "total_entries": 22,
   "weeks": [
     {
       "id": "2026-W52",
@@ -14,7 +14,7 @@
       "end": "2026-12-27",
       "is_current": true,
       "month_vert": "Dec 2026",
-      "entry_count": 2,
+      "entry_count": 3,
       "columns": [
         {
           "iso": "2026-12-21",
@@ -35,7 +35,7 @@
           "iso": "2026-12-22",
           "dow": "TUE",
           "dom": 22,
-          "is_latest": true,
+          "is_latest": false,
           "is_quiet": false,
           "items": [
             {
@@ -50,7 +50,7 @@
           "iso": "2026-12-23",
           "dow": "WED",
           "dom": 23,
-          "is_latest": false,
+          "is_latest": true,
           "is_quiet": true,
           "items": []
         },
@@ -59,8 +59,15 @@
           "dow": "THU",
           "dom": 24,
           "is_latest": false,
-          "is_quiet": true,
-          "items": []
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-24",
+              "cat": "essay",
+              "title": "Recording to Video",
+              "url": "/projects/vasu/changelog/2026-12-24-recording-to-video/"
+            }
+          ]
         },
         {
           "iso": "2026-12-25",
