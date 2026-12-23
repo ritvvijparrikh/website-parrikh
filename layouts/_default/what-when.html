@@ -58,10 +58,8 @@
         {{- end }}
       </nav>
       <div class="ww-legend" aria-label="Color key">
-        <span><i class="ww-dot cat-project"></i>Projects</span>
-        <span><i class="ww-dot cat-milestone"></i>Milestones</span>
-        <span><i class="ww-dot cat-build"></i>Vasu Builds</span>
-        <span><i class="ww-dot cat-essay"></i>Essays</span>
+        <span><i class="ww-dot cat-milestone"></i>Code</span>
+        <span><i class="ww-dot cat-essay"></i>Media</span>
       </div>
     </div>
 
@@ -83,6 +81,9 @@
               {{- end }}
               {{- with $col.day_label }}
               <div class="ww-hey-day-label" title="{{ . }}">{{ . }}</div>
+              {{- end }}
+              {{- if le $col.iso (now.Format "2006-01-02") }}
+              <span class="ww-hey-habit{{ if $col.committed_code }} is-active{{ else }} is-inactive{{ end }}" title="Commited Code Today?" aria-label="Commited Code Today?: {{ if $col.committed_code }}Yes{{ else }}No{{ end }}">👨🏻‍💻</span>
               {{- end }}
               <div class="ww-hey-day-head">
                 <time class="ww-hey-day-badge" datetime="{{ $col.iso }}">
@@ -123,8 +124,7 @@
           </div>
 
           <div class="ww-hey-tray">
-            <span class="ww-hey-tray-label">THIS WEEK:</span>
-            <p class="ww-hey-tray-text"><strong>{{ .headline }}.</strong> {{ .summary }}</p>
+            <span class="ww-hey-tray-label">SOMETHING THIS WEEK:</span>
           </div>
         </article>
       </div>

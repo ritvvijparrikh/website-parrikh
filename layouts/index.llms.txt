@@ -10,7 +10,7 @@
 - **Changelog (Visual Weekly Grid):** {{ "ritvvij-parrikh/changelog/" | absURL }}
 - **Changelog (Plain-Text Agent Ledger):** {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 - **CV:** {{ "ritvvij-parrikh/cv/" | absURL }}
-- **All Projects:** {{ "projects/" | absURL }}
+- **All Projects:** {{ "ritvvij-parrikh/projects/" | absURL }}
 - **All Blogs:** {{ "ritvvij-parrikh/blogs/" | absURL }}
 - **X:** https://x.com/ritvvijparrikh
 - **LinkedIn:** https://www.linkedin.com/in/ritvvijparrikh/
@@ -41,8 +41,7 @@
 - [Vasu's Motion Graphics: Deterministic Visuals & Charting for Video]({{ "projects/vasu/features/motion-graphics/" | absURL }}): Motion graphics and charts as full visual stories or drop-in B-roll, compiled deterministically in 16:9 and 9:16.
 - [Collaborate on Vasu]({{ "projects/vasu/collaborate/" | absURL }}): Co-design Vasu with your team's real video bottlenecks via the Early Collaborator program.
 - [Vasu Roadmap]({{ "projects/vasu/roadmap/" | absURL }}): Adaptive per-series taste learning, Windows desktop support (16 GB RAM), and deeper regional language coverage.
-- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): Chronological log of Vasu milestones, iterations, and releases.
-- [Commits to Vasu]({{ "project/vasu/commits/" | absURL }}): Day-by-day log of user-facing features and improvements shipped in Vasu.
+- [Vasu Changelog]({{ "projects/vasu/changelog/" | absURL }}): Week-by-week visual changelog of Vasu releases and milestones since November 5, 2026 (JSON feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}).
 
 ### Cerebro (Always-On, Customizable Deep Research)
 - [Cerebro: Always-on, customizable Deep Research]({{ "projects/vasu/features/researcher-agent/" | absURL }}): Always-on, customizable deep research powered by your own editorial judgment: continuous deep scan, tweakable standards, multi-perspective cited depth, and decision-ready synthesis.
@@ -66,6 +65,7 @@
 ## AI Corpus & Feeds
 - Full text corpus: {{ "llms-full.txt" | absURL }}
 - Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
+- Vasu Releases JSON Feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 

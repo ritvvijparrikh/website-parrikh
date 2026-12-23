@@ -56,9 +56,9 @@
   --ww-loop: #252224;
 
   --ww-project: #2f7cf6;
-  --ww-milestone: #ba9432;
-  --ww-build: #5d9b6e;
-  --ww-essay: #b45386;
+  --ww-milestone: #ffeda0;
+  --ww-build: #b45386;
+  --ww-essay: #deebf7;
 }
 
 :root[data-theme="dark"] .ww-page {
@@ -74,9 +74,9 @@
   --ww-loop: #eef2ff;
 
   --ww-project: #3b82f6;
-  --ww-milestone: #c79f3e;
-  --ww-build: #4f9968;
-  --ww-essay: #b8548a;
+  --ww-milestone: #ffeda0;
+  --ww-build: #b8548a;
+  --ww-essay: #deebf7;
 }
 
 .ww-cadence-note {
@@ -146,6 +146,7 @@
   gap: 14px;
   font-size: 12px;
   color: var(--ww-text-muted);
+  margin-left: auto;
 }
 
 .ww-legend span {
@@ -162,20 +163,20 @@
 }
 
 .ww-dot.cat-project { background: var(--ww-project); }
-.ww-dot.cat-milestone { background: var(--ww-milestone); }
+.ww-dot.cat-milestone { background: var(--ww-milestone); box-shadow: inset 0 0 0 1px rgba(24, 28, 36, 0.18); }
 .ww-dot.cat-build { background: var(--ww-build); }
-.ww-dot.cat-essay { background: var(--ww-essay); }
+.ww-dot.cat-essay { background: var(--ww-essay); box-shadow: inset 0 0 0 1px rgba(24, 28, 36, 0.18); }
 
 /* Vertical stack of HEY weeks */
 .ww-hey-stack {
   display: flex;
   flex-direction: column;
-  gap: 24px;
+  gap: 12px;
 }
 
 .ww-hey-week-wrap {
   overflow-x: auto;
-  padding-top: 22px;
+  padding-top: 36px;
   scroll-margin-top: 16px;
   scroll-snap-type: x proximity;
   -webkit-overflow-scrolling: touch;
@@ -205,7 +206,7 @@
 
 .ww-hey-day {
   position: relative;
-  min-height: 196px;
+  min-height: 88px;
   padding: 10px 7px 12px;
   border-right: 1px solid var(--ww-col-line);
   display: flex;
@@ -232,18 +233,21 @@
   font-size: 9.5px;
   font-weight: 700;
   letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--ww-text-subtle);
   opacity: 0.7;
   user-select: none;
   pointer-events: none;
   line-height: 1;
+  white-space: nowrap;
+  max-height: calc(100% - 20px);
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Floating Day Label above the top border */
 .ww-hey-day-label {
   position: absolute;
-  top: -21px;
+  top: -32px;
   left: 4px;
   right: 4px;
   text-align: center;
@@ -255,6 +259,33 @@
   text-overflow: ellipsis;
   pointer-events: none;
   line-height: 1.2;
+}
+
+/* Habit badge centered on each day's top border */
+.ww-hey-habit {
+  position: absolute;
+  top: -11px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 0 3px;
+  background: var(--ww-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  line-height: 1;
+  z-index: 3;
+  cursor: default;
+  user-select: none;
+}
+
+.ww-hey-day.is-latest-day .ww-hey-habit {
+  left: 22%;
+}
+
+.ww-hey-habit.is-inactive {
+  filter: grayscale(1);
+  opacity: 0.45;
 }
 
 /* Right-aligned Day Column Header */
@@ -365,9 +396,9 @@
 }
 
 .ww-hey-event.cat-project { background: var(--ww-project); }
-.ww-hey-event.cat-milestone { background: var(--ww-milestone); }
+.ww-hey-event.cat-milestone { background: var(--ww-milestone); color: #181c24 !important; }
 .ww-hey-event.cat-build { background: var(--ww-build); }
-.ww-hey-event.cat-essay { background: var(--ww-essay); }
+.ww-hey-event.cat-essay { background: var(--ww-essay); color: #181c24 !important; }
 
 /* Hand-drawn oval highlight loop on hero item */
 .ww-hey-event-wrap.is-circled {
@@ -418,9 +449,9 @@
 }
 
 .ww-hey-allday-pill.cat-project { background: var(--ww-project); }
-.ww-hey-allday-pill.cat-milestone { background: var(--ww-milestone); }
+.ww-hey-allday-pill.cat-milestone { background: var(--ww-milestone); color: #181c24 !important; }
 .ww-hey-allday-pill.cat-build { background: var(--ww-build); }
-.ww-hey-allday-pill.cat-essay { background: var(--ww-essay); }
+.ww-hey-allday-pill.cat-essay { background: var(--ww-essay); color: #181c24 !important; }
 
 /* Pale cool-gray bottom tray inside each week frame */
 .ww-hey-tray {
@@ -464,7 +495,6 @@
   }
   .ww-hey-day {
     padding: 9px 5px 10px;
-    min-height: 180px;
   }
   .ww-hey-day:first-child {
     padding-left: 22px;

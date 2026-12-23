@@ -1,0 +1,76 @@
+{{ define "main" }}
+{{- $data := index hugo.Data "vasu-changelog" -}}
+<article class="ww-page">
+  <h1 class="blog-title-h1">{{ .Params.heading | default .Title }}</h1>
+
+  <section class="doc-section ww-section" id="{{ .Params.doc_id | default "vasu-changelog-doc" }}">
+    {{ .Content }}
+
+    {{- if $data }}
+    <p class="ww-cadence-note">
+      Vasu is actively shipping: <strong>{{ $data.total_releases }} logical releases</strong> backed by
+      <strong>{{ $data.total_commits }} verified commits</strong> across <strong>{{ $data.repo_count }} repositories</strong>
+      and <strong>{{ $data.total_entries }} changelog entries</strong> since
+      <time datetime="{{ $data.since }}">{{ $data.since_human }}</time>.
+      Machine-readable feed:
+      <a href="/projects/vasu/changelog/changelog.json">changelog.json</a>.
+    </p>
+
+    <div class="ww-top-strip">
+      <div class="ww-legend" aria-label="Color key">
+        <span><i class="ww-dot cat-milestone"></i>Code</span>
+        <span><i class="ww-dot cat-essay"></i>Milestones</span>
+      </div>
+    </div>
+
+    <div class="ww-hey-stack">
+      {{- range $week := $data.weeks }}
+      <div class="ww-hey-week-wrap">
+        <article class="ww-hey-week{{ if $week.is_current }} is-current-week{{ end }}" id="w-{{ $week.id }}" aria-label="Week {{ $week.label }}">
+          <h2 class="sr-only">Week {{ $week.id }} ({{ $week.label }}): {{ $week.entry_count }} updates</h2>
+          <div class="ww-hey-mobile-bar" aria-hidden="true">
+            <span class="ww-hey-mobile-month">{{ $week.month_vert }}</span>
+            <span class="ww-hey-mobile-range">{{ $week.label }}</span>
+          </div>
+
+          <div class="ww-hey-grid">
+            {{- range $idx, $col := $week.columns }}
+            <div class="ww-hey-day{{ if $col.is_quiet }} is-quiet{{ end }}{{ if $col.is_latest }} is-latest-day{{ end }}">
+              {{- if eq $idx 0 }}
+              <span class="ww-hey-month-vert" aria-hidden="true">{{ $week.month_vert }}</span>
+              {{- end }}
+              <div class="ww-hey-day-head">
+                <time class="ww-hey-day-badge" datetime="{{ $col.iso }}">
+                  <span class="ww-hey-dow">{{ $col.dow }}</span>
+                  <span class="ww-hey-dom">{{ $col.dom }}</span>
+                </time>
+              </div>
+              {{- if $col.is_latest }}
+              <div class="ww-hey-now-line" aria-hidden="true"><span class="ww-hey-now-rule"></span></div>
+              {{- end }}
+              {{- if $col.items }}
+              <div class="ww-hey-day-body">
+                <div class="ww-hey-events">
+                  {{- range $col.items }}
+                  <div class="ww-hey-event-wrap">
+                    <a class="ww-hey-event cat-{{ .cat }}" href="{{ .url }}" title="{{ .title }}"><span class="sr-only">[{{ .date }}] </span><span class="ww-hey-event-text">{{ .title }}</span></a>
+                  </div>
+                  {{- end }}
+                </div>
+              </div>
+              {{- end }}
+            </div>
+            {{- end }}
+          </div>
+
+          <div class="ww-hey-tray">
+            <span class="ww-hey-tray-label">SOMETHING THIS WEEK:</span>
+          </div>
+        </article>
+      </div>
+      {{- end }}
+    </div>
+    {{- end }}
+  </section>
+</article>
+{{ end }}

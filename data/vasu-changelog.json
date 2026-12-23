@@ -1,307 +1,692 @@
 {
-  "generated_from": "git",
-  "days": [
+  "since": "2026-11-05",
+  "since_human": "November 5, 2026",
+  "latest_date": "2026-12-22",
+  "total_releases": 10,
+  "total_commits": 1885,
+  "repo_count": 8,
+  "total_entries": 21,
+  "weeks": [
     {
-      "date": "2026-12-21",
-      "entries": [
-        "Added opt-in voice synthesis and personal voice-clone support alongside mood-matched lip-synced host inserts (off by default behind explicit consent controls).",
-        "Added a full-bleed editorial media still plate component for crisp photographic and archival cutaway moments.",
-        "Updated visual catalog and direction manifests to support seamless voice and on-camera anchor inserts across episodes."
+      "id": "2026-W52",
+      "label": "Dec 21 to 27, 2026",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "is_current": true,
+      "month_vert": "Dec 2026",
+      "entry_count": 2,
+      "columns": [
+        {
+          "iso": "2026-12-21",
+          "dow": "MON",
+          "dom": 21,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-21",
+              "cat": "essay",
+              "title": "Iteration 82",
+              "url": "/projects/vasu/changelog/2026-12-21-iteration-82/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-22",
+          "dow": "TUE",
+          "dom": 22,
+          "is_latest": true,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-22",
+              "cat": "milestone",
+              "title": "Voice Cloning and Still Plates",
+              "url": "/projects/vasu/changelog/release-2026-12-21-voice-cloning-and-still-plates/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-23",
+          "dow": "WED",
+          "dom": 23,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-24",
+          "dow": "THU",
+          "dom": 24,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-25",
+          "dow": "FRI",
+          "dom": 25,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-26",
+          "dow": "SAT",
+          "dom": 26,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-27",
+          "dow": "SUN",
+          "dom": 27,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     },
     {
-      "date": "2026-12-19",
-      "entries": [
-        "Expanded Vasu's Motion Graphics catalog to 48 verified visual components with editorial transitions, framing polish, and broadcast-compliant encoding.",
-        "Added post-visual host cutaway placement that inserts sparse on-camera moments only where they support the story without covering visual proof, strictly opt-in and off by default.",
-        "Enabled automatic pre-render layout and blank-frame visual QA gates alongside parallel host-take batch processing and optical quality checks."
+      "id": "2026-W51",
+      "label": "Dec 14 to 20, 2026",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "is_current": false,
+      "month_vert": "Dec 2026",
+      "entry_count": 6,
+      "columns": [
+        {
+          "iso": "2026-12-14",
+          "dow": "MON",
+          "dom": 14,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-14",
+              "cat": "essay",
+              "title": "Packaged both into a Video",
+              "url": "/projects/vasu/changelog/2026-12-14-packaged-both-into-a-video/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-15",
+          "dow": "TUE",
+          "dom": 15,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-15",
+              "cat": "milestone",
+              "title": "Motion Graphics and Audio Mastering",
+              "url": "/projects/vasu/changelog/release-2026-12-14-motion-graphics-and-audio-mastering/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-16",
+          "dow": "WED",
+          "dom": 16,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-17",
+          "dow": "THU",
+          "dom": 17,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-17",
+              "cat": "milestone",
+              "title": "Host Anchor and Episode Engine",
+              "url": "/projects/vasu/changelog/release-2026-12-16-host-anchor-and-episode-engine/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-18",
+          "dow": "FRI",
+          "dom": 18,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-18",
+              "cat": "essay",
+              "title": "Iteration 71",
+              "url": "/projects/vasu/changelog/2026-12-18-iteration-71/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-19",
+          "dow": "SAT",
+          "dom": 19,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-19",
+              "cat": "milestone",
+              "title": "48 Visual Components and QA",
+              "url": "/projects/vasu/changelog/release-2026-12-18-48-visual-components-and-qa/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-20",
+          "dow": "SUN",
+          "dom": 20,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-20",
+              "cat": "essay",
+              "title": "Iteration 81",
+              "url": "/projects/vasu/changelog/2026-12-20-iteration-81/"
+            }
+          ]
+        }
       ]
     },
     {
-      "date": "2026-12-18",
-      "entries": [
-        "Added six new publication-grade chart components, offline India regional atlases with official Survey of India boundaries, single-file private brand theming, and brand-specific style, sound, and broadcast loudness profiles.",
-        "Upgraded motion grammar across visual components with smooth damped physics, a protected bottom safe-area strip, standalone pre-roll disclaimers, and external caption delivery without burned-in clutter.",
-        "Added EBU R128 loudness-range verification, automated pre-render visual QA and dud-frame detection, and canonical script reconciliation for tighter word-level alignment.",
-        "Hardened desktop playback, overlay rendering, and native app packaging for long-form reliability."
+      "id": "2026-W50",
+      "label": "Dec 7 to 13, 2026",
+      "start": "2026-12-07",
+      "end": "2026-12-13",
+      "is_current": false,
+      "month_vert": "Dec 2026",
+      "entry_count": 5,
+      "columns": [
+        {
+          "iso": "2026-12-07",
+          "dow": "MON",
+          "dom": 7,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-07",
+              "cat": "essay",
+              "title": "Completed 30 days of Vasu development and began feedback chats",
+              "url": "/projects/vasu/changelog/2026-12-07-completed-30-days-of-vasu-development-and-began-feedback-cha/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-08",
+          "dow": "TUE",
+          "dom": 8,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-09",
+          "dow": "WED",
+          "dom": 9,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-10",
+          "dow": "THU",
+          "dom": 10,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-11",
+          "dow": "FRI",
+          "dom": 11,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-11",
+              "cat": "essay",
+              "title": "New in Vasu: Publish-ready packaging, out of the box",
+              "url": "/projects/vasu/changelog/2026-12-11-new-in-vasu-publish-ready-packaging-out-of-the-box/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-12",
+          "dow": "SAT",
+          "dom": 12,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-12",
+              "cat": "essay",
+              "title": "Built a POC for Homegrown Deep Research",
+              "url": "/projects/vasu/changelog/2026-12-12-built-a-poc-for-homegrown-deep-research/"
+            },
+            {
+              "date": "2026-12-12",
+              "cat": "milestone",
+              "title": "Shorts Workspace and B-Roll",
+              "url": "/projects/vasu/changelog/release-2026-12-06-shorts-workspace-and-b-roll/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-13",
+          "dow": "SUN",
+          "dom": 13,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-13",
+              "cat": "essay",
+              "title": "Built a POC for Deterministic Charting and Motion Graphics for Video",
+              "url": "/projects/vasu/changelog/2026-12-13-built-a-poc-for-deterministic-charting-and-motion-graphics-f/"
+            }
+          ]
+        }
       ]
     },
     {
-      "date": "2026-12-17",
-      "entries": [
-        "Launched the five-stage local production orchestrator running on your existing AI coding-agent subscription for end-to-end research, scripting, audio, storyboarding, and rendering.",
-        "Replaced legacy press clippings with unified single and side-by-side primary-source article components featuring smooth top-to-highlight scrolling and crisp source branding.",
-        "Upgraded automated shot cutting, primary-evidence and structured-data visual selection, and storyboard assembly on unified component schemas.",
-        "Wired EBU R128 broadcast loudness metering directly into the voiceover and audio mixing pipeline."
+      "id": "2026-W49",
+      "label": "Nov 30 to Dec 6, 2026",
+      "start": "2026-11-30",
+      "end": "2026-12-06",
+      "is_current": false,
+      "month_vert": "Dec 2026",
+      "entry_count": 3,
+      "columns": [
+        {
+          "iso": "2026-11-30",
+          "dow": "MON",
+          "dom": 30,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-30",
+              "cat": "milestone",
+              "title": "Taste Memory and NLE Export",
+              "url": "/projects/vasu/changelog/release-2026-11-25-taste-memory-and-nle-export/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-01",
+          "dow": "TUE",
+          "dom": 1,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-01",
+              "cat": "essay",
+              "title": "Shared Vasu product progress update on X",
+              "url": "/projects/vasu/changelog/2026-12-01-shared-vasu-product-progress-update-on-x/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-02",
+          "dow": "WED",
+          "dom": 2,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-03",
+          "dow": "THU",
+          "dom": 3,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-04",
+          "dow": "FRI",
+          "dom": 4,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-05",
+          "dow": "SAT",
+          "dom": 5,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-05",
+              "cat": "milestone",
+              "title": "Writer Redesign and Audio Polish",
+              "url": "/projects/vasu/changelog/release-2026-12-01-writer-redesign-and-audio-polish/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-06",
+          "dow": "SUN",
+          "dom": 6,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     },
     {
-      "date": "2026-12-16",
-      "entries": [
-        "Launched the host-anchor studio engine supporting multi-part voiceover synthesis, local caching, prosody audits, chunk-level alignment, and strict likeness consent controls.",
-        "Launched the episode production engine with automated script hygiene linting, anti-slop craft reviews, and channel-level variety memory so recurring shows stay fresh across episodes.",
-        "Added automated thumbnail compilation, 18 cinema-grade visual transitions, Devanagari typography support, official Survey of India map compliance, and non-repeating visual planning."
+      "id": "2026-W48",
+      "label": "Nov 23 to 29, 2026",
+      "start": "2026-11-23",
+      "end": "2026-11-29",
+      "is_current": false,
+      "month_vert": "Nov 2026",
+      "entry_count": 1,
+      "columns": [
+        {
+          "iso": "2026-11-23",
+          "dow": "MON",
+          "dom": 23,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-24",
+          "dow": "TUE",
+          "dom": 24,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-24",
+              "cat": "milestone",
+              "title": "Inline Editing and Waveform",
+              "url": "/projects/vasu/changelog/release-2026-11-19-inline-editing-and-waveform/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-11-25",
+          "dow": "WED",
+          "dom": 25,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-26",
+          "dow": "THU",
+          "dom": 26,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-27",
+          "dow": "FRI",
+          "dom": 27,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-28",
+          "dow": "SAT",
+          "dom": 28,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-29",
+          "dow": "SUN",
+          "dom": 29,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     },
     {
-      "date": "2026-12-15",
-      "entries": [
-        "Launched standalone B-roll rendering and automated broadcast audio mixing with sidechain-ducked music beds, deliberate silence pockets, room tone, and loudness compliance.",
-        "Expanded Vasu's Motion Graphics library to 38 fluid visual components verified across both 16:9 widescreen and 9:16 portrait formats, including editorial illustration plates and cinema camera transitions.",
-        "Added multi-theme brand support (including daylight and warm newsprint editorial themes) with consistent primary-first brand identity across every component.",
-        "Added standalone single-beat B-roll composition with secure asset packaging and faster cached re-renders."
+      "id": "2026-W47",
+      "label": "Nov 16 to 22, 2026",
+      "start": "2026-11-16",
+      "end": "2026-11-22",
+      "is_current": false,
+      "month_vert": "Nov 2026",
+      "entry_count": 2,
+      "columns": [
+        {
+          "iso": "2026-11-16",
+          "dow": "MON",
+          "dom": 16,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-17",
+          "dow": "TUE",
+          "dom": 17,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-17",
+              "cat": "essay",
+              "title": "Shipped first working prototype of Vasu",
+              "url": "/projects/vasu/changelog/2026-11-17-shipped-first-working-prototype-of-vasu/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-11-18",
+          "dow": "WED",
+          "dom": 18,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-18",
+              "cat": "milestone",
+              "title": "Audio Cleanup and Cloud Sync",
+              "url": "/projects/vasu/changelog/release-2026-11-13-audio-cleanup-and-cloud-sync/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-11-19",
+          "dow": "THU",
+          "dom": 19,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-20",
+          "dow": "FRI",
+          "dom": 20,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-21",
+          "dow": "SAT",
+          "dom": 21,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-22",
+          "dow": "SUN",
+          "dom": 22,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     },
     {
-      "date": "2026-12-14",
-      "entries": [
-        "Built the responsive motion graphics compiler supporting native 16:9 landscape and 9:16 vertical recomposition with built-in pacing, legibility, and narration-sync checks.",
-        "Added broadcast visual components including itemized receipts, ranked multiplier tables, chapter bumpers, comparison views, geographic maps, and bookmark folders.",
-        "Introduced multi-bus documentary audio mastering with balanced vocals, music beds, stingers, subtle foley, and rapid music-track swaps without re-rendering video.",
-        "Added cinema optical finishing, smooth transitions, and single-pass rendering for full-length visual explainers."
+      "id": "2026-W46",
+      "label": "Nov 9 to 15, 2026",
+      "start": "2026-11-09",
+      "end": "2026-11-15",
+      "is_current": false,
+      "month_vert": "Nov 2026",
+      "entry_count": 1,
+      "columns": [
+        {
+          "iso": "2026-11-09",
+          "dow": "MON",
+          "dom": 9,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-10",
+          "dow": "TUE",
+          "dom": 10,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-11",
+          "dow": "WED",
+          "dom": 11,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-12",
+          "dow": "THU",
+          "dom": 12,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-12",
+              "cat": "milestone",
+              "title": "Read and Cut Workspace",
+              "url": "/projects/vasu/changelog/release-2026-11-06-read-and-cut-workspace/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-11-13",
+          "dow": "FRI",
+          "dom": 13,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-14",
+          "dow": "SAT",
+          "dom": 14,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-15",
+          "dow": "SUN",
+          "dom": 15,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     },
     {
-      "date": "2026-12-10",
-      "entries": [
-        "Launched a dedicated Shorts workspace with a live vertical clip player, one-click regeneration, and 9:16 single-clip export.",
-        "Added inline editorial comments with highlighted transcript passages, hover popovers, and waveform markers.",
-        "Introduced automated B-roll suggestions with blue waveform highlights and cleaner timeline labels.",
-        "Improved cut quality, profanity bleep cards, and transcript editing stability on discontiguous selections."
-      ]
-    },
-    {
-      "date": "2026-12-09",
-      "entries": [
-        "Added Audio Auto-Fix spans with clear titles and visual timeline bands.",
-        "Moved to a unified single-timeline preview for faster, smoother playback across edits.",
-        "Improved trailer generation workflow, intro/outro handoffs, and lower-third timing during bookends."
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "entries": [
-        "Expanded Show Packaging export and added a People directory to manage speakers and guests across a project.",
-        "Unified playback and waveform sync across all four episode regions: trailer, intro, main episode, and outro.",
-        "Renamed Pre-roll and End-roll to Intro and Outro and polished the Style Guide and trailer controls."
-      ]
-    },
-    {
-      "date": "2026-12-07",
-      "entries": [
-        "Introduced Show Packaging and Style Guide controls with a more responsive video player layout.",
-        "Simplified trailer clip reordering with dedicated move-up and move-down buttons.",
-        "Added word counts to the cut breakdown view and smoothed trailer-to-episode playback handoffs."
-      ]
-    },
-    {
-      "date": "2026-12-06",
-      "entries": [
-        "Launched Cold-Open Podcast Trailers with a cinematic live preview overlay, background audio bed, and seamless export splicing.",
-        "Improved playback responsiveness and overall editor stability."
-      ]
-    },
-    {
-      "date": "2026-12-05",
-      "entries": [
-        "Added a Command-hold keyboard shortcut overlay scoped to the active screen or modal.",
-        "Added ambient night-mode background transitions and instant project rename updates.",
-        "Simplified navigation bars, delete actions, and waveform dock sizing across screen modes."
-      ]
-    },
-    {
-      "date": "2026-12-04",
-      "entries": [
-        "Redesigned Job Details into a clean, selectable processing log with live plain-English progress updates.",
-        "Refreshed the Read & Cut help modal, progress bar, and navigation layout.",
-        "Added a confirmation prompt for deeper fluff reduction and simplified the About Vasu window."
-      ]
-    },
-    {
-      "date": "2026-12-03",
-      "entries": [
-        "Added a more aggressive fluff-reduction option for tighter edits.",
-        "Accelerated long-video transcription and audio stem separation with live progress updates."
-      ]
-    },
-    {
-      "date": "2026-12-02",
-      "entries": [
-        "Added inline and right-click chapter editing directly inside the transcript.",
-        "Consolidated speaker assignment into the main Read & Cut workspace for fewer screen switches.",
-        "Streamlined spelling fixes and chapter edits with instant Return-key save and dismiss."
-      ]
-    },
-    {
-      "date": "2026-12-01",
-      "entries": [
-        "Refreshed the entire app with a cleaner single-column layout, frosted-glass cards, and rotating editorial backgrounds.",
-        "Overhauled onboarding and editor copy specifically for writers.",
-        "Redesigned Export and Apply popovers and added Escape-key dismissal across all modals."
-      ]
-    },
-    {
-      "date": "2026-11-30",
-      "entries": [
-        "Added live progress feedback during video export preparation.",
-        "Improved transcript navigation, strikethrough display, and automatic refresh when background jobs finish."
-      ]
-    },
-    {
-      "date": "2026-11-29",
-      "entries": [
-        "Added non-destructive timeline export to Final Cut Pro, Premiere Pro, and OpenTimelineIO, alongside built-in video export presets.",
-        "Added J/K/L keyboard shuttle playback and a zoomable waveform timeline.",
-        "Optimized transcript scrolling and click menus for long-form videos."
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "entries": [
-        "Improved suggestion menu interactions on click and right-click, with cleaner outside-click dismissal.",
-        "Made completed job history persist reliably when reopening a project."
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "entries": [
-        "Launched the Memory workspace so Vasu visibly tracks and displays what it learns from your editing taste.",
-        "Added one-click speaker reallocation for a single paragraph or across an entire video.",
-        "Pinned the cut-reduction summary bar above the transcript and added an About Vasu screen."
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "entries": [
-        "Separated development and production sign-in flows and improved account session reliability."
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "entries": [
-        "Added Cut More and Cut Less steering controls so you can dial in how aggressively Vasu trims your footage.",
-        "Added a smooth loading shimmer when opening a video and unified transcript token styling."
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "entries": [
-        "Sped up audio extraction, transcription, audio stem separation, and copy-editing passes.",
-        "Improved trusted sign-in reliability and automatic transcript refreshes when processing completes."
-      ]
-    },
-    {
-      "date": "2026-11-23",
-      "entries": [
-        "Added live file copy progress with Escape-key cancellation.",
-        "Improved stability and clarity when handling declined edit suggestions."
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "entries": [
-        "Synced cloud transcripts with silence and speech review cards so edits stay consistent across sessions.",
-        "Smoothed video playback startup while opening a session."
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "entries": [
-        "Positioned the waveform timeline beside the transcript with left-aligned chapter headings and a scrolling header.",
-        "Stabilized transcript layout so words stay anchored while scrolling through long recordings."
-      ]
-    },
-    {
-      "date": "2026-11-20",
-      "entries": [
-        "Added a live cut-reduction readout directly below the video player.",
-        "Made transcript playback, dragging, and scrolling smoother without rebuilding the page while the playhead moves."
-      ]
-    },
-    {
-      "date": "2026-11-19",
-      "entries": [
-        "Enabled manual word cuts and inline spelling corrections directly inside the transcript.",
-        "Added dimmed strikethrough styling for accepted cuts and quick access to Job Details while analysis runs."
-      ]
-    },
-    {
-      "date": "2026-11-18",
-      "entries": [
-        "Enabled cloud-based transcription and transcript analysis for faster processing of long recordings, including mixed English and Hindi speech.",
-        "Added a filled waveform display with a zoom slider."
-      ]
-    },
-    {
-      "date": "2026-11-17",
-      "entries": [
-        "Unified reading and audio cleanup suggestions into a single review workflow.",
-        "Added cloud project and video catalog sync with persistent sign-in across launches."
-      ]
-    },
-    {
-      "date": "2026-11-16",
-      "entries": [
-        "Added whole-video fluff suggestions and independent elapsed-time tracking for background jobs.",
-        "Saved complete cleaned audio and video recordings from audio cleanup passes."
-      ]
-    },
-    {
-      "date": "2026-11-15",
-      "entries": [
-        "Added ProRes 422 HQ video export for high-quality rough cuts.",
-        "Organized audio review into dedicated Mixed, Music, and Voice columns with highlighted active-line tracking."
-      ]
-    },
-    {
-      "date": "2026-11-14",
-      "entries": [
-        "Launched the audio cleanup review page alongside the main transcript editor.",
-        "Enabled video playback while analysis is still in progress and refined empty-state layouts."
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "entries": [
-        "Added a live processing log beside suggestions and enabled speaker labeling directly from suggestion cards.",
-        "Sped up audio stem separation by running it concurrently during mix preparation."
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "entries": [
-        "Added color-coded silence, music, and non-speech markers directly in the transcript.",
-        "Improved pointer-following transcript selection and single-stem audio preview."
-      ]
-    },
-    {
-      "date": "2026-11-11",
-      "entries": [
-        "Streamlined first-time onboarding with clearer setup checks and signed-in profile display."
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "entries": [
-        "Added automatic chapter titles, pause and dead-air suggestions, filler detection, and speaker-overlap cards."
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "entries": [
-        "Introduced the core Read & Cut workspace with transcript cleanup, wavy suggestion marks, keyboard controls, and video duration headers."
-      ]
-    },
-    {
-      "date": "2026-11-07",
-      "entries": [
-        "Improved speaker identification accuracy and added per-job status and performance tracking."
-      ]
-    },
-    {
-      "date": "2026-11-06",
-      "entries": [
-        "Established the initial Vasu workspace with onboarding, project folders, speaker identification, and overlap detection."
+      "id": "2026-W45",
+      "label": "Nov 2 to 8, 2026",
+      "start": "2026-11-02",
+      "end": "2026-11-08",
+      "is_current": false,
+      "month_vert": "Nov 2026",
+      "entry_count": 1,
+      "columns": [
+        {
+          "iso": "2026-11-02",
+          "dow": "MON",
+          "dom": 2,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-03",
+          "dow": "TUE",
+          "dom": 3,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-04",
+          "dow": "WED",
+          "dom": 4,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-05",
+          "dow": "THU",
+          "dom": 5,
+          "is_latest": false,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-11-05",
+              "cat": "essay",
+              "title": "Started building Vasu",
+              "url": "/projects/vasu/changelog/2026-11-05-started-building-vasu/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-11-06",
+          "dow": "FRI",
+          "dom": 6,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-07",
+          "dow": "SAT",
+          "dom": 7,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-11-08",
+          "dow": "SUN",
+          "dom": 8,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
       ]
     }
   ]

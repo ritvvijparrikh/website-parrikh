@@ -2074,6 +2074,97 @@ a.doc-toc-item.is-active:visited {
   grid-template-columns: 1fr;
 }
 
+/* Shared wide embeds, chart collages, and citations for all blog/essay pages */
+.essay-page .doc-section > figure.video-wide {
+  width: 100%;
+  max-width: 100%;
+  margin: 1.5rem auto 2.5rem;
+  box-sizing: border-box;
+}
+
+.essay-page .doc-section > figure.video-wide .twitter-tweet,
+.essay-page .doc-section > figure.video-wide .twitter-tweet-rendered,
+.essay-page .doc-section > figure.video-wide iframe {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.essay-page .doc-section > .motion-graphics-collage {
+  width: 100%;
+  max-width: 100%;
+  margin: 1.5rem auto 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  padding: 8px;
+  background: #f5f5f4;
+  border: 1px solid #e5e5e4;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.essay-page .doc-section > .motion-graphics-collage a {
+  display: block;
+  overflow: hidden;
+  border-radius: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #ffffff;
+  line-height: 0;
+}
+
+.essay-page .doc-section > .motion-graphics-collage img {
+  width: 100%;
+  height: auto;
+  max-width: 100% !important;
+  max-height: none !important;
+  display: block;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+@media (min-width: 1024px) {
+  .essay-page .doc-section > figure.video-wide,
+  .essay-page .doc-section > .motion-graphics-collage {
+    width: min(86vw, 1180px);
+    max-width: calc(100vw - 3rem);
+    position: relative;
+    left: 50%;
+    margin-left: 0;
+    margin-right: 0;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 1024px) {
+  .essay-page .doc-section > .motion-graphics-collage {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .essay-page .doc-section > .motion-graphics-collage {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    padding: 6px;
+  }
+}
+
+@media (max-width: 380px) {
+  .essay-page .doc-section > .motion-graphics-collage {
+    grid-template-columns: 1fr;
+  }
+}
+
+.essay-page .citations-list {
+  padding-left: 1.25rem;
+}
+
+.essay-page .citations-list li {
+  overflow-wrap: anywhere;
+}
+
 /* Project editorial docs (Vasu, HawaKal, Cerebro): single-column flow without box/grid chrome */
 :is(#vasu-doc, #vasu-features-doc, #hawa-kal-doc, #cerebro-doc) .doc-cards {
   grid-template-columns: 1fr;
@@ -2094,17 +2185,17 @@ a.doc-toc-item.is-active:visited {
    HOLISTIC SITE FOOTER (Crawlable internal link graph)
    ------------------------------------------------------------ */
 .site-footer {
-  margin: 64px 20px 32px;
-  padding-top: 28px;
+  margin: 64px 20px 36px;
+  padding-top: 32px;
   border-top: 1px solid var(--hairline);
   color: var(--ink-muted);
-  font-size: 13px;
+  font-size: 13.5px;
 }
 
 .site-footer-inner {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-  gap: 24px 32px;
+  grid-template-columns: 2fr 1fr;
+  gap: 28px 48px;
   max-width: var(--reading-width);
   margin: 0 auto;
 }
@@ -2113,9 +2204,9 @@ a.doc-toc-item.is-active:visited {
   font-size: 11px;
   font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--ink);
-  margin: 0 0 10px 0;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+  margin: 0 0 12px 0;
 }
 
 .site-footer-col ul {
@@ -2124,14 +2215,21 @@ a.doc-toc-item.is-active:visited {
   padding: 0;
 }
 
+.site-footer-col:first-child ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+
 .site-footer-col li {
-  margin: 0 0 6px 0;
+  margin: 0 0 8px 0;
 }
 
 .site-footer-col a {
   color: var(--ink);
-  font-weight: 500;
+  font-weight: 450;
   text-decoration: none;
+  transition: color 0.12s ease;
 }
 
 .site-footer-col a:hover {
@@ -2141,7 +2239,8 @@ a.doc-toc-item.is-active:visited {
 
 .site-footer-meta {
   margin: 24px auto 0;
-  padding-top: 0;
+  padding-top: 18px;
+  border-top: 1px solid var(--hairline);
   font-size: 12px;
   line-height: 1.6;
   color: var(--ink-muted);
@@ -2164,14 +2263,11 @@ a.doc-toc-item.is-active:visited {
   margin: 0 0.45rem;
 }
 
-@media (max-width: 768px) {
+@media (max-width: 640px) {
   .site-footer-inner {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
-}
-
-@media (max-width: 480px) {
-  .site-footer-inner {
+  .site-footer-col:first-child ul {
     grid-template-columns: 1fr;
   }
 }

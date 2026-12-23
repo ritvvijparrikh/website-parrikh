@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT_DIR = ROOT / "content"
 DATA_DIR = ROOT / "data"
-VASU_COMMITS_JSON = DATA_DIR / "vasu-changelog.json"
+VASU_STATE_JSON = ROOT / "scripts" / "vasu_changelog" / "state.json"
 SUMMARIES_PATH = DATA_DIR / "what-when-summaries.json"
 OUT_PATH = DATA_DIR / "what-when.json"
 
@@ -47,23 +47,60 @@ MONTH_MAP = {
 }
 
 MONTH_NAMES_UPPER = [
-    "JANUARY", "FEBRUARY", "MARCH", "APRIL", "MAY", "JUNE",
-    "JULY", "AUGUST", "SEPTEMBER", "OCTOBER", "NOVEMBER", "DECEMBER",
+    "Jan", "Feb", "Mar", "Apr", "May", "Jun",
+    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec",
 ]
 
 DOW_SHORT = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"]
 
 CAT_LABELS = {
     "project": "Project",
-    "milestone": "Milestone",
+    "milestone": "Code",
     "build": "Vasu Daily Build",
-    "essay": "Essay",
+    "essay": "Media",
+}
+
+CUSTOM_DAY_LABELS: dict[str, str] = {
+    "2026-09-30": "🫡 End of Era",
+    "2026-10-09": "📍 Gujarat",
+    "2026-10-10": "📍 Gujarat",
+    "2026-10-11": "📍 Gujarat",
+    "2026-10-12": "📍 Gujarat",
+    "2026-10-13": "📍 Gujarat",
+    "2026-11-05": "🚩 So it begins",
+    "2026-11-27": "📍 Bengaluru",
+    "2026-11-28": "📍 Bengaluru",
+    "2026-11-29": "📍 Bengaluru",
+    "2026-11-30": "📍 Chennai",
+    "2026-12-18": "📍 Gujarat",
+    "2026-12-19": "📍 Gujarat",
+    "2026-12-20": "📍 Gujarat",
 }
 
 DATE_ONLY_HEADING_RE = re.compile(
     r"^(January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{1,2},\s+\d{4}$",
     re.IGNORECASE,
 )
+
+
+GITHUB_USERNAME = "ritvvijparrikh"
+
+
+def fetch_github_commit_dates(username: str, years: list[int]) -> set[str]:
+    """Fetch public GitHub contribution dates (data-level > 0) for each year."""
+    active_dates: set[str] = set()
+    for yr in sorted(set(years)):
+        url = f"https://github.com/users/{username}/contributions?from={yr}-01-01&to={yr}-12-31"
+        req = urllib.request.Request(url, headers={"User-Agent": "website-parrikh-changelog/1.0"})
+        try:
+            with urllib.request.urlopen(req, timeout=15) as resp:
+                html_body = resp.read().decode("utf-8", errors="ignore")
+            for d_str, lvl in re.findall(r'data-date="(\d{4}-\d{2}-\d{2})"[^>]*data-level="(\d+)"', html_body):
+                if int(lvl) > 0:
+                    active_dates.add(d_str)
+        except Exception as exc:
+            print(f"[warn] GitHub contributions fetch failed for {yr}: {exc}", file=sys.stderr)
+    return active_dates
 
 
 def sanitize_text(text: str) -> str:
@@ -138,13 +175,7 @@ def extract_page_events() -> list[dict]:
             title = title + "'"
 
         if rel.startswith("projects/"):
-            cat = "project"
-            if rel == "projects/vasu/motion-graphics.html":
-                series = "Vasu's Motion Graphics"
-            else:
-                slug = rel.split("/")[1].replace(".html", "")
-                series_map = {"vasu": "Vasu", "cerebro": "Cerebro", "hawa-kal": "HawaKal"}
-                series = series_map.get(slug, slug.replace("-", " ").title())
+            continue
         elif "algorithmic-flywheels/" in rel:
             cat, series = "essay", "Algorithmic Flywheels"
         elif "techno-nomics/" in rel:
@@ -163,34 +194,21 @@ def extract_page_events() -> list[dict]:
 
 
 def extract_vasu_changelog_events() -> list[dict]:
-    cl_path = CONTENT_DIR / "projects" / "vasu" / "changelog.html"
-    if not cl_path.exists():
+    blogs_dir = CONTENT_DIR / "projects" / "vasu" / "changelog"
+    if not blogs_dir.exists():
         return []
-    raw = cl_path.read_text(encoding="utf-8", errors="ignore")
-    _, body = parse_frontmatter(raw)
     events: list[dict] = []
-
-    date_only_titles = {
-        "2026-12-07": "Completed 30 days of Vasu development and began feedback chats",
-        "2026-12-01": "Shared Vasu product progress update on X",
-        "2026-11-17": "Shared early Vasu build demo on X",
-    }
-
-    pattern = re.compile(r'<h2 id="([^"]+)">(.*?)</h2>\s*(.*?)(?=<h2 id="|\Z)', re.S)
-    for m in pattern.finditer(body):
-        hid, raw_h = m.group(1), m.group(2)
-        dm = re.match(r"^([a-z]+)-(\d{1,2})-(\d{4})$", hid)
-        if not dm:
+    for path in sorted(blogs_dir.glob("*.html")):
+        if path.name == "_index.html":
             continue
-        month_num = MONTH_MAP.get(dm.group(1))
-        if not month_num:
+        fm, _ = parse_frontmatter(path.read_text(encoding="utf-8", errors="ignore"))
+        date_raw = fm.get("date", "")
+        if not date_raw or len(date_raw) < 10 or not re.match(r"^\d{4}-\d{2}-\d{2}", date_raw):
             continue
-        date_str = f"{int(dm.group(3)):04d}-{month_num:02d}-{int(dm.group(2)):02d}"
+        date_str = date_raw[:10]
         if date_str == "2026-11-05":
             continue
-
-        heading = strip_html(raw_h)
-        title = date_only_titles.get(date_str, f"Vasu milestone ({heading})") if DATE_ONLY_HEADING_RE.match(heading) else heading
+        title = fm.get("title") or path.stem
         events.append(
             {
                 "date": date_str,
@@ -198,34 +216,35 @@ def extract_vasu_changelog_events() -> list[dict]:
                 "cat_label": CAT_LABELS["milestone"],
                 "series": "Vasu Changelog",
                 "title": sanitize_text(title),
-                "url": f"/projects/vasu/changelog/#{hid}",
+                "url": f"/projects/vasu/changelog/{path.stem}/",
             }
         )
     return events
 
 
-def extract_vasu_daily_build_events() -> list[dict]:
-    if not VASU_COMMITS_JSON.exists():
+def extract_vasu_release_events() -> list[dict]:
+    """Read logical Vasu product releases from scripts/vasu_changelog/state.json."""
+    if not VASU_STATE_JSON.exists():
         return []
-    data = json.loads(VASU_COMMITS_JSON.read_text(encoding="utf-8"))
+    data = json.loads(VASU_STATE_JSON.read_text(encoding="utf-8"))
     events: list[dict] = []
-    for day in data.get("days", []):
-        date_str = day.get("date", "")
+    for rel in data.get("releases", []):
+        date_str = rel.get("end_date") or rel.get("start_date") or ""
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
             continue
-        for entry in day.get("entries", []):
-            cleaned = sanitize_text(entry)
-            if cleaned:
-                events.append(
-                    {
-                        "date": date_str,
-                        "cat": "build",
-                        "cat_label": CAT_LABELS["build"],
-                        "series": "Vasu Daily Build",
-                        "title": cleaned,
-                        "url": f"/project/vasu/commits/#d-{date_str}",
-                    }
-                )
+        title = sanitize_text(rel.get("title", ""))
+        rid = rel.get("id", "")
+        if title and rid:
+            events.append(
+                {
+                    "date": date_str,
+                    "cat": "milestone",
+                    "cat_label": CAT_LABELS["milestone"],
+                    "series": "Vasu Changelog",
+                    "title": title,
+                    "url": f"/projects/vasu/changelog/#release-{rid}",
+                }
+            )
     return events
 
 
@@ -468,7 +487,6 @@ def build_weekly_changelog(use_llm: bool = False) -> dict:
     raw_events = (
         extract_page_events()
         + extract_vasu_changelog_events()
-        + extract_vasu_daily_build_events()
     )
 
     cat_order = {"project": 0, "milestone": 1, "essay": 2, "build": 3}
@@ -491,45 +509,66 @@ def build_weekly_changelog(use_llm: bool = False) -> dict:
 
     all_dates = sorted(by_day.keys())
     latest_date = all_dates[-1] if all_dates else ""
-    week_ids_desc = sorted(by_week.keys(), reverse=True)
+    week_ids_desc: list[str] = []
+    if all_dates:
+        earliest_d = dt.date.fromisoformat(all_dates[0])
+        latest_d = dt.date.fromisoformat(all_dates[-1])
+        cur_mon = latest_d - dt.timedelta(days=latest_d.weekday())
+        end_mon = earliest_d - dt.timedelta(days=earliest_d.weekday())
+        while cur_mon >= end_mon:
+            iso_y, iso_w, _ = cur_mon.isocalendar()
+            week_ids_desc.append(f"{iso_y}-W{iso_w:02d}")
+            cur_mon -= dt.timedelta(days=7)
     latest_week_id = week_ids_desc[0] if week_ids_desc else ""
 
     cadence = compute_cadence(raw_events, by_day, by_week)
+
+    years_to_fetch = list(range(int(all_dates[0][:4]), int(all_dates[-1][:4]) + 1)) if all_dates else []
+    github_commit_dates = fetch_github_commit_dates(GITHUB_USERNAME, years_to_fetch)
 
     summaries_changed = False
     weeks_out: list[dict] = []
     seen_years: set[int] = set()
 
     for wk_id in week_ids_desc:
-        items = by_week[wk_id]
+        items = by_week.get(wk_id, [])
         iso_y_s, iso_w_s = wk_id.split("-W")
         monday, sunday = iso_week_bounds(int(iso_y_s), int(iso_w_s))
         label = format_week_label(monday, sunday)
-        primary_month = collections.Counter(it["date"][:7] for it in items).most_common(1)[0][0]
-        year_int = int(primary_month[:4])
-        month_int = int(primary_month[5:7])
+        if items:
+            primary_month = collections.Counter(it["date"][:7] for it in items).most_common(1)[0][0]
+            year_int = int(primary_month[:4])
+            month_int = int(primary_month[5:7])
+        else:
+            thursday = monday + dt.timedelta(days=3)
+            year_int = thursday.year
+            month_int = thursday.month
         month_vert = f"{MONTH_NAMES_UPPER[month_int - 1]} {year_int}"
 
-        fp = fingerprint(items)
-        entry = cached["weeks"].get(wk_id)
-        if entry and entry.get("headline") and (entry.get("locked") or entry.get("hash") == fp):
-            headline = sanitize_text(entry["headline"])
-            summary = sanitize_text(entry.get("summary", ""))
-        elif use_llm:
-            synth = call_llm_synthesize(label, items)
-            if synth and synth.get("headline"):
-                cached["weeks"][wk_id] = {"headline": synth["headline"], "summary": synth["summary"], "hash": fp}
-                summaries_changed = True
-                headline, summary = synth["headline"], synth["summary"]
+        if not items:
+            headline = ""
+            summary = ""
+        else:
+            fp = fingerprint(items)
+            entry = cached["weeks"].get(wk_id)
+            if entry and entry.get("headline") and (entry.get("locked") or entry.get("hash") == fp):
+                headline = sanitize_text(entry["headline"])
+                summary = sanitize_text(entry.get("summary", ""))
+            elif use_llm:
+                synth = call_llm_synthesize(label, items)
+                if synth and synth.get("headline"):
+                    cached["weeks"][wk_id] = {"headline": synth["headline"], "summary": synth["summary"], "hash": fp}
+                    summaries_changed = True
+                    headline, summary = synth["headline"], synth["summary"]
+                else:
+                    headline = items[0]["title"]
+                    summary = f"{len(items)} updates shipped this week."
+            elif entry and entry.get("headline"):
+                headline = sanitize_text(entry["headline"])
+                summary = sanitize_text(entry.get("summary", ""))
             else:
                 headline = items[0]["title"]
                 summary = f"{len(items)} updates shipped this week."
-        elif entry and entry.get("headline"):
-            headline = sanitize_text(entry["headline"])
-            summary = sanitize_text(entry.get("summary", ""))
-        else:
-            headline = items[0]["title"]
-            summary = f"{len(items)} updates shipped this week."
 
         hero_key = ""
         best_rank = 99
@@ -584,7 +623,8 @@ def build_weekly_changelog(use_llm: bool = False) -> dict:
                     "dom": cur.day,
                     "is_latest": iso == latest_date,
                     "is_quiet": len(day_items) == 0,
-                    "day_label": day_label_for_items(day_items),
+                    "day_label": CUSTOM_DAY_LABELS.get(iso, ""),
+                    "committed_code": iso in github_commit_dates,
                     "items": main_items,
                     "overflow_items": overflow_items,
                 }
