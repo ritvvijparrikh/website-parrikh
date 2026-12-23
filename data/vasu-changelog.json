@@ -50,7 +50,7 @@
           "iso": "2026-12-23",
           "dow": "WED",
           "dom": 23,
-          "is_latest": true,
+          "is_latest": false,
           "is_quiet": true,
           "items": []
         },
@@ -58,7 +58,7 @@
           "iso": "2026-12-24",
           "dow": "THU",
           "dom": 24,
-          "is_latest": false,
+          "is_latest": true,
           "is_quiet": false,
           "items": [
             {

@@ -215,7 +215,7 @@
           "is_latest": true,
           "is_quiet": false,
           "day_label": "",
-          "committed_code": false,
+          "committed_code": true,
           "items": [
             {
               "title": "Recording to Video",
