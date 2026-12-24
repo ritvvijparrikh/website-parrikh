@@ -22,7 +22,7 @@ breadcrumbs:
 <h2>1. Staged-Gate Pipeline (Parallel &amp; Zero Auto-Burn)</h2>
 <ul>
   <li><input type="checkbox" checked disabled> <strong>Stage 1 (Local Prep, Auto on Upload, Free):</strong> Runs independently and is never blocked by cloud errors. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/d621ca9e777cdd747fd96fd15fe01036b2e5d85b" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@d621ca9e" style="color: inherit;">d621ca9e</a>)</span>
-    <ul>
+    <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" checked disabled> <strong>Wave A (Parallel at upload):</strong> Local ingest, audio extraction, and hardware playback proxy generation start immediately in parallel. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/a4af1a4ce76e372443c3afa900921992fcc53038" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@a4af1a4c" style="color: inherit;">a4af1a4c</a>)</span></li>
       <li><input type="checkbox" checked disabled> <strong>Wave B (Parallel after audio extract):</strong> Waveform peaks, vocal prosody analysis, and stem separation feeding audio hygiene checks fan out in parallel. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/abe093755c80d9b4a3e9c10e95b2292068e35eee" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@abe09375" style="color: inherit;">abe09375</a>, <a href="https://github.com/TheHumaneClub/AnchorOnRust/commit/b65bc5984dcb79c8d91f9a0f660b9e05260e738e" target="_blank" rel="noopener" data-repo="AnchorOnRust" title="AnchorOnRust@b65bc598" style="color: inherit;">b65bc598</a>)</span></li>
     </ul>
@@ -30,7 +30,7 @@ breadcrumbs:
   <li><input type="checkbox" checked disabled> <strong>Stage 2 (Transcribe, Auto Once Ever):</strong> Starts automatically in parallel with Local Prep Wave B as soon as audio is extracted, producing a speaker-labeled transcript so Read &amp; Edit opens straight into an editable view. Once saved, the heard transcript is immutable and never re-transcribed automatically; if it fails, it stops and waits for a manual Retry (no silent retry loops on reopen). <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/f1af1f2ffa3212ba05c2c1934e3c2b588587b049" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@f1af1f2f" style="color: inherit;">f1af1f2f</a>)</span></li>
   <li><input type="checkbox" checked disabled> <strong>Stage 3 (Suggest Edits, Explicit Button):</strong> AI editorial review runs cuts/retakes, bleeps/spelling, and chapters in parallel only when the user clicks <strong>Suggest Edits</strong> (with upfront cost and time estimates). Never auto-reruns on upload, after user edits, or on reopen; stops cleanly with a manual Retry button on failure. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/f1af1f2ffa3212ba05c2c1934e3c2b588587b049" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@f1af1f2f" style="color: inherit;">f1af1f2f</a>)</span></li>
   <li><input type="checkbox" disabled> <strong>Stage 4 (Cutaways Plan &amp; Parallel Local Render):</strong>
-    <ul>
+    <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" disabled> Run cutaway planning only on the kept, post-cut transcript.</li>
       <li><input type="checkbox" disabled> Render approved cutaway beats in parallel locally with per-beat caching so editing one card re-renders only that beat.</li>
     </ul>
@@ -38,7 +38,7 @@ breadcrumbs:
   <li><input type="checkbox" disabled> <strong>Stage 5 (Package &amp; Distribute):</strong> Independent micro-gates (overlays, bumpers, cold-open trailer, music/SFX, and shorts) that can run in parallel and never touch earlier stages.</li>
   <li><input type="checkbox" disabled> <strong>Stage 6 (Export &amp; Automated QA):</strong> Parallel video and audio/stem rendering, fast audio-only remuxing when video is unchanged, and parallel post-render QA checks.</li>
   <li><input type="checkbox" disabled> <strong>Stage Rail, Failure &amp; Out-of-Date Handling:</strong>
-    <ul>
+    <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" disabled> Stages 1 to 3 track 4 states (Not run, Running, Ready, Failed) and are never marked Out of date.</li>
       <li><input type="checkbox" disabled> Downstream Stages 4 to 6 track 5 states (Not run, Running, Ready, Out of date, Failed).</li>
       <li><input type="checkbox" disabled> Small timing edits deterministically retarget cutaway and overlay timestamps locally without spending API tokens.</li>
@@ -52,7 +52,7 @@ breadcrumbs:
 <ul>
   <li><input type="checkbox" disabled> Team functionality and workspace controls.</li>
   <li><input type="checkbox" disabled> <strong>Shift from LLM API to existing subscription (Antigravity, Claude Code, or Codex):</strong>
-    <ul>
+    <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" disabled> Select and connect provider. Guided setup instructions when a CLI is not yet installed.</li>
       <li><input type="checkbox" disabled> Model picker (live available models where supported, plus curated defaults) and Usage view (tokens used by model and stage, plus live account quota where supported).</li>
       <li><input type="checkbox" disabled> Replace all Text LLM calls from API to local code.</li>
@@ -62,7 +62,7 @@ breadcrumbs:
     </ul>
   </li>
   <li><input type="checkbox" disabled> <strong>Team &gt; Settings:</strong>
-    <ul>
+    <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" disabled> BYOK (Bring Your Own Key) configuration and transparent rate estimates.</li>
     </ul>
   </li>
