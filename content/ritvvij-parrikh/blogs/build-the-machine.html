@@ -1,7 +1,7 @@
 ---
 title: "Build the machine that builds the machine that builds the..."
 date: 2026-12-21
-lastmod: 2026-12-24
+lastmod: 2026-12-21
 collapsible: false
 doc_id: "blog-post"
 schema_type: "BlogPosting"
@@ -43,11 +43,3 @@ faqs:
 <p>Two rules keep a six-layer stack honest. First, Layer 2 must stay a <strong>human-operated instrument</strong>, never a zero-human factory: automate the laborious prep that takes days, and leave creative pacing, thesis, and final cleanup to real editors and hosts. Second, watch for top-heavy engineering: let real Layer 1 outputs and live Layer 2 teams pull every deeper path and block into existence, or you will polish abstractions ahead of demand.</p>
 
 <p>That is the bet behind <a href="/projects/vasu/">Vasu</a>: four shared Left-Brain layers at the base, private Right-Brain taste on top, and a human editor finishing the product.</p>
-
-<h2>Speed Up The Machine</h2>
-<p>A six-layer machine only compounds if its inner loop stays fast. On December 24, 2026, we compressed the TDD, pre-push, and CI feedback loop across the workspace:</p>
-<ul>
-  <li><strong>VideoEditorOnRust (99.1% TDD wall-clock compression):</strong> Cut the full 1,910-test workspace run from 62m 15s down to 35.43s under <code>cargo test</code> (and 20.71s under <code>cargo nextest</code>) by clearing 1.4M stale artifacts in <code>target/debug/deps</code>, enabling <code>opt-level = 3</code> for hot DSP and media crates in <code>[profile.dev]</code>, adding <code>.config/nextest.toml</code>, adding a pre-push bloat guard, and enabling <code>Swatinem/rust-cache@v2</code> in CI. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/136565aec634ae3f6b9601d9b52af9734d44a4fb" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@136565ae" style="color: inherit;">136565ae</a>, <a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/4c598f1e9d6cebd099a2dcbe57bff965f17ed89b" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@4c598f1e" style="color: inherit;">4c598f1e</a>)</span></li>
-  <li><strong>ProducerOnRust (66.6% TDD wall-clock compression):</strong> Cut workspace tests from 48.27s down to 16.11s by clearing 150k stale debug artifacts and optimizing <code>sha2</code>, <code>hound</code>, and <code>regex</code> in <code>[profile.dev]</code>. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/ProducerOnRust/commit/86d858b4896e76509e3a299ad2ec6a4d8cba7f1c" target="_blank" rel="noopener" data-repo="ProducerOnRust" title="ProducerOnRust@86d858b4" style="color: inherit;">86d858b4</a>)</span></li>
-  <li><strong>RustOnRails, LaunchpadOnRust, and vasu CI &amp; Pre-Push Guards:</strong> Added <code>Swatinem/rust-cache@v2</code> to GitHub Actions workflows and a fast (&lt;50ms) <code>target/debug/deps</code> bloat check to <code>.githooks/pre-push</code> so stale APFS artifact buildup never silently slows down TDD again. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/RustOnRails/commit/53a308af204cb918829ffa5cc9a8d156b0153086" target="_blank" rel="noopener" data-repo="RustOnRails" title="RustOnRails@53a308af" style="color: inherit;">53a308af</a>, <a href="https://github.com/TheHumaneClub/LaunchpadOnRust/commit/19ffb5944f1244544d215b171abe3827786dd88c" target="_blank" rel="noopener" data-repo="LaunchpadOnRust" title="LaunchpadOnRust@19ffb594" style="color: inherit;">19ffb594</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/5797018adbc4d85e74219dae0dc26dbdd3b40b2e" target="_blank" rel="noopener" data-repo="vasu" title="vasu@5797018a" style="color: inherit;">5797018a</a>)</span></li>
-</ul>
