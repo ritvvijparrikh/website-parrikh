@@ -3053,7 +3053,9 @@ body.is-home .blog-title-h1 {
 }
 
 .backlinks {
-  margin-top: 2.25rem;
+  max-width: var(--prose-width);
+  margin: 2.25rem auto 0;
+  box-sizing: border-box;
 }
 
 .backlinks-box {
