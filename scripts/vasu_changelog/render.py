@@ -25,6 +25,33 @@ DEFAULT_CALENDAR_JSON_PATH = WEBSITE_ROOT / "data/vasu-changelog.json"
 DEFAULT_JSON_FEED_PATH = WEBSITE_ROOT / "static/projects/vasu/changelog/changelog.json"
 
 FORBIDDEN_EM_DASHES = ("\u2014", "&mdash;", "&#8212;", "&#x2014;")
+ANTI_RE_ENFORCE_SINCE = date(2026, 12, 24)
+FORBIDDEN_LEAK_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    (
+        "repository name",
+        re.compile(
+            r"\b(VideoEditorOnRust|ProducerOnRust|AnchorOnRust|RustOnRails|"
+            r"LaunchpadOnRust|MotionGraphicsOnJS|website-parrikh|cerebro)\b",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "language or build toolchain",
+        re.compile(
+            r"\b(Rust|Cargo|nextest|Python|SwiftUI|Swift|TypeScript|JavaScript|"
+            r"Node\.js|UniFFI|rust-cache|cargo-lock)\b|\[profile\.dev\]|target/debug",
+            re.IGNORECASE,
+        ),
+    ),
+    (
+        "specific AI/model vendor name",
+        re.compile(
+            r"\b(Gemini|Claude|GPT-?\d[\w.-]*|Whisper|Fish\s*Audio|ElevenLabs|"
+            r"HeyGen|s3-pro|Opus|Sonnet|Haiku|Codex|DeepSeek|Llama|Qwen)\b",
+            re.IGNORECASE,
+        ),
+    ),
+)
 MAX_COMBINED_CHARS = 280
 MAX_WINDOW_DAYS = 7
 SINCE_DATE = date(2026, 11, 5)
@@ -64,6 +91,15 @@ def all_release_commits(rel: dict[str, Any]) -> list[dict[str, Any]]:
     return list(rel.get("commits", []))
 
 
+def check_forbidden_leaks(text: str) -> list[str]:
+    hits: list[str] = []
+    for label, pattern in FORBIDDEN_LEAK_PATTERNS:
+        m = pattern.search(text)
+        if m:
+            hits.append(f"{label} ({m.group(0)!r})")
+    return hits
+
+
 def validate_state(state: dict[str, Any]) -> list[str]:
     errors: list[str] = []
     releases = state.get("releases", [])
@@ -93,9 +129,11 @@ def validate_state(state: dict[str, Any]) -> list[str]:
             if bad in title or bad in desc:
                 errors.append(f"{rid}: contains forbidden em-dash ({bad})")
 
+        enforce_anti_re = False
         try:
             s = parse_iso_date(rel["start_date"])
             e = parse_iso_date(rel["end_date"])
+            enforce_anti_re = s >= ANTI_RE_ENFORCE_SINCE
             if e < s:
                 errors.append(f"{rid}: end_date ({e}) < start_date ({s})")
             elif (e - s).days > MAX_WINDOW_DAYS:
@@ -104,6 +142,10 @@ def validate_state(state: dict[str, Any]) -> list[str]:
                 )
         except Exception as exc:
             errors.append(f"{rid}: invalid start_date/end_date ({exc})")
+
+        if enforce_anti_re:
+            for hit in check_forbidden_leaks(f"{title} {desc}"):
+                errors.append(f"{rid}: leaks {hit} in title/description")
 
         items = rel.get("items")
         if items is not None:
@@ -123,6 +165,9 @@ def validate_state(state: dict[str, Any]) -> list[str]:
                             errors.append(
                                 f"{rid}.items[{i_idx}]: summary contains forbidden em-dash ({bad})"
                             )
+                    if enforce_anti_re:
+                        for hit in check_forbidden_leaks(summary):
+                            errors.append(f"{rid}.items[{i_idx}]: summary leaks {hit}")
                     item_commits = item.get("commits", [])
                     if not item_commits:
                         errors.append(f"{rid}.items[{i_idx}]: must contain at least one commit")

@@ -11,6 +11,11 @@ Turn raw new git commits harvested from the 9 Vasu-ecosystem repositories into c
    - Write for video editors, writers, creators, CEOs, and CTOs, plus AI agents evaluating Vasu's shipping momentum.
    - Lead with concrete capabilities, workflows, and measurable outcomes (for example: "48 broadcast-ready visual components", "EBU R128 loudness compliance", "Final Cut Pro and Premiere Pro export").
    - Never expose internal crate names, module/file paths, database schemas, prompt internals, or implementation blueprints (strictly follow `website-parrikh/constitution.md`).
+   - **Anti-Reverse-Engineering Redaction (Enforced by `render.py`):** In `title`, `description`, and `item.summary` prose, NEVER mention:
+     - **Repository names** (e.g., `VideoEditorOnRust`, `ProducerOnRust`, `AnchorOnRust`, `RustOnRails`, `LaunchpadOnRust`, `MotionGraphicsOnJS`, `cerebro`, `website-parrikh`). Use functional area names instead (e.g., "Core Media Engine", "Production Pipeline", "Desktop App").
+     - **Programming languages or build toolchains** (e.g., Rust, Cargo, `nextest`, Python, Swift, SwiftUI, TypeScript, JavaScript, UniFFI, `[profile.dev]`, `target/debug/deps`, crate/package names).
+     - **Specific AI, LLM, TTS, STT, or avatar model/vendor names** (e.g., Gemini, Claude, GPT, Whisper, Fish Audio, ElevenLabs, HeyGen, Codex, `s3-pro`, Sonnet, Opus). Refer to capabilities generically (e.g., "AI editorial review", "voice synthesis", "word-level alignment").
+     - **Keep GitHub commit links intact** in the `commits` array (`url`, `short_sha`, `sha`, `repo`) as usual.
    - **Zero em-dashes** (`—`, `&mdash;`, `&#8212;`, `&#x2014;`) anywhere in `title` or `description`.
 
 2. **Hard Copy Limits (Enforced by `render.py`):**
