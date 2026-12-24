@@ -271,7 +271,10 @@ def write_vasu_calendar_json(
         total_entries += 1
 
     latest_date_str = latest_date_obj.isoformat()
-    cur_mon = latest_date_obj - dt.timedelta(days=latest_date_obj.weekday())
+    today_obj = date.today()
+    today_str = today_obj.isoformat()
+    top_date_obj = max(latest_date_obj, today_obj)
+    cur_mon = top_date_obj - dt.timedelta(days=top_date_obj.weekday())
     end_mon = SINCE_DATE - dt.timedelta(days=SINCE_DATE.weekday())
 
     weeks_out: list[dict[str, Any]] = []
@@ -295,7 +298,7 @@ def write_vasu_calendar_json(
                     "iso": iso,
                     "dow": DOW_SHORT[offset],
                     "dom": cur.day,
-                    "is_latest": iso == latest_date_str,
+                    "is_latest": iso == today_str,
                     "is_quiet": len(day_items) == 0,
                     "items": day_items,
                 }
