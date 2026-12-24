@@ -3051,3 +3051,27 @@ body.is-home .blog-title-h1 {
   font-weight: 600;
   background: var(--surface-subtle);
 }
+
+.backlinks {
+  margin-top: 2.25rem;
+}
+
+.backlinks-box {
+  background: rgba(236, 241, 248, 0.55);
+  border-radius: var(--radius-media);
+  padding: 1.25rem 1.5rem;
+}
+
+.backlinks-box h3 {
+  margin-top: 0;
+  margin-bottom: 0.65rem;
+}
+
+.backlinks-box ul {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.backlinks-box li + li {
+  margin-top: 0.35rem;
+}

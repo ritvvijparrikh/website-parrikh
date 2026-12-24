@@ -17,6 +17,7 @@ faqs:
     a: "Avoid streaming when a data feed has only one downstream consumer, where an append-only database table handles spikes and history replay with far less operational overhead. Also avoid real-time ingestion when consumers only read hourly or monthly and micro-batching or scheduled batch achieves the same outcome at lower cost."
   - q: "Why does requesting both real-time speed and zero data loss dramatically increase streaming costs?"
     a: "Cost does not scale linearly across latency and reliability; it multiplies when you demand speed and certainty together. Achieving both requires at-least-once delivery, downstream idempotency, hourly reconciliation, dead-letter queues, continuous lag alerting, and strict data contracts."
+backlink_aliases: []
 ---
 <p class="doc-lead">Published July 5, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">

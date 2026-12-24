@@ -1,0 +1,69 @@
+{{- $current := . -}}
+{{- $targetRel := strings.TrimSuffix "/" $current.RelPermalink -}}
+{{- $targetAbs := strings.TrimSuffix "/" $current.Permalink -}}
+{{- if $targetRel -}}
+    {{- $terms := slice -}}
+    {{- if ge (len (strings.TrimSpace $current.Title)) 4 -}}
+      {{- $terms = $terms | append (strings.TrimSpace $current.Title) -}}
+    {{- end -}}
+    {{- with $current.Params.backlink_aliases -}}
+      {{- range . -}}
+        {{- $t := strings.TrimSpace . -}}
+        {{- if ge (len $t) 3 -}}
+          {{- $terms = $terms | append $t -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $backlinks := slice -}}
+    {{- range site.RegularPages -}}
+      {{- $p := . -}}
+      {{- if ne $p.RelPermalink $current.RelPermalink -}}
+        {{- $matched := false -}}
+
+        {{- /* 1. Linked mentions: scan hrefs inside article body (.Content) only */ -}}
+        {{- range (findRE `href=["'][^"']+["']` $p.Content) -}}
+          {{- if not $matched -}}
+            {{- $href := replaceRE `^href=["']|["']$` "" . -}}
+            {{- $href = replaceRE `[#?].*$` "" $href -}}
+            {{- $href = strings.TrimSuffix ".html" $href -}}
+            {{- $href = strings.TrimSuffix "/" $href -}}
+            {{- if or (eq $href $targetRel) (eq $href $targetAbs) -}}
+              {{- $matched = true -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+
+        {{- /* 2. Unlinked mentions: match title + backlink_aliases in body plain text (.Plain) */ -}}
+        {{- if and (not $matched) (not $current.Params.exclude_unlinked) -}}
+          {{- $plain := $p.Plain -}}
+          {{- range $terms -}}
+            {{- if not $matched -}}
+              {{- $escaped := replaceRE `([.+*?^$()\[\]{}|\\])` `\$1` . -}}
+              {{- $pattern := printf `(?i)\b%s\b` $escaped -}}
+              {{- if gt (len (findRE $pattern $plain 1)) 0 -}}
+                {{- $matched = true -}}
+              {{- end -}}
+            {{- end -}}
+          {{- end -}}
+        {{- end -}}
+
+        {{- if $matched -}}
+          {{- $backlinks = $backlinks | append $p -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- if gt (len $backlinks) 0 -}}
+<aside class="backlinks" aria-label="Links to this page">
+  <div class="backlinks-box">
+    <h3>Links to this page</h3>
+    <ul>
+      {{- range $backlinks }}
+      <li><a href="{{ .RelPermalink }}">{{ .Params.heading | default .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+</aside>
+    {{- end -}}
+{{- end -}}

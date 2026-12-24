@@ -27,5 +27,6 @@
   <section class="doc-section" id="{{ .Params.doc_id | default "doc-content" }}">
     {{ .Content }}
   </section>
+  {{- partial "backlinks.html" . }}
 </article>
 {{ end }}
