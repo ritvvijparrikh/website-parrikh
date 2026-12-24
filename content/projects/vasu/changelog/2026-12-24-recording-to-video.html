@@ -19,25 +19,31 @@ breadcrumbs:
 <p style="color:gray">December 24, 2026 (Work in Progress)</p>
 <p>Release checklist for taking a raw recording all the way to a finished, publish-ready video with explicit, cost-aware stages.</p>
 
-<h2>1. Staged-Gate Pipeline (Zero Auto-Burn)</h2>
+<h2>1. Staged-Gate Pipeline (Parallel &amp; Zero Auto-Burn)</h2>
 <ul>
-  <li><input type="checkbox" disabled> Stop auto-running paid stages on video open; run local prep only by default.</li>
-  <li><input type="checkbox" disabled> <strong>Gate 0 (Local Prep):</strong> Automatic local ingest, audio extraction, waveform peaks, audio hygiene checks, and vocal prosody analysis.</li>
-  <li><input type="checkbox" disabled> <strong>Gate 1 (Transcribe):</strong> Explicit Transcribe gate with upfront cost and time estimates; heard transcript stays immutable once saved.</li>
-  <li><input type="checkbox" disabled> <strong>Gate 2 (Read &amp; Edit AI):</strong> Explicit Suggest Edits gate for cuts, retakes, bleeps, spelling, and chapters; never auto-reruns after user edits.</li>
-  <li><input type="checkbox" disabled> <strong>Gate 3 (Cutaways Plan &amp; Local Render):</strong>
+  <li><input type="checkbox" checked disabled> <strong>Stage 1 (Local Prep, Auto on Upload, Free):</strong> Runs independently and is never blocked by cloud errors.
     <ul>
-      <li><input type="checkbox" disabled> Run cutaway planning only on the kept, post-cut transcript.</li>
-      <li><input type="checkbox" disabled> Automatically render approved cutaway cards locally with per-beat caching so editing one card re-renders only that beat.</li>
+      <li><input type="checkbox" checked disabled> <strong>Wave A (Parallel at upload):</strong> Local ingest, audio extraction, and hardware playback proxy generation start immediately in parallel.</li>
+      <li><input type="checkbox" checked disabled> <strong>Wave B (Parallel after audio extract):</strong> Waveform peaks, vocal prosody analysis, and stem separation feeding audio hygiene checks fan out in parallel.</li>
     </ul>
   </li>
-  <li><input type="checkbox" disabled> <strong>Gate 4 (Package &amp; Distribute):</strong> Independent micro-gates for overlays, bumpers, cold-open trailer, music/SFX, and shorts so running one never touches earlier gates.</li>
-  <li><input type="checkbox" disabled> <strong>Gate 5 (Export &amp; QA):</strong> Local export, broadcast quality checks, and fast audio-only remuxing without re-rendering video.</li>
-  <li><input type="checkbox" disabled> <strong>Stage Rail &amp; Out-of-Date Handling:</strong>
+  <li><input type="checkbox" checked disabled> <strong>Stage 2 (Transcribe, Auto Once Ever):</strong> Starts automatically in parallel with Local Prep Wave B as soon as audio is extracted, producing a speaker-labeled transcript so Read &amp; Edit opens straight into an editable view. Once saved, the heard transcript is immutable and never re-transcribed automatically; if it fails, it stops and waits for a manual Retry (no silent retry loops on reopen).</li>
+  <li><input type="checkbox" checked disabled> <strong>Stage 3 (Suggest Edits, Explicit Button):</strong> AI editorial review runs cuts/retakes, bleeps/spelling, and chapters in parallel only when the user clicks <strong>Suggest Edits</strong> (with upfront cost and time estimates). Never auto-reruns on upload, after user edits, or on reopen; stops cleanly with a manual Retry button on failure.</li>
+  <li><input type="checkbox" disabled> <strong>Stage 4 (Cutaways Plan &amp; Parallel Local Render):</strong>
     <ul>
-      <li><input type="checkbox" disabled> Show per-stage status (Not run, Running, Ready, Out of date, Failed).</li>
-      <li><input type="checkbox" disabled> Deterministically retarget cutaway and overlay timestamps on small edits without spending API tokens.</li>
-      <li><input type="checkbox" disabled> Mark stages Out of date only when underlying content meaningfully changes, and require an explicit Refresh click.</li>
+      <li><input type="checkbox" disabled> Run cutaway planning only on the kept, post-cut transcript.</li>
+      <li><input type="checkbox" disabled> Render approved cutaway beats in parallel locally with per-beat caching so editing one card re-renders only that beat.</li>
+    </ul>
+  </li>
+  <li><input type="checkbox" disabled> <strong>Stage 5 (Package &amp; Distribute):</strong> Independent micro-gates (overlays, bumpers, cold-open trailer, music/SFX, and shorts) that can run in parallel and never touch earlier stages.</li>
+  <li><input type="checkbox" disabled> <strong>Stage 6 (Export &amp; Automated QA):</strong> Parallel video and audio/stem rendering, fast audio-only remuxing when video is unchanged, and parallel post-render QA checks.</li>
+  <li><input type="checkbox" disabled> <strong>Stage Rail, Failure &amp; Out-of-Date Handling:</strong>
+    <ul>
+      <li><input type="checkbox" disabled> Stages 1 to 3 track 4 states (Not run, Running, Ready, Failed) and are never marked Out of date.</li>
+      <li><input type="checkbox" disabled> Downstream Stages 4 to 6 track 5 states (Not run, Running, Ready, Out of date, Failed).</li>
+      <li><input type="checkbox" disabled> Small timing edits deterministically retarget cutaway and overlay timestamps locally without spending API tokens.</li>
+      <li><input type="checkbox" disabled> Mark downstream stages Out of date only when underlying kept content meaningfully changes, requiring an explicit Refresh click.</li>
+      <li><input type="checkbox" disabled> Failed stages stop immediately and wait for an explicit Retry click.</li>
     </ul>
   </li>
 </ul>
@@ -45,9 +51,18 @@ breadcrumbs:
 <h2>2. Team &amp; Project Settings</h2>
 <ul>
   <li><input type="checkbox" disabled> Team functionality and workspace controls.</li>
+  <li><input type="checkbox" disabled> <strong>Shift from LLM API to existing subscription (Antigravity, Claude Code, or Codex):</strong>
+    <ul>
+      <li><input type="checkbox" disabled> Select and connect provider. Guided setup instructions when a CLI is not yet installed.</li>
+      <li><input type="checkbox" disabled> Model picker (live available models where supported, plus curated defaults) and Usage view (tokens used by model and stage, plus live account quota where supported).</li>
+      <li><input type="checkbox" disabled> Replace all Text LLM calls from API to local code.</li>
+      <li><input type="checkbox" disabled> Team &gt; Settings holds the default provider, model, and thinking level.</li>
+      <li><input type="checkbox" disabled> On the "Start a new video" page, add a compact dropdown to select model and thinking level for that specific video.</li>
+      <li><input type="checkbox" disabled> In the black bottom bar, show usage of the local LLM model.</li>
+    </ul>
+  </li>
   <li><input type="checkbox" disabled> <strong>Team &gt; Settings:</strong>
     <ul>
-      <li><input type="checkbox" disabled> "When adding a video" automation preference (Stop after local prep, Auto-transcribe, or Auto-run through Suggest Edits).</li>
       <li><input type="checkbox" disabled> BYOK (Bring Your Own Key) configuration and transparent rate estimates.</li>
     </ul>
   </li>
