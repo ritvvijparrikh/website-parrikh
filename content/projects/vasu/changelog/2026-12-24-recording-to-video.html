@@ -51,7 +51,6 @@ backlink_aliases: []
 
 <h2>2. Team &amp; Project Settings</h2>
 <ul>
-  <li><input type="checkbox" disabled> Team functionality and workspace controls.</li>
   <li><input type="checkbox" checked disabled> <strong>Shift from LLM API to existing subscription (Antigravity, Claude Code, or Codex):</strong>
     <ul style="margin-top: 0; margin-bottom: 0;">
       <li><input type="checkbox" checked disabled> Select and connect provider. Guided setup instructions when a CLI is not yet installed. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/1dc9be7da92733c7dbb52b3d197d0bd53fce9394" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@1dc9be7d" style="color: inherit;">1dc9be7d</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/4f19756732beee6fb773a74f26b49f865f710aff" target="_blank" rel="noopener" data-repo="vasu" title="vasu@4f197567" style="color: inherit;">4f197567</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/1c3ba3e8d3eb3bc581b236892222ceaec18f34cc" target="_blank" rel="noopener" data-repo="vasu" title="vasu@1c3ba3e8" style="color: inherit;">1c3ba3e8</a>, <a href="https://github.com/TheHumaneClub/LaunchpadOnRust/commit/947fc1c44bc71097f8c0ca8c3b457d849fbd6bf4" target="_blank" rel="noopener" data-repo="LaunchpadOnRust" title="LaunchpadOnRust@947fc1c4" style="color: inherit;">947fc1c4</a>, <a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/d0bd2b7b7bdcc797f0450b8e42d29a20dee4da7a" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@d0bd2b7b" style="color: inherit;">d0bd2b7b</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/67a3a270bf6038a53e976d293505d406e79b6a33" target="_blank" rel="noopener" data-repo="vasu" title="vasu@67a3a270" style="color: inherit;">67a3a270</a>, <a href="https://github.com/TheHumaneClub/VideoEditorOnRust/commit/24cc54ef2453852d210988c044e122e7423a2192" target="_blank" rel="noopener" data-repo="VideoEditorOnRust" title="VideoEditorOnRust@24cc54ef" style="color: inherit;">24cc54ef</a>, <a href="https://github.com/TheHumaneClub/vasu/commit/2b0b3782a86467f52de87787d49702de64eda282" target="_blank" rel="noopener" data-repo="vasu" title="vasu@2b0b3782" style="color: inherit;">2b0b3782</a>)</span></li>
@@ -77,6 +76,7 @@ backlink_aliases: []
   <li><input type="checkbox" disabled> AI Copy Edit and Editorial Decisions (cuts, retakes, bleeps, spelling).</li>
   <li><input type="checkbox" disabled> Chapters creation and editing.</li>
   <li><input type="checkbox" disabled> Reorder sections by moving blocks up and down.</li>
+  <li><input type="checkbox" checked disabled> Keep Read &amp; Edit focused on story and cuts: remove automatic adding of Intro, Outro, Brand Logo, Show Logo, Disclaimer, Lower Thirds, and Trailer, and remove Add to Trailer and Add B-roll from the text-selection menu. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/vasu/commit/16e9c0bc4530d337606d52d677470fff03a494bd" target="_blank" rel="noopener" data-repo="vasu" title="vasu@16e9c0bc" style="color: inherit;">16e9c0bc</a>)</span></li>
 </ul>
 
 <h2>4. Listen &amp; Edit</h2>
@@ -87,26 +87,21 @@ backlink_aliases: []
 
 <h2>5. Cutaways &amp; Motion Graphics</h2>
 <ul>
+  <li><input type="checkbox" checked disabled> Reuse the Read &amp; Edit layout (pinned player, Trailer section, and read-only transcript with no cutting) with a text-selection menu offering only Add to Trailer, Add B-roll, and Play. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/vasu/commit/ddd7e1097058c49f775d6d9c026b353c2297895e" target="_blank" rel="noopener" data-repo="vasu" title="vasu@ddd7e109" style="color: inherit;">ddd7e109</a>)</span></li>
   <li><input type="checkbox" disabled> Dump evidence and mark B-roll moments.</li>
-  <li><input type="checkbox" disabled> Pre-roll and end-roll bumpers.</li>
   <li><input type="checkbox" disabled> Score which moments should stay on the speaker's face (intro, outro, chapter turns, emotional stakes) versus where a cutaway should cover the speaker.</li>
   <li><input type="checkbox" disabled> Motion graphics B-roll generation and teardown visual integration.</li>
   <li><input type="checkbox" disabled> Scene, shot, beat, and jump-cut detection for shot-aware logo swaps and aligning cutaways to natural camera cuts.</li>
 </ul>
 
-<h2>6. Package</h2>
+<h2>6. Preview &amp; Export (3-Step Workflow)</h2>
 <ul>
-  <li><input type="checkbox" disabled> Cold-Open Trailer.</li>
-  <li><input type="checkbox" disabled> Overlays: Captions, top-corner logo, and show logo.</li>
-  <li><input type="checkbox" disabled> Sound Design and Music.</li>
-</ul>
-
-<h2>7. Distribute</h2>
-<ul>
+  <li><input type="checkbox" checked disabled> Simplify the workflow bar to 3 steps (Read &amp; Edit, Cutaways, Preview &amp; Export) by removing the separate Overlays and Package steps and renaming Distribute to Preview &amp; Export. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/vasu/commit/c38ee91edecc0e0e88635a1a0ba469e4ea0a601c" target="_blank" rel="noopener" data-repo="vasu" title="vasu@c38ee91e" style="color: inherit;">c38ee91e</a>)</span></li>
+  <li><input type="checkbox" checked disabled> Live WYSIWYG preview with checkboxes for Disclaimer, Brand Logo, Show Logo, Intro, Outro, Sound Effects, Lower Thirds, and Captions above the Export tabs. <span style="font-size: 10px; color: gray;">(<a href="https://github.com/TheHumaneClub/vasu/commit/fab1c0162ef87a779d78e7f776fb31b0921e4b0b" target="_blank" rel="noopener" data-repo="vasu" title="vasu@fab1c016" style="color: inherit;">fab1c016</a>)</span></li>
   <li><input type="checkbox" disabled> Shorts creation and vertical export.</li>
 </ul>
 
-<h2>8. Export &amp; Automated QA</h2>
+<h2>7. Export &amp; Automated QA</h2>
 <ul>
   <li><input type="checkbox" disabled> Broadcast QC and jump-cut seam checks (flag flash cuts, black frames, exposure clipping, and jarring jump cuts with cutaway suggestions).</li>
   <li><input type="checkbox" disabled> Optical camera audit (flag frozen frames, clipped backgrounds, luma clashes, and out-of-focus shots).</li>
