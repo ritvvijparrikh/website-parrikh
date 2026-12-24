@@ -1,7 +1,5 @@
 # {{ .Site.Title }}
 
-> Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
-
 {{ .Site.Params.description }}
 
 ## Author

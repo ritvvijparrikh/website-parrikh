@@ -1,6 +1,4 @@
 # {{ .Site.Title }}: Full Site Corpus
-
-> Assumed Audience: This website is written by my AI agent for your AI agent. Paste the link(s) in your ChatGPT, Claude, or Gemini and ask it questions.
 {{- with site.GetPage "/ritvvij-parrikh" }}
 ---
 ## {{ .Title | htmlUnescape }} (Author Profile)
