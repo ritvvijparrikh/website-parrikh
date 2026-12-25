@@ -71,7 +71,7 @@ backlink_aliases: []
 <h3 id="deterministic-validation-qa">1.3 Pre-Export Verification &amp; Broadcast QC</h3>
 <ul>
   <li><strong>Source &amp; Script Hygiene Before Recording:</strong> Deduplicates syndicated rewrites back to primary reporting, verifies factual provenance against real fetched sources without guessing past paywalls, catches runtime drift, awkward written phrasing, and leaked narration cues before a single minute is recorded, supports fast single-line vocal pick-up fixes that preserve downstream sync, and enforces strict likeness consent rules (blocking unlicensed or generic stock faces on flagship shows) alongside automated visual checks on host camera takes.</li>
-  <li><strong>Pre-Render Visual &amp; Thumbnail Checks:</strong> Catches broken layouts, text collisions, unreadable contrast, mobile safe-zone issues, and thumbnail legibility problems before full video rendering begins, alongside visual review sheets for fast human sign-off.</li>
+  <li><strong>Pre-Render &amp; Post-Export Visual QA:</strong> Catches broken layouts, text collisions, unreadable contrast, mobile safe-zone issues, and thumbnail legibility problems before rendering begins, then automatically inspects real rendered frames across every exported MP4 to catch black frames, frozen shots, clipped highlights, blur, and jarring jump cuts before publishing.</li>
   <li><strong>Automated Post-Render Broadcast QC &amp; Day-1 Archives:</strong> Confirms loudness compliance, clean dialogue separation, pacing integrity, and stream health on finished exports, tracks episode-level time and spend behind hard spending ceilings, and preserves a complete local Day-1 archive of untouched originals, sources, visual review sheets, and editable timelines.</li>
 </ul>
 
@@ -170,7 +170,7 @@ backlink_aliases: []
 
 <h4 id="gen-video-editor-agent">3.2.4 Video Editor Agent</h4>
 <ul>
-  <li><strong>Trailer &amp; Vertical Short Proposals:</strong> Suggests compelling 20 to 45 second cold-open trailers and standalone vertical Shorts from long recordings for human editors to trim, reorder, or reject directly in <a href="/projects/vasu/features/#read-n-cut">Read &amp; Cut</a>.</li>
+  <li><strong>Trailer &amp; Vertical Short Proposals:</strong> Suggests compelling 20 to 45 second cold-open trailers and standalone vertical Shorts from landscape recordings for human editors to trim, reorder, or reject in the dedicated <strong>&rarr; Shorts</strong> tab (Command-4) without cluttering the main Export flow.</li>
 </ul>
 
 <h3 id="generative-how-slop-happens">3.3 How AI Slop Happens (Misusing the Generative Bucket)</h3>
