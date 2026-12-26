@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-26",
   "years": [
     2026,
     2025,
@@ -10,7 +10,7 @@
   ],
   "cadence": {
     "span_start": "2021-09-03",
-    "span_end": "2026-12-24",
+    "span_end": "2026-12-26",
     "total_entries": 112,
     "active_days": 103,
     "active_weeks": 63,
@@ -32,8 +32,8 @@
     "rolling": {
       "last_7d": {
         "window_days": 7,
-        "active_days": 6,
-        "entries": 8,
+        "active_days": 4,
+        "entries": 6,
         "projects_launched": []
       },
       "last_30d": {
@@ -59,7 +59,7 @@
       {
         "year": 2026,
         "first_date": "2026-01-01",
-        "last_date": "2026-12-24",
+        "last_date": "2026-12-26",
         "entries": 49,
         "active_days": 42,
         "active_weeks": 18,
@@ -129,7 +129,7 @@
         "essays": 5
       }
     ],
-    "summary_sentence": "Last shipped 2026-12-24. 112 public entries shipped across 103 active days and 63 weeks (2021 to 2026), including a 1-day current streak (16 of the last 30 days active, 20 updates across 0 launched projects, 0 daily builds, and 91 essays)."
+    "summary_sentence": "Last shipped 2026-12-26. 112 public entries shipped across 103 active days and 63 weeks (2021 to 2026), including a 1-day current streak (16 of the last 30 days active, 20 updates across 0 launched projects, 0 daily builds, and 91 essays)."
   },
   "weeks": [
     {
@@ -212,6 +212,28 @@
           "iso": "2026-12-24",
           "dow": "THU",
           "dom": 24,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": true,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2026-12-25",
+          "dow": "FRI",
+          "dom": 25,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": true,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2026-12-26",
+          "dow": "SAT",
+          "dom": 26,
           "is_latest": true,
           "is_quiet": false,
           "day_label": "",
@@ -223,32 +245,10 @@
               "cat": "milestone",
               "cat_label": "Code",
               "series": "Vasu Changelog",
-              "date": "2026-12-24",
+              "date": "2026-12-26",
               "circled": true
             }
           ],
-          "overflow_items": []
-        },
-        {
-          "iso": "2026-12-25",
-          "dow": "FRI",
-          "dom": 25,
-          "is_latest": false,
-          "is_quiet": true,
-          "day_label": "",
-          "committed_code": false,
-          "items": [],
-          "overflow_items": []
-        },
-        {
-          "iso": "2026-12-26",
-          "dow": "SAT",
-          "dom": 26,
-          "is_latest": false,
-          "is_quiet": true,
-          "day_label": "",
-          "committed_code": false,
-          "items": [],
           "overflow_items": []
         },
         {
@@ -27100,7 +27100,7 @@
   ],
   "entries": [
     {
-      "date": "2026-12-24",
+      "date": "2026-12-26",
       "year": 2026,
       "cat": "milestone",
       "cat_label": "Code",
