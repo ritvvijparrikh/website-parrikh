@@ -196,7 +196,7 @@ def render_commit_links(commits: list[dict[str, Any]]) -> str:
         links.append(
             f'<a href="{url}" target="_blank" rel="noopener" '
             f'data-repo="{repo}" title="{repo}@{short_sha}" '
-            f'style="color: inherit;">{short_sha}</a>'
+            f'class="changelog-commit-link">{short_sha}</a>'
         )
     return ", ".join(links)
 
@@ -212,7 +212,7 @@ def write_release_blog_posts(blogs_dir: Path, releases: list[dict[str, Any]]) ->
         date_range = fmt_date_range(rel["start_date"], rel["end_date"])
 
         body_lines = [
-            f'<p style="color:gray">{date_range}</p>',
+            f'<p class="changelog-date-range">{date_range}</p>',
             f"<p>{html.escape(desc)}</p>",
         ]
         if rel.get("items"):
@@ -221,13 +221,13 @@ def write_release_blog_posts(blogs_dir: Path, releases: list[dict[str, Any]]) ->
                 summary = html.escape(item["summary"].strip())
                 clinks = render_commit_links(item.get("commits", []))
                 body_lines.append(
-                    f'  <li>{summary} <span style="font-size: 10px; color: gray;">({clinks})</span></li>'
+                    f'  <li>{summary} <span class="changelog-commit-list">({clinks})</span></li>'
                 )
             body_lines.append("</ul>")
         else:
             clinks = render_commit_links(rel.get("commits", []))
             body_lines.append(
-                f'<p class="changelog-commits" style="font-size: 10px; color: gray;">{clinks}</p>'
+                f'<p class="changelog-commits">{clinks}</p>'
             )
 
         post_html = (

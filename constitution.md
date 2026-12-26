@@ -3,8 +3,9 @@
 Rules that every page and data entry under `projects/` MUST follow.
 
 ## 1. Visual System & Typography
-- Use `./../style/style.css` (spacing scale, grey ramp, hairlines, and `--reading-width: 960px`).
-- Use **Newsreader** (optical-sized editorial serif) for editorial headings (`H1`–`H5`, pull-quotes) and **Inter** as the primary body, kicker (`H6`), and UI font (both loaded via Google Fonts).
+- Standardize on the Vasu Design Language System: load `/style/vasu-tokens.css` (generated from Vasu's contrast-verified token source) before `/style/style.css` (4px spacing scale, warm paper `#F0ECE4` light ground / Tokyo Night `#1A1B26` dark ground, `#FFFEFB` / `#24283B` raised panels, Vasu Red `#C03018` / `#F7768E` brand accent, and `--reading-width: 960px`).
+- Use **Newsreader** (optical-sized editorial serif) for headings (`H1`–`H5`, pull-quotes) and **Inter** as the primary body, kicker (`H6`), and UI font, with system monospace (`ui-monospace`, `SF Mono`) for code and commit hashes.
+- **No Hardcoded or Inline CSS in Pages:** Never place `<style>` blocks or inline `style="..."` attributes inside `content/` pages, `layouts/` templates, or page-generator scripts (except strictly data-driven numeric chart/bar dimensions like `width: 82%`). All visual rules MUST live in `static/style/` stylesheets and reference Vasu CSS tokens (`var(--*)`) instead of hardcoded hex colors.
 - Cap all inline images proportionally in both width and height (`max-width: min(100%, var(--photo-max))` and `max-height: var(--photo-max)`).
 
 ## 2. Collapsible Document Structure
