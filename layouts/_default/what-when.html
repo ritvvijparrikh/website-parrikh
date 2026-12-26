@@ -63,7 +63,7 @@
       </div>
     </div>
 
-    <div class="ww-hey-stack">
+    <div class="ww-hey-stack"{{ if $isCurrentYear }} data-live-calendar="true"{{ end }}>
       {{- range $week := $yearWeeks }}
       <div class="ww-hey-week-wrap">
         <article class="ww-hey-week{{ if $week.is_current }} is-current-week{{ end }}" id="w-{{ $week.id }}" aria-label="Week {{ $week.label }}">
@@ -156,4 +156,7 @@
     </nav>
   </section>
 </article>
+{{- if $isCurrentYear }}
+<script src="/scripts/changelog-calendar-today.js" defer></script>
+{{- end }}
 {{ end }}
