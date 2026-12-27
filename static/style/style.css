@@ -4968,3 +4968,8 @@ body.is-home .blog-title-h1 {
 .cw-roster-table a:hover {
   text-decoration: underline;
 }
+
+a.cw-story-cta, a.cw-story-cta:visited, a.cw-story-cta:hover {
+  color: var(--paper);
+  text-decoration: none;
+}

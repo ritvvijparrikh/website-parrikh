@@ -1,0 +1,82 @@
+{
+  "since": "2026-12-27",
+  "since_human": "December 27, 2026",
+  "latest_date": "2026-12-27",
+  "total_entries": 1,
+  "weeks": [
+    {
+      "id": "2026-W52",
+      "label": "Dec 21 to 27, 2026",
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "is_current": true,
+      "month_vert": "Dec 2026",
+      "entry_count": 1,
+      "columns": [
+        {
+          "iso": "2026-12-21",
+          "dow": "MON",
+          "dom": 21,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-22",
+          "dow": "TUE",
+          "dom": 22,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-23",
+          "dow": "WED",
+          "dom": 23,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-24",
+          "dow": "THU",
+          "dom": 24,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-25",
+          "dow": "FRI",
+          "dom": 25,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-26",
+          "dow": "SAT",
+          "dom": 26,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-27",
+          "dow": "SUN",
+          "dom": 27,
+          "is_latest": true,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-27",
+              "cat": "milestone",
+              "title": "Chanakya World Building",
+              "url": "/projects/chanakya/changelog/2026-12-27-world-building/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

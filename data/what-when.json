@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2026-12-27",
   "years": [
     2026,
     2025,
@@ -10,20 +10,20 @@
   ],
   "cadence": {
     "span_start": "2021-09-03",
-    "span_end": "2026-12-26",
-    "total_entries": 112,
-    "active_days": 103,
+    "span_end": "2026-12-27",
+    "total_entries": 113,
+    "active_days": 104,
     "active_weeks": 63,
     "active_months": 28,
     "years_active": 6,
     "categories": {
       "projects": 0,
-      "milestones": 21,
+      "milestones": 22,
       "builds": 0,
       "essays": 91
     },
     "streaks": {
-      "current_daily": 1,
+      "current_daily": 2,
       "longest_daily": 6,
       "longest_daily_start": "2026-12-17",
       "longest_daily_end": "2026-12-22",
@@ -33,13 +33,13 @@
       "last_7d": {
         "window_days": 7,
         "active_days": 4,
-        "entries": 6,
+        "entries": 5,
         "projects_launched": []
       },
       "last_30d": {
         "window_days": 30,
-        "active_days": 16,
-        "entries": 20,
+        "active_days": 17,
+        "entries": 21,
         "projects_launched": []
       },
       "last_45d": {
@@ -50,8 +50,8 @@
       },
       "last_90d": {
         "window_days": 90,
-        "active_days": 22,
-        "entries": 26,
+        "active_days": 23,
+        "entries": 27,
         "projects_launched": []
       }
     },
@@ -59,12 +59,12 @@
       {
         "year": 2026,
         "first_date": "2026-01-01",
-        "last_date": "2026-12-26",
-        "entries": 49,
-        "active_days": 42,
+        "last_date": "2026-12-27",
+        "entries": 50,
+        "active_days": 43,
         "active_weeks": 18,
         "projects": 0,
-        "milestones": 21,
+        "milestones": 22,
         "builds": 0,
         "essays": 28
       },
@@ -129,7 +129,7 @@
         "essays": 5
       }
     ],
-    "summary_sentence": "Last shipped 2026-12-26. 112 public entries shipped across 103 active days and 63 weeks (2021 to 2026), including a 1-day current streak (16 of the last 30 days active, 20 updates across 0 launched projects, 0 daily builds, and 91 essays)."
+    "summary_sentence": "Last shipped 2026-12-27. 113 public entries shipped across 104 active days and 63 weeks (2021 to 2026), including a 2-day current streak (17 of the last 30 days active, 21 updates across 0 launched projects, 0 daily builds, and 91 essays)."
   },
   "weeks": [
     {
@@ -141,10 +141,10 @@
       "is_first_of_year": true,
       "is_current": true,
       "month_vert": "Dec 2026",
-      "active_days": 3,
-      "entry_count": 4,
-      "headline": "Recording to Video",
-      "summary": "4 updates shipped this week.",
+      "active_days": 4,
+      "entry_count": 5,
+      "headline": "Chanakya World Building",
+      "summary": "5 updates shipped this week.",
       "columns": [
         {
           "iso": "2026-12-21",
@@ -234,7 +234,7 @@
           "iso": "2026-12-26",
           "dow": "SAT",
           "dom": 26,
-          "is_latest": true,
+          "is_latest": false,
           "is_quiet": false,
           "day_label": "",
           "committed_code": true,
@@ -246,7 +246,7 @@
               "cat_label": "Code",
               "series": "Vasu Changelog",
               "date": "2026-12-26",
-              "circled": true
+              "circled": false
             }
           ],
           "overflow_items": []
@@ -255,11 +255,21 @@
           "iso": "2026-12-27",
           "dow": "SUN",
           "dom": 27,
-          "is_latest": false,
-          "is_quiet": true,
+          "is_latest": true,
+          "is_quiet": false,
           "day_label": "",
-          "committed_code": false,
-          "items": [],
+          "committed_code": true,
+          "items": [
+            {
+              "title": "Chanakya World Building",
+              "url": "/projects/chanakya/changelog/2026-12-27-world-building/",
+              "cat": "milestone",
+              "cat_label": "Code",
+              "series": "Chanakya Changelog",
+              "date": "2026-12-27",
+              "circled": true
+            }
+          ],
           "overflow_items": []
         }
       ]
@@ -27099,6 +27109,15 @@
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-27",
+      "year": 2026,
+      "cat": "milestone",
+      "cat_label": "Code",
+      "series": "Chanakya Changelog",
+      "title": "Chanakya World Building",
+      "url": "/projects/chanakya/changelog/2026-12-27-world-building/"
+    },
     {
       "date": "2026-12-26",
       "year": 2026,
