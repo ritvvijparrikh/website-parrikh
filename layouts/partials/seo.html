@@ -14,7 +14,7 @@
 {{- $desc := .Description | default .Site.Params.description -}}
 {{- $canonical := .Params.canonical_url | default .Permalink -}}
 {{- $ogType := "website" -}}
-{{- if eq .Params.schema_type "BlogPosting" }}{{ $ogType = "article" }}{{ end -}}
+{{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") .Params.schema_type }}{{ $ogType = "article" }}{{ end -}}
 {{- if eq .Params.schema_type "ProfilePage" }}{{ $ogType = "profile" }}{{ end -}}
 <title>{{ $title }}</title>
 <meta name="description" content="{{ $desc }}">
@@ -119,7 +119,7 @@
 <!-- AEO / GEO: JSON-LD Entity Graph -->
 {{- $personId := printf "%s#person" .Site.BaseURL -}}
 {{- $websiteId := printf "%s#website" .Site.BaseURL -}}
-{{- $speakable := dict "@type" "SpeakableSpecification" "cssSelector" (slice "h1" ".doc-title-h1" ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type") -}}
+{{- $speakable := dict "@type" "SpeakableSpecification" "cssSelector" (slice "h1" ".doc-title-h1" ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type" ".cw-yt-caption-line" ".cw-yt-tr-body p") -}}
 {{- $person := dict
   "@type" "Person"
   "@id" $personId
@@ -263,6 +263,44 @@
     {{- with .Params.software_requirements -}}{{- $appSchema = merge $appSchema (dict "softwareRequirements" .) -}}{{- end -}}
     {{- with .Params.feature_list -}}{{- $appSchema = merge $appSchema (dict "featureList" .) -}}{{- end -}}
     {{- $graph = $graph | append $appSchema -}}
+  {{- else if in (slice "Person" "Place" "Event" "DefinedTermSet") $schemaType -}}
+    {{- $entityId := printf "%s#entity" $canonical -}}
+    {{- $webPage := dict
+      "@type" "WebPage"
+      "@id" (printf "%s#main" $canonical)
+      "name" .Title
+      "description" $desc
+      "url" $canonical
+      "inLanguage" "en-US"
+      "isPartOf" (dict "@id" $websiteId)
+      "author" (dict "@id" $personId)
+      "publisher" (dict "@id" $personId)
+      "image" $ogImage
+      "speakable" $speakable
+      "mainEntity" (dict "@id" $entityId)
+    -}}
+    {{- if $pubDate -}}{{- $webPage = merge $webPage (dict "datePublished" $pubDate) -}}{{- end -}}
+    {{- if $modDate -}}{{- $webPage = merge $webPage (dict "dateModified" $modDate) -}}{{- end -}}
+    {{- with .Keywords -}}{{- $webPage = merge $webPage (dict "keywords" (delimit . ", ")) -}}{{- end -}}
+    {{- $graph = $graph | append $webPage -}}
+
+    {{- $entity := dict
+      "@type" $schemaType
+      "@id" $entityId
+      "name" (.Params.heading | default .Title)
+      "description" $desc
+      "url" $canonical
+      "image" $ogImage
+      "mainEntityOfPage" (dict "@id" (printf "%s#main" $canonical))
+    -}}
+    {{- with .Params.geo_place -}}
+      {{- if eq $schemaType "Place" -}}
+        {{- $entity = merge $entity (dict "geo" (dict "@type" "GeoCoordinates" "latitude" .latitude "longitude" .longitude)) -}}
+      {{- else -}}
+        {{- $entity = merge $entity (dict "location" (dict "@type" "Place" "name" .name "geo" (dict "@type" "GeoCoordinates" "latitude" .latitude "longitude" .longitude))) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $graph = $graph | append $entity -}}
   {{- else -}}
     {{- $pageSchema := dict
       "@type" $schemaType
@@ -283,7 +321,7 @@
         {{- $pageSchema = merge $pageSchema (dict "articleSection" .Parent.LinkTitle) -}}
       {{- end -}}
     {{- end -}}
-    {{- if in (slice "WebPage" "CollectionPage" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+    {{- if in (slice "WebPage" "CollectionPage" "CreativeWorkSeries" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
       {{- $pageSchema = merge $pageSchema (dict "speakable" $speakable) -}}
     {{- end -}}
     {{- with .Keywords -}}
@@ -365,6 +403,31 @@
   {{- end -}}
   {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" $canonical) -}}
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
+{{- with .Params.recap_media -}}
+  {{- $clips := slice -}}
+  {{- range .chapters -}}
+    {{- $clips = $clips | append (dict
+      "@type" "Clip"
+      "name" .name
+      "startOffset" .start_offset
+      "endOffset" .end_offset
+      "url" (printf "%s?scene=%d" $canonical .scene)
+    ) -}}
+  {{- end -}}
+  {{- $mediaObj := dict
+    "@type" "AudioObject"
+    "@id" (printf "%s#recap" $canonical)
+    "name" .name
+    "description" .description
+    "duration" .duration
+    "inLanguage" "en-US"
+    "thumbnailUrl" (.thumbnail | absURL)
+    "contentUrl" (.content_url | absURL)
+    "isPartOf" (dict "@id" (printf "%s#main" $canonical))
+    "hasPart" $clips
+  -}}
+  {{- $graph = $graph | append $mediaObj -}}
 {{- end -}}
 {{- with .Params.faqs -}}
   {{- $qas := slice -}}

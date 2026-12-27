@@ -17,28 +17,30 @@
     roomLink: root.querySelector("[data-story-room-link]"),
     roomImg: root.querySelector("[data-story-room-img]"),
     roomLabel: root.querySelector("[data-story-room-label]"),
+    captions: root.querySelector("[data-story-captions]"),
+    text: root.querySelector("[data-story-text]"),
     curtain: root.querySelector("[data-story-curtain]"),
     endScreen: root.querySelector("[data-story-end]"),
     startBtn: root.querySelector("[data-story-start]"),
     replayBtn: root.querySelector("[data-story-replay]"),
-    step: root.querySelector("[data-story-step]"),
-    headline: root.querySelector("[data-story-headline]"),
-    text: root.querySelector("[data-story-text]"),
-    explore: root.querySelector("[data-story-explore]"),
-    prevBtn: root.querySelector("[data-story-prev]"),
-    nextBtn: root.querySelector("[data-story-next]"),
     toggleBtn: root.querySelector("[data-story-toggle]"),
-    speedBtn: root.querySelector("[data-story-speed]"),
+    nextBtn: root.querySelector("[data-story-next]"),
     muteBtn: root.querySelector("[data-story-mute]"),
+    ccBtn: root.querySelector("[data-story-cc]"),
+    speedBtn: root.querySelector("[data-story-speed]"),
+    time: root.querySelector("[data-story-time]"),
     scrubber: root.querySelector("[data-story-scrubber]"),
-    progress: root.querySelector("[data-story-progress]"),
-    ticks: root.querySelector("[data-story-ticks]"),
-    acts: root.querySelector("[data-story-acts]"),
+    chapters: root.querySelector("[data-story-chapters]"),
+    tip: root.querySelector("[data-story-tip]"),
     cast: root.querySelector("[data-story-cast]"),
   };
 
   const SVG_NS = "http://www.w3.org/2000/svg";
   const SPEEDS = [1, 1.5, 2];
+  const BREATH_GAP_MS = 550;
+  const IMG_ACHARYA = "/projects/chanakya/images/acharya-vishnugupta-character-design.jpg";
+  const IMG_CANAKYA = "/projects/chanakya/images/canakya-stage3-character-design.jpg";
+
   let data = null;
   let playing = false;
   let started = false;
@@ -48,44 +50,23 @@
   let renderedBeatIdx = -1;
   let rafId = null;
   let muted = false;
+  let captionsOn = true;
   let audioBeatIdx = -1;
+  let postAudioWaitMs = 0;
+  let chapterRanges = [];
+
   const audioEl = new Audio();
   audioEl.preload = "auto";
   const preloadEl = new Audio();
   preloadEl.preload = "auto";
 
-  function syncAudioForBeat(idx, localOffsetSec, shouldPlay) {
-    const b = data.beats[idx];
-    if (!b || !b.audio_url) {
-      audioEl.pause();
-      return;
-    }
-    if (audioBeatIdx !== idx) {
-      audioBeatIdx = idx;
-      audioEl.src = b.audio_url;
-      audioEl.currentTime = Math.max(0, localOffsetSec);
-      const next = data.beats[idx + 1];
-      if (next && next.audio_url) {
-        preloadEl.src = next.audio_url;
-      }
-    } else if (Math.abs((audioEl.currentTime || 0) - localOffsetSec) > 0.45) {
-      try {
-        audioEl.currentTime = Math.max(0, localOffsetSec);
-      } catch (_) {}
-    }
-    audioEl.muted = muted;
-    audioEl.playbackRate = SPEEDS[speedIdx];
-    if (shouldPlay && !muted) {
-      if (audioEl.paused && !audioEl.ended) {
-        audioEl.play().catch(() => {});
-      }
-    } else {
-      audioEl.pause();
-    }
-  }
-
   const easeInOut = (t) => (t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2);
   const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+
+  function fmtTime(ms) {
+    const s = Math.max(0, Math.floor(ms / 1000));
+    return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  }
 
   function quadPoint(p0, p1, p2, t) {
     const mt = 1 - t;
@@ -111,9 +92,36 @@
     return 0;
   }
 
+  function syncAudioForBeat(idx, localOffsetSec, shouldPlay) {
+    const b = data.beats[idx];
+    if (!b || !b.audio_url) {
+      audioEl.pause();
+      return;
+    }
+    if (audioBeatIdx !== idx) {
+      audioBeatIdx = idx;
+      postAudioWaitMs = 0;
+      audioEl.src = b.audio_url;
+      audioEl.currentTime = Math.max(0, localOffsetSec);
+      const next = data.beats[idx + 1];
+      if (next && next.audio_url) preloadEl.src = next.audio_url;
+    } else if (Math.abs((audioEl.currentTime || 0) - localOffsetSec) > 0.35) {
+      try {
+        audioEl.currentTime = Math.max(0, localOffsetSec);
+      } catch (_) {}
+    }
+    audioEl.muted = muted;
+    audioEl.playbackRate = SPEEDS[speedIdx];
+    if (shouldPlay && !muted) {
+      if (audioEl.paused && !audioEl.ended) audioEl.play().catch(() => {});
+    } else {
+      audioEl.pause();
+    }
+  }
+
   function setPlaying(next) {
     playing = next;
-    els.toggleBtn.innerHTML = playing ? "&#10074;&#10074; Pause" : "&#9654; Play";
+    els.toggleBtn.innerHTML = playing ? "&#10074;&#10074;" : "&#9654;";
     if (playing) {
       started = true;
       els.curtain.hidden = true;
@@ -132,11 +140,16 @@
   function jumpToBeat(idx, autoPlay) {
     const clamped = clamp(idx, 0, data.beats.length - 1);
     currentTimeMs = data.beats[clamped].start_ms;
+    postAudioWaitMs = 0;
     started = true;
     els.curtain.hidden = true;
     els.endScreen.hidden = true;
     renderFrame(currentTimeMs, true);
-    if (autoPlay !== undefined) setPlaying(autoPlay);
+    if (autoPlay !== undefined) {
+      setPlaying(autoPlay);
+    } else if (playing) {
+      syncAudioForBeat(clamped, 0, true);
+    }
   }
 
   function buildStaticPins() {
@@ -157,82 +170,74 @@
     });
   }
 
-  function buildTimelineChrome() {
-    els.ticks.innerHTML = "";
-    data.beats.forEach((b, i) => {
-      const tick = document.createElement("span");
-      tick.className = "cw-story-tick";
-      tick.style.left = `${(b.start_ms / data.total_duration_ms) * 100}%`;
-      tick.title = `${b.season}, ${b.year}: ${b.headline}`;
-      tick.dataset.index = String(i);
-      els.ticks.appendChild(tick);
+  function buildYouTubeChapters() {
+    els.chapters.innerHTML = "";
+    chapterRanges = data.acts.map((a, i) => {
+      const startMs = a.start_ms;
+      const endMs = i + 1 < data.acts.length ? data.acts[i + 1].start_ms : data.total_duration_ms;
+      const seg = document.createElement("div");
+      seg.className = "cw-yt-chap-seg";
+      seg.style.flexGrow = String(endMs - startMs);
+      seg.innerHTML = '<div class="cw-yt-chap-fill"></div>';
+      els.chapters.appendChild(seg);
+      return { act: a.act, title: a.title, startMs, endMs, fillEl: seg.firstElementChild };
     });
+  }
 
-    els.acts.innerHTML = "";
-    data.acts.forEach((a) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "cw-story-act-btn";
-      btn.dataset.act = String(a.act);
-      btn.textContent = `Act ${a.act}: ${a.title}`;
-      btn.addEventListener("click", () => jumpToBeat(a.start_index, true));
-      els.acts.appendChild(btn);
+  function updateChapterBars(ms) {
+    chapterRanges.forEach((ch) => {
+      const ratio = clamp((ms - ch.startMs) / Math.max(1, ch.endMs - ch.startMs), 0, 1);
+      ch.fillEl.style.width = `${ratio * 100}%`;
     });
+    els.time.textContent = `${fmtTime(ms)} / ${fmtTime(data.total_duration_ms)}`;
+  }
+
+  function setCharacterImgEverywhere(slug, imgSrc) {
+    root.querySelectorAll(`[data-slug="${slug}"] img`).forEach((im) => {
+      im.src = imgSrc;
+    });
+  }
+
+  function setCharacterFallenEverywhere(slug, isFallen) {
+    root.querySelectorAll(`[data-slug="${slug}"]`).forEach((el) => {
+      el.classList.toggle("is-fallen", isFallen);
+    });
+  }
+
+  function applySubBeatTwist(b, localT) {
+    if (b.id === "b05") {
+      setCharacterImgEverywhere("vishnugupta", localT >= 0.54 ? IMG_CANAKYA : IMG_ACHARYA);
+    } else if (b.id === "b15") {
+      const fallen = localT >= 0.56;
+      setCharacterFallenEverywhere("senapati-bhadrasala", fallen);
+      setCharacterFallenEverywhere("dhanananda", fallen);
+    } else if (b.id === "b16") {
+      setCharacterFallenEverywhere("parvatesvara", localT >= 0.52);
+    } else if (b.id === "b20") {
+      setCharacterImgEverywhere("vishnugupta", localT >= 0.62 ? IMG_ACHARYA : IMG_CANAKYA);
+    }
   }
 
   function updateBeatContent(idx) {
     renderedBeatIdx = idx;
     const b = data.beats[idx];
-    const total = data.beats.length;
 
     els.when.textContent = `${b.season}, ${b.year}`;
     els.act.textContent = `Act ${b.act} · ${b.act_title}`;
-    els.where.innerHTML = `<a href="${b.focus.url}" target="_blank" rel="noopener">${b.focus.name}</a> &rarr; <a href="${b.room.url}" target="_blank" rel="noopener">${b.room.label}</a>`;
+    els.where.innerHTML = `<a href="${b.focus.url}" target="_blank" rel="noopener">${b.focus.name}</a>`;
     els.where.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setPlaying(false)));
 
     els.mood.className = `cw-story-mood is-${b.mood}`;
 
-    // Architectural inset + clean in-room cast strip
     els.inset.className = `cw-story-inset is-${b.inset_side}`;
     els.roomLink.href = b.room.url;
     els.roomImg.src = b.room.plate;
     els.roomImg.alt = b.room.label;
     els.roomLabel.textContent = b.room.label;
 
-    let roomCastBar = els.inset.querySelector("[data-story-room-cast]");
-    if (!roomCastBar) {
-      roomCastBar = document.createElement("div");
-      roomCastBar.className = "cw-story-inset-cast";
-      roomCastBar.setAttribute("data-story-room-cast", "");
-      els.inset.appendChild(roomCastBar);
-    }
-    const focusCast = b.cast.filter((c) => c.state === "active" || c.state === "moving").slice(0, 4);
-    roomCastBar.innerHTML = focusCast
-      .map(
-        (c) =>
-          `<a class="cw-inset-chip is-${c.faction}" href="${c.url}" target="_blank" rel="noopener" title="${c.name}"><span class="cw-inset-chip-av"><img src="${c.image}" alt="${c.name}"></span><span>${c.name}</span></a>`
-      )
-      .join("");
-    roomCastBar.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setPlaying(false)));
-
-    els.step.textContent = `${String(idx + 1).padStart(2, "0")} / ${total}`;
-    els.headline.textContent = b.headline;
-    els.text.innerHTML = b.commentary_html;
+    els.text.innerHTML = b.spoken_html || b.commentary_html;
     els.text.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => setPlaying(false)));
 
-    els.explore.innerHTML = "";
-    b.explore.forEach((item) => {
-      const a = document.createElement("a");
-      a.className = "cw-story-pill";
-      a.href = item.url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.innerHTML = `<span>${item.kind}:</span> ${item.label} &#8599;`;
-      a.addEventListener("click", () => setPlaying(false));
-      els.explore.appendChild(a);
-    });
-
-    // Highlight ONLY the focus city pin (other pins stay quiet micro-dots until hovered)
     const relevantGeos = new Set([b.focus.slug]);
     b.movements.forEach((m) => {
       relevantGeos.add(m.from.slug);
@@ -244,15 +249,10 @@
       el.classList.toggle("is-endpoint", g !== b.focus.slug && relevantGeos.has(g));
     });
 
-    els.acts.querySelectorAll(".cw-story-act-btn").forEach((btn) => {
-      btn.classList.toggle("is-active", Number(btn.dataset.act) === b.act);
+    document.querySelectorAll(".cw-yt-tr-row").forEach((row) => {
+      row.classList.toggle("is-current", Number(row.dataset.storyJump) === idx);
     });
 
-    document.querySelectorAll(".cw-story-table tbody tr").forEach((tr) => {
-      tr.classList.toggle("is-current", Number(tr.dataset.storyJump) === idx);
-    });
-
-    // Render restrained SVG territory washes, focus beacon, and animated travel arcs
     els.svg.innerHTML = "";
     b.washes.forEach((w) => {
       const ell = document.createElementNS(SVG_NS, "ellipse");
@@ -286,17 +286,13 @@
       path.dataset.len = String(len);
     });
 
-    // Classy Map Tokens:
-    // 1. Moving characters glide solo along their Bezier arc (crisp circular face, label on hover only)
-    // 2. Stationary characters at each city collapse into a neat, tight editorial avatar stack (max 3 avatars, zero colliding text bars)
     els.tokens.innerHTML = "";
     const movingSlugs = new Set(b.movements.map((m) => m.slug));
 
-    // Group non-moving active/background characters by city (only show active city + at most 1 secondary city)
     const byCity = {};
     b.cast.forEach((c) => {
       if (movingSlugs.has(c.slug)) return;
-      if (c.state === "fallen") return;
+      if (c.state === "fallen" && b.id !== "b15" && b.id !== "b16") return;
       if (c.at !== b.focus.slug && c.state !== "active") return;
       (byCity[c.at] = byCity[c.at] || []).push(c);
     });
@@ -324,7 +320,6 @@
       els.tokens.appendChild(stack);
     });
 
-    // Moving tokens (gliding along Bezier arcs)
     b.movements.forEach((mv) => {
       const a = document.createElement("a");
       a.className = `cw-token-dot is-moving is-${mv.faction}`;
@@ -341,11 +336,12 @@
       els.tokens.appendChild(a);
     });
 
-    // Bottom active cast rail (all names cleanly legible, zero overlap)
+    // Bottom character rail
     els.cast.innerHTML = "";
     b.cast.forEach((c) => {
       const card = document.createElement("a");
       card.className = `cw-story-cast-card is-${c.faction} is-${c.state}`;
+      card.dataset.slug = c.slug;
       card.href = c.url;
       card.target = "_blank";
       card.rel = "noopener";
@@ -381,16 +377,18 @@
     if (beatChanged) {
       syncAudioForBeat(idx, (ms - b.start_ms) / 1000, playing);
     }
+
     const prev = idx > 0 ? data.beats[idx - 1] : b;
     const localT = clamp((ms - b.start_ms) / b.duration_ms, 0, 1);
 
-    // Smooth camera pan/zoom (capped at refined 1.95x max so map typography stays crisp)
-    const camT = easeInOut(clamp(localT / 0.34, 0, 1));
-    const prevZ = Math.min(prev.camera.zoom, 1.95);
-    const nextZ = Math.min(b.camera.zoom, 1.95);
+    const camT = easeInOut(clamp(localT / 0.28, 0, 1));
+    const pushT = easeInOut(clamp((localT - 0.28) / 0.72, 0, 1));
+    const prevZ = Math.min(prev.camera.zoom, 1.9);
+    const baseZ = Math.min(b.camera.zoom, 1.9);
+    const endZ = b.id === "b20" ? 1.08 : Math.min(baseZ + 0.12, 1.98);
     const camX = prev.camera.x + (b.camera.x - prev.camera.x) * camT;
     const camY = prev.camera.y + (b.camera.y - prev.camera.y) * camT;
-    const camZ = prevZ + (nextZ - prevZ) * camT;
+    const camZ = (prevZ + (baseZ - prevZ) * camT) + (endZ - baseZ) * pushT;
 
     const halfViewX = 50 / camZ;
     const halfViewY = 50 / camZ;
@@ -399,10 +397,9 @@
     const tx = 50 - cx * camZ;
     const ty = 50 - cy * camZ;
     els.camera.style.transform = `translate3d(${tx}%, ${ty}%, 0) scale(${camZ})`;
-    // Inverse zoom factor so pins, labels, and avatar circles stay crisp constant screen size
     els.camera.style.setProperty("--inv-zoom", String((1 / camZ).toFixed(4)));
 
-    const moveT = easeInOut(clamp(localT / 0.5, 0, 1));
+    const moveT = easeInOut(clamp((localT - 0.06) / 0.46, 0, 1));
     b.movements.forEach((mv, mi) => {
       const path = els.svg.querySelector(`path[data-move-index="${mi}"]`);
       if (path) {
@@ -420,12 +417,10 @@
       }
     });
 
-    const showInset = localT >= 0.16 || !playing;
-    els.inset.classList.toggle("is-visible", showInset);
-
-    const pct = clamp((ms / data.total_duration_ms) * 100, 0, 100);
-    els.progress.style.width = `${pct}%`;
-    els.scrubber.setAttribute("aria-valuenow", String(Math.round(pct)));
+    els.inset.classList.toggle("is-visible", localT >= 0.22 || !playing);
+    applySubBeatTwist(b, localT);
+    updateChapterBars(ms);
+    els.scrubber.setAttribute("aria-valuenow", String(Math.round((ms / data.total_duration_ms) * 100)));
   }
 
   function tick(now) {
@@ -433,11 +428,28 @@
       rafId = null;
       return;
     }
-    if (lastFrameTs !== null) {
-      const dt = Math.min(100, now - lastFrameTs) * SPEEDS[speedIdx];
+    const dt = lastFrameTs !== null ? Math.min(100, now - lastFrameTs) * SPEEDS[speedIdx] : 0;
+    lastFrameTs = now;
+
+    const idx = beatAtTime(currentTimeMs);
+    const b = data.beats[idx];
+    const useAudioMaster = !muted && b && b.audio_url && audioBeatIdx === idx;
+
+    if (useAudioMaster) {
+      if (audioEl.ended) {
+        postAudioWaitMs += dt;
+        const audioDurMs = Number.isFinite(audioEl.duration) ? audioEl.duration * 1000 : b.duration_ms - BREATH_GAP_MS;
+        currentTimeMs = b.start_ms + Math.min(b.duration_ms, audioDurMs + postAudioWaitMs);
+        if (postAudioWaitMs >= BREATH_GAP_MS) {
+          postAudioWaitMs = 0;
+          currentTimeMs = idx + 1 < data.beats.length ? data.beats[idx + 1].start_ms : data.total_duration_ms;
+        }
+      } else if (!audioEl.paused && audioEl.readyState >= 2) {
+        currentTimeMs = b.start_ms + Math.min(b.duration_ms - 50, audioEl.currentTime * 1000);
+      }
+    } else {
       currentTimeMs += dt;
     }
-    lastFrameTs = now;
 
     if (currentTimeMs >= data.total_duration_ms) {
       currentTimeMs = data.total_duration_ms;
@@ -455,50 +467,60 @@
   function wireControls() {
     els.startBtn.addEventListener("click", () => {
       currentTimeMs = 0;
+      audioBeatIdx = -1;
+      postAudioWaitMs = 0;
       renderFrame(0, true);
       setPlaying(true);
     });
     els.replayBtn.addEventListener("click", () => {
       currentTimeMs = 0;
+      audioBeatIdx = -1;
+      postAudioWaitMs = 0;
       renderFrame(0, true);
       setPlaying(true);
     });
     els.toggleBtn.addEventListener("click", () => {
       if (!started || currentTimeMs >= data.total_duration_ms) {
         currentTimeMs = 0;
+        audioBeatIdx = -1;
+        postAudioWaitMs = 0;
         renderFrame(0, true);
         setPlaying(true);
       } else {
         setPlaying(!playing);
       }
     });
-    els.prevBtn.addEventListener("click", () => jumpToBeat(renderedBeatIdx - 1));
     els.nextBtn.addEventListener("click", () => jumpToBeat(renderedBeatIdx + 1));
     els.speedBtn.addEventListener("click", () => {
       speedIdx = (speedIdx + 1) % SPEEDS.length;
       els.speedBtn.textContent = `${SPEEDS[speedIdx]}x`;
       audioEl.playbackRate = SPEEDS[speedIdx];
     });
-    if (els.muteBtn) {
-      els.muteBtn.addEventListener("click", () => {
-        muted = !muted;
-        audioEl.muted = muted;
-        els.muteBtn.innerHTML = muted ? "&#128263;" : "&#128266;";
-        if (playing && !muted) {
-          const idx = beatAtTime(currentTimeMs);
-          syncAudioForBeat(idx, (currentTimeMs - data.beats[idx].start_ms) / 1000, true);
-        } else if (muted) {
-          audioEl.pause();
-        }
-      });
-    }
+    els.muteBtn.addEventListener("click", () => {
+      muted = !muted;
+      audioEl.muted = muted;
+      els.muteBtn.innerHTML = muted ? "&#128263;" : "&#128266;";
+      if (playing && !muted) {
+        const idx = beatAtTime(currentTimeMs);
+        syncAudioForBeat(idx, (currentTimeMs - data.beats[idx].start_ms) / 1000, true);
+      } else if (muted) {
+        audioEl.pause();
+      }
+    });
+    els.ccBtn.addEventListener("click", () => {
+      captionsOn = !captionsOn;
+      els.ccBtn.classList.toggle("is-active", captionsOn);
+      els.captions.hidden = !captionsOn;
+    });
 
     els.roomLink.addEventListener("click", () => setPlaying(false));
 
+    // YouTube-style scrubber with hover chapter preview tooltip
     const scrubToEvent = (ev) => {
       const rect = els.scrubber.getBoundingClientRect();
       const ratio = clamp((ev.clientX - rect.left) / rect.width, 0, 1);
       currentTimeMs = ratio * data.total_duration_ms;
+      postAudioWaitMs = 0;
       started = true;
       els.curtain.hidden = true;
       els.endScreen.hidden = true;
@@ -511,14 +533,26 @@
       scrubToEvent(ev);
     });
     els.scrubber.addEventListener("pointermove", (ev) => {
+      const rect = els.scrubber.getBoundingClientRect();
+      const ratio = clamp((ev.clientX - rect.left) / rect.width, 0, 1);
+      const hoverMs = ratio * data.total_duration_ms;
+      const hb = data.beats[beatAtTime(hoverMs)];
+      els.tip.hidden = false;
+      els.tip.style.left = `${clamp(ratio * 100, 10, 90)}%`;
+      els.tip.textContent = `${fmtTime(hoverMs)} · Act ${hb.act}: ${hb.act_title}`;
       if (dragging) scrubToEvent(ev);
+    });
+    els.scrubber.addEventListener("pointerleave", () => {
+      if (!dragging) els.tip.hidden = true;
     });
     els.scrubber.addEventListener("pointerup", () => {
       dragging = false;
+      els.tip.hidden = true;
     });
 
+    // Clickable transcript timestamps & chapter headers
     document.querySelectorAll("[data-story-jump]").forEach((el) => {
-      if (el.tagName === "BUTTON") {
+      if (el.tagName === "BUTTON" || el.classList.contains("cw-yt-tr-chapter")) {
         el.addEventListener("click", () => {
           jumpToBeat(Number(el.dataset.storyJump), true);
           root.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -528,13 +562,17 @@
 
     document.addEventListener("keydown", (ev) => {
       if (ev.target && ["INPUT", "TEXTAREA"].includes(ev.target.tagName)) return;
-      if (ev.code === "Space") {
+      if (ev.code === "Space" || ev.key === "k") {
         ev.preventDefault();
         els.toggleBtn.click();
       } else if (ev.code === "ArrowRight") {
         jumpToBeat(renderedBeatIdx + 1);
       } else if (ev.code === "ArrowLeft") {
         jumpToBeat(renderedBeatIdx - 1);
+      } else if (ev.key === "m") {
+        els.muteBtn.click();
+      } else if (ev.key === "c") {
+        els.ccBtn.click();
       }
     });
   }
@@ -544,13 +582,12 @@
     .then((json) => {
       data = json;
       buildStaticPins();
-      buildTimelineChrome();
+      buildYouTubeChapters();
       wireControls();
       const params = new URLSearchParams(window.location.search);
-      const reqScene = Number(params.get("scene"));
-      if (reqScene >= 1 && reqScene <= data.beats.length) {
-        if (els.curtain) els.curtain.hidden = true;
-        jumpToBeat(reqScene - 1, false);
+      const sceneParam = parseInt(params.get("scene") || "", 10);
+      if (Number.isFinite(sceneParam) && sceneParam >= 1 && sceneParam <= data.beats.length) {
+        jumpToBeat(sceneParam - 1, false);
       } else {
         renderFrame(0, true);
       }

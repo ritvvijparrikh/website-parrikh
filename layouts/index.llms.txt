@@ -47,9 +47,8 @@
 ### HawaKal (Delhi-NCR Air Quality Forecast)
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
 
-### Chanakya (4th-Century BCE Bharat Encyclopedia)
-- [Chanakya: World Encyclopedia]({{ "projects/chanakya/" | absURL }}): Crisp, hyperlinked historical-world encyclopedia of 4th-century BCE Bharat covering Magadha, Pataliputra, Taxila, Gandhara, Alexander's invasion, and the rise of Chandragupta Maurya (528 BCE to 321 BCE).
-- [How Chanakya United Bharat (Interactive Story Map)]({{ "projects/chanakya/story/" | absURL }}): 18-year animated geographical chronicle (339 BCE to 321 BCE) tracing Chanakya, Chandragupta, Dhanananda, Alexander, and Amatya Rakshasa from Pataliputra to Taxila.
+### Chanakya (4th-Century BCE Bharat Encyclopedia & Narrated Recap)
+- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): Features the 4:20 narrated interactive Chanakya Recap (20 geo-synced scenes, 4 Act chapters, and full timestamped transcript from 339 BCE to 321 BCE) plus a 132-page hyperlinked historical encyclopedia of Magadha, Pataliputra, Taxila, Gandhara, Alexander's invasion, and Chandragupta Maurya.
 - [Characters of Chanakya (68 Biographies)]({{ "projects/chanakya/world/characters/" | absURL }}): Biographies of Chanakya, Chandragupta, Samrat Dhanananda, Amatya Rakshasa, Mahamatya Shaktar, King Purushottama (Porus), Alexander, and 61 more figures.
 - [Major Events & Crises (339 BCE to 321 BCE)]({{ "projects/chanakya/world/events/" | absURL }}): Standalone accounts of the Daha-kara Crisis, Shikha-Pratigya, Jhelum campaign, Night of Broken Crowns, and the bloodless surrender of Amatya Rakshasa.
 - [Kingdoms & Geography (24 Regions)]({{ "projects/chanakya/world/kingdoms/" | absURL }}): Border-free 4K historical maps, distances from Pataliputra, modern equivalents, and ancient highways (Uttarapatha, Ganga-Sona, Dakshinapatha).
@@ -75,6 +74,8 @@
 - Full text corpus: {{ "llms-full.txt" | absURL }}
 - Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
 - Vasu Releases JSON Feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}
+- Chanakya Recap Chronicle JSON (20 scenes, coordinates, spoken narration): {{ "projects/chanakya/story-data.json" | absURL }}
+- Chanakya Encyclopedia Index JSON (151 entities): {{ "projects/chanakya/search-index.json" | absURL }}
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 
