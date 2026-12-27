@@ -171,7 +171,8 @@
     (dict "@type" "ListItem" "position" 7 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/features/motion-graphics/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 8 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/vasu/features/researcher-agent/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 9 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 10 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 10 "name" "Chanakya: 4th-Century BCE Bharat World Encyclopedia" "url" (printf "%sprojects/chanakya/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 11 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
   -}}
   {{- $homePage := dict
     "@type" "WebPage"
@@ -282,7 +283,7 @@
         {{- $pageSchema = merge $pageSchema (dict "articleSection" .Parent.LinkTitle) -}}
       {{- end -}}
     {{- end -}}
-    {{- if in (slice "WebPage" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+    {{- if in (slice "WebPage" "CollectionPage" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
       {{- $pageSchema = merge $pageSchema (dict "speakable" $speakable) -}}
     {{- end -}}
     {{- with .Keywords -}}

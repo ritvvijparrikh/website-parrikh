@@ -1,8 +1,8 @@
 {
   "title": "How Chanakya United Bharat",
-  "subtitle": "339 BCE to 321 BCE · 20 Macro-Scenes · 2.5 Minutes",
+  "subtitle": "339 BCE to 321 BCE · 20 Macro-Scenes · 4:20",
   "map_image": "/projects/chanakya/images/ancient-india-macro-map.jpg",
-  "total_duration_ms": 153500,
+  "total_duration_ms": 259741,
   "acts": [
     {
       "act": 1,
@@ -14,19 +14,19 @@
       "act": 2,
       "title": "The Northwestern Liberation",
       "start_index": 5,
-      "start_ms": 38000
+      "start_ms": 66283
     },
     {
       "act": 3,
       "title": "The Shadow War in Pataliputra",
       "start_index": 10,
-      "start_ms": 76000
+      "start_ms": 128316
     },
     {
       "act": 4,
       "title": "The Bloodless Conquest",
       "start_index": 15,
-      "start_ms": 114000
+      "start_ms": 193483
     }
   ],
   "pins": [
@@ -145,7 +145,8 @@
       "season": "Spring",
       "mood": "spring",
       "start_ms": 0,
-      "duration_ms": 7500,
+      "duration_ms": 11266,
+      "audio_url": "/projects/chanakya/audio/b01.mp3",
       "headline": "Taxes Drain Magadha",
       "focus": {
         "slug": "Pataliputra",
@@ -167,8 +168,9 @@
         "plate": "/projects/chanakya/images/magadha-royal-court.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-royal-palace/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Emperor Dhanananda</a> drains Magadha with punitive levies, including the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/glossary/#daha-kara\">Daha-kara</a> cremation tax. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/shaktar/\">Mahamatya Shaktar</a> protests in court and is stripped of office.",
-      "commentary_plain": "Emperor Dhanananda drains Magadha with punitive levies, including the Daha-kara cremation tax. Mahamatya Shaktar protests in court and is stripped of office.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Emperor Dhanananda</a> taxes even the wood for funeral pyres through the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/glossary/#daha-kara\">Daha-kara</a> levy. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/shaktar/\">Mahamatya Shaktar</a> objects in open court, and loses his office.",
+      "commentary_plain": "Emperor Dhanananda taxes even the wood for funeral pyres through the Daha-kara levy. Mahamatya Shaktar objects in open court, and loses his office.",
+      "spoken_narration": "In 339 BC, Emperor Dhanananda drains Magadha so ruthlessly that he taxes even the wood for funeral pyres. Prime Minister Shaktar speaks up in open court, and loses everything.",
       "cast": [
         {
           "slug": "dhanananda",
@@ -272,8 +274,9 @@
       "year": "339 BCE",
       "season": "Spring",
       "mood": "spring",
-      "start_ms": 7500,
-      "duration_ms": 7500,
+      "start_ms": 11266,
+      "duration_ms": 12534,
+      "audio_url": "/projects/chanakya/audio/b02.mp3",
       "headline": "Dissent Goes Underground",
       "focus": {
         "slug": "Pataliputra",
@@ -295,8 +298,9 @@
         "plate": "/projects/chanakya/images/pataliputra-streets-location.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-streets/"
       },
-      "commentary_html": "Nanda enforcers crush open protest across <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/acarya-canaka/\">Acharya Chanaka</a> is executed for defending lawful rule, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/shishupala/\">Shishupala</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/paura-milinda/\">Paura-Milinda</a> organize covert resistance.",
-      "commentary_plain": "Nanda enforcers crush open protest across Pataliputra. Acharya Chanaka is executed for defending lawful rule, while Shishupala and Paura-Milinda organize covert resistance.",
+      "commentary_html": "Nanda enforcers silence <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Young Vishnugupta</a>&#x27;s father, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/acarya-canaka/\">Acharya Chanaka</a>, pays with his life, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/shishupala/\">Shishupala</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/paura-milinda/\">Paura-Milinda</a> take the resistance underground.",
+      "commentary_plain": "Nanda enforcers silence Pataliputra. Young Vishnugupta's father, Acharya Chanaka, pays with his life, while Shishupala and Paura-Milinda take the resistance underground.",
+      "spoken_narration": "Royal enforcers silence the capital. A young scholar's father, Acharya Chanaka, is executed for standing by the law, while rebels Shishupala and Paura-Milinda take the fight underground.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -395,9 +399,10 @@
       "year": "338 BCE",
       "season": "Summer",
       "mood": "summer",
-      "start_ms": 15000,
-      "duration_ms": 7500,
-      "headline": "1,800 km Along the Uttarapatha",
+      "start_ms": 23800,
+      "duration_ms": 13585,
+      "audio_url": "/projects/chanakya/audio/b03.mp3",
+      "headline": "The Road to Taxila",
       "focus": {
         "slug": "Takshashila_Taxila",
         "name": "Taxila",
@@ -418,8 +423,9 @@
         "plate": "/projects/chanakya/images/taksasila-gurukula-courtyard.jpg",
         "url": "/projects/chanakya/world/locations/uttarapatha-highway/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Young Vishnugupta</a> leaves <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> and travels 1,800 kilometers northwest along the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/uttarapatha-highway/\">Uttarapatha</a> toward the stone frontier university of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>.",
-      "commentary_plain": "Young Vishnugupta leaves Pataliputra and travels 1,800 kilometers northwest along the Uttarapatha toward the stone frontier university of Taxila.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Young Vishnugupta</a> leaves his ruined home behind and travels 1,800 kilometers northwest along the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/uttarapatha-highway/\">Uttarapatha</a> to the stone university of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>.",
+      "commentary_plain": "Young Vishnugupta leaves his ruined home behind and travels 1,800 kilometers northwest along the Uttarapatha to the stone university of Taxila.",
+      "spoken_narration": "That summer, the dead scholar's son, Vishnugupta, leaves his ruined home behind. He walks eighteen hundred kilometers northwest along the grand highway to the stone university of Taxila.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -513,8 +519,9 @@
       "year": "332 BCE",
       "season": "Autumn",
       "mood": "autumn",
-      "start_ms": 22500,
-      "duration_ms": 7500,
+      "start_ms": 37385,
+      "duration_ms": 13727,
+      "audio_url": "/projects/chanakya/audio/b04.mp3",
       "headline": "A Scholar Trains a Future King",
       "focus": {
         "slug": "Takshashila_Taxila",
@@ -536,8 +543,9 @@
         "plate": "/projects/chanakya/images/taksasila-gurukula-courtyard.jpg",
         "url": "/projects/chanakya/world/locations/taksasila-gurukula/"
       },
-      "commentary_html": "Now <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Acharya Vishnugupta</a> with a knotted shikha, he teaches statecraft alongside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/acarya-indradatta/\">Acharya Indradatta</a>, trains young <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a>, and watches Macedonian power grow to the west.",
-      "commentary_plain": "Now Acharya Vishnugupta with a knotted shikha, he teaches statecraft alongside Acharya Indradatta, trains young Chandragupta, and watches Macedonian power grow to the west.",
+      "commentary_html": "Six years later, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Acharya Vishnugupta</a> teaches statecraft beside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/acarya-indradatta/\">Acharya Indradatta</a>. He spots a fierce young warrior named <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> as Macedonian armies gather to the west.",
+      "commentary_plain": "Six years later, Acharya Vishnugupta teaches statecraft beside Acharya Indradatta. He spots a fierce young warrior named Chandragupta as Macedonian armies gather to the west.",
+      "spoken_narration": "Six years later, Vishnugupta is a senior teacher at Taxila alongside Acharya Indradatta. There he finds a fierce young student named Chandragupta, just as Macedonian armies gather to the west.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -643,8 +651,9 @@
       "year": "327 BCE",
       "season": "Spring",
       "mood": "spring",
-      "start_ms": 30000,
-      "duration_ms": 8000,
+      "start_ms": 51112,
+      "duration_ms": 15171,
+      "audio_url": "/projects/chanakya/audio/b05.mp3",
       "headline": "The Untied Hair Vow",
       "focus": {
         "slug": "Pataliputra",
@@ -666,8 +675,9 @@
         "plate": "/projects/chanakya/images/pataliputra-vasantotsava-courtyard.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-royal-palace/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Vishnugupta</a> travels back to <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> to warn <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> of invasion. Humiliated in court, he unties his shikha in the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/glossary/#sikha-pratijna\">Shikha-Pratigya</a> vow, becoming Chanakya.",
-      "commentary_plain": "Vishnugupta travels back to Pataliputra to warn Dhanananda of invasion. Humiliated in court, he unties his shikha in the Shikha-Pratigya vow, becoming Chanakya.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Vishnugupta</a> rides back to warn <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> of invasion. The emperor mocks him in court. Vishnugupta unties his shikha in the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/glossary/#sikha-pratijna\">Shikha-Pratigya</a>, and vows the Nanda throne will fall.",
+      "commentary_plain": "Vishnugupta rides back to warn Dhanananda of invasion. The emperor mocks him in court. Vishnugupta unties his shikha in the Shikha-Pratigya, and vows the Nanda throne will fall.",
+      "spoken_narration": "Vishnugupta rides back to Pataliputra to warn the emperor of invasion. Dhanananda laughs him out of court. Right there on the palace floor, Vishnugupta unties his hair, and swears he will not knot it again until the Nanda throne falls.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -774,8 +784,9 @@
       "year": "326 BCE",
       "season": "Spring",
       "mood": "spring",
-      "start_ms": 38000,
-      "duration_ms": 7500,
+      "start_ms": 66283,
+      "duration_ms": 11802,
+      "audio_url": "/projects/chanakya/audio/b06.mp3",
       "headline": "Alexander Crosses the Indus",
       "focus": {
         "slug": "Takshashila_Taxila",
@@ -797,8 +808,9 @@
         "plate": "/projects/chanakya/images/taksasila-gurukula-courtyard.jpg",
         "url": "/projects/chanakya/world/locations/taksasila-palace-dungeon/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/alaksendra/\">Alexander</a> crosses the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/sindhu-indus/\">Indus</a> from <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pushkalavati-gandhara/\">Pushkalavati</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/king-ambhi/\">King Ambhi</a> opens <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>&#x27;s gates to the Macedonians without a battle, splitting the frontier.",
-      "commentary_plain": "Alexander crosses the Indus from Pushkalavati. King Ambhi opens Taxila's gates to the Macedonians without a battle, splitting the frontier.",
+      "commentary_html": "One year later, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/alaksendra/\">Alexander</a> crosses the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/sindhu-indus/\">Indus</a> from <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pushkalavati-gandhara/\">Pushkalavati</a>. Rather than fight, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/king-ambhi/\">King Ambhi</a> opens <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>&#x27;s gates to the invaders, splitting the frontier in two.",
+      "commentary_plain": "One year later, Alexander crosses the Indus from Pushkalavati. Rather than fight, King Ambhi opens Taxila's gates to the invaders, splitting the frontier in two.",
+      "spoken_narration": "One year later, his warning comes true. Alexander crosses the Indus. Instead of fighting, King Ambhi opens Taxila's gates to the invaders, splitting the frontier wide open.",
       "cast": [
         {
           "slug": "alaksendra",
@@ -925,8 +937,9 @@
       "year": "326 BCE",
       "season": "Monsoon",
       "mood": "monsoon",
-      "start_ms": 45500,
-      "duration_ms": 8000,
+      "start_ms": 78085,
+      "duration_ms": 13926,
+      "audio_url": "/projects/chanakya/audio/b07.mp3",
       "headline": "Stand on the Jhelum",
       "focus": {
         "slug": "Paurava_Jhelum",
@@ -948,8 +961,9 @@
         "plate": "/projects/chanakya/images/paurava-vitasta-court.jpg",
         "url": "/projects/chanakya/world/locations/paurava-vitasta-court/"
       },
-      "commentary_html": "Under heavy monsoon rains, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/king-purusottama/\">King Purushottama</a> meets <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/alaksendra/\">Alexander</a>&#x27;s phalanxes alone on the swollen <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/paurava-jhelum/\">Jhelum</a> while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> keeps Magadha&#x27;s army at home.",
-      "commentary_plain": "Under heavy monsoon rains, King Purushottama meets Alexander's phalanxes alone on the swollen Jhelum while Dhanananda keeps Magadha's army at home.",
+      "commentary_html": "Monsoon rains swell the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/paurava-jhelum/\">Jhelum</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/king-purusottama/\">King Purushottama</a> holds the flooded riverbank alone against Macedonian phalanxes, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> refuses to send a single soldier.",
+      "commentary_plain": "Monsoon rains swell the Jhelum. King Purushottama holds the flooded riverbank alone against Macedonian phalanxes, while Dhanananda refuses to send a single soldier.",
+      "spoken_narration": "Then the monsoon hits, swelling the Jhelum river. King Purushottama stands alone on the flooded bank against Alexander's phalanxes, while Dhanananda sits safe in Magadha and sends not a single soldier.",
       "cast": [
         {
           "slug": "king-purusottama",
@@ -1076,8 +1090,9 @@
       "year": "326 BCE",
       "season": "Autumn",
       "mood": "autumn",
-      "start_ms": 53500,
-      "duration_ms": 7500,
+      "start_ms": 92011,
+      "duration_ms": 12409,
+      "audio_url": "/projects/chanakya/audio/b08.mp3",
       "headline": "Kekaya Joins the Front",
       "focus": {
         "slug": "Kekaya",
@@ -1099,8 +1114,9 @@
         "plate": "/projects/chanakya/images/kekaya-royal-court.jpg",
         "url": "/projects/chanakya/world/locations/kekaya-royal-court/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> rallies <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/kaikeyaraja/\">Kaikeyaraja</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/simharana/\">Senapati Simharana</a>, and the northwestern republics, turning isolated local resistance into one disciplined liberation movement.",
-      "commentary_plain": "Chanakya rallies Kaikeyaraja, Senapati Simharana, and the northwestern republics, turning isolated local resistance into one disciplined liberation movement.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> moves into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/kekaya/\">Kekaya</a>. Alongside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/kaikeyaraja/\">Kaikeyaraja</a> and commander <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/simharana/\">Senapati Simharana</a>, he turns fractured local pride into one disciplined liberation front.",
+      "commentary_plain": "Chanakya moves into Kekaya. Alongside Kaikeyaraja and commander Senapati Simharana, he turns fractured local pride into one disciplined liberation front.",
+      "spoken_narration": "Now known as Chanakya, the scholar moves into Kekaya. Working with Kaikeyaraja and commander Simharana, he turns proud, divided border kingdoms into one disciplined liberation army.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -1234,8 +1250,9 @@
       "year": "325 BCE",
       "season": "Winter",
       "mood": "winter",
-      "start_ms": 61000,
-      "duration_ms": 7500,
+      "start_ms": 104420,
+      "duration_ms": 12501,
+      "audio_url": "/projects/chanakya/audio/b09.mp3",
       "headline": "Mutiny on the Beas",
       "focus": {
         "slug": "Vipasa",
@@ -1257,8 +1274,9 @@
         "plate": "/projects/chanakya/images/paurava-vitasta-court.jpg",
         "url": "/projects/chanakya/world/locations/yavana-military-camps/"
       },
-      "commentary_html": "Exhausted Macedonian troops refuse to cross the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/vipasa/\">Beas</a> toward Magadha. As <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/alaksendra/\">Alexander</a> turns back down the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/sindhu-indus/\">Indus</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/simharana/\">Simharana</a> strike his garrisons.",
-      "commentary_plain": "Exhausted Macedonian troops refuse to cross the Beas toward Magadha. As Alexander turns back down the Indus, Chandragupta and Simharana strike his garrisons.",
+      "commentary_html": "Exhausted Macedonian troops refuse to cross the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/vipasa/\">Beas</a> toward Magadha. As <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/alaksendra/\">Alexander</a> retreats down the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/sindhu-indus/\">Indus</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/simharana/\">Simharana</a> strike his garrisons.",
+      "commentary_plain": "Exhausted Macedonian troops refuse to cross the Beas toward Magadha. As Alexander retreats down the Indus, Chandragupta and Simharana strike his garrisons.",
+      "spoken_narration": "By winter, Alexander's exhausted soldiers mutiny at the Beas river and refuse to march further. The moment Alexander turns back down the Indus, Chandragupta and Simharana strike his garrisons.",
       "cast": [
         {
           "slug": "alaksendra",
@@ -1412,8 +1430,9 @@
       "year": "324 BCE",
       "season": "Spring",
       "mood": "spring",
-      "start_ms": 68500,
-      "duration_ms": 7500,
+      "start_ms": 116921,
+      "duration_ms": 11395,
+      "audio_url": "/projects/chanakya/audio/b10.mp3",
       "headline": "The Northwest Is Freed",
       "focus": {
         "slug": "Takshashila_Taxila",
@@ -1435,8 +1454,9 @@
         "plate": "/projects/chanakya/images/taksasila-gurukula-courtyard.jpg",
         "url": "/projects/chanakya/world/locations/taksasila-gurukula/"
       },
-      "commentary_html": "Macedonian satrap <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/philippus/\">Philippus</a> is killed and foreign garrisons collapse across <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pushkalavati-gandhara/\">Gandhara</a>. With the northwest secured, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> turns <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s army east toward <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>.",
-      "commentary_plain": "Macedonian satrap Philippus is killed and foreign garrisons collapse across Gandhara. With the northwest secured, Chanakya turns Chandragupta's army east toward Pataliputra.",
+      "commentary_html": "Macedonian satrap <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/philippus/\">Philippus</a> falls. Foreign rule collapses across <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pushkalavati-gandhara/\">Gandhara</a>, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> turns <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s battle-hardened army east toward <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>.",
+      "commentary_plain": "Macedonian satrap Philippus falls. Foreign rule collapses across Gandhara, and Chanakya turns Chandragupta's battle-hardened army east toward Pataliputra.",
+      "spoken_narration": "Macedonian governor Philippus falls, and foreign control collapses across the northwest. With the frontier finally free, Chanakya turns Chandragupta's battle-hardened army east toward Pataliputra.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -1563,8 +1583,9 @@
       "year": "323 BCE",
       "season": "Summer",
       "mood": "summer",
-      "start_ms": 76000,
-      "duration_ms": 7500,
+      "start_ms": 128316,
+      "duration_ms": 14400,
+      "audio_url": "/projects/chanakya/audio/b11.mp3",
       "headline": "Amatya Rakshasa Takes Command",
       "focus": {
         "slug": "Pataliputra",
@@ -1586,8 +1607,9 @@
         "plate": "/projects/chanakya/images/pataliputra-council-chamber.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-parisad-bhavana/"
       },
-      "commentary_html": "Outgoing <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/mahamantri-vararuci/\">Mahamantri Vararuchi</a> steps down in <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. Brilliant strategist <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Amatya Rakshasa</a> takes charge of Magadha&#x27;s ministries and intelligence network under <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/bhagurayana/\">Bhagurayana</a>.",
-      "commentary_plain": "Outgoing Mahamantri Vararuchi steps down in Pataliputra. Brilliant strategist Amatya Rakshasa takes charge of Magadha's ministries and intelligence network under Bhagurayana.",
+      "commentary_html": "In <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/mahamantri-vararuci/\">Mahamantri Vararuchi</a> steps aside. A formidable rival steps forward: master strategist <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Amatya Rakshasa</a>, the one mind in Magadha sharp enough to match <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a>.",
+      "commentary_plain": "In Pataliputra, Mahamantri Vararuchi steps aside. A formidable rival steps forward: master strategist Amatya Rakshasa, the one mind in Magadha sharp enough to match Chanakya.",
+      "spoken_narration": "Inside Pataliputra, Prime Minister Vararuchi steps aside, and a formidable new rival takes charge: Amatya Rakshasa, the one mind in Magadha sharp enough to match Chanakya move for move.",
       "cast": [
         {
           "slug": "amatya-raksasa",
@@ -1693,8 +1715,9 @@
       "year": "323 BCE",
       "season": "Autumn",
       "mood": "autumn",
-      "start_ms": 83500,
-      "duration_ms": 7500,
+      "start_ms": 142716,
+      "duration_ms": 15242,
+      "audio_url": "/projects/chanakya/audio/b12.mp3",
       "headline": "Infiltrating the Capital",
       "focus": {
         "slug": "Pataliputra",
@@ -1716,8 +1739,9 @@
         "plate": "/projects/chanakya/images/pataliputra-underground-vault.jpg",
         "url": "/projects/chanakya/world/locations/shishupalas-hideout/"
       },
-      "commentary_html": "Before marching an army, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> moves east into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>&#x27;s shadow war. Agents <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/bhante-jivasiddhi/\">Bhante Jivasiddhi</a> infiltrate the royal stables and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s spy web.",
-      "commentary_plain": "Before marching an army, Chanakya moves east into Pataliputra's shadow war. Agents Susiddharthaka and Bhante Jivasiddhi infiltrate the royal stables and Rakshasa's spy web.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> does not lead with swords. He slips into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>, planting spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> and monk <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/bhante-jivasiddhi/\">Bhante Jivasiddhi</a> inside the royal stables and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s own spy web.",
+      "commentary_plain": "Chanakya does not lead with swords. He slips into Pataliputra, planting spy Susiddharthaka and monk Bhante Jivasiddhi inside the royal stables and Rakshasa's own spy web.",
+      "spoken_narration": "So Chanakya does not lead with swords. He slips into the capital ahead of his army, planting covert spy Susiddharthaka and Buddhist monk Jivasiddhi inside the royal stables and Rakshasa's own spy ring.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -1844,8 +1868,9 @@
       "year": "322 BCE",
       "season": "Winter",
       "mood": "winter",
-      "start_ms": 91000,
-      "duration_ms": 7500,
+      "start_ms": 157958,
+      "duration_ms": 11197,
+      "audio_url": "/projects/chanakya/audio/b13.mp3",
       "headline": "The Himalayan Pact of Nepal",
       "focus": {
         "slug": "Nepala",
@@ -1867,8 +1892,9 @@
         "plate": "/projects/chanakya/images/nepala-royal-palace.jpg",
         "url": "/projects/chanakya/world/locations/nepala-royal-palace/"
       },
-      "commentary_html": "In the snowbound cedar halls of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/nepala/\">Nepal</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> signs a written sovereignty pact with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/parvatesvara/\">Maharaja Parvateshwara</a>, bringing the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/factions/#himalayan-confederacy\">Himalayan Confederacy</a> into the war against Magadha.",
-      "commentary_plain": "In the snowbound cedar halls of Nepal, Chanakya signs a written sovereignty pact with Maharaja Parvateshwara, bringing the Himalayan Confederacy into the war against Magadha.",
+      "commentary_html": "In the snowbound cedar halls of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/nepala/\">Nepal</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> signs a written sovereignty pact with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/parvatesvara/\">Maharaja Parvateshwara</a>, bringing the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/factions/#himalayan-confederacy\">Himalayan Confederacy</a> into the war.",
+      "commentary_plain": "In the snowbound cedar halls of Nepal, Chanakya signs a written sovereignty pact with Maharaja Parvateshwara, bringing the Himalayan Confederacy into the war.",
+      "spoken_narration": "That winter, Chanakya climbs into the snowbound cedar halls of Nepal. There he signs a written pact with mountain king Parvateshwara, doubling the size of the coalition overnight.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -1989,9 +2015,10 @@
       "year": "322 BCE",
       "season": "Spring",
       "mood": "spring",
-      "start_ms": 98500,
-      "duration_ms": 7500,
-      "headline": "Vaishali Votes for Liberation",
+      "start_ms": 169155,
+      "duration_ms": 12524,
+      "audio_url": "/projects/chanakya/audio/b14.mp3",
+      "headline": "Vaishali Opens the North",
       "focus": {
         "slug": "Vaishali_Vajji",
         "name": "Vaishali",
@@ -2012,8 +2039,9 @@
         "plate": "/projects/chanakya/images/vaisali-ganaparisad-hall.jpg",
         "url": "/projects/chanakya/world/locations/vaisali-ganaparisad-hall/"
       },
-      "commentary_html": "North of the Ganga, the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/vaisali-ganaparisad-hall/\">Vaishali Ganaparishad</a> votes to back <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s coalition. Northern river crossings open as northwestern and mountain armies converge.",
-      "commentary_plain": "North of the Ganga, the Vaishali Ganaparishad votes to back Chandragupta's coalition. Northern river crossings open as northwestern and mountain armies converge.",
+      "commentary_html": "Across the Ganga, the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/vaisali-ganaparisad-hall/\">Vaishali Ganaparishad</a> votes to back <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a>. Northern river crossings open as northwestern and mountain armies close in on the capital.",
+      "commentary_plain": "Across the Ganga, the Vaishali Ganaparishad votes to back Chandragupta. Northern river crossings open as northwestern and mountain armies close in on the capital.",
+      "spoken_narration": "In spring, the eastern republic of Vaishali votes to join the march. The northern river crossings swing open, and Chandragupta's northwestern and mountain armies close in on Pataliputra.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -2154,8 +2182,9 @@
       "year": "322 BCE",
       "season": "Monsoon",
       "mood": "monsoon",
-      "start_ms": 106000,
-      "duration_ms": 8000,
+      "start_ms": 181679,
+      "duration_ms": 11804,
+      "audio_url": "/projects/chanakya/audio/b15.mp3",
       "headline": "Fall of the Nanda Throne",
       "focus": {
         "slug": "Pataliputra",
@@ -2177,8 +2206,9 @@
         "plate": "/projects/chanakya/images/magadha-royal-court.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-royal-palace/"
       },
-      "commentary_html": "The allied army breaches <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. Nanda commander <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/senapati-bhadrasala/\">Senapati Bhadrasala</a> falls defending the capital, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> is deposed, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> ascends the throne.",
-      "commentary_plain": "The allied army breaches Pataliputra. Nanda commander Senapati Bhadrasala falls defending the capital, Dhanananda is deposed, and Chandragupta ascends the throne.",
+      "commentary_html": "The allied army breaches <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. Nanda general <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/senapati-bhadrasala/\">Senapati Bhadrasala</a> falls defending the gates, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/dhanananda/\">Dhanananda</a> loses the crown, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> takes the throne.",
+      "commentary_plain": "The allied army breaches Pataliputra. Nanda general Senapati Bhadrasala falls defending the gates, Dhanananda loses the crown, and Chandragupta takes the throne.",
+      "spoken_narration": "When the monsoon breaks, the coalition breaches the capital. Nanda commander Bhadrasala falls defending the gates, Dhanananda loses his crown, and Chandragupta takes the throne of Magadha.",
       "cast": [
         {
           "slug": "candragupta",
@@ -2305,9 +2335,10 @@
       "year": "321 BCE",
       "season": "Late Monsoon",
       "mood": "monsoon",
-      "start_ms": 114000,
-      "duration_ms": 7500,
-      "headline": "Rakshasa Raises a Counter-Army",
+      "start_ms": 193483,
+      "duration_ms": 12301,
+      "audio_url": "/projects/chanakya/audio/b16.mp3",
+      "headline": "A Counter-Army in the Hills",
       "focus": {
         "slug": "Himalayan_Foothills",
         "name": "Himalayan Foothills",
@@ -2328,8 +2359,9 @@
         "plate": "/projects/chanakya/images/parvatesvara-camp-pavilion.jpg",
         "url": "/projects/chanakya/world/locations/parvatesvara-camp-pavilion/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Amatya Rakshasa</a> slips out of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> to build a counter-invasion in the hills. After <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/parvatesvara/\">Maharaja Parvateshwara</a> dies, his impetuous son <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/malayaketu/\">Prince Malayaketu</a> takes command.",
-      "commentary_plain": "Amatya Rakshasa slips out of Pataliputra to build a counter-invasion in the hills. After Maharaja Parvateshwara dies, his impetuous son Prince Malayaketu takes command.",
+      "commentary_html": "Yet the war is not over. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Amatya Rakshasa</a> escapes to the hills to build a counter-invasion; when <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/parvatesvara/\">Parvateshwara</a> dies, his fiery son <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/malayaketu/\">Prince Malayaketu</a> takes command.",
+      "commentary_plain": "Yet the war is not over. Amatya Rakshasa escapes to the hills to build a counter-invasion; when Parvateshwara dies, his fiery son Prince Malayaketu takes command.",
+      "spoken_narration": "Yet the war is not over. Rakshasa escapes into the hills to build a massive counter-invasion. When King Parvateshwara dies, his fiery young son, Prince Malayaketu, takes command of the mountain army.",
       "cast": [
         {
           "slug": "amatya-raksasa",
@@ -2456,9 +2488,10 @@
       "year": "321 BCE",
       "season": "Autumn",
       "mood": "autumn",
-      "start_ms": 121500,
-      "duration_ms": 7500,
-      "headline": "The Staged Rift in a Mud Hut",
+      "start_ms": 205784,
+      "duration_ms": 13039,
+      "audio_url": "/projects/chanakya/audio/b17.mp3",
+      "headline": "The Staged Rift",
       "focus": {
         "slug": "Pataliputra",
         "name": "Pataliputra",
@@ -2479,8 +2512,9 @@
         "plate": "/projects/chanakya/images/pataliputra-canakya-mud-hut.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-canakya-mud-hut/"
       },
-      "commentary_html": "Governing from a <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/pataliputra-canakya-mud-hut/\">doorless mud hut</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> stages a public quarrel with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> over the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/events/kaumudi-rupture-and-signet-ring-plot/\">Kaumudi Mahotsava</a> festival, convincing <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s spies that the new court has split.",
-      "commentary_plain": "Governing from a doorless mud hut, Chanakya stages a public quarrel with Chandragupta over the Kaumudi Mahotsava festival, convincing Rakshasa's spies that the new court has split.",
+      "commentary_html": "Governing from a <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/locations/pataliputra-canakya-mud-hut/\">doorless mud hut</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> stages a public quarrel with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Chandragupta</a> over the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/events/kaumudi-rupture-and-signet-ring-plot/\">Kaumudi Mahotsava</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s spies in <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> take the bait.",
+      "commentary_plain": "Governing from a doorless mud hut, Chanakya stages a public quarrel with Chandragupta over the Kaumudi Mahotsava. Rakshasa's spies in Pataliputra take the bait.",
+      "spoken_narration": "Governing from a doorless mud hut, Chanakya springs his boldest trap. He stages a bitter public quarrel with Emperor Chandragupta over the autumn festival, and Rakshasa's spies swallow the bait.",
       "cast": [
         {
           "slug": "vishnugupta",
@@ -2573,9 +2607,10 @@
       "year": "321 BCE",
       "season": "Autumn",
       "mood": "autumn",
-      "start_ms": 129000,
-      "duration_ms": 8000,
-      "headline": "A Signet Ring Shatters an Army",
+      "start_ms": 218823,
+      "duration_ms": 13205,
+      "audio_url": "/projects/chanakya/audio/b18.mp3",
+      "headline": "One Ring Shatters an Army",
       "focus": {
         "slug": "Himalayan_Foothills",
         "name": "Himalayan Foothills",
@@ -2596,8 +2631,9 @@
         "plate": "/projects/chanakya/images/parvatesvara-camp-pavilion.jpg",
         "url": "/projects/chanakya/world/locations/parvatesvara-camp-pavilion/"
       },
-      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> carries a forged letter sealed with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s own lost signet ring into the mountain camp. With <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/bhagurayana/\">Bhagurayana</a>&#x27;s help, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/malayaketu/\">Malayaketu</a> turns on Rakshasa and his coalition disintegrates.",
-      "commentary_plain": "Susiddharthaka carries a forged letter sealed with Rakshasa's own lost signet ring into the mountain camp. With Bhagurayana's help, Malayaketu turns on Rakshasa and his coalition disintegrates.",
+      "commentary_html": "One lost signet ring. One forged letter. Spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> slips it into the camp with double agent <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/bhagurayana/\">Bhagurayana</a>&#x27;s help, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/malayaketu/\">Malayaketu</a>&#x27;s army breaks apart without a battle.",
+      "commentary_plain": "One lost signet ring. One forged letter. Spy Susiddharthaka slips it into the camp with double agent Bhagurayana's help, and Malayaketu's army breaks apart without a battle.",
+      "spoken_narration": "One lost signet ring. One forged letter. Spy Susiddharthaka slips it into the mountain camp with double agent Bhagurayana's help. Convinced of betrayal, Malayaketu turns on Rakshasa, and the invading army shatters without a single battle.",
       "cast": [
         {
           "slug": "susiddharthaka",
@@ -2724,8 +2760,9 @@
       "year": "321 BCE",
       "season": "Winter",
       "mood": "winter",
-      "start_ms": 137000,
-      "duration_ms": 7500,
+      "start_ms": 232028,
+      "duration_ms": 12714,
+      "audio_url": "/projects/chanakya/audio/b19.mp3",
       "headline": "Loyalty Brings Rakshasa Home",
       "focus": {
         "slug": "Pataliputra",
@@ -2747,8 +2784,9 @@
         "plate": "/projects/chanakya/images/pataliputra-streets-location.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-streets/"
       },
-      "commentary_html": "Guild jeweler <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candandasa/\">Chandandasa</a> is led to execution for sheltering <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s family. Refusing to let his loyal friend die, Amatya Rakshasa walks out of hiding and surrenders.",
-      "commentary_plain": "Guild jeweler Chandandasa is led to execution for sheltering Rakshasa's family. Refusing to let his loyal friend die, Amatya Rakshasa walks out of hiding and surrenders.",
+      "commentary_html": "Only one move remains. Loyal guild jeweler <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candandasa/\">Chandandasa</a> faces execution for sheltering <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a>&#x27;s family. Refusing to let his friend die, Amatya Rakshasa walks out of hiding.",
+      "commentary_plain": "Only one move remains. Loyal guild jeweler Chandandasa faces execution for sheltering Rakshasa's family. Refusing to let his friend die, Amatya Rakshasa walks out of hiding.",
+      "spoken_narration": "Only one move remains. Loyal jeweler Chandandasa is led to the execution ground for sheltering Rakshasa's family. Refusing to let his friend die, Amatya Rakshasa walks out of hiding and surrenders.",
       "cast": [
         {
           "slug": "candandasa",
@@ -2862,8 +2900,9 @@
       "year": "321 BCE",
       "season": "Winter",
       "mood": "winter",
-      "start_ms": 144500,
-      "duration_ms": 9000,
+      "start_ms": 244742,
+      "duration_ms": 14999,
+      "audio_url": "/projects/chanakya/audio/b20.mp3",
       "headline": "Bharat United",
       "focus": {
         "slug": "Pataliputra",
@@ -2885,8 +2924,9 @@
         "plate": "/projects/chanakya/images/magadha-royal-court.jpg",
         "url": "/projects/chanakya/world/locations/pataliputra-royal-palace/"
       },
-      "commentary_html": "To save <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candandasa/\">Chandandasa</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Amatya Rakshasa</a> accepts the Prime Minister&#x27;s seal under <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Emperor Chandragupta</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> ties his shikha, Magadha and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/pushkalavati-gandhara/\">Gandhara</a> stand unified from the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/kingdoms/sindhu-indus/\">Indus</a> to the Ganga.",
-      "commentary_plain": "To save Chandandasa, Amatya Rakshasa accepts the Prime Minister's seal under Emperor Chandragupta. Chanakya ties his shikha, Magadha and Gandhara stand unified from the Indus to the Ganga.",
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/vishnugupta/\">Chanakya</a> wins his greatest enemy onto his own side: to save <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candandasa/\">Chandandasa</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/amatya-raksasa/\">Rakshasa</a> accepts the Prime Minister&#x27;s seal under <a target=\"_blank\" rel=\"noopener\" href=\"/projects/chanakya/world/characters/candragupta/\">Emperor Chandragupta</a>. Chanakya ties his shikha. Bharat stands united.",
+      "commentary_plain": "Chanakya wins his greatest enemy onto his own side: to save Chandandasa, Rakshasa accepts the Prime Minister's seal under Emperor Chandragupta. Chanakya ties his shikha. Bharat stands united.",
+      "spoken_narration": "Chanakya wins his greatest rival onto his own side. To save his friend, Rakshasa accepts the Prime Minister's seal under Emperor Chandragupta. At last, Chanakya ties his hair. From the Indus to the Ganga, Bharat stands united.",
       "cast": [
         {
           "slug": "vishnugupta",
