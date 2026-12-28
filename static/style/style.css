@@ -4973,3 +4973,85 @@ a.cw-story-cta, a.cw-story-cta:visited, a.cw-story-cta:hover {
   color: var(--paper);
   text-decoration: none;
 }
+
+
+/* === Chanakya City Visual Encyclopedia === */
+.map-embed-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+  margin: 1rem 0 1.5rem;
+}
+.map-embed-frame iframe {
+  width: 100%;
+  height: 100%;
+  display: block;
+  border: 0;
+}
+.city-location-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1rem;
+  margin: 0.75rem 0 1.75rem;
+}
+.city-location-card {
+  display: block;
+  text-decoration: none;
+  border: 1px solid rgba(128, 128, 128, 0.22);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.city-location-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(197, 155, 39, 0.7);
+}
+.city-location-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+.city-location-card .card-label {
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.location-hero {
+  margin: 0.75rem 0 1rem;
+}
+.location-hero img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+.location-hero figcaption,
+.location-gallery figcaption {
+  font-size: 0.82rem;
+  opacity: 0.75;
+  margin-top: 0.35rem;
+}
+.location-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0.75rem 0 1.5rem;
+}
+.location-gallery figure {
+  margin: 0;
+}
+.location-gallery img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+@media (max-width: 680px) {
+  .location-gallery { grid-template-columns: 1fr; }
+}
