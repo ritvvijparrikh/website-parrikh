@@ -1,0 +1,274 @@
+{
+  "locations": [
+    {
+      "slug": "pataliputra",
+      "name": "Pataliputra",
+      "lat": 25.61,
+      "lng": 85.14,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Imperial Capital of Magadha at the Ganga-Son confluence",
+      "sets": 31
+    },
+    {
+      "slug": "rajagriha-girivraja",
+      "name": "Rajagriha (Girivraja)",
+      "lat": 25.03,
+      "lng": 85.42,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Ancient hill-ringed former capital of Magadha",
+      "sets": 0
+    },
+    {
+      "slug": "pataligrama",
+      "name": "Pataligrama",
+      "lat": 25.58,
+      "lng": 85.08,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Riverfront settlement and strategic crossing on the Ganga",
+      "sets": 0
+    },
+    {
+      "slug": "vaishali-vajji",
+      "name": "Vaishali (Vajji)",
+      "lat": 25.99,
+      "lng": 85.13,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Republican assembly capital north of the Ganga",
+      "sets": 1
+    },
+    {
+      "slug": "champa-anga",
+      "name": "Champa (Anga)",
+      "lat": 25.24,
+      "lng": 86.96,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Eastern river port and trade hub of Anga",
+      "sets": 0
+    },
+    {
+      "slug": "kashi-varanasi",
+      "name": "Kashi (Varanasi)",
+      "lat": 25.32,
+      "lng": 83.01,
+      "region": "Gangetic Heartland",
+      "realm": "Silk-guild powerhouse and sacred river city on the Ganga",
+      "sets": 0
+    },
+    {
+      "slug": "shravasti-kosala",
+      "name": "Shravasti (Kosala)",
+      "lat": 27.51,
+      "lng": 82.05,
+      "region": "Gangetic Heartland",
+      "realm": "Commercial crossroads and northern Kosala capital",
+      "sets": 1
+    },
+    {
+      "slug": "mallarajya",
+      "name": "Mallarajya",
+      "lat": 26.74,
+      "lng": 83.89,
+      "region": "Gangetic Heartland",
+      "realm": "Oligarchic republic along the northern trade corridor",
+      "sets": 0
+    },
+    {
+      "slug": "ujjayini-avanti",
+      "name": "Ujjayini (Avanti)",
+      "lat": 23.18,
+      "lng": 75.78,
+      "region": "Central & Western Trade Routes",
+      "realm": "Western imperial trade and astronomical center",
+      "sets": 0
+    },
+    {
+      "slug": "vindhya-forests",
+      "name": "Vindhya Forests",
+      "lat": 24.4,
+      "lng": 80.8,
+      "region": "Central & Western Trade Routes",
+      "realm": "Dense central forest belt sheltering exiles and couriers",
+      "sets": 0
+    },
+    {
+      "slug": "takshashila-taxila",
+      "name": "Takshashila (Taxila)",
+      "lat": 33.75,
+      "lng": 72.83,
+      "region": "Gandhara & Northwestern Frontier",
+      "realm": "Dressed-stone university city and strategic gateway of Gandhara",
+      "sets": 2
+    },
+    {
+      "slug": "pushkalavati-gandhara",
+      "name": "Pushkalavati (Gandhara)",
+      "lat": 34.15,
+      "lng": 71.74,
+      "region": "Gandhara & Northwestern Frontier",
+      "realm": "Western Gandharan citadel near the Kabul-Swat confluence",
+      "sets": 0
+    },
+    {
+      "slug": "purushapura",
+      "name": "Purushapura",
+      "lat": 34.01,
+      "lng": 71.58,
+      "region": "Gandhara & Northwestern Frontier",
+      "realm": "Frontier garrison town guarding the Khyber approaches",
+      "sets": 0
+    },
+    {
+      "slug": "masakavati",
+      "name": "Masakavati",
+      "lat": 34.72,
+      "lng": 72.1,
+      "region": "Gandhara & Northwestern Frontier",
+      "realm": "Mountain fortress of the Assakenoi in the Swat valley",
+      "sets": 0
+    },
+    {
+      "slug": "paurava-jhelum",
+      "name": "Paurava (Vitasta / Jhelum)",
+      "lat": 32.93,
+      "lng": 73.73,
+      "region": "Punjab & Five Rivers",
+      "realm": "River-fortified kingdom of King Purushottama (Porus)",
+      "sets": 2
+    },
+    {
+      "slug": "kekaya",
+      "name": "Kekaya",
+      "lat": 32.55,
+      "lng": 73.15,
+      "region": "Punjab & Five Rivers",
+      "realm": "Stone-court realm between the Jhelum and Chenab",
+      "sets": 1
+    },
+    {
+      "slug": "vahika",
+      "name": "Vahika",
+      "lat": 31.55,
+      "lng": 74.35,
+      "region": "Punjab & Five Rivers",
+      "realm": "Plains confederacy of the central Punjab rivers",
+      "sets": 0
+    },
+    {
+      "slug": "vipasa",
+      "name": "Vipasa (Beas)",
+      "lat": 31.7,
+      "lng": 75.5,
+      "region": "Punjab & Five Rivers",
+      "realm": "Eastern limit of Alexander's campaign on the Beas river",
+      "sets": 0
+    },
+    {
+      "slug": "malava-kshudraka",
+      "name": "Malava-Kshudraka",
+      "lat": 30.2,
+      "lng": 71.47,
+      "region": "Punjab & Five Rivers",
+      "realm": "Allied warrior republics of the lower Punjab",
+      "sets": 0
+    },
+    {
+      "slug": "sindhu-indus",
+      "name": "Sindhu (Indus Frontier)",
+      "lat": 33.9,
+      "lng": 72.24,
+      "region": "Punjab & Five Rivers",
+      "realm": "Indus river crossings and Macedonian military camps",
+      "sets": 1
+    },
+    {
+      "slug": "kasmira",
+      "name": "Kasmira",
+      "lat": 34.08,
+      "lng": 74.79,
+      "region": "Himalayan Frontier",
+      "realm": "High valley realm overlooking the northwestern passes",
+      "sets": 0
+    },
+    {
+      "slug": "kuluta",
+      "name": "Kuluta",
+      "lat": 31.96,
+      "lng": 77.11,
+      "region": "Himalayan Frontier",
+      "realm": "Cedar-and-stone mountain kingdom in the Beas headwaters",
+      "sets": 0
+    },
+    {
+      "slug": "himalayan-foothills",
+      "name": "Himalayan Foothills",
+      "lat": 29.8,
+      "lng": 79.6,
+      "region": "Himalayan Frontier",
+      "realm": "Mountain confederacy staging grounds and covert trails",
+      "sets": 0
+    },
+    {
+      "slug": "nepala",
+      "name": "Nepala",
+      "lat": 27.71,
+      "lng": 85.32,
+      "region": "Himalayan Frontier",
+      "realm": "Cedar-and-stone Himalayan valley kingdom north of Magadha",
+      "sets": 1
+    }
+  ],
+  "highways": [
+    {
+      "id": "uttarapatha",
+      "name": "Uttarapatha (Northern Royal Highway)",
+      "description": "The great continental trunk road linking Gandhara and Taxila across the Punjab rivers and Gangetic plains to Pataliputra and Champa.",
+      "stops": [
+        "pushkalavati-gandhara",
+        "takshashila-taxila",
+        "paurava-jhelum",
+        "vahika",
+        "vipasa",
+        "shravasti-kosala",
+        "kashi-varanasi",
+        "pataliputra",
+        "champa-anga"
+      ]
+    },
+    {
+      "id": "ganga-river-corridor",
+      "name": "Ganga River Corridor",
+      "description": "Magadha's commercial artery carrying grain barges, Kashi silk, and imperial tax patrols from Kashi through Vaishali and Pataliputra to Champa.",
+      "stops": [
+        "kashi-varanasi",
+        "pataligrama",
+        "pataliputra",
+        "vaishali-vajji",
+        "champa-anga"
+      ]
+    },
+    {
+      "id": "himalayan-frontier-route",
+      "name": "Himalayan & Confederacy Trail",
+      "description": "High-altitude passes and foothill trails connecting Kasmira, Kuluta, the Himalayan Foothills, and Nepala down toward Magadha.",
+      "stops": [
+        "kasmira",
+        "kuluta",
+        "himalayan-foothills",
+        "nepala",
+        "vaishali-vajji",
+        "pataliputra"
+      ]
+    },
+    {
+      "id": "southern-avanti-route",
+      "name": "Vindhya & Avanti Trade Road",
+      "description": "Overland corridor linking Pataliputra and Kashi across the Vindhya forests to Ujjayini in western India.",
+      "stops": [
+        "pataliputra",
+        "kashi-varanasi",
+        "vindhya-forests",
+        "ujjayini-avanti"
+      ]
+    }
+  ]
+}

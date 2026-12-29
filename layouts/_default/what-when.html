@@ -63,6 +63,15 @@
       </div>
     </div>
 
+    <div class="ww-project-filters" role="group" aria-label="Filter by project">
+      <span class="ww-proj-filter-label">Projects:</span>
+      <button type="button" class="ww-proj-filter is-active" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="ww-proj-filter proj-chanakya" data-filter="chanakya" aria-pressed="false"><i class="ww-proj-dot"></i>Chanakya</button>
+      <button type="button" class="ww-proj-filter proj-llama-drama" data-filter="llama-drama" aria-pressed="false"><i class="ww-proj-dot"></i>Llama Drama</button>
+      <button type="button" class="ww-proj-filter proj-vasu" data-filter="vasu" aria-pressed="false"><i class="ww-proj-dot"></i>Vasu</button>
+      <button type="button" class="ww-proj-filter proj-other" data-filter="other" aria-pressed="false"><i class="ww-proj-dot"></i>Other</button>
+    </div>
+
     <div class="ww-hey-stack"{{ if $isCurrentYear }} data-live-calendar="true"{{ end }}>
       {{- range $week := $yearWeeks }}
       <div class="ww-hey-week-wrap">
@@ -99,8 +108,17 @@
                 {{- if $col.items }}
                 <div class="ww-hey-events">
                   {{- range $col.items }}
-                  <div class="ww-hey-event-wrap{{ if .circled }} is-circled{{ end }}">
-                    <a class="ww-hey-event cat-{{ .cat }}" href="{{ .url }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span><span class="ww-hey-event-text">{{ .title }}</span></a>
+                  {{- $proj := "" -}}
+                  {{- $projLabel := "" -}}
+                  {{- if strings.HasPrefix .url "/projects/chanakya/" -}}
+                    {{- $proj = "chanakya" -}}{{- $projLabel = "Chanakya" -}}
+                  {{- else if strings.HasPrefix .url "/projects/llama-drama/" -}}
+                    {{- $proj = "llama-drama" -}}{{- $projLabel = "Llama Drama" -}}
+                  {{- else if strings.HasPrefix .url "/projects/vasu/" -}}
+                    {{- $proj = "vasu" -}}{{- $projLabel = "Vasu" -}}
+                  {{- end -}}
+                  <div class="ww-hey-event-wrap{{ if .circled }} is-circled{{ end }}" data-project="{{ $proj }}">
+                    <a class="ww-hey-event cat-{{ .cat }}" href="{{ .url }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span>{{- if $proj }}<span class="ww-proj-pill proj-{{ $proj }}">{{ $projLabel }}</span>{{- end }}<span class="ww-hey-event-text">{{ .title }}</span></a>
                     {{- if .circled }}
                     <svg class="ww-hey-hand-loop" viewBox="0 0 200 90" preserveAspectRatio="none" aria-hidden="true">
                       <path d="M 24,5 C 76,-1 152,-1 186,12 C 202,24 201,66 184,78 C 148,91 56,91 18,79 C -2,68 -2,23 18,10 C 32,2 64,1 96,2" />
@@ -113,7 +131,16 @@
                 {{- if $col.overflow_items }}
                 <div class="ww-hey-overflow">
                   {{- range $col.overflow_items }}
-                  <a class="ww-hey-allday-pill cat-{{ .cat }}" href="{{ .url }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span>{{ .title }}</a>
+                  {{- $proj := "" -}}
+                  {{- $projLabel := "" -}}
+                  {{- if strings.HasPrefix .url "/projects/chanakya/" -}}
+                    {{- $proj = "chanakya" -}}{{- $projLabel = "Chanakya" -}}
+                  {{- else if strings.HasPrefix .url "/projects/llama-drama/" -}}
+                    {{- $proj = "llama-drama" -}}{{- $projLabel = "Llama Drama" -}}
+                  {{- else if strings.HasPrefix .url "/projects/vasu/" -}}
+                    {{- $proj = "vasu" -}}{{- $projLabel = "Vasu" -}}
+                  {{- end -}}
+                  <a class="ww-hey-allday-pill cat-{{ .cat }}" href="{{ .url }}" data-project="{{ $proj }}" title="{{ .series }}: {{ .title }}"><span class="sr-only">[{{ .date }} | {{ .cat_label }}: {{ .series }}] </span>{{- if $proj }}<span class="ww-proj-pill proj-{{ $proj }}">{{ $projLabel }}</span>{{- end }}{{ .title }}</a>
                   {{- end }}
                 </div>
                 {{- end }}
@@ -159,4 +186,5 @@
 {{- if $isCurrentYear }}
 <script src="/scripts/changelog-calendar-today.js" defer></script>
 {{- end }}
+<script src="/scripts/changelog-project-filter.js" defer></script>
 {{ end }}

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "years": [
     2026,
     2025,
@@ -10,24 +10,24 @@
   ],
   "cadence": {
     "span_start": "2021-09-03",
-    "span_end": "2026-12-27",
-    "total_entries": 113,
-    "active_days": 104,
-    "active_weeks": 63,
+    "span_end": "2026-12-28",
+    "total_entries": 115,
+    "active_days": 105,
+    "active_weeks": 64,
     "active_months": 28,
     "years_active": 6,
     "categories": {
       "projects": 0,
-      "milestones": 22,
+      "milestones": 24,
       "builds": 0,
       "essays": 91
     },
     "streaks": {
-      "current_daily": 2,
+      "current_daily": 3,
       "longest_daily": 6,
       "longest_daily_start": "2026-12-17",
       "longest_daily_end": "2026-12-22",
-      "current_weekly": 8
+      "current_weekly": 9
     },
     "rolling": {
       "last_7d": {
@@ -38,20 +38,20 @@
       },
       "last_30d": {
         "window_days": 30,
-        "active_days": 17,
-        "entries": 21,
+        "active_days": 18,
+        "entries": 23,
         "projects_launched": []
       },
       "last_45d": {
         "window_days": 45,
-        "active_days": 20,
-        "entries": 24,
+        "active_days": 21,
+        "entries": 26,
         "projects_launched": []
       },
       "last_90d": {
         "window_days": 90,
-        "active_days": 23,
-        "entries": 27,
+        "active_days": 24,
+        "entries": 29,
         "projects_launched": []
       }
     },
@@ -59,12 +59,12 @@
       {
         "year": 2026,
         "first_date": "2026-01-01",
-        "last_date": "2026-12-27",
-        "entries": 50,
-        "active_days": 43,
-        "active_weeks": 18,
+        "last_date": "2026-12-28",
+        "entries": 52,
+        "active_days": 44,
+        "active_weeks": 19,
         "projects": 0,
-        "milestones": 22,
+        "milestones": 24,
         "builds": 0,
         "essays": 28
       },
@@ -129,17 +129,129 @@
         "essays": 5
       }
     ],
-    "summary_sentence": "Last shipped 2026-12-27. 113 public entries shipped across 104 active days and 63 weeks (2021 to 2026), including a 2-day current streak (17 of the last 30 days active, 21 updates across 0 launched projects, 0 daily builds, and 91 essays)."
+    "summary_sentence": "Last shipped 2026-12-28. 115 public entries shipped across 105 active days and 64 weeks (2021 to 2026), including a 3-day current streak (18 of the last 30 days active, 23 updates across 0 launched projects, 0 daily builds, and 91 essays)."
   },
   "weeks": [
+    {
+      "id": "2026-W53",
+      "label": "Dec 28, 2026 to Jan 3, 2027",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "year": 2026,
+      "is_first_of_year": true,
+      "is_current": true,
+      "month_vert": "Dec 2026",
+      "active_days": 1,
+      "entry_count": 2,
+      "headline": "Pataliputra 3D Atlas, 32-Episode Arc & Cast Voices",
+      "summary": "2 updates shipped this week.",
+      "columns": [
+        {
+          "iso": "2026-12-28",
+          "dow": "MON",
+          "dom": 28,
+          "is_latest": true,
+          "is_quiet": false,
+          "day_label": "",
+          "committed_code": true,
+          "items": [
+            {
+              "title": "Pataliputra 3D Atlas, 32-Episode Arc & Cast Voices",
+              "url": "/projects/chanakya/changelog/2026-12-28-4-self-healing-agents/",
+              "cat": "milestone",
+              "cat_label": "Code",
+              "series": "Chanakya Changelog",
+              "date": "2026-12-28",
+              "circled": false
+            },
+            {
+              "title": "Six Studio Agents: Research to Storyboarding",
+              "url": "/projects/llama-drama/changelog/2026-12-28-4-self-healing-agents/",
+              "cat": "milestone",
+              "cat_label": "Code",
+              "series": "Llama Drama Changelog",
+              "date": "2026-12-28",
+              "circled": true
+            }
+          ],
+          "overflow_items": []
+        },
+        {
+          "iso": "2026-12-29",
+          "dow": "TUE",
+          "dom": 29,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2026-12-30",
+          "dow": "WED",
+          "dom": 30,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2026-12-31",
+          "dow": "THU",
+          "dom": 31,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2027-01-01",
+          "dow": "FRI",
+          "dom": 1,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2027-01-02",
+          "dow": "SAT",
+          "dom": 2,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        },
+        {
+          "iso": "2027-01-03",
+          "dow": "SUN",
+          "dom": 3,
+          "is_latest": false,
+          "is_quiet": true,
+          "day_label": "",
+          "committed_code": false,
+          "items": [],
+          "overflow_items": []
+        }
+      ]
+    },
     {
       "id": "2026-W52",
       "label": "Dec 21 to 27, 2026",
       "start": "2026-12-21",
       "end": "2026-12-27",
       "year": 2026,
-      "is_first_of_year": true,
-      "is_current": true,
+      "is_first_of_year": false,
+      "is_current": false,
       "month_vert": "Dec 2026",
       "active_days": 4,
       "entry_count": 5,
@@ -255,7 +367,7 @@
           "iso": "2026-12-27",
           "dow": "SUN",
           "dom": 27,
-          "is_latest": true,
+          "is_latest": false,
           "is_quiet": false,
           "day_label": "",
           "committed_code": true,
@@ -27109,6 +27221,24 @@
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-28",
+      "year": 2026,
+      "cat": "milestone",
+      "cat_label": "Code",
+      "series": "Chanakya Changelog",
+      "title": "Pataliputra 3D Atlas, 32-Episode Arc & Cast Voices",
+      "url": "/projects/chanakya/changelog/2026-12-28-4-self-healing-agents/"
+    },
+    {
+      "date": "2026-12-28",
+      "year": 2026,
+      "cat": "milestone",
+      "cat_label": "Code",
+      "series": "Llama Drama Changelog",
+      "title": "Six Studio Agents: Research to Storyboarding",
+      "url": "/projects/llama-drama/changelog/2026-12-28-4-self-healing-agents/"
+    },
     {
       "date": "2026-12-27",
       "year": 2026,

@@ -1,0 +1,82 @@
+{
+  "since": "2026-12-28",
+  "since_human": "December 28, 2026",
+  "latest_date": "2026-12-28",
+  "total_entries": 1,
+  "weeks": [
+    {
+      "id": "2026-W53",
+      "label": "Dec 28, 2026 to Jan 3, 2027",
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "is_current": true,
+      "month_vert": "Dec 2026",
+      "entry_count": 1,
+      "columns": [
+        {
+          "iso": "2026-12-28",
+          "dow": "MON",
+          "dom": 28,
+          "is_latest": true,
+          "is_quiet": false,
+          "items": [
+            {
+              "date": "2026-12-28",
+              "cat": "milestone",
+              "title": "Six Studio Agents: Research to Storyboarding",
+              "url": "/projects/llama-drama/changelog/2026-12-28-4-self-healing-agents/"
+            }
+          ]
+        },
+        {
+          "iso": "2026-12-29",
+          "dow": "TUE",
+          "dom": 29,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-30",
+          "dow": "WED",
+          "dom": 30,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2026-12-31",
+          "dow": "THU",
+          "dom": 31,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2027-01-01",
+          "dow": "FRI",
+          "dom": 1,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2027-01-02",
+          "dow": "SAT",
+          "dom": 2,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        },
+        {
+          "iso": "2027-01-03",
+          "dow": "SUN",
+          "dom": 3,
+          "is_latest": false,
+          "is_quiet": true,
+          "items": []
+        }
+      ]
+    }
+  ]
+}

@@ -5,17 +5,29 @@
   const geojson = await res.json();
   const meta = geojson.metadata || {};
 
-  document.getElementById("city-title").textContent = meta.city_name || "Historical City Map";
-  document.getElementById("city-sub").textContent =
-    `${meta.modern_day_equivalent || "WGS84 GeoJSON"} · ${meta.era || ""}`;
+  const titleEl = document.getElementById("city-title");
+  if (titleEl) titleEl.textContent = meta.city_name || "Historical City Map";
+  const subEl = document.getElementById("city-sub");
+  if (subEl) subEl.textContent = `${meta.modern_day_equivalent || "WGS84 GeoJSON"} · ${meta.era || ""}`;
 
   const bbox = turf.bbox(geojson);
   const center = [(bbox[0] + bbox[2]) / 2, (bbox[1] + bbox[3]) / 2];
+  const padLng = (bbox[2] - bbox[0]) * 0.6;
+  const padLat = (bbox[3] - bbox[1]) * 0.6;
+  const maxBounds = [[bbox[0] - padLng, bbox[1] - padLat], [bbox[2] + padLng, bbox[3] + padLat]];
+
+  const ZOOM_LEVELS = [13.3, 14.3, 15.1];
+  const ZOOM_LABELS = ["1x", "1.5x", "2x"];
+  let zoomIdx = 0;
 
   const map = new maplibregl.Map({
     container: "map",
     center,
-    zoom: 13.3,
+    zoom: ZOOM_LEVELS[0],
+    minZoom: 12.6,
+    maxZoom: 16.5,
+    maxBounds,
+    scrollZoom: false,
     pitch: 65,
     bearing: -18,
     antialias: true,
@@ -185,4 +197,31 @@
 
   map.on("mouseenter", "landmarks-pts", () => { map.getCanvas().style.cursor = "pointer"; });
   map.on("mouseleave", "landmarks-pts", () => { map.getCanvas().style.cursor = ""; });
+
+  // Controlled vertical zoom (+ / 1x / -)
+  const btnZoomIn = document.getElementById("btn-zoom-in");
+  const btnZoomOut = document.getElementById("btn-zoom-out");
+  const btnZoomReset = document.getElementById("btn-zoom-reset");
+
+  function syncZoomUI() {
+    if (btnZoomOut) btnZoomOut.disabled = zoomIdx === 0;
+    if (btnZoomReset) {
+      btnZoomReset.disabled = zoomIdx === 0;
+      btnZoomReset.textContent = ZOOM_LABELS[zoomIdx];
+    }
+    if (btnZoomIn) btnZoomIn.disabled = zoomIdx === ZOOM_LEVELS.length - 1;
+  }
+
+  function applyZoom(nextIdx) {
+    zoomIdx = Math.max(0, Math.min(ZOOM_LEVELS.length - 1, nextIdx));
+    const opts = { zoom: ZOOM_LEVELS[zoomIdx], duration: 350 };
+    if (zoomIdx === 0) opts.center = center;
+    map.easeTo(opts);
+    syncZoomUI();
+  }
+
+  if (btnZoomIn) btnZoomIn.addEventListener("click", () => applyZoom(zoomIdx + 1));
+  if (btnZoomOut) btnZoomOut.addEventListener("click", () => applyZoom(zoomIdx - 1));
+  if (btnZoomReset) btnZoomReset.addEventListener("click", () => applyZoom(0));
+  syncZoomUI();
 })();

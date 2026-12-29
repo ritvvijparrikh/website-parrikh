@@ -249,6 +249,33 @@ def extract_chanakya_changelog_events() -> list[dict]:
     return events
 
 
+def extract_llama_drama_changelog_events() -> list[dict]:
+    blogs_dir = CONTENT_DIR / "projects" / "llama-drama" / "changelog"
+    if not blogs_dir.exists():
+        return []
+    events: list[dict] = []
+    for path in sorted(blogs_dir.glob("*.html")):
+        if path.name == "_index.html":
+            continue
+        fm, _ = parse_frontmatter(path.read_text(encoding="utf-8", errors="ignore"))
+        date_raw = fm.get("date", "")
+        if not date_raw or len(date_raw) < 10 or not re.match(r"^\d{4}-\d{2}-\d{2}", date_raw):
+            continue
+        date_str = date_raw[:10]
+        title = fm.get("title") or path.stem
+        events.append(
+            {
+                "date": date_str,
+                "cat": "milestone",
+                "cat_label": CAT_LABELS["milestone"],
+                "series": "Llama Drama Changelog",
+                "title": sanitize_text(title),
+                "url": f"/projects/llama-drama/changelog/{path.stem}/",
+            }
+        )
+    return events
+
+
 def extract_vasu_release_events() -> list[dict]:
     """Read logical Vasu product releases from scripts/vasu_changelog/state.json."""
     if not VASU_STATE_JSON.exists():
@@ -515,6 +542,7 @@ def build_weekly_changelog(use_llm: bool = False) -> dict:
         extract_page_events()
         + extract_vasu_changelog_events()
         + extract_chanakya_changelog_events()
+        + extract_llama_drama_changelog_events()
     )
 
     cat_order = {"project": 0, "milestone": 1, "essay": 2, "build": 3}

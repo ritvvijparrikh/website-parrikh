@@ -56,6 +56,21 @@
       position: absolute; bottom: 14px; right: 14px; z-index: 10;
       font-size: 12px; min-width: 240px;
     }
+    #zoom-controls {
+      position: absolute; right: 14px; bottom: 86px; z-index: 10;
+      display: flex; flex-direction: column; width: 34px;
+      border: 1px solid rgba(212, 175, 55, 0.4); border-radius: 6px;
+      background: rgba(20, 28, 22, 0.9); overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.28);
+    }
+    #zoom-controls button {
+      border: 0; border-radius: 0; border-bottom: 1px solid rgba(212, 175, 55, 0.25);
+      background: transparent; color: #f4ebd0; font-size: 16px; font-weight: 600;
+      line-height: 1; height: 32px; padding: 0;
+    }
+    #zoom-controls button.is-reset { font-size: 10px; height: 24px; color: #c7bca1; }
+    #zoom-controls button:last-child { border-bottom: 0; }
+    #zoom-controls button:disabled { opacity: 0.35; cursor: default; background: transparent; color: #f4ebd0; }
     #video-hint {
       position: absolute; top: 12px; right: 14px; z-index: 11;
       font-size: 10px; color: rgba(244,235,208,0.55); pointer-events: none;
@@ -69,10 +84,6 @@
     <div id="video-hint">Video Mode (press H for HUD)</div>
 
     <div id="topbar" class="hud">
-      <div class="panel">
-        <div id="city-title">Loading City Map…</div>
-        <div id="city-sub">Scientific WGS84 GeoJSON · 16:9 Stage</div>
-      </div>
       <div class="panel btn-row">
         <button id="btn-top">Top-Down (0°)</button>
         <button id="btn-oblique" class="active">3D Side (65°)</button>
@@ -84,6 +95,11 @@
     </div>
 
     <div id="inspector" class="panel hud"></div>
+    <div id="zoom-controls" class="hud" role="group" aria-label="Map zoom controls">
+      <button type="button" id="btn-zoom-in" aria-label="Zoom in">+</button>
+      <button type="button" id="btn-zoom-reset" class="is-reset" aria-label="Reset zoom" disabled>1x</button>
+      <button type="button" id="btn-zoom-out" aria-label="Zoom out" disabled>&minus;</button>
+    </div>
     <div id="measure-box" class="panel hud">
       <strong>Distance &amp; Travel Tool</strong>
       <div id="measure-out" style="margin-top:4px;color:#c7bca1;">Click "Measure 2 Points", then click any two landmarks.</div>
