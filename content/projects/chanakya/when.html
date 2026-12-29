@@ -49,8 +49,10 @@ breadcrumbs:
   <a href="/projects/chanakya/who/">Who</a>
   <a href="/projects/chanakya/where/">Where</a>
   <a href="/projects/chanakya/when/" class="is-active">When</a>
+  <a href="/projects/chanakya/how/">How</a>
   <a href="/projects/chanakya/episodes/">Episodes</a>
   <a href="/projects/chanakya/glossary/">Glossary</a>
+  <a href="/projects/chanakya/bibliography/">Citations</a>
   <a href="/projects/chanakya/changelog/">Changelog</a>
   <div class="cw-search" data-cw-search>
     <input type="search" placeholder="Search people, places, terms..." aria-label="Search World of Chanakya" autocomplete="off">
@@ -58,6 +60,39 @@ breadcrumbs:
   </div>
 </nav>
 <script src="/scripts/chanakya-search.js" defer></script>
+<style>
+  .cw-anecdotes-group { margin-top: 1.5rem; }
+  .cw-anecdotes-group > h3 { margin-bottom: 0.75rem; }
+  .cw-anecdote-card {
+    background: var(--panel); border: 1px solid var(--line-soft);
+    border-radius: 6px; margin-bottom: 0.6rem; scroll-margin-top: 5rem;
+  }
+  .cw-anecdote-card:target { border-color: var(--ink); border-left: 3px solid var(--ink); }
+  .cw-anecdote-card > summary {
+    padding: 0.75rem 1rem; cursor: pointer; list-style: none;
+    display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.45rem 0.65rem;
+  }
+  .cw-anecdote-card > summary::-webkit-details-marker { display: none; }
+  .cw-anecdote-card > summary::before {
+    content: "+"; font-family: var(--font-mono, monospace); font-weight: 700;
+    color: var(--ink-soft); width: 0.9rem; display: inline-block;
+  }
+  .cw-anecdote-card[open] > summary::before { content: "-"; }
+  .cw-anec-id {
+    font-family: var(--font-mono, monospace); font-size: 0.75rem; font-weight: 700;
+    padding: 0.1rem 0.4rem; border-radius: 4px;
+    background: var(--paper); border: 1px solid var(--line); color: var(--ink);
+  }
+  .cw-anec-title { font-weight: 600; color: var(--ink); flex: 1 1 260px; }
+  .cw-anec-meta { font-size: 0.78rem; color: var(--ink-soft); }
+  .cw-anec-body {
+    padding: 0.25rem 1rem 1rem 1.25rem; border-top: 1px dashed var(--line-soft);
+    font-size: 0.94rem;
+  }
+  .cw-anec-sources blockquote { margin: 0.6rem 0 0.25rem; font-size: 0.9rem; }
+  .cwa-excerpt-cite { font-size: 0.78rem; color: var(--ink-soft); margin: 0 0 0.75rem; }
+  .cwa-ep-link { font-size: 0.84rem; color: var(--ink-soft); }
+</style>
 <p class="cw-made-with"><strong>How it was made:</strong> Built with <a href="/projects/llama-drama/">Llama Drama</a>&#x27;s <a href="/projects/llama-drama/lore-researcher/">Lore Researcher</a> and <a href="/projects/llama-drama/showrunner/">Showrunner</a> agents.</p>
 <p class="doc-lead">Follow the complete chronology of Magadha and Gandhara across the eight political crises, wars, and intelligence duels that broke the Nanda dynasty, turned back Macedonian occupation, and placed Emperor Chandragupta Maurya on the throne of Pataliputra.</p>
 
@@ -103,6 +138,87 @@ breadcrumbs:
       <tr><td><strong>~330 BCE</strong></td><td>Returning briefly to Magadha, <a href="/projects/chanakya/who/vishnugupta/">Acharya Vishnugupta</a> discovers young <a href="/projects/chanakya/who/candragupta/">Chandragupta</a> presiding over a <a href="/projects/chanakya/glossary/#raja-kilaka">Raja-kilaka</a> mock court, initiates him into the Upanayana, and clashes with <a href="/projects/chanakya/who/dhanananda/">Samrat Dhanananda</a> at the imperial <a href="/projects/chanakya/where/pataliputra/#pataliputra-main-palace-hall">Jnana-sabha</a> before taking Chandragupta back to <a href="/projects/chanakya/where/takshashila-taxila/">Taxila</a>.</td><td>Pippalivana &amp; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (4)</h3>
+    <details class="cw-anecdote-card" id="ANC-001">
+      <summary>
+        <span class="cw-anec-id">ANC-001</span>
+        <span class="cw-anec-title">Dhanananda&#x27;s Hoard Buried Beneath the Bed of the Ganga</span>
+        <span class="cw-anec-meta">c. 339 BCE · Ganga Riverbank, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>The Nanda dynasty&#x27;s wealth was so legendary across ancient India that even distant southern Tamil poets remembered gold accumulated at Pataliputra and hidden beneath the floods of the Ganges. According to the Pali tradition summarized by Mookerji, Dhanananda hoarded an astronomical fortune of 990 million gold pieces inside a rock chamber excavated in the very bed of the river.</p>
+<p>Dramatically, this sunken hoard is the exact antithesis of Chanakya&#x27;s systems philosophy. Dhanananda treats the kingdom as a quarry to strip and bury underground; Chanakya will later argue that a state treasury survives only through transparent vaults, audited circulation, and a thriving tax-paying peasantry.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-01/">Episode 1: The Rot Beneath the Golden Throne</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He is stated to have buried all his treasure in a rock excavated in the bed of the river Ganges. The fame of his riches reached the far South. A Tamil poem refers to his wealth which having accumulated first in Patali hid itself in the floods of the Ganges.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 21 (citing Mahavamsa-Tika &amp; Tamil tradition via Aiyangar)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;He will have 8 sons, of whom Sukalpa will be the first; and they will be kings in succession to Mahapadma for 12 years. A brahman Kautilya will uproot them all; and, after they have enjoyed the earth 100 years, it will pass to the Mauryas.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-020">SRC-020</a> F. E. Pargiter (1913), <em>The Purana Text of the Dynasties of the Kali Age (Nanda &amp; Maurya Dynastic Lists)</em> &middot; F. E. Pargiter (1913), The Purana Text of the Dynasties of the Kali Age, p. 69</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-002">
+      <summary>
+        <span class="cw-anec-id">ANC-002</span>
+        <span class="cw-anec-title">Fish Moving Inside Water: Why Kautilya Diagnosed Bureaucratic Embezzlement as Unobservable Without Rotation</span>
+        <span class="cw-anec-meta">c. 339-315 BCE · Treasury &amp; Secretariat, Pataliputra &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>In Book 2, Chapter 9 of the Arthashastra, Kautilya delivers one of the most penetrating diagnoses of the principal-agent problem in ancient political economy. Anyone entrusted with royal funds, he warns, is like a man with honey or poison on the tip of his tongue: it is impossible not to taste at least a drop.</p>
+<p>Rather than preaching virtue, Kautilya draws two crisp natural analogies: you can sooner track the path of birds flying through the empty sky than trace the concealed intentions of revenue officers, and you can no more catch a clerk skimming than see when a fish swimming underwater drinks. His structural cure is immediate clawback of unexplained wealth paired with constant horizontal job rotation so no official stays long enough in one post to build a cartel.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-01/">Episode 1: The Rot Beneath the Golden Throne</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Just as fish moving inside water cannot be known when drinking water, even so officers appointed for carrying out works cannot be known when appropriating money. It is possible to know even the path of birds flying in the sky, but not the ways of officers moving with their intentions concealed. And he should make those who have amassed (money wrongfully) yield it up and should change them in (their) works, so that they do not consume (the king&#x27;s) property.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 9, Verses 33-35 (trans. R. P. Kangle 1972, Part II)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-003">
+      <summary>
+        <span class="cw-anec-id">ANC-003</span>
+        <span class="cw-anec-title">The Mechanical Purse in the Ganga: Minister Shakatara&#x27;s Courtroom Counter-Sting Against Vararuchi</span>
+        <span class="cw-anec-meta">c. 338 BCE · Ganga Ghat &amp; Nanda Court, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Long before Chanakya perfected counter-espionage, Nanda&#x27;s own Pataliputra court was a snake pit of forensic mind-games. Hemachandra records a bitter duel between Minister Shakatara and the brilliant court scholar Vararuchi. After Shakatara hid his seven prodigious daughters behind a curtain to repeat Vararuchi&#x27;s newly recited stanzas verbatim and cut off his 108-dinar daily pension, Vararuchi engineered a hidden mechanical spring beneath the shallow waters of the Ganga.</p>
+<p>Each morning while bathing and singing hymns to the river goddess, Vararuchi tripped the underwater lever with his foot so a concealed purse of 108 dinars sprang into his hand as a supposed divine miracle. Refusing to believe in miracles, Shakatara posted a spy by night, located the underwater machine, emptied the purse before dawn, and let Vararuchi grope empty-handed in front of King Nanda.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-01/">Episode 1: The Rot Beneath the Golden Throne</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The poet now secretly hid a machine in the Ganga which, when touched, would jerk up a purse of one hundred and eight dinars previously deposited there. Taking his morning bath in the river he used to sing a hymn in praise of Ganga, and moving the spring by his foot would catch up the purse, pretending it to be the gift of the goddess. ... To come to the bottom of this mystery, Sakatala set a spy to watch Vararuci, and thus discovered the whole trick.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.30-45 (Jacobi 1932, p. lxviii)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-004">
+      <summary>
+        <span class="cw-anec-id">ANC-004</span>
+        <span class="cw-anec-title">Raja-Kilaka: Recruiting an Eight-Year-Old Boy Playing King on the Village Common</span>
+        <span class="cw-anec-meta">c. 334 BCE · Village Common Near Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Two distinct Indian traditions agree on how Chanakya spotted his future emperor: not in a palace nursery, but running a mock royal tribunal among village boys. In the Buddhist Mahavamsa-Tika summarized by Mookerji, eight- or nine-year-old Chandragupta invented the game of playing king (Raja-kilaka), appointing playmates as ministers and adjudicating mock disputes so commandingly that Chanakya paid his foster-father 1,000 karshapanas on the spot.</p>
+<p>Hemachandra&#x27;s Jain version adds a sharp behavioral stress test: Chanakya approaches the boy-king and asks for a royal gift. Without flinching, young Chandragupta points to a grazing herd of cows and tells Chanakya to take them, assuring him that no cowherd would dare gainsay a king&#x27;s grant. Impressed by the child&#x27;s instinctive authority, Chanakya carries him off to be trained.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-06/">Episode 6: The Boy King and the Throne of Knowledge</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The boy, Chandragupta, showed himself to be a born leader by inventing the game of playing the king (Rajakilam) with his companions as his subordinates and even getting up a mock court at which he was practising administration of justice. Chanakya at once discovered in that rustic foundling the promise and signs of royalty and straightway bought him of his foster-father by paying down 1000 karshapanas on the spot.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 16 (summarizing Mahavamsa-Tika)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;In order to test his metal, he asked him for some present. The boy pointing to a herd of cows said, he might take them; he need not be afraid of the cowherds, as nobody would dare gainsay him. Canakya, pleased with the pluck of the boy, learned from his playmates that he was Candragupta. Promising him a kingdom, he carried him off.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.242-252 (Jacobi 1932, p. lxxiv)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="sikha-pratijna">
@@ -129,6 +245,66 @@ breadcrumbs:
       <tr><td><strong>~326 BCE</strong></td><td><a href="/projects/chanakya/who/vishnugupta/">Acharya Vishnugupta</a> travels to <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> to warn <a href="/projects/chanakya/who/dhanananda/">Samrat Dhanananda</a> of the Macedonian invasion. Humiliated in open court at <a href="/projects/chanakya/where/pataliputra/#pataliputra-main-palace-hall">Suganga Palace</a>, he swears the <a href="/projects/chanakya/glossary/#sikha-pratijna">Shikha-Pratigya</a> never to tie his shikha until the <a href="/projects/chanakya/who/#nanda-empire">Nanda dynasty</a> falls.</td><td><a href="/projects/chanakya/where/pataliputra/#pataliputra-main-palace-hall">Pataliputra Royal Palace (Suganga)</a></td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (3)</h3>
+    <details class="cw-anecdote-card" id="ANC-005">
+      <summary>
+        <span class="cw-anec-id">ANC-005</span>
+        <span class="cw-anec-title">Five Chairs and a Kick: Chanakya&#x27;s Humiliation at Nanda&#x27;s Court</span>
+        <span class="cw-anec-meta">c. 326 BCE · Suganga Audience Hall, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Across both Jain and Buddhist traditions, the fall of the Nanda dynasty begins with a single calculated breach of royal seating protocol. In Hemachandra&#x27;s Parisistaparvan, Chanakya enters Nanda&#x27;s hall in Pataliputra and calmly occupies the foremost chair reserved for the king himself.</p>
+<p>When the king&#x27;s son notices the trespass and an attendant offers a lower chair, Chanakya refuses to budge: instead he places his water-pot on the second chair, his walking stick on the third, his rosary on the fourth, and his Brahmanical cord on the fifth. Enraged by the theatrical insult, the attendant kicks him off the seat, triggering Chanakya&#x27;s famous oath to uproot the Nanda dynasty.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-10/">Episode 10: The Unbound Sikha and Takshashila&#x27;s Surrender</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Arrived at the court he sat down on the first chair which was the king&#x27;s seat. As Nanda&#x27;s son, entering together with the king, noted Canakya&#x27;s presumption, an attendant girl offered him another chair. Canakya, however, did not rise, but put his drinking vessel on the second chair, his stick on the third, his rosary on the fourth, his Brahmanical cord on the fifth. Impatient at his arrogance, the girl in attendance kicked him from his seat. Upon which Canakya, furious with rage, vowed that he would dethrone Nanda and destroy his power.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.215-226 (Jacobi 1932 English Summary, p. lxxiii)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-006">
+      <summary>
+        <span class="cw-anec-id">ANC-006</span>
+        <span class="cw-anec-title">Dandamis Refuses Alexander&#x27;s Summons Outside Taxila</span>
+        <span class="cw-anec-meta">c. 326 BCE · Takshashila Outskirts &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>When Alexander halted at Taxila after King Ambhi opened the gates without a fight, the Macedonian king sent envoys to summon the region&#x27;s renowned naked philosophers (gymnosophists). While Kalanasa eventually chose to accompany the Macedonian court, the elder master Dandamis (Mandanis) refused outright, even under explicit threat of execution.</p>
+<p>Preserved via Megasthenes and Arrian in Mookerji&#x27;s synthesis of the Greek fragments, Dandamis&#x27;s reply stripped Alexander of his aura of invincibility: a king who can die is no god, and gold or provinces hold zero power over a man whose house is the canopy of leaves. In the context of Season 3, this intellectual refusal mirrors the stubborn underground defiance of Takshashila&#x27;s Gurukula after Ambhi&#x27;s surrender.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-10/">Episode 10: The Unbound Sikha and Takshashila&#x27;s Surrender</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;God alone is the object of my homage. Alexander is not God since he must taste of death. I have no fear or favour to ask. What Alexander can offer is utterly useless. The things that I prize are these leaves which are my house, these blooming plants which supply me dainty food.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 224, quoting Megasthenes/Arrian on Dandamis</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-008">
+      <summary>
+        <span class="cw-anec-id">ANC-008</span>
+        <span class="cw-anec-title">Narrow Lanes, Basement Rooms, and Silver Coin Hoards: Walking the Real 4th-Century BCE Taxila</span>
+        <span class="cw-anec-meta">c. 336-325 BCE (Excavated 1918-1951) · Bhir Mound, Takshashila &middot; Archaeological Evidence</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>The Taxila where Vishnugupta taught Rajaniti and King Ambhi met Alexander was not the later Greek grid city of Sirkap, but the older Bhir Mound. Sir John Marshall&#x27;s thirty-year excavations reveal an austere, tightly packed frontier metropolis of narrow, irregular stone-paved lanes, surface drains feeding vertical soak-wells, and deceptively modest one-story houses that actually concealed cool subterranean basement rooms.</p>
+<p>Even Taxila&#x27;s royal palace stood out for its stark lack of ostentation compared to Mesopotamian or Magadhan courts. Inside the fourth-century BCE strata of Bhir Mound, Marshall unearthed massive hoards of silver punch-marked bar and rectangular coins, documenting the exact monetized crossroads where Persian, Greek, and Magadhan currencies collided.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-04/">Episode 4: The Crucible of Takshashila</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;So far as can be judged from the patches of remains uncovered (pp. 89-90), the lay-out of the city was haphazard and irregular, its streets crooked, its houses ill-planned and built of rough rubble masonry in mud, which, though neater and more compact than the masonry of the earlier settlement below it, was still relatively crude and primitive.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-051">SRC-051</a> Sir John Marshall (1951), <em>Taxila: An Illustrated Account of Archaeological Excavations, Vol. I (Structural Remains)</em> &middot; Sir John Marshall (1951), Taxila, Vol. I, Ch. 3 (Bhir Mound Layout)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Nine coins only were found in the fourth stratum, viz. six punch-marked of the older oblong bar and round and concave types, one punch-marked of the later rectangular type and two Local Taxilan. ... The floor-level of the third stratum, about 6 ft. below the surface-level, is established by patches of rough stone pavement, an open drain, two store-jars sunk as usual in the floor, and soak-wells.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-051">SRC-051</a> Sir John Marshall (1951), <em>Taxila: An Illustrated Account of Archaeological Excavations, Vol. I (Structural Remains)</em> &middot; Sir John Marshall (1951), Taxila, Vol. I (Bhir Mound Strata &amp; Coins)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="vitasta-and-fall-of-philippus">
@@ -156,6 +332,52 @@ breadcrumbs:
       <tr><td><strong>~323 BCE</strong></td><td>News of <a href="/projects/chanakya/who/alaksendra/">Alexander</a>&#x27;s death in Babylon shatters Macedonian hegemony across the northwestern frontier. <a href="/projects/chanakya/who/vishnugupta/">Chanakya</a> turns the liberation movement east toward Magadha.</td><td><a href="/projects/chanakya/where/kekaya/">Kekaya</a> &amp; Northwestern Frontier</td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (2)</h3>
+    <details class="cw-anecdote-card" id="ANC-007">
+      <summary>
+        <span class="cw-anec-id">ANC-007</span>
+        <span class="cw-anec-title">Sandrocottus Offends Alexander, Escapes Execution, and Rises on Two Wild Omens</span>
+        <span class="cw-anec-meta">c. 326 BCE · Punjab &amp; Indus Frontier &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Both Plutarch and Justin preserve a remarkable frontier tradition: before he ever wore a crown, young Chandragupta (known to the Greeks as Androkottos or Sandrocottus) stood face to face with Alexander in northwestern India. In Justin&#x27;s epitome of Pompeius Trogus, his boldness of speech so provoked Alexander that the Macedonian ordered him executed on the spot, forcing Chandragupta to flee on foot into the wilderness.</p>
+<p>Justin fuses political insurgency with royal omen-making: exhausted from his flight, the sleeping youth was woken gently by a huge lion that licked the sweat from his brow, and later mounted a giant wild elephant that knelt of its own accord and carried him into war against Alexander&#x27;s prefects. Plutarch strips away the prodigy and preserves the strategist&#x27;s verdict: Chandragupta repeatedly told later audiences that Alexander could easily have conquered Magadha, because the reigning Nanda king was hated and despised for his wickedness and base origin.</p>
+<p>Placed side by side, the two classical variants show how a frontier insurgent turns survival into legitimacy: reading the exact internal rot of Dhanananda&#x27;s court while letting mythic rumors of wild beasts and divine favor rally displaced mercenaries behind his banner.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-12/">Episode 12: Mutiny at the Vipasa and the Southern Bloodbath</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;This man was of mean origin, but was stimulated to aspire to regal power by supernatural encouragement; for, having offended Alexander by his boldness of speech, and orders being given to kill him, he saved himself by swiftness of foot; and while he was lying asleep after his fatigue, a lion of great size having come up to him, licked off with his tongue the sweat that was running from him, and after gently waking him, left him.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-015">SRC-015</a> Marcus Junianus Justinus (trans. J. S. Watson) (1853), <em>Epitome of the Philippic History of Pompeius Trogus, Book XV (Sandrocottus / Chandragupta)</em> &middot; Justin, Epitome of Pompeius Trogus, Book XV.4.15-19 (trans. J. S. Watson)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Androkottos (Chandragupta) himself, who was then but a youth, saw Alexander himself and afterwards used to declare that Alexander could easily have taken possession of the whole country (of &#x27;the Gangaridai and the Prasii&#x27; under the Nanda king), since the king was hated and despised by his subjects for the wickedness of his disposition and the meanness of his origin.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 6, quoting Plutarch, Life of Alexander, Ch. LXII</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-009">
+      <summary>
+        <span class="cw-anec-id">ANC-009</span>
+        <span class="cw-anec-title">From Epic Chariot Knights to Corporate Guild Militias and Massed War Elephants</span>
+        <span class="cw-anec-meta">c. 326-305 BCE · Vitasta Frontier &amp; Pataliputra War Office &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Two classic Indian institutional studies in our corpus highlight how thoroughly fourth-century BCE warfare broke with the older epic age. P. C. Chakravarti notes that whereas the Mahabharata&#x27;s front-rank heroes fought almost exclusively as aristocratic chariot-knights, by the fourth century BCE Indian states placed their primary battlefield weight on disciplined, state-trained war elephants.</p>
+<p>Simultaneously, R. C. Majumdar points to Kautilya&#x27;s inclusion of corporate guild troops (shrenibala) in Book 9, Chapter 2 as a full military arm capable of both defense and offense, powerful enough that whenever an enemy fielded guild soldiers, the king was advised to enlist rival corporate guilds of his own.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-11/">Episode 11: Monsoon Storm at the Vitasta</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;In the 4th century B.C. the Indians placed their chief reliance in warfare on elephants tamed and trained for the purpose. In the epics, however, the chief strength of the army consisted in car-warriors.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-044">SRC-044</a> P. C. Chakravarti (1941), <em>The Art of War in Ancient India</em> &middot; P. C. Chakravarti (1941), The Art of War in Ancient India, Ch. III</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Thus in Book IX, Chapter II, Kautilya includes &#x27;srenivala&#x27; among the various classes of troops which the king might possess. It was sometimes quite sufficient both for defensive as well as for offensive purposes, and when the enemy&#x27;s army consisted mostly of this class of soldiers, the king had also to enlist them in his service.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-029">SRC-029</a> Ramesh Chandra Majumdar (1922), <em>Corporate Life in Ancient India (2nd Edition  -  Guilds, Shrenis &amp; Economic Associations)</em> &middot; R. C. Majumdar (1922), Corporate Life in Ancient India (2nd ed.), p. 29</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="royal-stables-infiltration">
@@ -184,6 +406,48 @@ breadcrumbs:
       <tr><td><strong>~322 BCE</strong></td><td><a href="/projects/chanakya/who/prince-sutanu/">Prince Sutanu</a> and <a href="/projects/chanakya/who/senapati-bhadrasala/">Senapati Bhadrasala</a> forge a cellar coup pact beneath the <a href="/projects/chanakya/where/pataliputra/#pataliputra-royal-stables">Royal Stables</a> while <a href="/projects/chanakya/who/sresthi-dusyanta/">Shreshthi Dushyanta</a> blows <a href="/projects/chanakya/who/simharana/">Simharana</a>&#x27;s cover. <a href="/projects/chanakya/who/dhanananda/">Dhanananda</a> privately orders Bhadrasala to eliminate <a href="/projects/chanakya/who/vishnugupta/">Chanakya</a>.</td><td><a href="/projects/chanakya/where/pataliputra/#pataliputra-royal-stables">Ashvashala (Royal Stables)</a></td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (2)</h3>
+    <details class="cw-anecdote-card" id="ANC-010">
+      <summary>
+        <span class="cw-anec-id">ANC-010</span>
+        <span class="cw-anec-title">The Ascetic by the Lake: How Chanakya Outwitted Nanda&#x27;s Pursuing Cavalry</span>
+        <span class="cw-anec-meta">c. 322 BCE · Magadhan Countryside Lake &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>After their first premature assault on Pataliputra was routed by Nanda&#x27;s vastly superior numbers, Chanakya and Chandragupta fled with fast royal cavalry closing behind them. Reaching a lake, Chanakya ordered Chandragupta to submerge himself in the water while Chanakya sat motionless on the bank in the posture of a meditating ascetic.</p>
+<p>When the first Nanda horseman galloped up and demanded to know where the fugitive youth had gone, Chanakya silently pointed straight at the water. Thinking he had an easy capture, the rider dismounted and began unfastening his heavy armor to wade in, at which instant Chanakya snatched the soldier&#x27;s own sword and struck off his head. Riding away double on the dead trooper&#x27;s horse, Chanakya asked Chandragupta what he had felt when pointed out to the enemy; the youth answered calmly that he knew his master had a plan.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-15/">Episode 15: Torched Camps and the Hot-Gruel Doctrine</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Being on the bank of a lake, he assumed the posture of an ascetic, and ordered Candragupta to plunge in the water. The rider coming up to the spot, asked Canakya whether he had seen a young man running off. Canakya silently pointed to the water. Upon which the soldier began to put off his armour previous to plunging into the water. Canakya instantly seized the sword and struck off the head of the soldier.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.253-278 (Jacobi 1932, pp. lxxiv-lxxv)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-011">
+      <summary>
+        <span class="cw-anec-id">ANC-011</span>
+        <span class="cw-anec-title">Eating From the Edge Inward: The Peasant Woman&#x27;s Lesson That Rebuilt the Insurgency</span>
+        <span class="cw-anec-meta">c. 322 BCE · Magadhan Frontier Village Hut &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Both the Jain Parisistaparvan and the Buddhist Mahavamsa-Tika preserve the exact turning point where Chanakya and Chandragupta abandoned romantic frontal charges. Hiding outside a peasant woman&#x27;s hut after their defeat, they heard a mother scold her hungry child for plunging his fingers straight into the steaming center of his supper instead of eating from the cool outer rim: he was acting, she snapped, like that fool Chanakya.</p>
+<p>The Buddhist chronicle sharpens the military engineering lesson one step further. Even after Chandragupta switched to seizing frontier janapadas first, his second campaign failed because he marched forward without leaving behind occupation garrisons, allowing the rear districts to reunite and encircle him. Only on the third iteration, combining edge-inward conquest with garrisoned holding nodes, did the strategy break Magadha.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-16/">Episode 16: Babylon&#x27;s Shockwave and the Vahika Assembly</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The woman replied that the child had burned his finger, because he would eat from the middle of the dish instead of from the outer part which was cool; in a similar way Canakya had been defeated, because he had not secured the surrounding country before attacking the stronghold of the enemy.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.290-296 (Jacobi 1932, p. lxxv)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Thou, my dear, throwing away the outside of the cake, eatest the middle only. So Chandragutta, in his ambition to be a monarch, without beginning from the frontiers, and taking the towns in order as he passed, has invaded the heart of the country, and his army is surrounded and destroyed. Next, Chandragupta tried another method. He commenced operations from the frontiers and conquered many rashtras and janapadas, on the way; but his mistake was not to post garrisons to hold the conquests.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 33 (quoting Mahavamsa-Tika, p. 123)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="himalayan-confederacy-and-treaty-of-nepala">
@@ -211,6 +475,27 @@ breadcrumbs:
       <tr><td><strong>~322 BCE</strong></td><td>The <a href="/projects/chanakya/who/king-of-nepala/">King of Nepal</a> defies envoy <a href="/projects/chanakya/who/viradhagupta/">Viradhagupta</a>, <a href="/projects/chanakya/where/vaishali-vajji/#vaisali-ganaparisad-hall">Vaishali Ganaparishad</a> demands republican autonomy, and <a href="/projects/chanakya/who/sriyaka/">Shriyaka</a> breaks painfully with <a href="/projects/chanakya/who/vishnugupta/">Chanakya</a>. At the frontier camp, <a href="/projects/chanakya/who/parvatesvara/">Parvateshwara</a> extracts a 50-50 Magadha partition accord from <a href="/projects/chanakya/who/candragupta/">Chandragupta</a> while plotting with <a href="/projects/chanakya/who/malayaketu/">Prince Malayaketu</a>.</td><td><a href="/projects/chanakya/where/nepala/">Nepal</a>, <a href="/projects/chanakya/where/vaishali-vajji/">Vaishali</a> &amp; Frontier Camp</td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (1)</h3>
+    <details class="cw-anecdote-card" id="ANC-012">
+      <summary>
+        <span class="cw-anec-id">ANC-012</span>
+        <span class="cw-anec-title">The Seven Mothers Psyop: Taking an Impregnable Nanda Town Without a Bloody Assault</span>
+        <span class="cw-anec-meta">c. 321 BCE · Fortified Magadhan Outpost &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>As Chandragupta and his Himalayan ally Parvataka reduced Magadha&#x27;s outer provinces, one fortified town defied every assault. Rather than bleeding his coalition dry in a prolonged siege, Chanakya slipped inside the gates disguised as a wandering Tridandin monk and inspected the town&#x27;s inner shrine of the Seven Mothers.</p>
+<p>When war-weary citizens begged the holy man to prophesy when the siege would end, Chanakya declared that the enemy would remain outside as long as the Seven Mothers stood inside the temple. As soon as the credulous garrison dismantled the idols, Chandragupta and Parvataka executed a prearranged feigned withdrawal, waited for the townspeople to drop their guard in premature celebration, and stormed back through the open gates.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-24/">Episode 24: Bharatavarsha Declared and Half of Magadha</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Canakya, therefore, secretly entered it disguised as a Tridandin monk. He saw there a temple of the Seven Mothers, and became persuaded that they were the tutelary goddesses of the town. When, therefore, the inhabitants, wearied by the long siege, asked him when the siege would be raised, he answered that it would be continued as long as the Seven Mothers were in the temple. The credulous people, therefore, removed the idols from the shrine, and at the same time Candragupta and Parvataka, acting on a hint from Canakya, retired with their army to some distance. But after a while, when the inhabitants were rejoicing over their regained liberty, they returned and took the town by surprise.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.301-310 (Jacobi 1932, p. lxxvi)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="night-of-broken-crowns">
@@ -237,6 +522,108 @@ breadcrumbs:
       <tr><td><strong>~321 BCE</strong></td><td><a href="/projects/chanakya/who/vishnugupta/">Chanakya</a> appoints <a href="/projects/chanakya/who/balagupta/">Senadhyaksha Balagupta</a> as <a href="/projects/chanakya/glossary/#senapati">Senapati</a> of Magadha and flatly rejects <a href="/projects/chanakya/who/parvatesvara/">Parvateshwara</a>&#x27;s partition demand. Surviving a fire assassination attempt beneath his chamber, <a href="/projects/chanakya/who/candragupta/">Chandragupta</a> joins Chanakya in granting <a href="/projects/chanakya/who/dharini/">Princess Dharini</a> complete freedom even up to the final step of the <a href="/projects/chanakya/glossary/#saptapadi">Saptapadi</a>.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (5)</h3>
+    <details class="cw-anecdote-card" id="ANC-013">
+      <summary>
+        <span class="cw-anec-id">ANC-013</span>
+        <span class="cw-anec-title">The Secret Cellar Beneath the Bedchamber: Foiling Rakshasa&#x27;s Layered Assassination Plots</span>
+        <span class="cw-anec-meta">c. 321 BCE · Suganga Royal Bedchamber, Pataliputra &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>In Act II of Mudrarakshasa, Rakshasa&#x27;s snake-charmer spy arrives from Pataliputra with a devastating audit of every assassination mechanism Rakshasa had left behind in Suganga Palace. Not one of the four independent vectors succeeded against Chanakya&#x27;s security sweep.</p>
+<p>As Balogh summarizes the critical Sanskrit text, Chanakya diverted the poison maiden onto Parvataka, caught the carpenter who rigged a collapsible triumphal arch, unmasked the physician attempting to poison the king, and detected and wiped out the hit squad concealed inside the secret cellar beneath Chandragupta&#x27;s royal bedchamber.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-29/">Episode 29: Five Thousand Karsapanas and Ashes Beneath the Bedchamber</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Raksasa learns that the poison damsel he had sent to Candragupta has been diverted to Parvataka, and Canakya has detected and foiled all the other assassins he had left in place to kill the usurper: a carpenter who built an arch of triumph meant to collapse on Candragupta, a physician who tried to poison him, and a hit squad hidden in the secret cellar of the royal bedchamber.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A (Act II), p. 236</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-015">
+      <summary>
+        <span class="cw-anec-id">ANC-015</span>
+        <span class="cw-anec-title">The Four Upadha Stings: Undercover Stress-Tests That Route Every Minister to Their Safe Post</span>
+        <span class="cw-anec-meta">c. 321 BCE · Imperial Chancery, Pataliputra &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>How does a revolutionary regime staff an empire when half its candidates are untested rebels and the other half served the deposed king? In Book 1, Chapter 10, Kautilya outlines four staged undercover operations (upadha): a seemingly dismissed chaplain tempts candidates on religious grounds, a dismissed general offers bribes, a disguised nun dangles romantic access to the queen, and a mock treason arrest tests courage under mortal fear.</p>
+<p>The genius lies in the routing table that follows. Candidates who pass the religious sting go to civil and criminal benches; those immune to money run the treasury and collectorate; those tested under love guard the royal pleasure grounds; those unshaken by fear stand beside the king&#x27;s person. Only those who pass all four enter the prime ministerial cabinet.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-22/">Episode 22: By My Mercy: The Emperor Breaks His Circle</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;From among them, he should appoint those proved loyal by the test of piety to posts in the judiciary and for suppression of criminals, those proved upright by the test of material gain to offices of the Administrator and in the stores of the Director of Stores, those proved pure by the test of lust to guardianship of (places of) recreation inside (the palace) as well as outside, those proved loyal by the test of fear to duties near the (person of the) king. Those proved honest by all tests, he should make (his) councillors. Those (found) dishonest by every test, he should employ in mines, in forests for material produce, in elephant-forests and in factories.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 1, Chapter 10, Verses 13-15 (trans. R. P. Kangle 1972, p. 20)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;After appointing ministers to ordinary offices in consultation with the councillors and the chaplain, he should test their integrity by means of secret tests. The king should (seemingly) discard the chaplain on the ground that he showed resentment when appointed to officiate at the sacrifice of a person not entitled to the privilege of a sacrifice.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 1, Chapter 10, Verses 1-2 (trans. R. P. Kangle 1972)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-016">
+      <summary>
+        <span class="cw-anec-id">ANC-016</span>
+        <span class="cw-anec-title">Frantic Herons, Discolored Partridge Eyes, and Blue Crackling Flames: Palace Bio-Sensors</span>
+        <span class="cw-anec-meta">c. 321 BCE · Royal Kitchens &amp; Inner Courtyard, Suganga Palace &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Human food tasters can be bribed, intimidated, or slow to show symptoms. In Book 1, Chapters 20 and 21, Kautilya turns the royal courtyard and kitchen into a living chemical laboratory staffed by birds and flame assays. Parrots, starlings, and fork-tailed shrikes shriek at serpents or venom; herons grow frantic in proximity to poison; pheasants faint; and the eyes of the chakora partridge visibly discolor.</p>
+<p>Before a single dish reaches the king, portions are cast into the sacred hearth fire and offered to test birds. If the flames and smoke turn blue and emit a sharp crackling sound, or if boiled rice sends up steam the color of a peacock&#x27;s neck while broths curdle and lose their scent, the meal is condemned on the spot.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-29/">Episode 29: Five Thousand Karsapanas and Ashes Beneath the Bedchamber</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The parrot, the starling or the fork-tailed shrike shrieks when there is fear of serpents or poison. The heron becomes frantic in the proximity of poison, the pheasant becomes faint, the intoxicated cuckoo dies, the eyes of the Cakora-partridge become discoloured.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 1, Chapter 20, Verses 7-8 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Blue colour of the flames and smoke, and a crackling sound of the fire (are signs of a thing) mixed with poison, also the death of birds (who eat it). Of boiled rice, steam having the colour of the peacock&#x27;s neck, coldness, sudden change of colour as when stale.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 1, Chapter 21, Verses 6-7 (trans. R. P. Kangle 1972)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-019">
+      <summary>
+        <span class="cw-anec-id">ANC-019</span>
+        <span class="cw-anec-title">Smearing the Corpse With Oil: Kautilya&#x27;s Forensic Autopsy Manual Against Staged Suicides</span>
+        <span class="cw-anec-meta">c. 321 BCE · Kantakashodhana Inquest Yard, Pataliputra &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Inside a post-coup capital haunted by covert killings, the easiest way to hide a political assassination is to stage a hanging or an accidental fall. Book 4, Chapter 7 of the Arthashastra (&#x27;Inquest on Sudden Deaths&#x27;) counters this with one of the earliest systematic forensic-medicine checklists ever written.</p>
+<p>Before forming any theory, the examining magistrate (Pradeshtri or Nagaraka) must smear the entire body with oil so subcutaneous bruises and faint ligature marks stand out clearly. He then checks a precise differential matrix: open eyes and throat marks indicate strangulation; contracted arms and thighs indicate hanging; closed anus, bitten tongue, and swollen belly indicate drowning; dark nails, loose skin, and mouth foam indicate poison. Crucially, verse 11 explicitly warns the investigator to check whether a victim was murdered first and then hanged or had his throat cut to fake suicide.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-27/">Episode 27: A Motherland Cannot Be Partitioned</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He shall examine a (person) dying suddenly, after smearing (the body) with oil. (One) with urine and ordure thrown out, with the skin of the abdomen filled with wind, with swollen hands and feet, with eyes open, with marks on the throat, he should hold as killed through the stopping of breathing by strangulation. ... (One) with dark hands, feet, teeth and nails, with loose flesh, hair of the body and skin, with the mouth covered with foam, he should hold as killed by poison. ... He should find out if the (person) is killed in one of these ways, or, if after being killed, he is hanged or has his throat cut, through fear of punishment.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 4, Chapter 7, Verses 1-11 (trans. R. P. Kangle 1972, p. 272)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-024">
+      <summary>
+        <span class="cw-anec-id">ANC-024</span>
+        <span class="cw-anec-title">The Poison Maiden at the Wedding Fire, Micro-Dosed Immunity, and the Birth of Bindusara</span>
+        <span class="cw-anec-meta">c. 321-300 BCE · Suganga Palace, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Once Pataliputra fell, Chanakya faced the most dangerous problem of coalition warfare: Maharaja Parvataka held a formal pledge for half of Nanda&#x27;s empire. In Hemachandra&#x27;s account, Parvataka became infatuated with a maiden from Nanda&#x27;s palace who had been fed micro-doses of poison since infancy. When Parvataka clasped her hand before the wedding fire, her toxic sweat entered his skin and felled him; as he cried for physicians, Chanakya physically restrained Chandragupta from calling help, securing an undivided empire.</p>
+<p>Years later, that same toxicological ruthlessness turned inward. To shield Chandragupta from assassins, Chanakya secretly mixed gradually increasing doses of poison into the emperor&#x27;s daily meals to build immunity. When the heavily pregnant Queen Durdhara unexpectedly shared her husband&#x27;s plate and collapsed, Chanakya cut the infant from her womb to save the heir; a single drop (bindu) of toxin touched the boy&#x27;s forehead, giving Emperor Bindusara his name and later handing Chanakya&#x27;s rival Subandhu the weapon to turn Bindusara against his grandfather&#x27;s architect.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-30/">Episode 30: The Redirected Blade and the Turning of Bhagurayana</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;When, at the wedding ceremony, he seized her hand before the sacred fire, the poisonous sweat penetrated through his skin and at once took effect. Collapsing, he called out for the doctors, but Canakya preventing Candragupta from fetching them, Parvata was soon a dead man. Thus Candragupta got possession of Nanda&#x27;s and Parvata&#x27;s kingdom.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.326-339 (Jacobi 1932, p. lxxvii)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;On Canakya&#x27;s order, the food of Candragupta was mixed with a gradually increased dose of poison, so that in the end even the strongest poison had no effect upon him. Once the queen Durdhara who was big with child was dining with the king, when Canakya came upon them. Observing that the poison almost instantly killed the queen, he ripped open her womb and extracted the child. He had been nearly too late; for already a drop (bindu) of the poison had reached the boy&#x27;s head, who, from this circumstance, was called Bindusara.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.436-445 (Jacobi 1932, pp. lxxix-lxxx)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="kaumudi-rupture-and-signet-ring-plot">
@@ -263,6 +650,84 @@ breadcrumbs:
       <tr><td><strong>~321 BCE</strong></td><td>Through the <a href="/projects/chanakya/when/#kaumudi-rupture-and-signet-ring-plot">Kaumudi Mahotsava</a> rupture, <a href="/projects/chanakya/where/pataliputra/">Chanakya&#x27;s Doorless Mud Hut</a>, a forged letter in <a href="/projects/chanakya/who/sakatadasa/">Sakatadasa</a>&#x27;s hand, and <a href="/projects/chanakya/who/parvatesvara/">Parvateshwara</a>&#x27;s ornaments, <a href="/projects/chanakya/who/vishnugupta/">Chanakya</a> convinces <a href="/projects/chanakya/who/malayaketu/">Prince Malayaketu</a> that <a href="/projects/chanakya/who/amatya-raksasa/">Rakshasa</a> betrayed him, collapsing <a href="/projects/chanakya/where/paurava-jhelum/#parvatesvara-camp-pavilion">Malayaketu&#x27;s camp</a> without battle.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &amp; <a href="/projects/chanakya/where/paurava-jhelum/#parvatesvara-camp-pavilion">Malayaketu&#x27;s War Camp</a></td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (4)</h3>
+    <details class="cw-anecdote-card" id="ANC-017">
+      <summary>
+        <span class="cw-anec-id">ANC-017</span>
+        <span class="cw-anec-title">The Yama-Pata Spy and the Dropped Signet Ring: How Nipunaka Handed Rakshasa to Chanakya</span>
+        <span class="cw-anec-meta">c. 321 BCE · Jeweler&#x27;s Quarter, Pataliputra &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>The entire seven-act intelligence thriller Mudrarakshasa (&#x27;The Minister&#x27;s Signet&#x27;) turns on a single physical authentication token that Chanakya instantly weaponizes into a systemic trap. Posing as a wandering preacher displaying painted Yama-pata scrolls of the death-god, Chanakya&#x27;s spy Nipunaka tracks three loyalist holdouts in Pataliputra, confirms that jeweler Chandandasa is sheltering Rakshasa&#x27;s family, and recovers Rakshasa&#x27;s engraved signet ring.</p>
+<p>As Daniel Balogh notes in his critical study of the play, Rakshasa&#x27;s name was incised backward on the ring so its wax or clay impression printed cleanly forward. The moment that ring lands on Chanakya&#x27;s desk, Chanakya possesses the ability to authenticate any forged dispatch in his rival&#x27;s name.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-31/">Episode 31: The Stolen Signet Ring and Candandasa&#x27;s Defiance</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;At this point a spy (disguised as a wandering preacher of the death-god) arrives and reports that he has found three people in the city who remain loyal to Raksasa and are plotting against Candragupta. ... He learns that Candanadasa is hiding Raksasa&#x27;s family and comes in possession of Raksasa&#x27;s signet ring.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A, pp. 234-235</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;The name of Raksasa, he begins, would of course be incised backwards on his signet ring, so that the seal impression would show the correct sequence of aksaras.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, p. 97</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-020">
+      <summary>
+        <span class="cw-anec-id">ANC-020</span>
+        <span class="cw-anec-title">The Silent Trap of Parvataka&#x27;s Jewels: Shattering Malayaketu&#x27;s Five-King Coalition Without a Battle</span>
+        <span class="cw-anec-meta">c. 321 BCE · Malayaketu&#x27;s War Camp, Vaishali Frontier &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Five days&#x27; march from Pataliputra, Chanakya springs a four-point convergence trap inside Malayaketu&#x27;s own war camp. First, sleeper agent Bhagurayana enforces a strict camp passport requirement, giving guards a pretext to arrest Siddharthaka trying to slip out carrying Shakatadasa&#x27;s letter and a box stamped with Rakshasa&#x27;s signet containing the very jewels Malayaketu had gifted to Rakshasa.</p>
+<p>Second, when Rakshasa is summoned to answer the charge, he hastily puts on ornaments he had recently purchased from peddlers at his door, unaware they were the royal jewels of Malayaketu&#x27;s murdered father Parvataka sold to him by Chanakya&#x27;s agents. Confronted with his own employee, his own seal, his secretary&#x27;s handwriting, and the dead king&#x27;s gems on his own neck, Rakshasa abandons argument in silence while Malayaketu executes his five allied chieftains and collapses his own campaign.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-32/">Episode 32: The Doorless Hut and the Bound Sikha</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The minister is progressively confronted with all the evidence against him: his employee has been found carrying a letter and a box sealed with his ring, the box contains ornaments given to him as a personal favour by Malayaketu, the letter has been written by his secretary Sakatadasa, and to top it all, he is now wearing the jewels of the deceased Parvataka. Raksasa at first dismisses all charges as manipulations of the enemy, but ultimately decides to give up the pointless struggle, and accepts the charges without actually professing any guilt. Malayaketu immediately sentences the five barbarian chieftains to death.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A (Act V), p. 239</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-021">
+      <summary>
+        <span class="cw-anec-id">ANC-021</span>
+        <span class="cw-anec-title">The Staged Kaumudi Quarrel: Weaponizing a Fake Public Rift Between King and Minister</span>
+        <span class="cw-anec-meta">c. 321 BCE · Suganga Palace Terrace, Pataliputra &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Knowing that Rakshasa&#x27;s spies watch every court gesture inside Pataliputra, Chanakya stages a bold political theater piece in Act III: he cancels the autumn Moonlight Festival (Kaumudi) without consulting the king, then explicitly instructs Chandragupta to pick a furious public fight and dismiss him.</p>
+<p>When two minstrels interrupt their exchange and one recites provocative verses praising kings whose word is never questioned, Chanakya immediately identifies him as Rakshasa&#x27;s undercover plant and turns up the theatrical fury, feigning rage and telling Chandragupta to hire Rakshasa instead. Even after pulling off the deception, young Chandragupta closes the act burdened by private shame for having publicly insulted his guru.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-32/">Episode 32: The Doorless Hut and the Bound Sikha</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He also reveals that Canakya has told him to feign an argument with him and then rule for a while on his own. ... As the argument escalates, Candragupta remarks that Raksasa seems to be more successful than Canakya. The minister in turn feigns an attack of rage, saying he could crush Candragupta as easily as he had crushed the Nandas, then, telling him to employ Raksasa if he prefers, turns his back on the king. Candragupta declares that from now on he shall govern without Canakya&#x27;s counsel, and closes the act with a description of his shame upon having insulted his guru, no matter that this had been the master&#x27;s explicit instruction.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A (Act III), pp. 237-238</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-022">
+      <summary>
+        <span class="cw-anec-id">ANC-022</span>
+        <span class="cw-anec-title">Rescuing the Scribe at the Stake: How Chanakya Engineered an Unimpeachable Forged Letter</span>
+        <span class="cw-anec-meta">c. 321 BCE · Pataliputra Execution Road &amp; Malayaketu&#x27;s Camp &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>A forged letter fails instantly if an adversary spots fake calligraphy. To make his disinformation airtight against Rakshasa and Prince Malayaketu, Chanakya composes a deliberately vague letter &#x27;from someone addressed to someone&#x27; and has his operative Siddharthaka trick Rakshasa&#x27;s own scribe Shakatadasa into copying it out cleanly before stamping it with Rakshasa&#x27;s stolen signet ring.</p>
+<p>Next, Chanakya arrests Shakatadasa on high treason and marches him to the execution ground purely so Siddharthaka can stage a dramatic rescue and deliver the scribe safely to Rakshasa. Overwhelmed to see his loyal clerk alive, Rakshasa strips off the jewels Malayaketu had just gifted him and gives them to Siddharthaka, handing Chanakya&#x27;s mole the exact physical tokens required to frame him in Act V.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-31/">Episode 31: The Stolen Signet Ring and Candandasa&#x27;s Defiance</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He then composes a letter &#x27;from someone addressed to someone&#x27; and orders Siddharthaka to have it copied out by Raksasa&#x27;s friend the scribe Sakatadasa, then sealed with Raksasa&#x27;s signet. Next, he instructs Siddharthaka to go to the execution ground and rescue Sakatadasa, then accompany him to Raksasa and enter the latter&#x27;s service (having gained his confidence by rescuing the scribe). ... The minister is so overwhelmed to see Sakatadasa alive that he immediately takes off his jewels (just received from Malayaketu) to reward the &#x27;brave rescuer.&#x27;&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A (Acts I-II), p. 236</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="cw-crisis-group" id="execution-ground-of-candandasa">
@@ -288,4 +753,350 @@ breadcrumbs:
       <tr><td><strong>~321 BCE</strong></td><td>At the <a href="/projects/chanakya/when/#execution-ground-of-candandasa">Execution Ground of Chandandasa</a>, <a href="/projects/chanakya/who/amatya-raksasa/">Amatya Rakshasa</a> rushes forward to offer his own head for his friend. <a href="/projects/chanakya/who/vishnugupta/">Chanakya</a> spares <a href="/projects/chanakya/who/candandasa/">Chandandasa</a>, installs Amatya Rakshasa as Mahamatya of <a href="/projects/chanakya/who/candragupta/">Emperor Chandragupta</a> Maurya, and ties his unbound shikha.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> Outskirts</td></tr>
     </tbody>
   </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (1)</h3>
+    <details class="cw-anecdote-card" id="ANC-014">
+      <summary>
+        <span class="cw-anec-id">ANC-014</span>
+        <span class="cw-anec-title">Bearing the Stake to the Cremation Ground: Chandandasa&#x27;s Defiance Forces Rakshasa to Accept the Seal</span>
+        <span class="cw-anec-meta">c. 321 BCE · Outskirts Execution Ground, Pataliputra &middot; Sanskrit Political Drama</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Once Malayaketu&#x27;s army disintegrates, Chanakya still refuses to kill Rakshasa; his entire campaign was built to capture Rakshasa&#x27;s administrative brilliance intact. Walking rudderless back into Pataliputra, Rakshasa encounters a disguised Chanakya agent pretending to hang himself in a dead garden, who warns him that his friend Chandandasa is about to be impaled and that any armed rescue attempt will trigger instant execution.</p>
+<p>At the cremation grounds, Chandandasa walks toward the stake beside his wife and boy, still refusing a full pardon offered in exchange for betraying Rakshasa&#x27;s family, telling his son to live in a Chanakya-free country and die when he must for a friend. Stepping out unarmed to trade his life for Chandandasa&#x27;s, Rakshasa is presented with one non-negotiable condition: swear fealty to Chandragupta and accept the ceremonial sword of office.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-32/">Episode 32: The Doorless Hut and the Bound Sikha</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The seventh and last act begins with two executioners leading Candanadasa toward the cremation grounds, where he is to be impaled on a stake. The jeweller&#x27;s wife and son follow them and take farewell of the man who would rather die than betray his friend (for even now he would be pardoned, were he to reveal the hiding place of Raksasa&#x27;s family). ... Candanadasa&#x27;s last piece of paternal advice for his son is to live in a Canakya-free country, and to die, when he must die, for the sake of a friend.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, Appendix A (Acts VI-VII), pp. 240-241</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;The minister is now offered a choice: if he wishes Candanadasa to live, he must swear fealty to Candragupta and become his counsellor. After some equivocation he accepts the post, resigned to his fate, and Canakya ceremonially hands him the sword of office.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-012">SRC-012</a> Daniel Balogh (2015), <em>A Text-Critical and Historical Study of the Mudrarakshasa</em> &middot; Daniel Balogh (2015), A Text-Critical and Historical Study of the Mudrarakshasa, p. 19 &amp; p. 241</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
 </section>
+
+<section class="cw-crisis-group" id="mauryan-imperial-reign">
+  <h2>Epilogue: The Mauryan Empire, Megasthenes &amp; Late Reign (~320 BCE to ~297 BCE)</h2>
+  <p class="cw-subhead">Imperial Consolidation &amp; Codification &middot; ~320-297 BCE</p>
+  <p class="doc-lead">After installing Amatya Rakshasa as Mahamatya and securing Pataliputra, Chanakya and Emperor Chandragupta scaled the revolution into a subcontinental state: building timber fortifications, highway milestones, standardized courts, and a standing intelligence ministry witnessed firsthand by Greek envoy Megasthenes around 302 BCE.</p>
+  <table class="cw-timeline-table">
+    <thead>
+      <tr><th>Era</th><th>Event</th><th>Region</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>~320-310 BCE</strong></td><td>Imperial consolidation: municipal fire codes, four-track judicial benches, free-citizen anti-slavery statutes, and state textile workshops stabilize post-war Magadha.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &amp; Magadha</td></tr>
+      <tr><td><strong>~305-303 BCE</strong></td><td>Treaty of the Indus: Chandragupta concludes a strategic settlement with Seleucus Nicator, trading 500 war elephants for the northwestern satrapies west of the Indus.</td><td><a href="/projects/chanakya/where/sindhu-indus/">Indus Frontier</a></td></tr>
+      <tr><td><strong>~302 BCE</strong></td><td>Seleucid ambassador Megasthenes resides at Pataliputra, recording the Great Synod, the 400,000-man royal camp, armed female bodyguards, and royal overseers.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></td></tr>
+      <tr><td><strong>~297 BCE</strong></td><td>Late reign and succession to Bindusara; Jain chronicles record Chanakya's final trap against rival minister Subandhu.</td><td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></td></tr>
+    </tbody>
+  </table>
+  <div class="cw-anecdotes-group">
+    <h3>Historical Stories &amp; Primary Anecdotes (14)</h3>
+    <details class="cw-anecdote-card" id="ANC-018">
+      <summary>
+        <span class="cw-anec-id">ANC-018</span>
+        <span class="cw-anec-title">No Slavery for an Arya and Spinning Yarn for Secluded Widows: Stabilizing the Post-War Workforce</span>
+        <span class="cw-anec-meta">c. 321-310 BCE · Craft Wards &amp; Dharmasthiya Courts, Pataliputra &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Greek envoy Megasthenes stunned Mediterranean readers by reporting via Arrian that all Indians were free and not a single one was a slave. While debt-bondage and household servitude existed in restricted forms, Book 3, Chapter 13 of the Arthashastra explains why India looked radically freer than Greece or Rome: Kautilya lays down an explicit statutory red line declaring that there shall be no slavery for an Arya under any circumstances whatsoever.</p>
+<p>Beside that legal shield sits a pragmatic industrial engine in Book 2, Chapter 23. To prevent war casualties from plunging widowed or culturally secluded women into destitution, the Superintendent of Yarn (Sutradhyaksha) distributes wool, cotton, bark-fibers, hemp, and flax directly to widows, crippled women, and women who cannot leave their homes, grading piecework wages strictly by yarn fineness and quantity.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-03/">Episode 3: Shackles, Pyre, and the Exile Vow</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;But there shall be no slavery for an Arya in any circumstances whatsoever.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 3, Chapter 13, Verse 4 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;He should get yarn spun out of wool, bark-fibres, cotton, silk-cotton, hemp and flax, through widows, crippled women, maidens, women who have left their homes and women paying off their fine by personal labour. He should fix the wage after ascertaining the fineness, coarseness or medium quality of the yarn, and the largeness or smallness of quantity.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 23, Verses 2-3 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Megasthenes is the source of the statement of Arrian that all Indians are free, and not one of them is a slave.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 190 (quoting Megasthenes via Arrian)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-023">
+      <summary>
+        <span class="cw-anec-id">ANC-023</span>
+        <span class="cw-anec-title">Five Water-Pots at Every Door: Decentralized Fire Codes Inside a Timber Capital</span>
+        <span class="cw-anec-meta">c. 320 BCE · Timber Wards of Pataliputra &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Pataliputra&#x27;s great timber palisades and wooden multi-story houses made fire an existential civic weapon. Book 2, Chapter 36 of the Arthashastra codifies a remarkably concrete urban fire-suppression architecture: blacksmiths and other fire-using trades are zoned into a single segregated quarter, thatched roofs are stripped back, and thousands of filled water jars stand lined in rows at every crossroads and royal gate.</p>
+<p>Accountability reaches every front stoop. Any homeowner caught without five water-pots, a kumbha, a drona, a ladder, an axe, a hook, pincers, and a leather water bag pays a fine; any owner who fails to run out to fight a neighbor&#x27;s blaze is fined twelve panas (six for a tenant), negligent fire-starters pay fifty-four panas, and a deliberate arsonist is executed by fire.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-21/">Episode 21: The Kantakasodhana Dragnet and the Stables Rot</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;One quarter (of a pana is the fine) for not providing five jars, also a big jar, a trough, a ladder, an axe, a winnowing-basket, a hook, a &#x27;hair-seizer&#x27; and a skin-bag. The (City-superintendent) should remove things covered with grass or matting. He shall make those who live by (the use of) fire reside in one locality.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 36, Verses 18-20 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Collections of water-jars should be placed in thousands on roads and at cross-roads, gates and in royal precincts. For the owner, not running to save the house on fire, the fine (shall be) twelve panas, six panas for a tenant. In case of (houses) catching fire through negligence, the fine (shall be) fifty-four panas. The incendiary should be put to death by fire.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 36, Verses 22-25 (trans. R. P. Kangle 1972)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-025">
+      <summary>
+        <span class="cw-anec-id">ANC-025</span>
+        <span class="cw-anec-title">Recruiting the Weaver Who Torched His Own Bug Nests: Chanakya&#x27;s Cure for Nanda-Loyalist Bandits</span>
+        <span class="cw-anec-meta">c. 320 BCE · Weaver&#x27;s Quarter, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Toppling Dhanananda did not instantly quiet Magadha&#x27;s streets. In Hemachandra&#x27;s narrative, displaced Nanda loyalists turned to daring urban robberies that destabilized Pataliputra&#x27;s markets. Walking the city looking for an enforcer with the nerve to stamp out the cells, Chanakya stopped outside a weaver&#x27;s house.</p>
+<p>Watching the weaver deliberately apply a torch to the bug-infested joints of his own home rather than waste time swatting insects one by one, Chanakya judged he had found a man with the decisive temperament required for urban counter-insurgency, put him in charge of anti-bandit operations, and cleared the city.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-26/">Episode 26: The Vanaprastha Abdication and Raksasa&#x27;s Vow</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;As some of Nanda&#x27;s followers continually committed daring robberies, Canakya searched for a man who should be able to restore order. He selected for this purpose a weaver, whose resolution he had found out in observing him laying fire to such places in his house as were nests of bugs. This man proved equal to his task, for he succeeded in putting to death all robbers.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.340-346 (Jacobi 1932, p. lxxvii)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-026">
+      <summary>
+        <span class="cw-anec-id">ANC-026</span>
+        <span class="cw-anec-title">Great Timber Beams Buried Twenty Feet Deep: Excavating Pataliputra&#x27;s Mauryan Palisade</span>
+        <span class="cw-anec-meta">c. 320-302 BCE (Excavated 1903-1956) · Bulandibagh, Pataliputra &middot; Archaeological Evidence</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>For centuries, historians wondered whether Megasthenes&#x27; account of a wooden palisade ringing nine miles of Pataliputra was traveler&#x27;s hyperbole. In 1903, L. A. Waddell realized why Patna villagers kept abandoning newly dug wells: fifteen to twenty feet beneath the modern silt, their spades struck massive upright sal-wood beams still standing erect in situ.</p>
+<p>Subsequent excavations at Bulandibagh summarized by Altekar and Mishra uncovered a continuous 230-foot stretch of the Mauryan wall: two parallel rows of upright timber pillars spaced 14 feet 6 inches apart, rising 12 feet above the floor, locked together by tenoned wooden sleepers at one-foot intervals and anchored five feet deeper onto submerged plank footings against Gangetic flooding.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-26/">Episode 26: The Vanaprastha Abdication and Raksasa&#x27;s Vow</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The great beams are found buried fifteen to twenty feet below the present surface level, when the villagers dig wells in particular places. On striking these great beams standing erect so many feet below the surface, the superstitious villagers, unable to account for the presence of the huge posts, usually abandon their attempted wells.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-046">SRC-046</a> L. A. Waddell (1903), <em>Report on the Excavations at Pataliputra (Patna): The Palibothra of the Greeks</em> &middot; L. A. Waddell (1903), Report on the Excavations at Pataliputra, p. 21</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;There were two rows of upright pillars at a distance of 14 ft. 6 in. from each other. The uprights were about 12 ft. above the floor. The space between the two rows was covered with wooden sleepers at an interval of about one foot from one another; their ends were tenoned into the upright palisade posts.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-047">SRC-047</a> A. S. Altekar &amp; Vijayakanta Mishra (1959), <em>Report on Kumrahar Excavations 1951–1955 (Mauryan Pillared Hall)</em> &middot; A. S. Altekar &amp; V. K. Mishra (1959), Report on Kumrahar Excavations 1951-1955</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-027">
+      <summary>
+        <span class="cw-anec-id">ANC-027</span>
+        <span class="cw-anec-title">Fine Dust on the Chamber Floor: Chanakya&#x27;s Forensic Footprint Audit of Royal Preachers</span>
+        <span class="cw-anec-meta">c. 318 BCE · Suganga Audience Chamber, Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Hemachandra preserves a sharp, compact demonstration of Chanakya&#x27;s empirical vetting instinct. Before a group of visiting teachers entered a palace waiting chamber to address Chandragupta, Chanakya quietly had the stone floor beneath the inner-apartment windows dusted with a fine powder.</p>
+<p>Left alone while the king delayed his arrival, the first batch of teachers drifted to the latticed windows to peer inside at the royal women, then hurried back to their mats when Chandragupta entered. After they left, Chanakya simply pointed to the unmistakable trail of footprints stamped across the dust beneath the windows; the next day&#x27;s austere visitors left the powder completely untouched.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-22/">Episode 22: By My Mercy: The Emperor Breaks His Circle</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;These men finding that the king had not yet arrived, stole to the seraglio and glanced through the windows at the women, till the king came to hear their discourse. After their departure, Canakya proved by the traces of their feet, that they had been looking at the women. The Jaina teachers, however, who were invited on the next day, remained in their seats from the beginning till the end of their visit, and this time, of course, the dust on the floor in front of the windows was found untouched.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.415-435 (Jacobi 1932, p. lxxix)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-028">
+      <summary>
+        <span class="cw-anec-id">ANC-028</span>
+        <span class="cw-anec-title">Armed Female Bodyguards and the King Who Could Never Sleep by Day</span>
+        <span class="cw-anec-meta">c. 302 BCE · Suganga Palace, Pataliputra &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Megasthenes and Curtius Rufus paint a vivid, paradoxical portrait of Chandragupta&#x27;s daily life inside Suganga Palace. On one hand, the king lived inside an austere, relentlessly public schedule: he was forbidden to sleep during the day and remained on the judgment seat hearing petitions even while attendants combed his hair or massaged him with ebony rollers.</p>
+<p>On the other hand, his physical body was sealed inside a ring of total distrust toward male courtiers. Strabo records that the care of the king&#x27;s person belonged exclusively to women, who rode out on royal hunts in chariots, on horseback, and atop war elephants fully armed as if for battle, directly corroborated by Kautilya&#x27;s prescription of bow-armed female guards (strigana) greeting the king the moment he rose from bed.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-29/">Episode 29: Five Thousand Karsapanas and Ashes Beneath the Bedchamber</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The care of the king&#x27;s person is entrusted to women. When he goes to hunt, it is in a kind of Bacchic procession, surrounded by women who form a circle. Some of the women are in chariots, some on horseback, some on elephants, fully armed as in war.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 59, quoting Megasthenes via Strabo XV.1.55</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;The king may not sleep during the day time. He leaves his palace not only in time of war but also for the purpose of judging causes. He then remains in court for the whole day without allowing the business to be interrupted, even though the hour arrives when he must needs attend to his person.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 58, quoting Megasthenes via McCrindle, Ancient India, p. 58</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-029">
+      <summary>
+        <span class="cw-anec-id">ANC-029</span>
+        <span class="cw-anec-title">Three Paurushas of Shadow and Two Separate Courts: Engineering Predictable Rule of Law</span>
+        <span class="cw-anec-meta">c. 318-308 BCE · Pataliputra Audience Hall &amp; District Courthouses &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>A single ruler cannot govern a subcontinent if courtiers control his calendar or if commercial contract disputes get tangled up with treason trials. In Book 1, Chapter 19, Kautilya binds the monarch to a strict sixteen-part daily clock measured by outflow water-clocks (nalikas) or exact gnomon shadow lengths: three paurushas, one paurusha, four angulas, and zero shadow at noon. The first eighth of the day belongs strictly to defense measures and revenue-expenditure audits; the second belongs to hearing citizens&#x27; petitions.</p>
+<p>Modern legal analysts highlight the structural partner to that schedule in Books 3 and 4: Kautilya deliberately splits the judiciary into two separate tracks, placing three customary-law specialists (dharmasthas) on civil benches for contracts, debts, water-rights, and wages, while isolating state security and economic crimes inside Kantakashodhana tribunals.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-07/">Episode 7: Five Thousand Karsapanas and the Four Vidyas</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He should divide the day into eight parts as also the night by means of nalikas, or by the measure of the shadow (of the gnomon). (A shadow) measuring three paurusas, one paurusa, (and) four angulas, and the midday when the shadow disappears, these are the four earlier eighth parts of the day. Out of them, during the first eighth part of the day, he should listen to measures taken for defence and (accounts of) income and expenditure. During the second, he should look into the affairs of the citizens.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 1, Chapter 19, Verses 6-10 (trans. R. P. Kangle 1972, p. 46)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Three judges, (all) three (of the rank of) ministers, should try cases arising out of transactions at frontier posts, in the samgrahanas, dronamukhas and sthaniyas. They should declare as invalid transactions concluded in absence, inside a house, at night-time, in a forest, by fraud or in secret.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 3, Chapter 1, Verses 1-2 (trans. R. P. Kangle 1972)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-030">
+      <summary>
+        <span class="cw-anec-id">ANC-030</span>
+        <span class="cw-anec-title">Eighty Polished Chunar Pillars and a Foot-Thick Layer of Ash: Kumrahar&#x27;s Imperial Hall</span>
+        <span class="cw-anec-meta">c. 315-300 BCE (Excavated 1951-1955) · Kumrahar, Pataliputra &middot; Archaeological Evidence</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>At Kumrahar in Patna, archaeologists Spooner, Altekar, and Mishra traced the footprint of a monumental Mauryan audience hall supported by eighty monolithic polished sandstone pillars (plus four entrance columns). Altekar notes that Mauryan hydraulic engineers cut canals allowing barges to waft the massive Chunar-quarry monoliths directly to the threshold of the hall.</p>
+<p>Across the entire hall floor, however, the excavators struck a stark stratigraphic signature: a dense layer of ash and charcoal a full foot thick, showing that the hall&#x27;s massive timber superstructure and wooden floor perished in a catastrophic early Sunga conflagration, literally fulfilling the ancient Buddhist tradition warning that Pataliputra faced three mortal perils: fire, flood, and internal dissension.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-01/">Episode 1: The Rot Beneath the Golden Throne</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;We can now state that the Hall had all told eighty pillars, 72 located by Spooner in his plan and 8 more referred to on p. 27. Besides these there were four more pillars at the entrance. ... The Buddha is stated to have predicted that the city might perish through fire, flood or mutual dissensions.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-047">SRC-047</a> A. S. Altekar &amp; Vijayakanta Mishra (1959), <em>Report on Kumrahar Excavations 1951–1955 (Mauryan Pillared Hall)</em> &middot; A. S. Altekar &amp; V. K. Mishra (1959), Report on Kumrahar Excavations 1951-1955</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;It was covered with a thick layer of ashes, about one foot in thickness, suggesting that huge quantities of wood, belonging to the flooring or roof, have been burnt in the conflagration. ... The Mauryan engineers to waft the huge monolithic pillars direct to the door of the Hall from the Chunar quarries.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-047">SRC-047</a> A. S. Altekar &amp; Vijayakanta Mishra (1959), <em>Report on Kumrahar Excavations 1951–1955 (Mauryan Pillared Hall)</em> &middot; A. S. Altekar &amp; V. K. Mishra (1959), Report on Kumrahar Excavations 1951-1955</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-031">
+      <summary>
+        <span class="cw-anec-id">ANC-031</span>
+        <span class="cw-anec-title">The 18-Inch Rain Gauge, Four-Tier Water Rates, and Staged Miracle Shrines for Empty War Treasuries</span>
+        <span class="cw-anec-meta">c. 315-305 BCE · State Granaries &amp; Sanctuary Parks &middot; Arthashastra Case</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>To manage a subcontinental tax base dependent on the monsoon, Kautilya mounts a calibrated basin (kunda) with a mouth exactly one aratni (24 angulas, about 18 inches) wide in front of the royal magazine as a rain gauge (varshamana). Alongside meteorological measurement, Book 2, Chapter 24 sets graduated irrigation water rates tied directly to the farmer&#x27;s lifting technology: one-fifth for hand-lifted water, one-fourth for shoulder-carried water or river/well lifts, and one-third for mechanically channeled irrigation.</p>
+<p>Yet when existential war drains the treasury despite prudent planning, Book 5, Chapter 2 warns never to harvest normal taxes &#x27;when unripe&#x27; lest the root economy perish. Instead, Kautilya deploys a shocking psychological-operations toolkit: staging out-of-season flowering trees, faking evil spirits in sanctuary parks, or displaying a hooded cobra in a subterranean-linked well to collect voluntary panic-offerings from credulous crowds without breaking normal tax compliance.</p>
+        
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;In the magazine, he should place a basin with a mouth one aratni (in width) as a rain-gauge.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 5, Verse 7 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;The (farmers) shall pay a water-rate of one-fifth in the case of water set in motion by the hand from their own water-works, one-fourth when set in motion by shoulders and one-third when set flowing in channels by a mechanism, one-fourth when lifted from rivers, lakes, tanks and wells.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 2, Chapter 24, Verse 18 (trans. R. P. Kangle 1972, p. 151)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;Or, he should proclaim the presence of a divinity by means of a tree in a sanctuary-park endowed with flowers and fruits out of season. Or, agents appearing as holy men after showing danger from an evil spirit in a tree demanding the tax of a human being, should ward it off for the citizens and the country people for money. Or, in a well connected by a subterranean passage, he should show a cobra with a number of hoods in return for a gift of money.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 5, Chapter 2, Verses 40-42 (trans. R. P. Kangle 1972)</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;He should take from the kingdom fruits as they ripen, as from a garden; he should avoid unripe (fruit) that causes an uprising, for fear of his own destruction.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-006">SRC-006</a> Kautilya (trans. R. P. Kangle) (1972), <em>The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)</em> &middot; Kautilya, Arthashastra, Book 5, Chapter 2, Verse 70 (trans. R. P. Kangle 1972)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-032">
+      <summary>
+        <span class="cw-anec-id">ANC-032</span>
+        <span class="cw-anec-title">A Milestone Every Ten Stadia: Measuring the Uttarapatha Highway From Taxila to Pataliputra</span>
+        <span class="cw-anec-meta">c. 315-302 BCE · Uttarapatha Royal Highway &middot; Archaeological Evidence</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Holding an empire stretching from the Hindu Kush to the Bay of Bengal meant conquering travel time. Jean Deloche&#x27;s landmark study of pre-modern Indian transport highlights Megasthenes&#x27; eyewitness report (preserved in Strabo XV.1.50) that Mauryan road commissioners (agoranomoi) erected stone signposts and milestones at strict intervals of ten stadia, marking both distances and branching by-roads.</p>
+<p>Archaeology in eastern Afghanistan (the Aramaic Laghman inscriptions from the Mauryan frontier) independently confirms this habit of inscribing exact route distances along imperial trunk corridors. For a strategist who once walked the Uttarapatha in exile, turning that highway into a calibrated, passport-checked artery was the ultimate act of systems engineering.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-03/">Episode 3: Shackles, Pyre, and the Exile Vow</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;According to Megasthenes, the agoranomoi had, among other functions, to see that signposts and milestones were placed at every ten stadia (Strabo, Geog., bk. XV, 1, 50).&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-056">SRC-056</a> Jean Deloche (1993), <em>Transport and Communications in India Prior to Steam Locomotion, Vol. I: Land Transport</em> &middot; Jean Deloche (1993), Transport and Communications in India, Vol. I, p. 186 (n. 35)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-033">
+      <summary>
+        <span class="cw-anec-id">ANC-033</span>
+        <span class="cw-anec-title">The Great Synod at Pataliputra&#x27;s Gates and the 500-Elephant Bargain With Seleucus</span>
+        <span class="cw-anec-meta">c. 304-302 BCE · Indus Frontier &amp; Pataliputra &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Around 305-303 BCE, Alexander&#x27;s successor Seleucus Nicator marched east to reclaim the lost Indian satrapies, only to confront a unified Mauryan war machine. Rather than fighting a ruinous war of attrition, Chandragupta and Seleucus struck a landmark asymmetric bargain: Seleucus ceded Arachosia (Kandahar), Paropanisadae (Kabul), and Gedrosia, while Chandragupta handed over 500 war elephants that soon decided the Battle of Ipsus against Antigonus.</p>
+<p>The resulting diplomatic peace brought Seleucus&#x27;s envoy Megasthenes to Pataliputra, where he documented another striking institutional custom: the annual Great Synod at the king&#x27;s gates, where philosophers presented written proposals on crops, cattle, droughts, winds, and public interest so crown and citizenry could prepare in advance for shortages.</p>
+        
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Not long afterwards, Androcottos, who had at that time mounted the throne, presented Seleukos with 500 elephants and overran and subdued the whole of India with an army of 600,000.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 36, quoting Plutarch, Life of Alexander, Ch. LXII</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;They also are employed publicly by kings at what is called the Great Synod where, at the beginning of the new year, all the philosophers are gathered together, and any philosopher who may have committed any useful suggestion to writing, or observed any means for improving the crops and the cattle, or for promoting the public interest, declares it publicly.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 185, quoting Megasthenes on the Great Synod</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-034">
+      <summary>
+        <span class="cw-anec-id">ANC-034</span>
+        <span class="cw-anec-title">A 400,000-Man Imperial Camp With Less Than 200 Drachmae Stolen in a Day</span>
+        <span class="cw-anec-meta">c. 302 BCE · Imperial Camp Outside Pataliputra &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Greek visitors expected a massive non-Hellenic war camp to be a riot of plunder and brawl. Instead, Megasthenes left behind one of antiquity&#x27;s sharpest quantitative benchmarks of Mauryan order: while residing inside Sandrocottus&#x27;s camp of 400,000 men, the total value of thefts reported on any single day did not surpass 200 drachmae.</p>
+<p>Paired with Megasthenes&#x27; account of Pataliputra&#x27;s timber palisade pierced with archer loopholes, 64 gates, and 570 watchtowers (one roughly every 75 yards), the figure captures what Chanakya&#x27;s surveillance, household registration, and cash-salaried army discipline looked like from the outside.</p>
+        
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;He, while in the camp of Sandrakottos, which consisted of 400,000 men, says, that he found that the thefts reported on any one day did not exceed the value of 200 drachmai.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 114, quoting Megasthenes via Strabo XV.c.702</p>
+</div><div class="cwa-excerpt">
+  <blockquote>&ldquo;The palisade was pierced by loopholes through which archers were to shoot. It had also 64 gates and 570 towers.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 68, quoting Megasthenes Frag. 25 (Strabo XV.c.702)</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-035">
+      <summary>
+        <span class="cw-anec-id">ANC-035</span>
+        <span class="cw-anec-title">Royal Overseers and Courtesans: Megasthenes Witnesses the Standing Spy Ministry</span>
+        <span class="cw-anec-meta">c. 302 BCE · Pataliputra &amp; Imperial Army Camps &middot; Eyewitness Greek &amp; Latin</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>What makes Kautilya&#x27;s intelligence architecture astonishing is that a foreign diplomat saw it operating in plain sight. Writing from Pataliputra as Seleucus Nicator&#x27;s envoy, Megasthenes classified India&#x27;s sixth social order as the Overseers (Ephori), salaried officials charged with inquiring into every affair across both monarchies and autonomous republics.</p>
+<p>Strabo preserves Megasthenes&#x27; most striking operational detail: the Overseers split cleanly into city inspectors and military-camp inspectors, partnering directly with urban courtesans in the capital and camp courtesans on campaign. What Chanakya prototypes against Kekaya&#x27;s sleeper cells in Takshashila matures into an empire-wide sensor grid that astonished Greek visitors.</p>
+        <p class="cwa-ep-link"><strong>Drama Mapping:</strong> <a href="/projects/chanakya/episodes/ep-04/">Episode 4: The Crucible of Takshashila</a></p>
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;The Overseers whose province it is to enquire into and superintend all that goes on in India, and make report to the king, or, where there is not a king, to the Magistrates. Some are entrusted with inspection of the City, and others with that of the Army. The former employ as their co-adjutors the courtesans of the city, and the latter the courtesans of the camp.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-053">SRC-053</a> Radha Kumud Mookerji (1943), <em>Chandragupta Maurya and His Times (OCR Plain-Text Edition)</em> &middot; R. K. Mookerji (1943), p. 90, quoting Megasthenes via Arrian &amp; Strabo XV.1.46-49</p>
+</div>
+        </div>
+      </div>
+    </details>
+    <details class="cw-anecdote-card" id="ANC-036">
+      <summary>
+        <span class="cw-anec-id">ANC-036</span>
+        <span class="cw-anec-title">The Dunghill Fire and the Perfumed Casket: Chanakya&#x27;s Final Trap From Beyond the Grave</span>
+        <span class="cw-anec-meta">c. 297 BCE · Outskirts of Pataliputra &middot; Jain &amp; Buddhist Chronicle</span>
+      </summary>
+      <div class="cw-anec-body">
+        <p>Even in retirement, the Jain chronicle refuses to grant Chanakya a peaceful exit. After Chandragupta&#x27;s passing, Chanakya&#x27;s ambitious colleague Subandhu whispered to young Emperor Bindusara the terrible truth of his birth: that Chanakya had cut open his poisoned mother&#x27;s womb to save him. Learning the charge was factually true, Bindusara turned cold toward the aging minister.</p>
+<p>Refusing to beg for favor, Chanakya distributed his wealth to the poor, locked a varnished casket containing birch-bark verses and treated perfumes inside a hidden chest in his house, and walked outside the city to starve himself to death upon a heap of dried dung. When Bindusara repented and sent Subandhu to reconcile with him, Subandhu pretended to pay homage while slipping a live ember into the dry dung, burning Chanakya alive, only to hurry back and break open Chanakya&#x27;s locked chest straight into the dead strategist&#x27;s final trap.</p>
+        
+        <div class="cw-anec-sources">
+          <div class="cwa-excerpt">
+  <blockquote>&ldquo;Canakya had adopted Subandhu as his colleague, but this ambitious man anxious to become prime minister himself, warned Bindusara not to trust Canakya, because he had ripped open the belly of the queen, his mother. ... He actually visited him, but while he made a show of paying his compliments to him, he contrived to put a faintly burning charcoal among the dry dung. The dunghill soon caught fire, and the great minister was consumed in its flames.&rdquo;</blockquote>
+  <p class="cwa-excerpt-cite"><a class="cwi-pill cwi-pill-mono" href="/projects/chanakya/bibliography/#SRC-019">SRC-019</a> Hemachandra (ed. Hermann Jacobi) (1932), <em>Sthaviravalicharita or Parisistaparvan (2nd Edition  -  Jain Account of Chanakya &amp; Chandragupta)</em> &middot; Hemachandra, Parisistaparvan, Canto VIII.446-469 (Jacobi 1932, p. lxxx)</p>
+</div>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+
+<script>
+(function () {
+  function openTarget() {
+    var h = window.location.hash;
+    if (h && h.length > 1) {
+      var el = document.getElementById(h.slice(1));
+      if (el && el.tagName === "DETAILS") el.open = true;
+    }
+  }
+  openTarget();
+  window.addEventListener("hashchange", openTarget);
+})();
+</script>

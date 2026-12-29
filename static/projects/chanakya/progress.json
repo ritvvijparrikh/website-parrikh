@@ -1,0 +1,1998 @@
+{
+  "updated_at": "2026-12-29T20:42:00+05:30",
+  "compendium_total": 38,
+  "compendium_audited": 38,
+  "inventions_verified": 41,
+  "inventions_split": 4,
+  "inventions_rejected": 1,
+  "rejected_or_merged": [
+    {
+      "compendium_num": 21,
+      "title": "Paternalistic Welfare-as-Stability & Anti-Abandonment Statute (Yogakshema)",
+      "disposition": "MERGED_INTO_INV-014",
+      "reason": "Generic royal welfare (yogakshema: maintaining orphans, the aged, and the infirm) is traditional Dharmasastra kingship shared across ancient Indian rulers (including Ashoka) rather than an independent Kautilyan invention. Its genuinely distinct regulatory mechanism, requiring judicial clearance before renouncing household duties under AS 2.1.28-31 to prevent unfunded dependents from draining pioneer tracts, sits directly inside Book II Ch. 1 and has been integrated into INV-014 (Janapada-nivesha)."
+    }
+  ],
+  "verses_mapped": 42,
+  "sources_processed": [
+    "SRC-006",
+    "SRC-011",
+    "SRC-012",
+    "SRC-013",
+    "SRC-015",
+    "SRC-018",
+    "SRC-019",
+    "SRC-020",
+    "SRC-022",
+    "SRC-025",
+    "SRC-026",
+    "SRC-027",
+    "SRC-028",
+    "SRC-029",
+    "SRC-034",
+    "SRC-035",
+    "SRC-037",
+    "SRC-038",
+    "SRC-040",
+    "SRC-044",
+    "SRC-046",
+    "SRC-047",
+    "SRC-051",
+    "SRC-053",
+    "SRC-054",
+    "SRC-055",
+    "SRC-056"
+  ],
+  "mined_sources": [
+    "SRC-006",
+    "SRC-011",
+    "SRC-012",
+    "SRC-013",
+    "SRC-015",
+    "SRC-018",
+    "SRC-019",
+    "SRC-020",
+    "SRC-022",
+    "SRC-025",
+    "SRC-026",
+    "SRC-027",
+    "SRC-028",
+    "SRC-029",
+    "SRC-034",
+    "SRC-035",
+    "SRC-037",
+    "SRC-038",
+    "SRC-040",
+    "SRC-044",
+    "SRC-046",
+    "SRC-047",
+    "SRC-051",
+    "SRC-053",
+    "SRC-054",
+    "SRC-055",
+    "SRC-056"
+  ],
+  "sources_total": 31,
+  "inventions_count": 41,
+  "verses_count": 42,
+  "episodes_enriched": 25,
+  "last_completed": "Batch 9 (FINAL): Compendium #35-#38 (INV-036 Rain Gauge Kunda & 50% Famine Reserves, INV-037 Four-Tier Hydraulic Irrigation Taxonomy & Water Governance, INV-038 State Veterinary Corps & Bio-Asset Branding, plus #38 split into INV-039 Mechanized Siege Artillery & Four-Terrain Forts, INV-040 Milestone-Marked Uttarapatha Highways, and INV-041 The 32 Tantrayukti Scientific Treatise Grammar)",
+  "next_item": "Complete: 38/38 Compendium entries audited (41 published inventions across 3 entries split into 7 sharp pages + 1 merged entry, 42 linked Arthashastra verse pages).",
+  "source_citations": {
+    "SRC-006": [
+      {
+        "id": "INV-001",
+        "href": "/projects/chanakya/how/inv-001-three-source-corroboration-protocol/"
+      },
+      {
+        "id": "INV-002",
+        "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+      },
+      {
+        "id": "INV-003",
+        "href": "/projects/chanakya/how/inv-003-cipher-writing-and-cover-prop-dead-drops/"
+      },
+      {
+        "id": "INV-004",
+        "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+      },
+      {
+        "id": "INV-005",
+        "href": "/projects/chanakya/how/inv-005-covert-behavioral-vetting-upadha/"
+      },
+      {
+        "id": "INV-006",
+        "href": "/projects/chanakya/how/inv-006-silent-war-and-concealed-war-doctrine/"
+      },
+      {
+        "id": "INV-007",
+        "href": "/projects/chanakya/how/inv-007-corporate-republic-subversion-sangha-vritta/"
+      },
+      {
+        "id": "INV-008",
+        "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+      },
+      {
+        "id": "INV-009",
+        "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+      },
+      {
+        "id": "INV-010",
+        "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+      },
+      {
+        "id": "INV-011",
+        "href": "/projects/chanakya/how/inv-011-calibrated-nalika-water-clock-and-16-block-schedule/"
+      },
+      {
+        "id": "INV-012",
+        "href": "/projects/chanakya/how/inv-012-standardized-imperial-diplomatics-shasanadhikara/"
+      },
+      {
+        "id": "INV-013",
+        "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+      },
+      {
+        "id": "INV-014",
+        "href": "/projects/chanakya/how/inv-014-rural-colonization-and-four-tier-settlement-grid/"
+      },
+      {
+        "id": "INV-015",
+        "href": "/projects/chanakya/how/inv-015-transit-passports-mudra-and-customs-flag/"
+      },
+      {
+        "id": "INV-016",
+        "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+      },
+      {
+        "id": "INV-018",
+        "href": "/projects/chanakya/how/inv-018-eight-calamity-disaster-management-matrix/"
+      },
+      {
+        "id": "INV-019",
+        "href": "/projects/chanakya/how/inv-019-dual-track-judiciary-and-risk-priced-credit-law/"
+      },
+      {
+        "id": "INV-020",
+        "href": "/projects/chanakya/how/inv-020-medicolegal-autopsy-and-forensic-toxicology/"
+      },
+      {
+        "id": "INV-021",
+        "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+      },
+      {
+        "id": "INV-022",
+        "href": "/projects/chanakya/how/inv-022-sutradhyaksha-home-textile-piecework-network/"
+      },
+      {
+        "id": "INV-023",
+        "href": "/projects/chanakya/how/inv-023-akshapatala-scientific-accounting-and-audit-calendar/"
+      },
+      {
+        "id": "INV-024",
+        "href": "/projects/chanakya/how/inv-024-40-mode-embezzlement-taxonomy-and-8x-deterrence-multiplier/"
+      },
+      {
+        "id": "INV-025",
+        "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+      },
+      {
+        "id": "INV-026",
+        "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+      },
+      {
+        "id": "INV-027",
+        "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+      },
+      {
+        "id": "INV-028",
+        "href": "/projects/chanakya/how/inv-028-crisis-fiscal-engineering-pranaya-and-revenue-ops/"
+      },
+      {
+        "id": "INV-029",
+        "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+      },
+      {
+        "id": "INV-030",
+        "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+      },
+      {
+        "id": "INV-031",
+        "href": "/projects/chanakya/how/inv-031-six-tier-force-portfolio-decimal-command-and-decoy/"
+      },
+      {
+        "id": "INV-032",
+        "href": "/projects/chanakya/how/inv-032-periphery-first-insurgency-and-bifurcated-pacification/"
+      },
+      {
+        "id": "INV-033",
+        "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+      },
+      {
+        "id": "INV-034",
+        "href": "/projects/chanakya/how/inv-034-tactical-incendiary-and-chemical-siege-ops/"
+      },
+      {
+        "id": "INV-035",
+        "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+      },
+      {
+        "id": "INV-036",
+        "href": "/projects/chanakya/how/inv-036-standardized-rain-gauge-kunda-and-famine-reserves/"
+      },
+      {
+        "id": "INV-037",
+        "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+      },
+      {
+        "id": "INV-038",
+        "href": "/projects/chanakya/how/inv-038-state-veterinary-corps-branding-and-livestock-nutrition/"
+      },
+      {
+        "id": "INV-039",
+        "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+      },
+      {
+        "id": "INV-040",
+        "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+      },
+      {
+        "id": "INV-041",
+        "href": "/projects/chanakya/how/inv-041-thirty-two-tantrayukti-scientific-treatise-grammar/"
+      },
+      {
+        "id": "AS-01-09-04",
+        "href": "/projects/chanakya/bibliography/as-01-09-04/"
+      },
+      {
+        "id": "AS-01-10-13",
+        "href": "/projects/chanakya/bibliography/as-01-10-13/"
+      },
+      {
+        "id": "AS-01-11-01",
+        "href": "/projects/chanakya/bibliography/as-01-11-01/"
+      },
+      {
+        "id": "AS-01-12-11",
+        "href": "/projects/chanakya/bibliography/as-01-12-11/"
+      },
+      {
+        "id": "AS-01-12-15",
+        "href": "/projects/chanakya/bibliography/as-01-12-15/"
+      },
+      {
+        "id": "AS-01-12-17",
+        "href": "/projects/chanakya/bibliography/as-01-12-17/"
+      },
+      {
+        "id": "AS-07-06-40",
+        "href": "/projects/chanakya/bibliography/as-07-06-40/"
+      },
+      {
+        "id": "AS-11-01-01",
+        "href": "/projects/chanakya/bibliography/as-11-01-01/"
+      },
+      {
+        "id": "AS-01-15-34",
+        "href": "/projects/chanakya/bibliography/as-01-15-34/"
+      },
+      {
+        "id": "AS-02-25-15",
+        "href": "/projects/chanakya/bibliography/as-02-25-15/"
+      },
+      {
+        "id": "AS-02-05-01",
+        "href": "/projects/chanakya/bibliography/as-02-05-01/"
+      },
+      {
+        "id": "AS-01-19-06",
+        "href": "/projects/chanakya/bibliography/as-01-19-06/"
+      },
+      {
+        "id": "AS-02-10-01",
+        "href": "/projects/chanakya/bibliography/as-02-10-01/"
+      },
+      {
+        "id": "AS-02-36-01",
+        "href": "/projects/chanakya/bibliography/as-02-36-01/"
+      },
+      {
+        "id": "AS-02-01-01",
+        "href": "/projects/chanakya/bibliography/as-02-01-01/"
+      },
+      {
+        "id": "AS-02-21-01",
+        "href": "/projects/chanakya/bibliography/as-02-21-01/"
+      },
+      {
+        "id": "AS-02-28-01",
+        "href": "/projects/chanakya/bibliography/as-02-28-01/"
+      },
+      {
+        "id": "AS-04-03-01",
+        "href": "/projects/chanakya/bibliography/as-04-03-01/"
+      },
+      {
+        "id": "AS-03-01-01",
+        "href": "/projects/chanakya/bibliography/as-03-01-01/"
+      },
+      {
+        "id": "AS-04-07-01",
+        "href": "/projects/chanakya/bibliography/as-04-07-01/"
+      },
+      {
+        "id": "AS-03-13-04",
+        "href": "/projects/chanakya/bibliography/as-03-13-04/"
+      },
+      {
+        "id": "AS-02-23-11",
+        "href": "/projects/chanakya/bibliography/as-02-23-11/"
+      },
+      {
+        "id": "AS-02-07-06",
+        "href": "/projects/chanakya/bibliography/as-02-07-06/"
+      },
+      {
+        "id": "AS-02-08-20",
+        "href": "/projects/chanakya/bibliography/as-02-08-20/"
+      },
+      {
+        "id": "AS-02-12-24",
+        "href": "/projects/chanakya/bibliography/as-02-12-24/"
+      },
+      {
+        "id": "AS-02-19-29",
+        "href": "/projects/chanakya/bibliography/as-02-19-29/"
+      },
+      {
+        "id": "AS-04-02-18",
+        "href": "/projects/chanakya/bibliography/as-04-02-18/"
+      },
+      {
+        "id": "AS-05-02-01",
+        "href": "/projects/chanakya/bibliography/as-05-02-01/"
+      },
+      {
+        "id": "AS-02-13-01",
+        "href": "/projects/chanakya/bibliography/as-02-13-01/"
+      },
+      {
+        "id": "AS-02-02-06",
+        "href": "/projects/chanakya/bibliography/as-02-02-06/"
+      },
+      {
+        "id": "AS-09-02-01",
+        "href": "/projects/chanakya/bibliography/as-09-02-01/"
+      },
+      {
+        "id": "AS-13-05-03",
+        "href": "/projects/chanakya/bibliography/as-13-05-03/"
+      },
+      {
+        "id": "AS-07-01-01",
+        "href": "/projects/chanakya/bibliography/as-07-01-01/"
+      },
+      {
+        "id": "AS-13-04-14",
+        "href": "/projects/chanakya/bibliography/as-13-04-14/"
+      },
+      {
+        "id": "AS-01-20-02",
+        "href": "/projects/chanakya/bibliography/as-01-20-02/"
+      },
+      {
+        "id": "AS-10-02-18",
+        "href": "/projects/chanakya/bibliography/as-10-02-18/"
+      },
+      {
+        "id": "AS-02-05-07",
+        "href": "/projects/chanakya/bibliography/as-02-05-07/"
+      },
+      {
+        "id": "AS-02-24-18",
+        "href": "/projects/chanakya/bibliography/as-02-24-18/"
+      },
+      {
+        "id": "AS-02-30-01",
+        "href": "/projects/chanakya/bibliography/as-02-30-01/"
+      },
+      {
+        "id": "AS-02-03-01",
+        "href": "/projects/chanakya/bibliography/as-02-03-01/"
+      },
+      {
+        "id": "AS-02-04-01",
+        "href": "/projects/chanakya/bibliography/as-02-04-01/"
+      },
+      {
+        "id": "AS-15-01-01",
+        "href": "/projects/chanakya/bibliography/as-15-01-01/"
+      },
+      {
+        "id": "ANC-002",
+        "href": "/projects/chanakya/when/#ANC-002"
+      },
+      {
+        "id": "ANC-015",
+        "href": "/projects/chanakya/when/#ANC-015"
+      },
+      {
+        "id": "ANC-016",
+        "href": "/projects/chanakya/when/#ANC-016"
+      },
+      {
+        "id": "ANC-018",
+        "href": "/projects/chanakya/when/#ANC-018"
+      },
+      {
+        "id": "ANC-019",
+        "href": "/projects/chanakya/when/#ANC-019"
+      },
+      {
+        "id": "ANC-023",
+        "href": "/projects/chanakya/when/#ANC-023"
+      },
+      {
+        "id": "ANC-029",
+        "href": "/projects/chanakya/when/#ANC-029"
+      },
+      {
+        "id": "ANC-031",
+        "href": "/projects/chanakya/when/#ANC-031"
+      },
+      {
+        "id": "WHO-asvadhyaksa",
+        "href": "/projects/chanakya/who/asvadhyaksa/"
+      },
+      {
+        "id": "WHO-ganaparisad-chief",
+        "href": "/projects/chanakya/who/ganaparisad-chief/"
+      },
+      {
+        "id": "WHO-koshadhyaksha",
+        "href": "/projects/chanakya/who/koshadhyaksha/"
+      },
+      {
+        "id": "WHO-mudradhyaksa",
+        "href": "/projects/chanakya/who/mudradhyaksa/"
+      },
+      {
+        "id": "WHO-nipunaka",
+        "href": "/projects/chanakya/who/nipunaka/"
+      },
+      {
+        "id": "WHO-purusadatta",
+        "href": "/projects/chanakya/who/purusadatta/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      }
+    ],
+    "SRC-011": [
+      {
+        "id": "WHO-abhayadatta",
+        "href": "/projects/chanakya/who/abhayadatta/"
+      },
+      {
+        "id": "WHO-acala-dirghachakshus",
+        "href": "/projects/chanakya/who/acala-dirghachakshus/"
+      },
+      {
+        "id": "WHO-amatya-raksasa",
+        "href": "/projects/chanakya/who/amatya-raksasa/"
+      },
+      {
+        "id": "WHO-balagupta",
+        "href": "/projects/chanakya/who/balagupta/"
+      },
+      {
+        "id": "WHO-bhadrabhata",
+        "href": "/projects/chanakya/who/bhadrabhata/"
+      },
+      {
+        "id": "WHO-bhagurayana",
+        "href": "/projects/chanakya/who/bhagurayana/"
+      },
+      {
+        "id": "WHO-bhante-jivasiddhi",
+        "href": "/projects/chanakya/who/bhante-jivasiddhi/"
+      },
+      {
+        "id": "WHO-bibhatsaka",
+        "href": "/projects/chanakya/who/bibhatsaka/"
+      },
+      {
+        "id": "WHO-candandasa",
+        "href": "/projects/chanakya/who/candandasa/"
+      },
+      {
+        "id": "WHO-candrabhanu",
+        "href": "/projects/chanakya/who/candrabhanu/"
+      },
+      {
+        "id": "WHO-citravarman",
+        "href": "/projects/chanakya/who/citravarman/"
+      },
+      {
+        "id": "WHO-daruvarman",
+        "href": "/projects/chanakya/who/daruvarman/"
+      },
+      {
+        "id": "WHO-durlabha-karabhaka",
+        "href": "/projects/chanakya/who/durlabha-karabhaka/"
+      },
+      {
+        "id": "WHO-jajali",
+        "href": "/projects/chanakya/who/jajali/"
+      },
+      {
+        "id": "WHO-king-of-kasmira",
+        "href": "/projects/chanakya/who/king-of-kasmira/"
+      },
+      {
+        "id": "WHO-malayaketu",
+        "href": "/projects/chanakya/who/malayaketu/"
+      },
+      {
+        "id": "WHO-malayaraja",
+        "href": "/projects/chanakya/who/malayaraja/"
+      },
+      {
+        "id": "WHO-meghaksha",
+        "href": "/projects/chanakya/who/meghaksha/"
+      },
+      {
+        "id": "WHO-mura",
+        "href": "/projects/chanakya/who/mura/"
+      },
+      {
+        "id": "WHO-nipunaka",
+        "href": "/projects/chanakya/who/nipunaka/"
+      },
+      {
+        "id": "WHO-parvatesvara",
+        "href": "/projects/chanakya/who/parvatesvara/"
+      },
+      {
+        "id": "WHO-pramodaka",
+        "href": "/projects/chanakya/who/pramodaka/"
+      },
+      {
+        "id": "WHO-praviraka",
+        "href": "/projects/chanakya/who/praviraka/"
+      },
+      {
+        "id": "WHO-priyamvadaka",
+        "href": "/projects/chanakya/who/priyamvadaka/"
+      },
+      {
+        "id": "WHO-purusadatta",
+        "href": "/projects/chanakya/who/purusadatta/"
+      },
+      {
+        "id": "WHO-rohitaksha-vijayavarman",
+        "href": "/projects/chanakya/who/rohitaksha-vijayavarman/"
+      },
+      {
+        "id": "WHO-sakatadasa",
+        "href": "/projects/chanakya/who/sakatadasa/"
+      },
+      {
+        "id": "WHO-sarngarava",
+        "href": "/projects/chanakya/who/sarngarava/"
+      },
+      {
+        "id": "WHO-sarvarthasiddhi",
+        "href": "/projects/chanakya/who/sarvarthasiddhi/"
+      },
+      {
+        "id": "WHO-senapati-sikharasena",
+        "href": "/projects/chanakya/who/senapati-sikharasena/"
+      },
+      {
+        "id": "WHO-siddharthaka",
+        "href": "/projects/chanakya/who/siddharthaka/"
+      },
+      {
+        "id": "WHO-simhala",
+        "href": "/projects/chanakya/who/simhala/"
+      },
+      {
+        "id": "WHO-sindhusena",
+        "href": "/projects/chanakya/who/sindhusena/"
+      },
+      {
+        "id": "WHO-sonottara",
+        "href": "/projects/chanakya/who/sonottara/"
+      },
+      {
+        "id": "WHO-stanakalasha",
+        "href": "/projects/chanakya/who/stanakalasha/"
+      },
+      {
+        "id": "WHO-susiddharthaka",
+        "href": "/projects/chanakya/who/susiddharthaka/"
+      },
+      {
+        "id": "WHO-sveta",
+        "href": "/projects/chanakya/who/sveta/"
+      },
+      {
+        "id": "WHO-vaihinari",
+        "href": "/projects/chanakya/who/vaihinari/"
+      },
+      {
+        "id": "WHO-vairodhaka",
+        "href": "/projects/chanakya/who/vairodhaka/"
+      },
+      {
+        "id": "WHO-varvaraka",
+        "href": "/projects/chanakya/who/varvaraka/"
+      },
+      {
+        "id": "WHO-vijayapala",
+        "href": "/projects/chanakya/who/vijayapala/"
+      },
+      {
+        "id": "WHO-viradhagupta",
+        "href": "/projects/chanakya/who/viradhagupta/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      }
+    ],
+    "SRC-012": [
+      {
+        "id": "INV-004",
+        "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+      },
+      {
+        "id": "INV-007",
+        "href": "/projects/chanakya/how/inv-007-corporate-republic-subversion-sangha-vritta/"
+      },
+      {
+        "id": "INV-015",
+        "href": "/projects/chanakya/how/inv-015-transit-passports-mudra-and-customs-flag/"
+      },
+      {
+        "id": "ANC-013",
+        "href": "/projects/chanakya/when/#ANC-013"
+      },
+      {
+        "id": "ANC-014",
+        "href": "/projects/chanakya/when/#ANC-014"
+      },
+      {
+        "id": "ANC-017",
+        "href": "/projects/chanakya/when/#ANC-017"
+      },
+      {
+        "id": "ANC-020",
+        "href": "/projects/chanakya/when/#ANC-020"
+      },
+      {
+        "id": "ANC-021",
+        "href": "/projects/chanakya/when/#ANC-021"
+      },
+      {
+        "id": "ANC-022",
+        "href": "/projects/chanakya/when/#ANC-022"
+      },
+      {
+        "id": "WHO-abhayadatta",
+        "href": "/projects/chanakya/who/abhayadatta/"
+      },
+      {
+        "id": "WHO-acala-dirghachakshus",
+        "href": "/projects/chanakya/who/acala-dirghachakshus/"
+      },
+      {
+        "id": "WHO-acarya-indradatta",
+        "href": "/projects/chanakya/who/acarya-indradatta/"
+      },
+      {
+        "id": "WHO-amatya-raksasa",
+        "href": "/projects/chanakya/who/amatya-raksasa/"
+      },
+      {
+        "id": "WHO-balagupta",
+        "href": "/projects/chanakya/who/balagupta/"
+      },
+      {
+        "id": "WHO-bhadrabhata",
+        "href": "/projects/chanakya/who/bhadrabhata/"
+      },
+      {
+        "id": "WHO-bhagurayana",
+        "href": "/projects/chanakya/who/bhagurayana/"
+      },
+      {
+        "id": "WHO-bhante-jivasiddhi",
+        "href": "/projects/chanakya/who/bhante-jivasiddhi/"
+      },
+      {
+        "id": "WHO-bibhatsaka",
+        "href": "/projects/chanakya/who/bibhatsaka/"
+      },
+      {
+        "id": "WHO-candandasa",
+        "href": "/projects/chanakya/who/candandasa/"
+      },
+      {
+        "id": "WHO-candrabhanu",
+        "href": "/projects/chanakya/who/candrabhanu/"
+      },
+      {
+        "id": "WHO-citravarman",
+        "href": "/projects/chanakya/who/citravarman/"
+      },
+      {
+        "id": "WHO-daruvarman",
+        "href": "/projects/chanakya/who/daruvarman/"
+      },
+      {
+        "id": "WHO-durlabha-karabhaka",
+        "href": "/projects/chanakya/who/durlabha-karabhaka/"
+      },
+      {
+        "id": "WHO-jajali",
+        "href": "/projects/chanakya/who/jajali/"
+      },
+      {
+        "id": "WHO-king-of-kasmira",
+        "href": "/projects/chanakya/who/king-of-kasmira/"
+      },
+      {
+        "id": "WHO-king-of-nepala",
+        "href": "/projects/chanakya/who/king-of-nepala/"
+      },
+      {
+        "id": "WHO-mahamantri-vararuci",
+        "href": "/projects/chanakya/who/mahamantri-vararuci/"
+      },
+      {
+        "id": "WHO-malayaketu",
+        "href": "/projects/chanakya/who/malayaketu/"
+      },
+      {
+        "id": "WHO-malayaraja",
+        "href": "/projects/chanakya/who/malayaraja/"
+      },
+      {
+        "id": "WHO-meghaksha",
+        "href": "/projects/chanakya/who/meghaksha/"
+      },
+      {
+        "id": "WHO-nipunaka",
+        "href": "/projects/chanakya/who/nipunaka/"
+      },
+      {
+        "id": "WHO-pabbata",
+        "href": "/projects/chanakya/who/pabbata/"
+      },
+      {
+        "id": "WHO-panini-vyadi-upavarsha",
+        "href": "/projects/chanakya/who/panini-vyadi-upavarsha/"
+      },
+      {
+        "id": "WHO-parvatesvara",
+        "href": "/projects/chanakya/who/parvatesvara/"
+      },
+      {
+        "id": "WHO-pramodaka",
+        "href": "/projects/chanakya/who/pramodaka/"
+      },
+      {
+        "id": "WHO-praviraka",
+        "href": "/projects/chanakya/who/praviraka/"
+      },
+      {
+        "id": "WHO-priyamvadaka",
+        "href": "/projects/chanakya/who/priyamvadaka/"
+      },
+      {
+        "id": "WHO-purusadatta",
+        "href": "/projects/chanakya/who/purusadatta/"
+      },
+      {
+        "id": "WHO-rohitaksha-vijayavarman",
+        "href": "/projects/chanakya/who/rohitaksha-vijayavarman/"
+      },
+      {
+        "id": "WHO-sakatadasa",
+        "href": "/projects/chanakya/who/sakatadasa/"
+      },
+      {
+        "id": "WHO-sarngarava",
+        "href": "/projects/chanakya/who/sarngarava/"
+      },
+      {
+        "id": "WHO-sarvarthasiddhi",
+        "href": "/projects/chanakya/who/sarvarthasiddhi/"
+      },
+      {
+        "id": "WHO-senapati-bhadrasala",
+        "href": "/projects/chanakya/who/senapati-bhadrasala/"
+      },
+      {
+        "id": "WHO-senapati-sikharasena",
+        "href": "/projects/chanakya/who/senapati-sikharasena/"
+      },
+      {
+        "id": "WHO-shaktar",
+        "href": "/projects/chanakya/who/shaktar/"
+      },
+      {
+        "id": "WHO-siddharthaka",
+        "href": "/projects/chanakya/who/siddharthaka/"
+      },
+      {
+        "id": "WHO-simhala",
+        "href": "/projects/chanakya/who/simhala/"
+      },
+      {
+        "id": "WHO-sindhusena",
+        "href": "/projects/chanakya/who/sindhusena/"
+      },
+      {
+        "id": "WHO-sonottara",
+        "href": "/projects/chanakya/who/sonottara/"
+      },
+      {
+        "id": "WHO-sriyaka",
+        "href": "/projects/chanakya/who/sriyaka/"
+      },
+      {
+        "id": "WHO-stanakalasha",
+        "href": "/projects/chanakya/who/stanakalasha/"
+      },
+      {
+        "id": "WHO-subandhu",
+        "href": "/projects/chanakya/who/subandhu/"
+      },
+      {
+        "id": "WHO-susiddharthaka",
+        "href": "/projects/chanakya/who/susiddharthaka/"
+      },
+      {
+        "id": "WHO-sveta",
+        "href": "/projects/chanakya/who/sveta/"
+      },
+      {
+        "id": "WHO-unduraka-vishvavasu",
+        "href": "/projects/chanakya/who/unduraka-vishvavasu/"
+      },
+      {
+        "id": "WHO-vaihinari",
+        "href": "/projects/chanakya/who/vaihinari/"
+      },
+      {
+        "id": "WHO-vairodhaka",
+        "href": "/projects/chanakya/who/vairodhaka/"
+      },
+      {
+        "id": "WHO-vakranasa",
+        "href": "/projects/chanakya/who/vakranasa/"
+      },
+      {
+        "id": "WHO-varvaraka",
+        "href": "/projects/chanakya/who/varvaraka/"
+      },
+      {
+        "id": "WHO-vijayapala",
+        "href": "/projects/chanakya/who/vijayapala/"
+      },
+      {
+        "id": "WHO-viradhagupta",
+        "href": "/projects/chanakya/who/viradhagupta/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      },
+      {
+        "id": "WHO-yogananda",
+        "href": "/projects/chanakya/who/yogananda/"
+      }
+    ],
+    "SRC-013": [
+      {
+        "id": "INV-002",
+        "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+      },
+      {
+        "id": "INV-009",
+        "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+      },
+      {
+        "id": "INV-013",
+        "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+      },
+      {
+        "id": "INV-016",
+        "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+      },
+      {
+        "id": "INV-017",
+        "href": "/projects/chanakya/how/inv-017-great-synod-policy-forecasting-market/"
+      },
+      {
+        "id": "INV-030",
+        "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+      },
+      {
+        "id": "INV-035",
+        "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+      },
+      {
+        "id": "INV-037",
+        "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+      },
+      {
+        "id": "INV-040",
+        "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+      },
+      {
+        "id": "WHO-antigonus-eumenes",
+        "href": "/projects/chanakya/who/antigonus-eumenes/"
+      },
+      {
+        "id": "WHO-antipater",
+        "href": "/projects/chanakya/who/antipater/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-dandayana-kalanasa",
+        "href": "/projects/chanakya/who/dandayana-kalanasa/"
+      },
+      {
+        "id": "WHO-deimachus-dionysius",
+        "href": "/projects/chanakya/who/deimachus-dionysius/"
+      },
+      {
+        "id": "WHO-ganaparisad-chief",
+        "href": "/projects/chanakya/who/ganaparisad-chief/"
+      },
+      {
+        "id": "WHO-megasthenes",
+        "href": "/projects/chanakya/who/megasthenes/"
+      },
+      {
+        "id": "WHO-nearchus",
+        "href": "/projects/chanakya/who/nearchus/"
+      },
+      {
+        "id": "WHO-nicanor-oxyartes-sibyrtius",
+        "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+      },
+      {
+        "id": "WHO-onesicritus",
+        "href": "/projects/chanakya/who/onesicritus/"
+      },
+      {
+        "id": "WHO-patrocles",
+        "href": "/projects/chanakya/who/patrocles/"
+      },
+      {
+        "id": "WHO-sonottara",
+        "href": "/projects/chanakya/who/sonottara/"
+      }
+    ],
+    "SRC-015": [
+      {
+        "id": "INV-033",
+        "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+      },
+      {
+        "id": "ANC-007",
+        "href": "/projects/chanakya/when/#ANC-007"
+      },
+      {
+        "id": "WHO-alaksendra",
+        "href": "/projects/chanakya/who/alaksendra/"
+      },
+      {
+        "id": "WHO-antigonus-eumenes",
+        "href": "/projects/chanakya/who/antigonus-eumenes/"
+      },
+      {
+        "id": "WHO-antipater",
+        "href": "/projects/chanakya/who/antipater/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-cleitus",
+        "href": "/projects/chanakya/who/cleitus/"
+      },
+      {
+        "id": "WHO-king-ambhi",
+        "href": "/projects/chanakya/who/king-ambhi/"
+      },
+      {
+        "id": "WHO-leonnatus-peucestas",
+        "href": "/projects/chanakya/who/leonnatus-peucestas/"
+      },
+      {
+        "id": "WHO-meleager-attalus-gorgias",
+        "href": "/projects/chanakya/who/meleager-attalus-gorgias/"
+      },
+      {
+        "id": "WHO-nicanor-oxyartes-sibyrtius",
+        "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+      },
+      {
+        "id": "WHO-peithon",
+        "href": "/projects/chanakya/who/peithon/"
+      },
+      {
+        "id": "WHO-ptolemy-perdiccas",
+        "href": "/projects/chanakya/who/ptolemy-perdiccas/"
+      },
+      {
+        "id": "WHO-seleucus-nicator",
+        "href": "/projects/chanakya/who/seleucus-nicator/"
+      }
+    ],
+    "SRC-018": [
+      {
+        "id": "WHO-bindusara",
+        "href": "/projects/chanakya/who/bindusara/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-dhanananda",
+        "href": "/projects/chanakya/who/dhanananda/"
+      },
+      {
+        "id": "WHO-kalashoka",
+        "href": "/projects/chanakya/who/kalashoka/"
+      },
+      {
+        "id": "WHO-mahanandin",
+        "href": "/projects/chanakya/who/mahanandin/"
+      },
+      {
+        "id": "WHO-sukalpa",
+        "href": "/projects/chanakya/who/sukalpa/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      }
+    ],
+    "SRC-019": [
+      {
+        "id": "ANC-003",
+        "href": "/projects/chanakya/when/#ANC-003"
+      },
+      {
+        "id": "ANC-004",
+        "href": "/projects/chanakya/when/#ANC-004"
+      },
+      {
+        "id": "ANC-005",
+        "href": "/projects/chanakya/when/#ANC-005"
+      },
+      {
+        "id": "ANC-010",
+        "href": "/projects/chanakya/when/#ANC-010"
+      },
+      {
+        "id": "ANC-011",
+        "href": "/projects/chanakya/when/#ANC-011"
+      },
+      {
+        "id": "ANC-012",
+        "href": "/projects/chanakya/when/#ANC-012"
+      },
+      {
+        "id": "ANC-024",
+        "href": "/projects/chanakya/when/#ANC-024"
+      },
+      {
+        "id": "ANC-025",
+        "href": "/projects/chanakya/when/#ANC-025"
+      },
+      {
+        "id": "ANC-027",
+        "href": "/projects/chanakya/when/#ANC-027"
+      },
+      {
+        "id": "ANC-036",
+        "href": "/projects/chanakya/when/#ANC-036"
+      },
+      {
+        "id": "WHO-acarya-canaka",
+        "href": "/projects/chanakya/who/acarya-canaka/"
+      },
+      {
+        "id": "WHO-bhadrabahu",
+        "href": "/projects/chanakya/who/bhadrabahu/"
+      },
+      {
+        "id": "WHO-bindusara",
+        "href": "/projects/chanakya/who/bindusara/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-canesvari",
+        "href": "/projects/chanakya/who/canesvari/"
+      },
+      {
+        "id": "WHO-dhanananda",
+        "href": "/projects/chanakya/who/dhanananda/"
+      },
+      {
+        "id": "WHO-durdhara",
+        "href": "/projects/chanakya/who/durdhara/"
+      },
+      {
+        "id": "WHO-kalpaka",
+        "href": "/projects/chanakya/who/kalpaka/"
+      },
+      {
+        "id": "WHO-king-of-nepala",
+        "href": "/projects/chanakya/who/king-of-nepala/"
+      },
+      {
+        "id": "WHO-kosha-upakosha",
+        "href": "/projects/chanakya/who/kosha-upakosha/"
+      },
+      {
+        "id": "WHO-mahamantri-vararuci",
+        "href": "/projects/chanakya/who/mahamantri-vararuci/"
+      },
+      {
+        "id": "WHO-mahapadma-nanda",
+        "href": "/projects/chanakya/who/mahapadma-nanda/"
+      },
+      {
+        "id": "WHO-maharani",
+        "href": "/projects/chanakya/who/maharani/"
+      },
+      {
+        "id": "WHO-mura",
+        "href": "/projects/chanakya/who/mura/"
+      },
+      {
+        "id": "WHO-nandas-daughter",
+        "href": "/projects/chanakya/who/nandas-daughter/"
+      },
+      {
+        "id": "WHO-parvatesvara",
+        "href": "/projects/chanakya/who/parvatesvara/"
+      },
+      {
+        "id": "WHO-sambhutavijaya",
+        "href": "/projects/chanakya/who/sambhutavijaya/"
+      },
+      {
+        "id": "WHO-shaktar",
+        "href": "/projects/chanakya/who/shaktar/"
+      },
+      {
+        "id": "WHO-sriyaka",
+        "href": "/projects/chanakya/who/sriyaka/"
+      },
+      {
+        "id": "WHO-sthulabhadra",
+        "href": "/projects/chanakya/who/sthulabhadra/"
+      },
+      {
+        "id": "WHO-subandhu",
+        "href": "/projects/chanakya/who/subandhu/"
+      },
+      {
+        "id": "WHO-susthita",
+        "href": "/projects/chanakya/who/susthita/"
+      },
+      {
+        "id": "WHO-sveta",
+        "href": "/projects/chanakya/who/sveta/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      }
+    ],
+    "SRC-020": [
+      {
+        "id": "ANC-001",
+        "href": "/projects/chanakya/when/#ANC-001"
+      },
+      {
+        "id": "WHO-bindusara",
+        "href": "/projects/chanakya/who/bindusara/"
+      },
+      {
+        "id": "WHO-dhanananda",
+        "href": "/projects/chanakya/who/dhanananda/"
+      },
+      {
+        "id": "WHO-mahanandin",
+        "href": "/projects/chanakya/who/mahanandin/"
+      },
+      {
+        "id": "WHO-mahapadma-nanda",
+        "href": "/projects/chanakya/who/mahapadma-nanda/"
+      },
+      {
+        "id": "WHO-sukalpa",
+        "href": "/projects/chanakya/who/sukalpa/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      }
+    ],
+    "SRC-022": [
+      {
+        "id": "INV-001",
+        "href": "/projects/chanakya/how/inv-001-three-source-corroboration-protocol/"
+      },
+      {
+        "id": "INV-002",
+        "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+      },
+      {
+        "id": "INV-003",
+        "href": "/projects/chanakya/how/inv-003-cipher-writing-and-cover-prop-dead-drops/"
+      },
+      {
+        "id": "INV-004",
+        "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+      },
+      {
+        "id": "INV-005",
+        "href": "/projects/chanakya/how/inv-005-covert-behavioral-vetting-upadha/"
+      },
+      {
+        "id": "INV-008",
+        "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+      }
+    ],
+    "SRC-025": [
+      {
+        "id": "INV-010",
+        "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+      },
+      {
+        "id": "INV-023",
+        "href": "/projects/chanakya/how/inv-023-akshapatala-scientific-accounting-and-audit-calendar/"
+      },
+      {
+        "id": "INV-029",
+        "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+      }
+    ],
+    "SRC-026": [
+      {
+        "id": "INV-024",
+        "href": "/projects/chanakya/how/inv-024-40-mode-embezzlement-taxonomy-and-8x-deterrence-multiplier/"
+      },
+      {
+        "id": "INV-027",
+        "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+      }
+    ],
+    "SRC-027": [
+      {
+        "id": "INV-026",
+        "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+      },
+      {
+        "id": "INV-027",
+        "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+      }
+    ],
+    "SRC-028": [
+      {
+        "id": "WHO-koshadhyaksha",
+        "href": "/projects/chanakya/who/koshadhyaksha/"
+      }
+    ],
+    "SRC-029": [
+      {
+        "id": "INV-021",
+        "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+      },
+      {
+        "id": "ANC-009",
+        "href": "/projects/chanakya/when/#ANC-009"
+      },
+      {
+        "id": "WHO-ganaparisad-chief",
+        "href": "/projects/chanakya/who/ganaparisad-chief/"
+      },
+      {
+        "id": "WHO-kaikeyaraja",
+        "href": "/projects/chanakya/who/kaikeyaraja/"
+      }
+    ],
+    "SRC-034": [
+      {
+        "id": "INV-036",
+        "href": "/projects/chanakya/how/inv-036-standardized-rain-gauge-kunda-and-famine-reserves/"
+      }
+    ],
+    "SRC-035": [
+      {
+        "id": "INV-037",
+        "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+      }
+    ],
+    "SRC-037": [
+      {
+        "id": "INV-029",
+        "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+      }
+    ],
+    "SRC-038": [
+      {
+        "id": "INV-026",
+        "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+      }
+    ],
+    "SRC-040": [
+      {
+        "id": "INV-041",
+        "href": "/projects/chanakya/how/inv-041-thirty-two-tantrayukti-scientific-treatise-grammar/"
+      }
+    ],
+    "SRC-044": [
+      {
+        "id": "INV-006",
+        "href": "/projects/chanakya/how/inv-006-silent-war-and-concealed-war-doctrine/"
+      },
+      {
+        "id": "INV-031",
+        "href": "/projects/chanakya/how/inv-031-six-tier-force-portfolio-decimal-command-and-decoy/"
+      },
+      {
+        "id": "INV-034",
+        "href": "/projects/chanakya/how/inv-034-tactical-incendiary-and-chemical-siege-ops/"
+      },
+      {
+        "id": "ANC-009",
+        "href": "/projects/chanakya/when/#ANC-009"
+      },
+      {
+        "id": "WHO-king-purusottama",
+        "href": "/projects/chanakya/who/king-purusottama/"
+      }
+    ],
+    "SRC-046": [
+      {
+        "id": "INV-013",
+        "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+      },
+      {
+        "id": "INV-039",
+        "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+      },
+      {
+        "id": "ANC-026",
+        "href": "/projects/chanakya/when/#ANC-026"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-megasthenes",
+        "href": "/projects/chanakya/who/megasthenes/"
+      }
+    ],
+    "SRC-047": [
+      {
+        "id": "INV-039",
+        "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+      },
+      {
+        "id": "ANC-026",
+        "href": "/projects/chanakya/when/#ANC-026"
+      },
+      {
+        "id": "ANC-030",
+        "href": "/projects/chanakya/when/#ANC-030"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      }
+    ],
+    "SRC-051": [
+      {
+        "id": "INV-025",
+        "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+      },
+      {
+        "id": "ANC-008",
+        "href": "/projects/chanakya/when/#ANC-008"
+      },
+      {
+        "id": "WHO-alaksendra",
+        "href": "/projects/chanakya/who/alaksendra/"
+      },
+      {
+        "id": "WHO-antigonus-eumenes",
+        "href": "/projects/chanakya/who/antigonus-eumenes/"
+      },
+      {
+        "id": "WHO-antipater",
+        "href": "/projects/chanakya/who/antipater/"
+      },
+      {
+        "id": "WHO-aristobulus",
+        "href": "/projects/chanakya/who/aristobulus/"
+      },
+      {
+        "id": "WHO-cleitus",
+        "href": "/projects/chanakya/who/cleitus/"
+      },
+      {
+        "id": "WHO-eudemos",
+        "href": "/projects/chanakya/who/eudemos/"
+      },
+      {
+        "id": "WHO-king-ambhi",
+        "href": "/projects/chanakya/who/king-ambhi/"
+      },
+      {
+        "id": "WHO-philippus",
+        "href": "/projects/chanakya/who/philippus/"
+      },
+      {
+        "id": "WHO-raja-ambhiraja",
+        "href": "/projects/chanakya/who/raja-ambhiraja/"
+      }
+    ],
+    "SRC-053": [
+      {
+        "id": "INV-002",
+        "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+      },
+      {
+        "id": "INV-008",
+        "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+      },
+      {
+        "id": "INV-009",
+        "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+      },
+      {
+        "id": "INV-010",
+        "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+      },
+      {
+        "id": "INV-011",
+        "href": "/projects/chanakya/how/inv-011-calibrated-nalika-water-clock-and-16-block-schedule/"
+      },
+      {
+        "id": "INV-012",
+        "href": "/projects/chanakya/how/inv-012-standardized-imperial-diplomatics-shasanadhikara/"
+      },
+      {
+        "id": "INV-013",
+        "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+      },
+      {
+        "id": "INV-014",
+        "href": "/projects/chanakya/how/inv-014-rural-colonization-and-four-tier-settlement-grid/"
+      },
+      {
+        "id": "INV-016",
+        "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+      },
+      {
+        "id": "INV-017",
+        "href": "/projects/chanakya/how/inv-017-great-synod-policy-forecasting-market/"
+      },
+      {
+        "id": "INV-018",
+        "href": "/projects/chanakya/how/inv-018-eight-calamity-disaster-management-matrix/"
+      },
+      {
+        "id": "INV-019",
+        "href": "/projects/chanakya/how/inv-019-dual-track-judiciary-and-risk-priced-credit-law/"
+      },
+      {
+        "id": "INV-021",
+        "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+      },
+      {
+        "id": "INV-022",
+        "href": "/projects/chanakya/how/inv-022-sutradhyaksha-home-textile-piecework-network/"
+      },
+      {
+        "id": "INV-025",
+        "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+      },
+      {
+        "id": "INV-028",
+        "href": "/projects/chanakya/how/inv-028-crisis-fiscal-engineering-pranaya-and-revenue-ops/"
+      },
+      {
+        "id": "INV-030",
+        "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+      },
+      {
+        "id": "INV-032",
+        "href": "/projects/chanakya/how/inv-032-periphery-first-insurgency-and-bifurcated-pacification/"
+      },
+      {
+        "id": "INV-033",
+        "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+      },
+      {
+        "id": "INV-035",
+        "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+      },
+      {
+        "id": "INV-037",
+        "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+      },
+      {
+        "id": "INV-038",
+        "href": "/projects/chanakya/how/inv-038-state-veterinary-corps-branding-and-livestock-nutrition/"
+      },
+      {
+        "id": "INV-040",
+        "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+      },
+      {
+        "id": "ANC-001",
+        "href": "/projects/chanakya/when/#ANC-001"
+      },
+      {
+        "id": "ANC-004",
+        "href": "/projects/chanakya/when/#ANC-004"
+      },
+      {
+        "id": "ANC-006",
+        "href": "/projects/chanakya/when/#ANC-006"
+      },
+      {
+        "id": "ANC-007",
+        "href": "/projects/chanakya/when/#ANC-007"
+      },
+      {
+        "id": "ANC-011",
+        "href": "/projects/chanakya/when/#ANC-011"
+      },
+      {
+        "id": "ANC-018",
+        "href": "/projects/chanakya/when/#ANC-018"
+      },
+      {
+        "id": "ANC-028",
+        "href": "/projects/chanakya/when/#ANC-028"
+      },
+      {
+        "id": "ANC-033",
+        "href": "/projects/chanakya/when/#ANC-033"
+      },
+      {
+        "id": "ANC-034",
+        "href": "/projects/chanakya/when/#ANC-034"
+      },
+      {
+        "id": "ANC-035",
+        "href": "/projects/chanakya/when/#ANC-035"
+      },
+      {
+        "id": "WHO-antigonus-eumenes",
+        "href": "/projects/chanakya/who/antigonus-eumenes/"
+      },
+      {
+        "id": "WHO-asvadhyaksa",
+        "href": "/projects/chanakya/who/asvadhyaksa/"
+      },
+      {
+        "id": "WHO-bhadrabahu",
+        "href": "/projects/chanakya/who/bhadrabahu/"
+      },
+      {
+        "id": "WHO-dandayana-kalanasa",
+        "href": "/projects/chanakya/who/dandayana-kalanasa/"
+      },
+      {
+        "id": "WHO-koshadhyaksha",
+        "href": "/projects/chanakya/who/koshadhyaksha/"
+      },
+      {
+        "id": "WHO-mahanandin",
+        "href": "/projects/chanakya/who/mahanandin/"
+      },
+      {
+        "id": "WHO-mudradhyaksa",
+        "href": "/projects/chanakya/who/mudradhyaksa/"
+      },
+      {
+        "id": "WHO-mura",
+        "href": "/projects/chanakya/who/mura/"
+      },
+      {
+        "id": "WHO-onesicritus",
+        "href": "/projects/chanakya/who/onesicritus/"
+      },
+      {
+        "id": "WHO-pushyagupta",
+        "href": "/projects/chanakya/who/pushyagupta/"
+      },
+      {
+        "id": "WHO-samaxus",
+        "href": "/projects/chanakya/who/samaxus/"
+      },
+      {
+        "id": "WHO-seleucus-nicator",
+        "href": "/projects/chanakya/who/seleucus-nicator/"
+      },
+      {
+        "id": "WHO-subandhu",
+        "href": "/projects/chanakya/who/subandhu/"
+      }
+    ],
+    "SRC-054": [
+      {
+        "id": "WHO-abhisares",
+        "href": "/projects/chanakya/who/abhisares/"
+      },
+      {
+        "id": "WHO-acarya-canaka",
+        "href": "/projects/chanakya/who/acarya-canaka/"
+      },
+      {
+        "id": "WHO-alaksendra",
+        "href": "/projects/chanakya/who/alaksendra/"
+      },
+      {
+        "id": "WHO-amatya-raksasa",
+        "href": "/projects/chanakya/who/amatya-raksasa/"
+      },
+      {
+        "id": "WHO-antigonus-eumenes",
+        "href": "/projects/chanakya/who/antigonus-eumenes/"
+      },
+      {
+        "id": "WHO-antiochus-i",
+        "href": "/projects/chanakya/who/antiochus-i/"
+      },
+      {
+        "id": "WHO-antipater",
+        "href": "/projects/chanakya/who/antipater/"
+      },
+      {
+        "id": "WHO-aristobulus",
+        "href": "/projects/chanakya/who/aristobulus/"
+      },
+      {
+        "id": "WHO-arsakes-kophaios-assagetes",
+        "href": "/projects/chanakya/who/arsakes-kophaios-assagetes/"
+      },
+      {
+        "id": "WHO-astes-sangaeus",
+        "href": "/projects/chanakya/who/astes-sangaeus/"
+      },
+      {
+        "id": "WHO-bhadrabahu",
+        "href": "/projects/chanakya/who/bhadrabahu/"
+      },
+      {
+        "id": "WHO-bindusara",
+        "href": "/projects/chanakya/who/bindusara/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-cleitus",
+        "href": "/projects/chanakya/who/cleitus/"
+      },
+      {
+        "id": "WHO-coenus",
+        "href": "/projects/chanakya/who/coenus/"
+      },
+      {
+        "id": "WHO-craterus",
+        "href": "/projects/chanakya/who/craterus/"
+      },
+      {
+        "id": "WHO-deimachus-dionysius",
+        "href": "/projects/chanakya/who/deimachus-dionysius/"
+      },
+      {
+        "id": "WHO-dhanananda",
+        "href": "/projects/chanakya/who/dhanananda/"
+      },
+      {
+        "id": "WHO-durdhara",
+        "href": "/projects/chanakya/who/durdhara/"
+      },
+      {
+        "id": "WHO-eudemos",
+        "href": "/projects/chanakya/who/eudemos/"
+      },
+      {
+        "id": "WHO-ganaparisad-chief",
+        "href": "/projects/chanakya/who/ganaparisad-chief/"
+      },
+      {
+        "id": "WHO-hephaestion",
+        "href": "/projects/chanakya/who/hephaestion/"
+      },
+      {
+        "id": "WHO-kaikeyaraja",
+        "href": "/projects/chanakya/who/kaikeyaraja/"
+      },
+      {
+        "id": "WHO-kalashoka",
+        "href": "/projects/chanakya/who/kalashoka/"
+      },
+      {
+        "id": "WHO-kalpaka",
+        "href": "/projects/chanakya/who/kalpaka/"
+      },
+      {
+        "id": "WHO-khallataka-radhagupta",
+        "href": "/projects/chanakya/who/khallataka-radhagupta/"
+      },
+      {
+        "id": "WHO-king-ambhi",
+        "href": "/projects/chanakya/who/king-ambhi/"
+      },
+      {
+        "id": "WHO-king-of-nepala",
+        "href": "/projects/chanakya/who/king-of-nepala/"
+      },
+      {
+        "id": "WHO-king-purusottama",
+        "href": "/projects/chanakya/who/king-purusottama/"
+      },
+      {
+        "id": "WHO-leonnatus-peucestas",
+        "href": "/projects/chanakya/who/leonnatus-peucestas/"
+      },
+      {
+        "id": "WHO-mahamantri-vararuci",
+        "href": "/projects/chanakya/who/mahamantri-vararuci/"
+      },
+      {
+        "id": "WHO-mahanandin",
+        "href": "/projects/chanakya/who/mahanandin/"
+      },
+      {
+        "id": "WHO-mahapadma-nanda",
+        "href": "/projects/chanakya/who/mahapadma-nanda/"
+      },
+      {
+        "id": "WHO-maharani",
+        "href": "/projects/chanakya/who/maharani/"
+      },
+      {
+        "id": "WHO-malayaketu",
+        "href": "/projects/chanakya/who/malayaketu/"
+      },
+      {
+        "id": "WHO-maniyatappo",
+        "href": "/projects/chanakya/who/maniyatappo/"
+      },
+      {
+        "id": "WHO-megasthenes",
+        "href": "/projects/chanakya/who/megasthenes/"
+      },
+      {
+        "id": "WHO-meghaksha",
+        "href": "/projects/chanakya/who/meghaksha/"
+      },
+      {
+        "id": "WHO-meleager-attalus-gorgias",
+        "href": "/projects/chanakya/who/meleager-attalus-gorgias/"
+      },
+      {
+        "id": "WHO-meroes-akuphis",
+        "href": "/projects/chanakya/who/meroes-akuphis/"
+      },
+      {
+        "id": "WHO-moeris-of-patala",
+        "href": "/projects/chanakya/who/moeris-of-patala/"
+      },
+      {
+        "id": "WHO-mura",
+        "href": "/projects/chanakya/who/mura/"
+      },
+      {
+        "id": "WHO-musicanus",
+        "href": "/projects/chanakya/who/musicanus/"
+      },
+      {
+        "id": "WHO-nearchus",
+        "href": "/projects/chanakya/who/nearchus/"
+      },
+      {
+        "id": "WHO-nicanor-oxyartes-sibyrtius",
+        "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+      },
+      {
+        "id": "WHO-onesicritus",
+        "href": "/projects/chanakya/who/onesicritus/"
+      },
+      {
+        "id": "WHO-panini-vyadi-upavarsha",
+        "href": "/projects/chanakya/who/panini-vyadi-upavarsha/"
+      },
+      {
+        "id": "WHO-parvatesvara",
+        "href": "/projects/chanakya/who/parvatesvara/"
+      },
+      {
+        "id": "WHO-patrocles",
+        "href": "/projects/chanakya/who/patrocles/"
+      },
+      {
+        "id": "WHO-peithon",
+        "href": "/projects/chanakya/who/peithon/"
+      },
+      {
+        "id": "WHO-phegelas",
+        "href": "/projects/chanakya/who/phegelas/"
+      },
+      {
+        "id": "WHO-philippus",
+        "href": "/projects/chanakya/who/philippus/"
+      },
+      {
+        "id": "WHO-porus-the-younger",
+        "href": "/projects/chanakya/who/porus-the-younger/"
+      },
+      {
+        "id": "WHO-ptolemy-perdiccas",
+        "href": "/projects/chanakya/who/ptolemy-perdiccas/"
+      },
+      {
+        "id": "WHO-pushyagupta",
+        "href": "/projects/chanakya/who/pushyagupta/"
+      },
+      {
+        "id": "WHO-raja-ambhiraja",
+        "href": "/projects/chanakya/who/raja-ambhiraja/"
+      },
+      {
+        "id": "WHO-rajni-krpa",
+        "href": "/projects/chanakya/who/rajni-krpa/"
+      },
+      {
+        "id": "WHO-samaxus",
+        "href": "/projects/chanakya/who/samaxus/"
+      },
+      {
+        "id": "WHO-sambus-oxycanus",
+        "href": "/projects/chanakya/who/sambus-oxycanus/"
+      },
+      {
+        "id": "WHO-sarvarthasiddhi",
+        "href": "/projects/chanakya/who/sarvarthasiddhi/"
+      },
+      {
+        "id": "WHO-seleucus-nicator",
+        "href": "/projects/chanakya/who/seleucus-nicator/"
+      },
+      {
+        "id": "WHO-senapati-bhadrasala",
+        "href": "/projects/chanakya/who/senapati-bhadrasala/"
+      },
+      {
+        "id": "WHO-shaktar",
+        "href": "/projects/chanakya/who/shaktar/"
+      },
+      {
+        "id": "WHO-shashigupta",
+        "href": "/projects/chanakya/who/shashigupta/"
+      },
+      {
+        "id": "WHO-sindhusena",
+        "href": "/projects/chanakya/who/sindhusena/"
+      },
+      {
+        "id": "WHO-sophytes",
+        "href": "/projects/chanakya/who/sophytes/"
+      },
+      {
+        "id": "WHO-spitaces",
+        "href": "/projects/chanakya/who/spitaces/"
+      },
+      {
+        "id": "WHO-subandhu",
+        "href": "/projects/chanakya/who/subandhu/"
+      },
+      {
+        "id": "WHO-sukalpa",
+        "href": "/projects/chanakya/who/sukalpa/"
+      },
+      {
+        "id": "WHO-sveta",
+        "href": "/projects/chanakya/who/sveta/"
+      },
+      {
+        "id": "WHO-vairodhaka",
+        "href": "/projects/chanakya/who/vairodhaka/"
+      },
+      {
+        "id": "WHO-vishnugupta",
+        "href": "/projects/chanakya/who/vishnugupta/"
+      },
+      {
+        "id": "WHO-yogananda",
+        "href": "/projects/chanakya/who/yogananda/"
+      }
+    ],
+    "SRC-055": [
+      {
+        "id": "WHO-antiochus-i",
+        "href": "/projects/chanakya/who/antiochus-i/"
+      },
+      {
+        "id": "WHO-bhadrabahu",
+        "href": "/projects/chanakya/who/bhadrabahu/"
+      },
+      {
+        "id": "WHO-bindusara",
+        "href": "/projects/chanakya/who/bindusara/"
+      },
+      {
+        "id": "WHO-candragupta",
+        "href": "/projects/chanakya/who/candragupta/"
+      },
+      {
+        "id": "WHO-deimachus-dionysius",
+        "href": "/projects/chanakya/who/deimachus-dionysius/"
+      },
+      {
+        "id": "WHO-khallataka-radhagupta",
+        "href": "/projects/chanakya/who/khallataka-radhagupta/"
+      },
+      {
+        "id": "WHO-seleucus-nicator",
+        "href": "/projects/chanakya/who/seleucus-nicator/"
+      }
+    ],
+    "SRC-056": [
+      {
+        "id": "INV-040",
+        "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+      },
+      {
+        "id": "ANC-032",
+        "href": "/projects/chanakya/when/#ANC-032"
+      },
+      {
+        "id": "WHO-megasthenes",
+        "href": "/projects/chanakya/who/megasthenes/"
+      }
+    ]
+  },
+  "anecdotes_progress": {
+    "updated_at": "2026-12-29T16:16:36+05:30",
+    "last_batch": "Canonical Pass (100% Mandatory Canon)",
+    "sources_swept": 63,
+    "anecdotes_count": 36,
+    "episodes_cross_referenced": 19,
+    "verified_verbatim_excerpts": 59
+  },
+  "anecdotes_count": 36
+}

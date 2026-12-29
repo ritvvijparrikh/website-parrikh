@@ -3,6 +3,13 @@
   if (!roots.length) return;
 
   let indexPromise = null;
+  const escHtml = (s) =>
+    String(s || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+
   const fold = (s) =>
     (s || "")
       .normalize("NFD")
@@ -43,10 +50,10 @@
       list.innerHTML = items
         .map(
           (item, idx) =>
-            `<a class="cw-search-item" href="${item.url}" data-idx="${idx}">` +
-            `<span class="cw-search-title">${item.title}</span>` +
-            `<span class="cw-search-kind">${item.kind}</span>` +
-            `<span class="cw-search-desc">${item.summary}</span>` +
+            `<a class="cw-search-item" href="${escHtml(item.url)}" data-idx="${idx}">` +
+            `<span class="cw-search-title">${escHtml(item.title)}</span>` +
+            `<span class="cw-search-kind">${escHtml(item.kind)}</span>` +
+            `<span class="cw-search-desc">${escHtml(item.summary)}</span>` +
             `</a>`
         )
         .join("");

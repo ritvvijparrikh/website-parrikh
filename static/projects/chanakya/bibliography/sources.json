@@ -1,0 +1,2896 @@
+{
+  "generated_from": "chanakya/research/inbox/download_report.json",
+  "total_sources": 31,
+  "downloaded_local_copies": 31,
+  "external_restricted": 0,
+  "sources": [
+    {
+      "id": "SRC-006",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "kangle_arthashastra_part2_fulltext.txt",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "TXT"
+      ],
+      "author": "Kautilya (trans. R. P. Kangle)",
+      "year": "1972",
+      "title": "The Kautiliya Arthasastra, Part II: English Translation (OCR Plain-Text Edition)",
+      "publisher": "Internet Archive (DjVu Full Text)",
+      "url": "https://archive.org/stream/OdAH_artha-shastra-part-2-r.-p.-kangle/Artha%20Shastra%20Part%202%20-%20R.P.%20Kangle_djvu.txt",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part2_fulltext.txt",
+          "bytes": 1966057,
+          "size_human": "1.9 MB"
+        }
+      ],
+      "total_bytes": 1966057,
+      "size_human": "1.9 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-001",
+          "href": "/projects/chanakya/how/inv-001-three-source-corroboration-protocol/"
+        },
+        {
+          "id": "INV-002",
+          "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+        },
+        {
+          "id": "INV-003",
+          "href": "/projects/chanakya/how/inv-003-cipher-writing-and-cover-prop-dead-drops/"
+        },
+        {
+          "id": "INV-004",
+          "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+        },
+        {
+          "id": "INV-005",
+          "href": "/projects/chanakya/how/inv-005-covert-behavioral-vetting-upadha/"
+        },
+        {
+          "id": "INV-006",
+          "href": "/projects/chanakya/how/inv-006-silent-war-and-concealed-war-doctrine/"
+        },
+        {
+          "id": "INV-007",
+          "href": "/projects/chanakya/how/inv-007-corporate-republic-subversion-sangha-vritta/"
+        },
+        {
+          "id": "INV-008",
+          "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+        },
+        {
+          "id": "INV-009",
+          "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+        },
+        {
+          "id": "INV-010",
+          "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+        },
+        {
+          "id": "INV-011",
+          "href": "/projects/chanakya/how/inv-011-calibrated-nalika-water-clock-and-16-block-schedule/"
+        },
+        {
+          "id": "INV-012",
+          "href": "/projects/chanakya/how/inv-012-standardized-imperial-diplomatics-shasanadhikara/"
+        },
+        {
+          "id": "INV-013",
+          "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+        },
+        {
+          "id": "INV-014",
+          "href": "/projects/chanakya/how/inv-014-rural-colonization-and-four-tier-settlement-grid/"
+        },
+        {
+          "id": "INV-015",
+          "href": "/projects/chanakya/how/inv-015-transit-passports-mudra-and-customs-flag/"
+        },
+        {
+          "id": "INV-016",
+          "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+        },
+        {
+          "id": "INV-018",
+          "href": "/projects/chanakya/how/inv-018-eight-calamity-disaster-management-matrix/"
+        },
+        {
+          "id": "INV-019",
+          "href": "/projects/chanakya/how/inv-019-dual-track-judiciary-and-risk-priced-credit-law/"
+        },
+        {
+          "id": "INV-020",
+          "href": "/projects/chanakya/how/inv-020-medicolegal-autopsy-and-forensic-toxicology/"
+        },
+        {
+          "id": "INV-021",
+          "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+        },
+        {
+          "id": "INV-022",
+          "href": "/projects/chanakya/how/inv-022-sutradhyaksha-home-textile-piecework-network/"
+        },
+        {
+          "id": "INV-023",
+          "href": "/projects/chanakya/how/inv-023-akshapatala-scientific-accounting-and-audit-calendar/"
+        },
+        {
+          "id": "INV-024",
+          "href": "/projects/chanakya/how/inv-024-40-mode-embezzlement-taxonomy-and-8x-deterrence-multiplier/"
+        },
+        {
+          "id": "INV-025",
+          "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+        },
+        {
+          "id": "INV-026",
+          "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+        },
+        {
+          "id": "INV-027",
+          "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+        },
+        {
+          "id": "INV-028",
+          "href": "/projects/chanakya/how/inv-028-crisis-fiscal-engineering-pranaya-and-revenue-ops/"
+        },
+        {
+          "id": "INV-029",
+          "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+        },
+        {
+          "id": "INV-030",
+          "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+        },
+        {
+          "id": "INV-031",
+          "href": "/projects/chanakya/how/inv-031-six-tier-force-portfolio-decimal-command-and-decoy/"
+        },
+        {
+          "id": "INV-032",
+          "href": "/projects/chanakya/how/inv-032-periphery-first-insurgency-and-bifurcated-pacification/"
+        },
+        {
+          "id": "INV-033",
+          "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+        },
+        {
+          "id": "INV-034",
+          "href": "/projects/chanakya/how/inv-034-tactical-incendiary-and-chemical-siege-ops/"
+        },
+        {
+          "id": "INV-035",
+          "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+        },
+        {
+          "id": "INV-036",
+          "href": "/projects/chanakya/how/inv-036-standardized-rain-gauge-kunda-and-famine-reserves/"
+        },
+        {
+          "id": "INV-037",
+          "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+        },
+        {
+          "id": "INV-038",
+          "href": "/projects/chanakya/how/inv-038-state-veterinary-corps-branding-and-livestock-nutrition/"
+        },
+        {
+          "id": "INV-039",
+          "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+        },
+        {
+          "id": "INV-040",
+          "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+        },
+        {
+          "id": "INV-041",
+          "href": "/projects/chanakya/how/inv-041-thirty-two-tantrayukti-scientific-treatise-grammar/"
+        },
+        {
+          "id": "AS-01-09-04",
+          "href": "/projects/chanakya/bibliography/as-01-09-04/"
+        },
+        {
+          "id": "AS-01-10-13",
+          "href": "/projects/chanakya/bibliography/as-01-10-13/"
+        },
+        {
+          "id": "AS-01-11-01",
+          "href": "/projects/chanakya/bibliography/as-01-11-01/"
+        },
+        {
+          "id": "AS-01-12-11",
+          "href": "/projects/chanakya/bibliography/as-01-12-11/"
+        },
+        {
+          "id": "AS-01-12-15",
+          "href": "/projects/chanakya/bibliography/as-01-12-15/"
+        },
+        {
+          "id": "AS-01-12-17",
+          "href": "/projects/chanakya/bibliography/as-01-12-17/"
+        },
+        {
+          "id": "AS-07-06-40",
+          "href": "/projects/chanakya/bibliography/as-07-06-40/"
+        },
+        {
+          "id": "AS-11-01-01",
+          "href": "/projects/chanakya/bibliography/as-11-01-01/"
+        },
+        {
+          "id": "AS-01-15-34",
+          "href": "/projects/chanakya/bibliography/as-01-15-34/"
+        },
+        {
+          "id": "AS-02-25-15",
+          "href": "/projects/chanakya/bibliography/as-02-25-15/"
+        },
+        {
+          "id": "AS-02-05-01",
+          "href": "/projects/chanakya/bibliography/as-02-05-01/"
+        },
+        {
+          "id": "AS-01-19-06",
+          "href": "/projects/chanakya/bibliography/as-01-19-06/"
+        },
+        {
+          "id": "AS-02-10-01",
+          "href": "/projects/chanakya/bibliography/as-02-10-01/"
+        },
+        {
+          "id": "AS-02-36-01",
+          "href": "/projects/chanakya/bibliography/as-02-36-01/"
+        },
+        {
+          "id": "AS-02-01-01",
+          "href": "/projects/chanakya/bibliography/as-02-01-01/"
+        },
+        {
+          "id": "AS-02-21-01",
+          "href": "/projects/chanakya/bibliography/as-02-21-01/"
+        },
+        {
+          "id": "AS-02-28-01",
+          "href": "/projects/chanakya/bibliography/as-02-28-01/"
+        },
+        {
+          "id": "AS-04-03-01",
+          "href": "/projects/chanakya/bibliography/as-04-03-01/"
+        },
+        {
+          "id": "AS-03-01-01",
+          "href": "/projects/chanakya/bibliography/as-03-01-01/"
+        },
+        {
+          "id": "AS-04-07-01",
+          "href": "/projects/chanakya/bibliography/as-04-07-01/"
+        },
+        {
+          "id": "AS-03-13-04",
+          "href": "/projects/chanakya/bibliography/as-03-13-04/"
+        },
+        {
+          "id": "AS-02-23-11",
+          "href": "/projects/chanakya/bibliography/as-02-23-11/"
+        },
+        {
+          "id": "AS-02-07-06",
+          "href": "/projects/chanakya/bibliography/as-02-07-06/"
+        },
+        {
+          "id": "AS-02-08-20",
+          "href": "/projects/chanakya/bibliography/as-02-08-20/"
+        },
+        {
+          "id": "AS-02-12-24",
+          "href": "/projects/chanakya/bibliography/as-02-12-24/"
+        },
+        {
+          "id": "AS-02-19-29",
+          "href": "/projects/chanakya/bibliography/as-02-19-29/"
+        },
+        {
+          "id": "AS-04-02-18",
+          "href": "/projects/chanakya/bibliography/as-04-02-18/"
+        },
+        {
+          "id": "AS-05-02-01",
+          "href": "/projects/chanakya/bibliography/as-05-02-01/"
+        },
+        {
+          "id": "AS-02-13-01",
+          "href": "/projects/chanakya/bibliography/as-02-13-01/"
+        },
+        {
+          "id": "AS-02-02-06",
+          "href": "/projects/chanakya/bibliography/as-02-02-06/"
+        },
+        {
+          "id": "AS-09-02-01",
+          "href": "/projects/chanakya/bibliography/as-09-02-01/"
+        },
+        {
+          "id": "AS-13-05-03",
+          "href": "/projects/chanakya/bibliography/as-13-05-03/"
+        },
+        {
+          "id": "AS-07-01-01",
+          "href": "/projects/chanakya/bibliography/as-07-01-01/"
+        },
+        {
+          "id": "AS-13-04-14",
+          "href": "/projects/chanakya/bibliography/as-13-04-14/"
+        },
+        {
+          "id": "AS-01-20-02",
+          "href": "/projects/chanakya/bibliography/as-01-20-02/"
+        },
+        {
+          "id": "AS-10-02-18",
+          "href": "/projects/chanakya/bibliography/as-10-02-18/"
+        },
+        {
+          "id": "AS-02-05-07",
+          "href": "/projects/chanakya/bibliography/as-02-05-07/"
+        },
+        {
+          "id": "AS-02-24-18",
+          "href": "/projects/chanakya/bibliography/as-02-24-18/"
+        },
+        {
+          "id": "AS-02-30-01",
+          "href": "/projects/chanakya/bibliography/as-02-30-01/"
+        },
+        {
+          "id": "AS-02-03-01",
+          "href": "/projects/chanakya/bibliography/as-02-03-01/"
+        },
+        {
+          "id": "AS-02-04-01",
+          "href": "/projects/chanakya/bibliography/as-02-04-01/"
+        },
+        {
+          "id": "AS-15-01-01",
+          "href": "/projects/chanakya/bibliography/as-15-01-01/"
+        },
+        {
+          "id": "ANC-002",
+          "href": "/projects/chanakya/when/#ANC-002"
+        },
+        {
+          "id": "ANC-015",
+          "href": "/projects/chanakya/when/#ANC-015"
+        },
+        {
+          "id": "ANC-016",
+          "href": "/projects/chanakya/when/#ANC-016"
+        },
+        {
+          "id": "ANC-018",
+          "href": "/projects/chanakya/when/#ANC-018"
+        },
+        {
+          "id": "ANC-019",
+          "href": "/projects/chanakya/when/#ANC-019"
+        },
+        {
+          "id": "ANC-023",
+          "href": "/projects/chanakya/when/#ANC-023"
+        },
+        {
+          "id": "ANC-029",
+          "href": "/projects/chanakya/when/#ANC-029"
+        },
+        {
+          "id": "ANC-031",
+          "href": "/projects/chanakya/when/#ANC-031"
+        },
+        {
+          "id": "WHO-asvadhyaksa",
+          "href": "/projects/chanakya/who/asvadhyaksa/"
+        },
+        {
+          "id": "WHO-ganaparisad-chief",
+          "href": "/projects/chanakya/who/ganaparisad-chief/"
+        },
+        {
+          "id": "WHO-koshadhyaksha",
+          "href": "/projects/chanakya/who/koshadhyaksha/"
+        },
+        {
+          "id": "WHO-mudradhyaksa",
+          "href": "/projects/chanakya/who/mudradhyaksa/"
+        },
+        {
+          "id": "WHO-nipunaka",
+          "href": "/projects/chanakya/who/nipunaka/"
+        },
+        {
+          "id": "WHO-purusadatta",
+          "href": "/projects/chanakya/who/purusadatta/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-007",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "kangle_arthashastra_part1_1960",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "Kautilya (ed. R. P. Kangle)",
+      "year": "1960",
+      "title": "The Kautiliya Arthasastra, Part I: A Critical Edition with a Glossary",
+      "publisher": "University of Bombay / Digital Library of India",
+      "url": "https://archive.org/details/in.ernet.dli.2015.326578",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part1_1960.pdf",
+          "bytes": 43755664,
+          "size_human": "41.7 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part1_1960.txt",
+          "bytes": 1555348,
+          "size_human": "1.5 MB"
+        }
+      ],
+      "total_bytes": 45311012,
+      "size_human": "43.2 MB",
+      "mining_status": "Pending",
+      "cited_by": [],
+      "note": null
+    },
+    {
+      "id": "SRC-008",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "kangle_arthashastra_part3_study",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "TXT"
+      ],
+      "author": "R. P. Kangle",
+      "year": "1965",
+      "title": "The Kautiliya Arthasastra, Part III: A Study",
+      "publisher": "University of Bombay / Motilal Banarsidass (Internet Archive)",
+      "url": "https://archive.org/details/kautiliyaarthasastrakangaler.p.vol3mlbdms",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part3_study.txt",
+          "bytes": 1574154,
+          "size_human": "1.5 MB"
+        }
+      ],
+      "total_bytes": 1574154,
+      "size_human": "1.5 MB",
+      "mining_status": "Pending",
+      "cited_by": [],
+      "note": null
+    },
+    {
+      "id": "SRC-010",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "mudrarakshasa_dhruva_1923_fulltext.txt",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "TXT"
+      ],
+      "author": "Vishakhadatta (ed. & trans. K. H. Dhruva)",
+      "year": "1923",
+      "title": "Mudrarakshasa: Sanskrit Play on Chanakya with English Translation and Notes",
+      "publisher": "Oriental Book Supplying Agency, Poona / Internet Archive",
+      "url": "https://archive.org/stream/Mudrarakshasa-Vishakhadatta-SanskritTextTranslation/MudraRakshasa-SanskritPlayOnChanakyaWithEnglishTranslation_djvu.txt",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/mudrarakshasa_dhruva_1923_fulltext.txt",
+          "bytes": 150011,
+          "size_human": "146 KB"
+        }
+      ],
+      "total_bytes": 150011,
+      "size_human": "146 KB",
+      "mining_status": "Pending",
+      "cited_by": [],
+      "note": null
+    },
+    {
+      "id": "SRC-011",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "mudrarakshasa_kale_1927.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Vishakhadatta (ed. & trans. M. R. Kale)",
+      "year": "1927",
+      "title": "The Mudrarakshasa of Visakhadatta (with Commentary, English Translation & Notes)",
+      "publisher": "Gopal Narayen & Co., Bombay / Digital Library of India",
+      "url": "https://ia600407.us.archive.org/5/items/in.ernet.dli.2015.553691/2015.553691.The-Mudrarakshasa_text.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/mudrarakshasa_kale_1927.pdf",
+          "bytes": 41525624,
+          "size_human": "39.6 MB"
+        }
+      ],
+      "total_bytes": 41525624,
+      "size_human": "39.6 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "WHO-abhayadatta",
+          "href": "/projects/chanakya/who/abhayadatta/"
+        },
+        {
+          "id": "WHO-acala-dirghachakshus",
+          "href": "/projects/chanakya/who/acala-dirghachakshus/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-balagupta",
+          "href": "/projects/chanakya/who/balagupta/"
+        },
+        {
+          "id": "WHO-bhadrabhata",
+          "href": "/projects/chanakya/who/bhadrabhata/"
+        },
+        {
+          "id": "WHO-bhagurayana",
+          "href": "/projects/chanakya/who/bhagurayana/"
+        },
+        {
+          "id": "WHO-bhante-jivasiddhi",
+          "href": "/projects/chanakya/who/bhante-jivasiddhi/"
+        },
+        {
+          "id": "WHO-bibhatsaka",
+          "href": "/projects/chanakya/who/bibhatsaka/"
+        },
+        {
+          "id": "WHO-candandasa",
+          "href": "/projects/chanakya/who/candandasa/"
+        },
+        {
+          "id": "WHO-candrabhanu",
+          "href": "/projects/chanakya/who/candrabhanu/"
+        },
+        {
+          "id": "WHO-citravarman",
+          "href": "/projects/chanakya/who/citravarman/"
+        },
+        {
+          "id": "WHO-daruvarman",
+          "href": "/projects/chanakya/who/daruvarman/"
+        },
+        {
+          "id": "WHO-durlabha-karabhaka",
+          "href": "/projects/chanakya/who/durlabha-karabhaka/"
+        },
+        {
+          "id": "WHO-jajali",
+          "href": "/projects/chanakya/who/jajali/"
+        },
+        {
+          "id": "WHO-king-of-kasmira",
+          "href": "/projects/chanakya/who/king-of-kasmira/"
+        },
+        {
+          "id": "WHO-malayaketu",
+          "href": "/projects/chanakya/who/malayaketu/"
+        },
+        {
+          "id": "WHO-malayaraja",
+          "href": "/projects/chanakya/who/malayaraja/"
+        },
+        {
+          "id": "WHO-meghaksha",
+          "href": "/projects/chanakya/who/meghaksha/"
+        },
+        {
+          "id": "WHO-mura",
+          "href": "/projects/chanakya/who/mura/"
+        },
+        {
+          "id": "WHO-nipunaka",
+          "href": "/projects/chanakya/who/nipunaka/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-pramodaka",
+          "href": "/projects/chanakya/who/pramodaka/"
+        },
+        {
+          "id": "WHO-praviraka",
+          "href": "/projects/chanakya/who/praviraka/"
+        },
+        {
+          "id": "WHO-priyamvadaka",
+          "href": "/projects/chanakya/who/priyamvadaka/"
+        },
+        {
+          "id": "WHO-purusadatta",
+          "href": "/projects/chanakya/who/purusadatta/"
+        },
+        {
+          "id": "WHO-rohitaksha-vijayavarman",
+          "href": "/projects/chanakya/who/rohitaksha-vijayavarman/"
+        },
+        {
+          "id": "WHO-sakatadasa",
+          "href": "/projects/chanakya/who/sakatadasa/"
+        },
+        {
+          "id": "WHO-sarngarava",
+          "href": "/projects/chanakya/who/sarngarava/"
+        },
+        {
+          "id": "WHO-sarvarthasiddhi",
+          "href": "/projects/chanakya/who/sarvarthasiddhi/"
+        },
+        {
+          "id": "WHO-senapati-sikharasena",
+          "href": "/projects/chanakya/who/senapati-sikharasena/"
+        },
+        {
+          "id": "WHO-siddharthaka",
+          "href": "/projects/chanakya/who/siddharthaka/"
+        },
+        {
+          "id": "WHO-simhala",
+          "href": "/projects/chanakya/who/simhala/"
+        },
+        {
+          "id": "WHO-sindhusena",
+          "href": "/projects/chanakya/who/sindhusena/"
+        },
+        {
+          "id": "WHO-sonottara",
+          "href": "/projects/chanakya/who/sonottara/"
+        },
+        {
+          "id": "WHO-stanakalasha",
+          "href": "/projects/chanakya/who/stanakalasha/"
+        },
+        {
+          "id": "WHO-susiddharthaka",
+          "href": "/projects/chanakya/who/susiddharthaka/"
+        },
+        {
+          "id": "WHO-sveta",
+          "href": "/projects/chanakya/who/sveta/"
+        },
+        {
+          "id": "WHO-vaihinari",
+          "href": "/projects/chanakya/who/vaihinari/"
+        },
+        {
+          "id": "WHO-vairodhaka",
+          "href": "/projects/chanakya/who/vairodhaka/"
+        },
+        {
+          "id": "WHO-varvaraka",
+          "href": "/projects/chanakya/who/varvaraka/"
+        },
+        {
+          "id": "WHO-vijayapala",
+          "href": "/projects/chanakya/who/vijayapala/"
+        },
+        {
+          "id": "WHO-viradhagupta",
+          "href": "/projects/chanakya/who/viradhagupta/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-012",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "balogh_2015_mudrarakshasa_dissertation.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Daniel Balogh",
+      "year": "2015",
+      "title": "A Text-Critical and Historical Study of the Mudrarakshasa",
+      "publisher": "Eotvos Lorand University (ELTE), Budapest (PhD Dissertation)",
+      "url": "https://doktori.btk.elte.hu/lingv/baloghdaniel/diss.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/balogh_2015_mudrarakshasa_dissertation.pdf",
+          "bytes": 2887065,
+          "size_human": "2.8 MB"
+        }
+      ],
+      "total_bytes": 2887065,
+      "size_human": "2.8 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-004",
+          "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+        },
+        {
+          "id": "INV-007",
+          "href": "/projects/chanakya/how/inv-007-corporate-republic-subversion-sangha-vritta/"
+        },
+        {
+          "id": "INV-015",
+          "href": "/projects/chanakya/how/inv-015-transit-passports-mudra-and-customs-flag/"
+        },
+        {
+          "id": "ANC-013",
+          "href": "/projects/chanakya/when/#ANC-013"
+        },
+        {
+          "id": "ANC-014",
+          "href": "/projects/chanakya/when/#ANC-014"
+        },
+        {
+          "id": "ANC-017",
+          "href": "/projects/chanakya/when/#ANC-017"
+        },
+        {
+          "id": "ANC-020",
+          "href": "/projects/chanakya/when/#ANC-020"
+        },
+        {
+          "id": "ANC-021",
+          "href": "/projects/chanakya/when/#ANC-021"
+        },
+        {
+          "id": "ANC-022",
+          "href": "/projects/chanakya/when/#ANC-022"
+        },
+        {
+          "id": "WHO-abhayadatta",
+          "href": "/projects/chanakya/who/abhayadatta/"
+        },
+        {
+          "id": "WHO-acala-dirghachakshus",
+          "href": "/projects/chanakya/who/acala-dirghachakshus/"
+        },
+        {
+          "id": "WHO-acarya-indradatta",
+          "href": "/projects/chanakya/who/acarya-indradatta/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-balagupta",
+          "href": "/projects/chanakya/who/balagupta/"
+        },
+        {
+          "id": "WHO-bhadrabhata",
+          "href": "/projects/chanakya/who/bhadrabhata/"
+        },
+        {
+          "id": "WHO-bhagurayana",
+          "href": "/projects/chanakya/who/bhagurayana/"
+        },
+        {
+          "id": "WHO-bhante-jivasiddhi",
+          "href": "/projects/chanakya/who/bhante-jivasiddhi/"
+        },
+        {
+          "id": "WHO-bibhatsaka",
+          "href": "/projects/chanakya/who/bibhatsaka/"
+        },
+        {
+          "id": "WHO-candandasa",
+          "href": "/projects/chanakya/who/candandasa/"
+        },
+        {
+          "id": "WHO-candrabhanu",
+          "href": "/projects/chanakya/who/candrabhanu/"
+        },
+        {
+          "id": "WHO-citravarman",
+          "href": "/projects/chanakya/who/citravarman/"
+        },
+        {
+          "id": "WHO-daruvarman",
+          "href": "/projects/chanakya/who/daruvarman/"
+        },
+        {
+          "id": "WHO-durlabha-karabhaka",
+          "href": "/projects/chanakya/who/durlabha-karabhaka/"
+        },
+        {
+          "id": "WHO-jajali",
+          "href": "/projects/chanakya/who/jajali/"
+        },
+        {
+          "id": "WHO-king-of-kasmira",
+          "href": "/projects/chanakya/who/king-of-kasmira/"
+        },
+        {
+          "id": "WHO-king-of-nepala",
+          "href": "/projects/chanakya/who/king-of-nepala/"
+        },
+        {
+          "id": "WHO-mahamantri-vararuci",
+          "href": "/projects/chanakya/who/mahamantri-vararuci/"
+        },
+        {
+          "id": "WHO-malayaketu",
+          "href": "/projects/chanakya/who/malayaketu/"
+        },
+        {
+          "id": "WHO-malayaraja",
+          "href": "/projects/chanakya/who/malayaraja/"
+        },
+        {
+          "id": "WHO-meghaksha",
+          "href": "/projects/chanakya/who/meghaksha/"
+        },
+        {
+          "id": "WHO-nipunaka",
+          "href": "/projects/chanakya/who/nipunaka/"
+        },
+        {
+          "id": "WHO-pabbata",
+          "href": "/projects/chanakya/who/pabbata/"
+        },
+        {
+          "id": "WHO-panini-vyadi-upavarsha",
+          "href": "/projects/chanakya/who/panini-vyadi-upavarsha/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-pramodaka",
+          "href": "/projects/chanakya/who/pramodaka/"
+        },
+        {
+          "id": "WHO-praviraka",
+          "href": "/projects/chanakya/who/praviraka/"
+        },
+        {
+          "id": "WHO-priyamvadaka",
+          "href": "/projects/chanakya/who/priyamvadaka/"
+        },
+        {
+          "id": "WHO-purusadatta",
+          "href": "/projects/chanakya/who/purusadatta/"
+        },
+        {
+          "id": "WHO-rohitaksha-vijayavarman",
+          "href": "/projects/chanakya/who/rohitaksha-vijayavarman/"
+        },
+        {
+          "id": "WHO-sakatadasa",
+          "href": "/projects/chanakya/who/sakatadasa/"
+        },
+        {
+          "id": "WHO-sarngarava",
+          "href": "/projects/chanakya/who/sarngarava/"
+        },
+        {
+          "id": "WHO-sarvarthasiddhi",
+          "href": "/projects/chanakya/who/sarvarthasiddhi/"
+        },
+        {
+          "id": "WHO-senapati-bhadrasala",
+          "href": "/projects/chanakya/who/senapati-bhadrasala/"
+        },
+        {
+          "id": "WHO-senapati-sikharasena",
+          "href": "/projects/chanakya/who/senapati-sikharasena/"
+        },
+        {
+          "id": "WHO-shaktar",
+          "href": "/projects/chanakya/who/shaktar/"
+        },
+        {
+          "id": "WHO-siddharthaka",
+          "href": "/projects/chanakya/who/siddharthaka/"
+        },
+        {
+          "id": "WHO-simhala",
+          "href": "/projects/chanakya/who/simhala/"
+        },
+        {
+          "id": "WHO-sindhusena",
+          "href": "/projects/chanakya/who/sindhusena/"
+        },
+        {
+          "id": "WHO-sonottara",
+          "href": "/projects/chanakya/who/sonottara/"
+        },
+        {
+          "id": "WHO-sriyaka",
+          "href": "/projects/chanakya/who/sriyaka/"
+        },
+        {
+          "id": "WHO-stanakalasha",
+          "href": "/projects/chanakya/who/stanakalasha/"
+        },
+        {
+          "id": "WHO-subandhu",
+          "href": "/projects/chanakya/who/subandhu/"
+        },
+        {
+          "id": "WHO-susiddharthaka",
+          "href": "/projects/chanakya/who/susiddharthaka/"
+        },
+        {
+          "id": "WHO-sveta",
+          "href": "/projects/chanakya/who/sveta/"
+        },
+        {
+          "id": "WHO-unduraka-vishvavasu",
+          "href": "/projects/chanakya/who/unduraka-vishvavasu/"
+        },
+        {
+          "id": "WHO-vaihinari",
+          "href": "/projects/chanakya/who/vaihinari/"
+        },
+        {
+          "id": "WHO-vairodhaka",
+          "href": "/projects/chanakya/who/vairodhaka/"
+        },
+        {
+          "id": "WHO-vakranasa",
+          "href": "/projects/chanakya/who/vakranasa/"
+        },
+        {
+          "id": "WHO-varvaraka",
+          "href": "/projects/chanakya/who/varvaraka/"
+        },
+        {
+          "id": "WHO-vijayapala",
+          "href": "/projects/chanakya/who/vijayapala/"
+        },
+        {
+          "id": "WHO-viradhagupta",
+          "href": "/projects/chanakya/who/viradhagupta/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-yogananda",
+          "href": "/projects/chanakya/who/yogananda/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-013",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "megasthenes_arrian_mccrindle_1877.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Megasthenes & Arrian (trans. J. W. McCrindle)",
+      "year": "1877",
+      "title": "Ancient India as Described by Megasthenes and Arrian",
+      "publisher": "Thacker, Spink & Co., Calcutta / Digital Library of India",
+      "url": "https://ia800606.us.archive.org/34/items/in.ernet.dli.2015.175641/2015.175641.Ancient-India-As-Described-By-Megasthenes-And-Arrian.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/megasthenes_arrian_mccrindle_1877.pdf",
+          "bytes": 17070775,
+          "size_human": "16.3 MB"
+        }
+      ],
+      "total_bytes": 17070775,
+      "size_human": "16.3 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-002",
+          "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+        },
+        {
+          "id": "INV-009",
+          "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+        },
+        {
+          "id": "INV-013",
+          "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+        },
+        {
+          "id": "INV-016",
+          "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+        },
+        {
+          "id": "INV-017",
+          "href": "/projects/chanakya/how/inv-017-great-synod-policy-forecasting-market/"
+        },
+        {
+          "id": "INV-030",
+          "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+        },
+        {
+          "id": "INV-035",
+          "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+        },
+        {
+          "id": "INV-037",
+          "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+        },
+        {
+          "id": "INV-040",
+          "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+        },
+        {
+          "id": "WHO-antigonus-eumenes",
+          "href": "/projects/chanakya/who/antigonus-eumenes/"
+        },
+        {
+          "id": "WHO-antipater",
+          "href": "/projects/chanakya/who/antipater/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dandayana-kalanasa",
+          "href": "/projects/chanakya/who/dandayana-kalanasa/"
+        },
+        {
+          "id": "WHO-deimachus-dionysius",
+          "href": "/projects/chanakya/who/deimachus-dionysius/"
+        },
+        {
+          "id": "WHO-ganaparisad-chief",
+          "href": "/projects/chanakya/who/ganaparisad-chief/"
+        },
+        {
+          "id": "WHO-megasthenes",
+          "href": "/projects/chanakya/who/megasthenes/"
+        },
+        {
+          "id": "WHO-nearchus",
+          "href": "/projects/chanakya/who/nearchus/"
+        },
+        {
+          "id": "WHO-nicanor-oxyartes-sibyrtius",
+          "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+        },
+        {
+          "id": "WHO-onesicritus",
+          "href": "/projects/chanakya/who/onesicritus/"
+        },
+        {
+          "id": "WHO-patrocles",
+          "href": "/projects/chanakya/who/patrocles/"
+        },
+        {
+          "id": "WHO-sonottara",
+          "href": "/projects/chanakya/who/sonottara/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-015",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "justin_epitome_book15_attalus.html",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "HTML"
+      ],
+      "author": "Marcus Junianus Justinus (trans. J. S. Watson)",
+      "year": "1853",
+      "title": "Epitome of the Philippic History of Pompeius Trogus, Book XV (Sandrocottus / Chandragupta)",
+      "publisher": "Attalus.org Classical Texts Archive",
+      "url": "https://www.attalus.org/translate/justin1.html",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/justin_epitome_book15_attalus.html",
+          "bytes": 73516,
+          "size_human": "72 KB"
+        }
+      ],
+      "total_bytes": 73516,
+      "size_human": "72 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-033",
+          "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+        },
+        {
+          "id": "ANC-007",
+          "href": "/projects/chanakya/when/#ANC-007"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "WHO-antigonus-eumenes",
+          "href": "/projects/chanakya/who/antigonus-eumenes/"
+        },
+        {
+          "id": "WHO-antipater",
+          "href": "/projects/chanakya/who/antipater/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-cleitus",
+          "href": "/projects/chanakya/who/cleitus/"
+        },
+        {
+          "id": "WHO-king-ambhi",
+          "href": "/projects/chanakya/who/king-ambhi/"
+        },
+        {
+          "id": "WHO-leonnatus-peucestas",
+          "href": "/projects/chanakya/who/leonnatus-peucestas/"
+        },
+        {
+          "id": "WHO-meleager-attalus-gorgias",
+          "href": "/projects/chanakya/who/meleager-attalus-gorgias/"
+        },
+        {
+          "id": "WHO-nicanor-oxyartes-sibyrtius",
+          "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+        },
+        {
+          "id": "WHO-peithon",
+          "href": "/projects/chanakya/who/peithon/"
+        },
+        {
+          "id": "WHO-ptolemy-perdiccas",
+          "href": "/projects/chanakya/who/ptolemy-perdiccas/"
+        },
+        {
+          "id": "WHO-seleucus-nicator",
+          "href": "/projects/chanakya/who/seleucus-nicator/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-018",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "mahavamsa_geiger_1912.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Mahanama (trans. Wilhelm Geiger)",
+      "year": "1912",
+      "title": "The Mahavamsa, or The Great Chronicle of Ceylon (Ch. V: The Third Council & Mauryan Lineage)",
+      "publisher": "Pali Text Society, Oxford University Press / Internet Archive",
+      "url": "https://archive.org/download/TFIC_ASI_Books/Mahavamsa.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/mahavamsa_geiger_1912.pdf",
+          "bytes": 11088890,
+          "size_human": "10.6 MB"
+        }
+      ],
+      "total_bytes": 11088890,
+      "size_human": "10.6 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "WHO-bindusara",
+          "href": "/projects/chanakya/who/bindusara/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-kalashoka",
+          "href": "/projects/chanakya/who/kalashoka/"
+        },
+        {
+          "id": "WHO-mahanandin",
+          "href": "/projects/chanakya/who/mahanandin/"
+        },
+        {
+          "id": "WHO-sukalpa",
+          "href": "/projects/chanakya/who/sukalpa/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-019",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "hemachandra_parisistaparvan_jacobi_1932",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "Hemachandra (ed. Hermann Jacobi)",
+      "year": "1932",
+      "title": "Sthaviravalicharita or Parisistaparvan (2nd Edition - Jain Account of Chanakya & Chandragupta)",
+      "publisher": "Asiatic Society of Bengal, Calcutta / Digital Library of India",
+      "url": "https://archive.org/details/dli.ernet.237610",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/hemachandra_parisistaparvan_jacobi_1932.pdf",
+          "bytes": 28685016,
+          "size_human": "27.4 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/hemachandra_parisistaparvan_jacobi_1932.txt",
+          "bytes": 438012,
+          "size_human": "428 KB"
+        }
+      ],
+      "total_bytes": 29123028,
+      "size_human": "27.8 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "ANC-003",
+          "href": "/projects/chanakya/when/#ANC-003"
+        },
+        {
+          "id": "ANC-004",
+          "href": "/projects/chanakya/when/#ANC-004"
+        },
+        {
+          "id": "ANC-005",
+          "href": "/projects/chanakya/when/#ANC-005"
+        },
+        {
+          "id": "ANC-010",
+          "href": "/projects/chanakya/when/#ANC-010"
+        },
+        {
+          "id": "ANC-011",
+          "href": "/projects/chanakya/when/#ANC-011"
+        },
+        {
+          "id": "ANC-012",
+          "href": "/projects/chanakya/when/#ANC-012"
+        },
+        {
+          "id": "ANC-024",
+          "href": "/projects/chanakya/when/#ANC-024"
+        },
+        {
+          "id": "ANC-025",
+          "href": "/projects/chanakya/when/#ANC-025"
+        },
+        {
+          "id": "ANC-027",
+          "href": "/projects/chanakya/when/#ANC-027"
+        },
+        {
+          "id": "ANC-036",
+          "href": "/projects/chanakya/when/#ANC-036"
+        },
+        {
+          "id": "WHO-acarya-canaka",
+          "href": "/projects/chanakya/who/acarya-canaka/"
+        },
+        {
+          "id": "WHO-bhadrabahu",
+          "href": "/projects/chanakya/who/bhadrabahu/"
+        },
+        {
+          "id": "WHO-bindusara",
+          "href": "/projects/chanakya/who/bindusara/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-canesvari",
+          "href": "/projects/chanakya/who/canesvari/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-durdhara",
+          "href": "/projects/chanakya/who/durdhara/"
+        },
+        {
+          "id": "WHO-kalpaka",
+          "href": "/projects/chanakya/who/kalpaka/"
+        },
+        {
+          "id": "WHO-king-of-nepala",
+          "href": "/projects/chanakya/who/king-of-nepala/"
+        },
+        {
+          "id": "WHO-kosha-upakosha",
+          "href": "/projects/chanakya/who/kosha-upakosha/"
+        },
+        {
+          "id": "WHO-mahamantri-vararuci",
+          "href": "/projects/chanakya/who/mahamantri-vararuci/"
+        },
+        {
+          "id": "WHO-mahapadma-nanda",
+          "href": "/projects/chanakya/who/mahapadma-nanda/"
+        },
+        {
+          "id": "WHO-maharani",
+          "href": "/projects/chanakya/who/maharani/"
+        },
+        {
+          "id": "WHO-mura",
+          "href": "/projects/chanakya/who/mura/"
+        },
+        {
+          "id": "WHO-nandas-daughter",
+          "href": "/projects/chanakya/who/nandas-daughter/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-sambhutavijaya",
+          "href": "/projects/chanakya/who/sambhutavijaya/"
+        },
+        {
+          "id": "WHO-shaktar",
+          "href": "/projects/chanakya/who/shaktar/"
+        },
+        {
+          "id": "WHO-sriyaka",
+          "href": "/projects/chanakya/who/sriyaka/"
+        },
+        {
+          "id": "WHO-sthulabhadra",
+          "href": "/projects/chanakya/who/sthulabhadra/"
+        },
+        {
+          "id": "WHO-subandhu",
+          "href": "/projects/chanakya/who/subandhu/"
+        },
+        {
+          "id": "WHO-susthita",
+          "href": "/projects/chanakya/who/susthita/"
+        },
+        {
+          "id": "WHO-sveta",
+          "href": "/projects/chanakya/who/sveta/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-020",
+      "section": "primary",
+      "section_num": "I",
+      "section_title": "Primary Texts & Classical Translations",
+      "original_folder": "01_primary_texts",
+      "name": "pargiter_1913_purana_dynasties_kali_age",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "F. E. Pargiter",
+      "year": "1913",
+      "title": "The Purana Text of the Dynasties of the Kali Age (Nanda & Maurya Dynastic Lists)",
+      "publisher": "Oxford University Press / Internet Archive",
+      "url": "https://archive.org/details/pts_puranatextofdyna_3720-1089",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/pargiter_1913_purana_dynasties_kali_age.pdf",
+          "bytes": 9742743,
+          "size_human": "9.3 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/01_primary_texts/pargiter_1913_purana_dynasties_kali_age.txt",
+          "bytes": 434891,
+          "size_human": "425 KB"
+        }
+      ],
+      "total_bytes": 10177634,
+      "size_human": "9.7 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "ANC-001",
+          "href": "/projects/chanakya/when/#ANC-001"
+        },
+        {
+          "id": "WHO-bindusara",
+          "href": "/projects/chanakya/who/bindusara/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-mahanandin",
+          "href": "/projects/chanakya/who/mahanandin/"
+        },
+        {
+          "id": "WHO-mahapadma-nanda",
+          "href": "/projects/chanakya/who/mahapadma-nanda/"
+        },
+        {
+          "id": "WHO-sukalpa",
+          "href": "/projects/chanakya/who/sukalpa/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-022",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "orf_2025_historical_roots_indian_intelligence.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Observer Research Foundation",
+      "year": "2025",
+      "title": "Historical Roots of Indian Intelligence: From Kautilya's Gudhapurusha to Modern Tradecraft",
+      "publisher": "Observer Research Foundation (ORF)",
+      "url": "https://www.orfonline.org/public/uploads/posts/pdf/20251202185938.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/orf_2025_historical_roots_indian_intelligence.pdf",
+          "bytes": 10831811,
+          "size_human": "10.3 MB"
+        }
+      ],
+      "total_bytes": 10831811,
+      "size_human": "10.3 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-001",
+          "href": "/projects/chanakya/how/inv-001-three-source-corroboration-protocol/"
+        },
+        {
+          "id": "INV-002",
+          "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+        },
+        {
+          "id": "INV-003",
+          "href": "/projects/chanakya/how/inv-003-cipher-writing-and-cover-prop-dead-drops/"
+        },
+        {
+          "id": "INV-004",
+          "href": "/projects/chanakya/how/inv-004-hostage-backed-double-agents-ubhayavetana/"
+        },
+        {
+          "id": "INV-005",
+          "href": "/projects/chanakya/how/inv-005-covert-behavioral-vetting-upadha/"
+        },
+        {
+          "id": "INV-008",
+          "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-025",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "oregan_2025_kautilya_modern_accounting_icai.html",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "HTML"
+      ],
+      "author": "Philip O'Regan",
+      "year": "2025",
+      "title": "Kautilya's Arthasastra and Modern Accounting and Auditing",
+      "publisher": "The Chartered Accountant Journal (ICAI)",
+      "url": "https://cajournal.icai.org/article-details/kautilyas-arthasastra-and-modern-accounting-and-auditing",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/oregan_2025_kautilya_modern_accounting_icai.html",
+          "bytes": 84362,
+          "size_human": "82 KB"
+        }
+      ],
+      "total_bytes": 84362,
+      "size_human": "82 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-010",
+          "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+        },
+        {
+          "id": "INV-023",
+          "href": "/projects/chanakya/how/inv-023-akshapatala-scientific-accounting-and-audit-calendar/"
+        },
+        {
+          "id": "INV-029",
+          "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-026",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "kumar_babu_2012_cartels_arthasastra.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "S. S. Kumar & M. Suresh Babu",
+      "year": "2012",
+      "title": "Cartels in the Kautiliya Arthasastra",
+      "publisher": "Azim Premji University Working Paper / Publications",
+      "url": "https://publications.azimpremjiuniversity.edu.in/346/1/Cartels%20in%20the%20Kautiliya%20Arthasastra.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/kumar_babu_2012_cartels_arthasastra.pdf",
+          "bytes": 145265,
+          "size_human": "142 KB"
+        }
+      ],
+      "total_bytes": 145265,
+      "size_human": "142 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-024",
+          "href": "/projects/chanakya/how/inv-024-40-mode-embezzlement-taxonomy-and-8x-deterrence-multiplier/"
+        },
+        {
+          "id": "INV-027",
+          "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-027",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "mehta_2018_economic_regulations_antitrust.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Pradeep S. Mehta",
+      "year": "2018",
+      "title": "Economic Regulations, Competition and Consumer Protection in Ancient India",
+      "publisher": "The Antitrust Bulletin / CUTS CCIER",
+      "url": "https://cuts-ccier.org/pdf/Article-Economic_Regulations_Competition_and_Consumer_Protection_in_Ancient_India-AntitrustBulletin.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/mehta_2018_economic_regulations_antitrust.pdf",
+          "bytes": 168255,
+          "size_human": "164 KB"
+        }
+      ],
+      "total_bytes": 168255,
+      "size_human": "164 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-026",
+          "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+        },
+        {
+          "id": "INV-027",
+          "href": "/projects/chanakya/how/inv-027-hybrid-monopolies-antitrust-and-just-price-auctions/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-028",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "ghoshal_1929_hindu_revenue_system",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Upendra Nath Ghoshal",
+      "year": "1929",
+      "title": "Contributions to the History of the Hindu Revenue System",
+      "publisher": "University of Calcutta / Digital Library of India",
+      "url": "https://archive.org/details/in.ernet.dli.2015.279892",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/ghoshal_1929_hindu_revenue_system.pdf",
+          "bytes": 62346338,
+          "size_human": "59.5 MB"
+        }
+      ],
+      "total_bytes": 62346338,
+      "size_human": "59.5 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "WHO-koshadhyaksha",
+          "href": "/projects/chanakya/who/koshadhyaksha/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-029",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "majumdar_1922_corporate_life_ancient_india",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "Ramesh Chandra Majumdar",
+      "year": "1922",
+      "title": "Corporate Life in Ancient India (2nd Edition - Guilds, Shrenis & Economic Associations)",
+      "publisher": "Calcutta University / Internet Archive",
+      "url": "https://archive.org/details/corporatelifeina00majurich",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/majumdar_1922_corporate_life_ancient_india.pdf",
+          "bytes": 29886254,
+          "size_human": "28.5 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/majumdar_1922_corporate_life_ancient_india.txt",
+          "bytes": 689324,
+          "size_human": "673 KB"
+        }
+      ],
+      "total_bytes": 30575578,
+      "size_human": "29.2 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-021",
+          "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+        },
+        {
+          "id": "ANC-009",
+          "href": "/projects/chanakya/when/#ANC-009"
+        },
+        {
+          "id": "WHO-ganaparisad-chief",
+          "href": "/projects/chanakya/who/ganaparisad-chief/"
+        },
+        {
+          "id": "WHO-kaikeyaraja",
+          "href": "/projects/chanakya/who/kaikeyaraja/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-034",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "insa_srinivasan_rainfall_measurement.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "T. M. Srinivasan",
+      "year": "1976",
+      "title": "Measurement of Rainfall in Ancient India (Arthashastra Rain-Gauge / Drona Systems)",
+      "publisher": "Indian Journal of History of Science, Vol. 11, No. 2 (INSA)",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol11_2_6_TMSrinivasan.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/insa_srinivasan_rainfall_measurement.pdf",
+          "bytes": 260138,
+          "size_human": "254 KB"
+        }
+      ],
+      "total_bytes": 260138,
+      "size_human": "254 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-036",
+          "href": "/projects/chanakya/how/inv-036-standardized-rain-gauge-kunda-and-famine-reserves/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-035",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "insa_srinivasan_water_lifting_devices.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "T. M. Srinivasan",
+      "year": "1970",
+      "title": "Water-Lifting Devices in Ancient India: Their Origin and Mechanisms",
+      "publisher": "Indian Journal of History of Science, Vol. 5, No. 2 (INSA)",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol05_2_15_TMSrinivasan.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/insa_srinivasan_water_lifting_devices.pdf",
+          "bytes": 165509,
+          "size_human": "162 KB"
+        }
+      ],
+      "total_bytes": 165509,
+      "size_human": "162 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-037",
+          "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-036",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "insa_sarma_1998_environment_arthasastra.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "S. S. Sarma",
+      "year": "1998",
+      "title": "Environmental Protection and Forest Administration in Kautilya's Arthasastra",
+      "publisher": "Indian Journal of History of Science, Vol. 33, No. 1 (INSA)",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol33_1_4_SSSarma.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/insa_sarma_1998_environment_arthasastra.pdf",
+          "bytes": 190432,
+          "size_human": "186 KB"
+        }
+      ],
+      "total_bytes": 190432,
+      "size_human": "186 KB",
+      "mining_status": "Pending",
+      "cited_by": [],
+      "note": null
+    },
+    {
+      "id": "SRC-037",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "insa_singh_mining_metallurgy_officers.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "R. D. Singh",
+      "year": "1982",
+      "title": "Mining, Metallurgy and State Superintendents (Akaradhyaksha & Lohadhyaksha) in Ancient India",
+      "publisher": "Indian Journal of History of Science, Vol. 17, No. 2 (INSA)",
+      "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol17_2_2_RDSingh.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/insa_singh_mining_metallurgy_officers.pdf",
+          "bytes": 487815,
+          "size_human": "476 KB"
+        }
+      ],
+      "total_bytes": 487815,
+      "size_human": "476 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-029",
+          "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-038",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "insa_mainkar_metrology_arthasastra.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "V. B. Mainkar",
+      "year": "1975",
+      "title": "Metrology in the Arthasastra: Standardized Weights, Measures and Minting Controls",
+      "publisher": "Indian Journal of History of Science, Vol. 10, No. 2 (INSA)",
+      "url": "https://insa.nic.in/(S(tr2u5vpkdcbqbs2ye4h13ggq))/writereaddata/UpLoadedFiles/IJHS/Vol10_2_15_VBMainkar.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/insa_mainkar_metrology_arthasastra.pdf",
+          "bytes": 114628,
+          "size_human": "112 KB"
+        }
+      ],
+      "total_bytes": 114628,
+      "size_human": "112 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-026",
+          "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-040",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "kamal_2025_idsa_tantrayukti_shang_yang.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Kajari Kamal",
+      "year": "2025",
+      "title": "Tantrayukti and Comparative Statecraft: Kautilya and Shang Yang",
+      "publisher": "Journal of Defence Studies, Vol. 19, No. 2 (MP-IDSA)",
+      "url": "https://www.idsa.in/wp-content/uploads/2025/09/08-jds-19-2-2025-Kajari-Kamal.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/kamal_2025_idsa_tantrayukti_shang_yang.pdf",
+          "bytes": 109332,
+          "size_human": "107 KB"
+        }
+      ],
+      "total_bytes": 109332,
+      "size_human": "107 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-041",
+          "href": "/projects/chanakya/how/inv-041-thirty-two-tantrayukti-scientific-treatise-grammar/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-044",
+      "section": "statecraft",
+      "section_num": "II",
+      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "original_folder": "02_systems_statecraft",
+      "name": "chakravarti_1941_art_of_war_ancient_india",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "P. C. Chakravarti",
+      "year": "1941",
+      "title": "The Art of War in Ancient India",
+      "publisher": "University of Dacca / Digital Library of India",
+      "url": "https://archive.org/details/dli.csl.6141",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/chakravarti_1941_art_of_war_ancient_india.pdf",
+          "bytes": 60886747,
+          "size_human": "58.1 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/02_systems_statecraft/chakravarti_1941_art_of_war_ancient_india.txt",
+          "bytes": 584408,
+          "size_human": "571 KB"
+        }
+      ],
+      "total_bytes": 61471155,
+      "size_human": "58.6 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-006",
+          "href": "/projects/chanakya/how/inv-006-silent-war-and-concealed-war-doctrine/"
+        },
+        {
+          "id": "INV-031",
+          "href": "/projects/chanakya/how/inv-031-six-tier-force-portfolio-decimal-command-and-decoy/"
+        },
+        {
+          "id": "INV-034",
+          "href": "/projects/chanakya/how/inv-034-tactical-incendiary-and-chemical-siege-ops/"
+        },
+        {
+          "id": "ANC-009",
+          "href": "/projects/chanakya/when/#ANC-009"
+        },
+        {
+          "id": "WHO-king-purusottama",
+          "href": "/projects/chanakya/who/king-purusottama/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-046",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "waddell_1903_excavations_pataliputra",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "L. A. Waddell",
+      "year": "1903",
+      "title": "Report on the Excavations at Pataliputra (Patna): The Palibothra of the Greeks",
+      "publisher": "Bengal Secretariat Press, Calcutta / Internet Archive",
+      "url": "https://archive.org/details/reportonexcavati00lawa",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/waddell_1903_excavations_pataliputra.pdf",
+          "bytes": 7126668,
+          "size_human": "6.8 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/waddell_1903_excavations_pataliputra.txt",
+          "bytes": 236843,
+          "size_human": "231 KB"
+        }
+      ],
+      "total_bytes": 7363511,
+      "size_human": "7.0 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-013",
+          "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+        },
+        {
+          "id": "INV-039",
+          "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+        },
+        {
+          "id": "ANC-026",
+          "href": "/projects/chanakya/when/#ANC-026"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-megasthenes",
+          "href": "/projects/chanakya/who/megasthenes/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-047",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "altekar_1959_kumrahar_excavations",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "A. S. Altekar & Vijayakanta Mishra",
+      "year": "1959",
+      "title": "Report on Kumrahar Excavations 1951–1955 (Mauryan Pillared Hall)",
+      "publisher": "K. P. Jayaswal Research Institute, Patna / IGNCA & Internet Archive",
+      "url": "https://archive.org/details/in.gov.ignca.28541",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/altekar_1959_kumrahar_excavations.pdf",
+          "bytes": 65362012,
+          "size_human": "62.3 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/altekar_1959_kumrahar_excavations.txt",
+          "bytes": 446572,
+          "size_human": "436 KB"
+        }
+      ],
+      "total_bytes": 65808584,
+      "size_human": "62.8 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-039",
+          "href": "/projects/chanakya/how/inv-039-mechanized-siege-artillery-and-four-terrain-forts/"
+        },
+        {
+          "id": "ANC-026",
+          "href": "/projects/chanakya/when/#ANC-026"
+        },
+        {
+          "id": "ANC-030",
+          "href": "/projects/chanakya/when/#ANC-030"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-051",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "marshall_1951_taxila_vol1_fulltext.txt",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "TXT"
+      ],
+      "author": "Sir John Marshall",
+      "year": "1951",
+      "title": "Taxila: An Illustrated Account of Archaeological Excavations, Vol. I (Structural Remains)",
+      "publisher": "Cambridge University Press / Digital Library of India (DjVu Full Text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.176306/2015.176306.Taxila_djvu.txt",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/marshall_1951_taxila_vol1_fulltext.txt",
+          "bytes": 1692902,
+          "size_human": "1.6 MB"
+        }
+      ],
+      "total_bytes": 1692902,
+      "size_human": "1.6 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-025",
+          "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+        },
+        {
+          "id": "ANC-008",
+          "href": "/projects/chanakya/when/#ANC-008"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "WHO-antigonus-eumenes",
+          "href": "/projects/chanakya/who/antigonus-eumenes/"
+        },
+        {
+          "id": "WHO-antipater",
+          "href": "/projects/chanakya/who/antipater/"
+        },
+        {
+          "id": "WHO-aristobulus",
+          "href": "/projects/chanakya/who/aristobulus/"
+        },
+        {
+          "id": "WHO-cleitus",
+          "href": "/projects/chanakya/who/cleitus/"
+        },
+        {
+          "id": "WHO-eudemos",
+          "href": "/projects/chanakya/who/eudemos/"
+        },
+        {
+          "id": "WHO-king-ambhi",
+          "href": "/projects/chanakya/who/king-ambhi/"
+        },
+        {
+          "id": "WHO-philippus",
+          "href": "/projects/chanakya/who/philippus/"
+        },
+        {
+          "id": "WHO-raja-ambhiraja",
+          "href": "/projects/chanakya/who/raja-ambhiraja/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-053",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "mookerji_1943_chandragupta_fulltext.txt",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "TXT"
+      ],
+      "author": "Radha Kumud Mookerji",
+      "year": "1943",
+      "title": "Chandragupta Maurya and His Times (OCR Plain-Text Edition)",
+      "publisher": "Internet Archive (DjVu Full Text)",
+      "url": "https://archive.org/stream/in.ernet.dli.2015.189620/2015.189620.Chandragupta-Maurya-And-His-Times_djvu.txt",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/mookerji_1943_chandragupta_fulltext.txt",
+          "bytes": 910196,
+          "size_human": "889 KB"
+        }
+      ],
+      "total_bytes": 910196,
+      "size_human": "889 KB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-002",
+          "href": "/projects/chanakya/how/inv-002-dual-wing-secret-service-gudhapurusha/"
+        },
+        {
+          "id": "INV-008",
+          "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+        },
+        {
+          "id": "INV-009",
+          "href": "/projects/chanakya/how/inv-009-dual-purpose-state-vice-monopolies/"
+        },
+        {
+          "id": "INV-010",
+          "href": "/projects/chanakya/how/inv-010-fiscal-separation-samaharta-sannidhata-adhyakshas/"
+        },
+        {
+          "id": "INV-011",
+          "href": "/projects/chanakya/how/inv-011-calibrated-nalika-water-clock-and-16-block-schedule/"
+        },
+        {
+          "id": "INV-012",
+          "href": "/projects/chanakya/how/inv-012-standardized-imperial-diplomatics-shasanadhikara/"
+        },
+        {
+          "id": "INV-013",
+          "href": "/projects/chanakya/how/inv-013-municipal-boards-gopa-census-and-fire-codes/"
+        },
+        {
+          "id": "INV-014",
+          "href": "/projects/chanakya/how/inv-014-rural-colonization-and-four-tier-settlement-grid/"
+        },
+        {
+          "id": "INV-016",
+          "href": "/projects/chanakya/how/inv-016-navadhyaksha-port-authority-and-fleet-leasing/"
+        },
+        {
+          "id": "INV-017",
+          "href": "/projects/chanakya/how/inv-017-great-synod-policy-forecasting-market/"
+        },
+        {
+          "id": "INV-018",
+          "href": "/projects/chanakya/how/inv-018-eight-calamity-disaster-management-matrix/"
+        },
+        {
+          "id": "INV-019",
+          "href": "/projects/chanakya/how/inv-019-dual-track-judiciary-and-risk-priced-credit-law/"
+        },
+        {
+          "id": "INV-021",
+          "href": "/projects/chanakya/how/inv-021-arya-slavery-immunity-and-labor-guild-contracts/"
+        },
+        {
+          "id": "INV-022",
+          "href": "/projects/chanakya/how/inv-022-sutradhyaksha-home-textile-piecework-network/"
+        },
+        {
+          "id": "INV-025",
+          "href": "/projects/chanakya/how/inv-025-standardized-punch-marked-currency-and-rupadarshaka/"
+        },
+        {
+          "id": "INV-028",
+          "href": "/projects/chanakya/how/inv-028-crisis-fiscal-engineering-pranaya-and-revenue-ops/"
+        },
+        {
+          "id": "INV-030",
+          "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+        },
+        {
+          "id": "INV-032",
+          "href": "/projects/chanakya/how/inv-032-periphery-first-insurgency-and-bifurcated-pacification/"
+        },
+        {
+          "id": "INV-033",
+          "href": "/projects/chanakya/how/inv-033-mandala-shadgunya-and-cost-bleeding-bargaining/"
+        },
+        {
+          "id": "INV-035",
+          "href": "/projects/chanakya/how/inv-035-bio-sensor-palace-security-and-female-guard-corps/"
+        },
+        {
+          "id": "INV-037",
+          "href": "/projects/chanakya/how/inv-037-four-tier-hydraulic-irrigation-and-water-governance/"
+        },
+        {
+          "id": "INV-038",
+          "href": "/projects/chanakya/how/inv-038-state-veterinary-corps-branding-and-livestock-nutrition/"
+        },
+        {
+          "id": "INV-040",
+          "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+        },
+        {
+          "id": "ANC-001",
+          "href": "/projects/chanakya/when/#ANC-001"
+        },
+        {
+          "id": "ANC-004",
+          "href": "/projects/chanakya/when/#ANC-004"
+        },
+        {
+          "id": "ANC-006",
+          "href": "/projects/chanakya/when/#ANC-006"
+        },
+        {
+          "id": "ANC-007",
+          "href": "/projects/chanakya/when/#ANC-007"
+        },
+        {
+          "id": "ANC-011",
+          "href": "/projects/chanakya/when/#ANC-011"
+        },
+        {
+          "id": "ANC-018",
+          "href": "/projects/chanakya/when/#ANC-018"
+        },
+        {
+          "id": "ANC-028",
+          "href": "/projects/chanakya/when/#ANC-028"
+        },
+        {
+          "id": "ANC-033",
+          "href": "/projects/chanakya/when/#ANC-033"
+        },
+        {
+          "id": "ANC-034",
+          "href": "/projects/chanakya/when/#ANC-034"
+        },
+        {
+          "id": "ANC-035",
+          "href": "/projects/chanakya/when/#ANC-035"
+        },
+        {
+          "id": "WHO-antigonus-eumenes",
+          "href": "/projects/chanakya/who/antigonus-eumenes/"
+        },
+        {
+          "id": "WHO-asvadhyaksa",
+          "href": "/projects/chanakya/who/asvadhyaksa/"
+        },
+        {
+          "id": "WHO-bhadrabahu",
+          "href": "/projects/chanakya/who/bhadrabahu/"
+        },
+        {
+          "id": "WHO-dandayana-kalanasa",
+          "href": "/projects/chanakya/who/dandayana-kalanasa/"
+        },
+        {
+          "id": "WHO-koshadhyaksha",
+          "href": "/projects/chanakya/who/koshadhyaksha/"
+        },
+        {
+          "id": "WHO-mahanandin",
+          "href": "/projects/chanakya/who/mahanandin/"
+        },
+        {
+          "id": "WHO-mudradhyaksa",
+          "href": "/projects/chanakya/who/mudradhyaksa/"
+        },
+        {
+          "id": "WHO-mura",
+          "href": "/projects/chanakya/who/mura/"
+        },
+        {
+          "id": "WHO-onesicritus",
+          "href": "/projects/chanakya/who/onesicritus/"
+        },
+        {
+          "id": "WHO-pushyagupta",
+          "href": "/projects/chanakya/who/pushyagupta/"
+        },
+        {
+          "id": "WHO-samaxus",
+          "href": "/projects/chanakya/who/samaxus/"
+        },
+        {
+          "id": "WHO-seleucus-nicator",
+          "href": "/projects/chanakya/who/seleucus-nicator/"
+        },
+        {
+          "id": "WHO-subandhu",
+          "href": "/projects/chanakya/who/subandhu/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-054",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "sastri_1952_age_of_nandas_mauryas_ignca.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "K. A. Nilakanta Sastri (ed.)",
+      "year": "1952",
+      "title": "Age of the Nandas and Mauryas",
+      "publisher": "Motilal Banarsidass / IGNCA Digital Archive",
+      "url": "https://ignca.gov.in/Asi_data/19859.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/sastri_1952_age_of_nandas_mauryas_ignca.pdf",
+          "bytes": 40407757,
+          "size_human": "38.5 MB"
+        }
+      ],
+      "total_bytes": 40407757,
+      "size_human": "38.5 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "WHO-abhisares",
+          "href": "/projects/chanakya/who/abhisares/"
+        },
+        {
+          "id": "WHO-acarya-canaka",
+          "href": "/projects/chanakya/who/acarya-canaka/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-antigonus-eumenes",
+          "href": "/projects/chanakya/who/antigonus-eumenes/"
+        },
+        {
+          "id": "WHO-antiochus-i",
+          "href": "/projects/chanakya/who/antiochus-i/"
+        },
+        {
+          "id": "WHO-antipater",
+          "href": "/projects/chanakya/who/antipater/"
+        },
+        {
+          "id": "WHO-aristobulus",
+          "href": "/projects/chanakya/who/aristobulus/"
+        },
+        {
+          "id": "WHO-arsakes-kophaios-assagetes",
+          "href": "/projects/chanakya/who/arsakes-kophaios-assagetes/"
+        },
+        {
+          "id": "WHO-astes-sangaeus",
+          "href": "/projects/chanakya/who/astes-sangaeus/"
+        },
+        {
+          "id": "WHO-bhadrabahu",
+          "href": "/projects/chanakya/who/bhadrabahu/"
+        },
+        {
+          "id": "WHO-bindusara",
+          "href": "/projects/chanakya/who/bindusara/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-cleitus",
+          "href": "/projects/chanakya/who/cleitus/"
+        },
+        {
+          "id": "WHO-coenus",
+          "href": "/projects/chanakya/who/coenus/"
+        },
+        {
+          "id": "WHO-craterus",
+          "href": "/projects/chanakya/who/craterus/"
+        },
+        {
+          "id": "WHO-deimachus-dionysius",
+          "href": "/projects/chanakya/who/deimachus-dionysius/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-durdhara",
+          "href": "/projects/chanakya/who/durdhara/"
+        },
+        {
+          "id": "WHO-eudemos",
+          "href": "/projects/chanakya/who/eudemos/"
+        },
+        {
+          "id": "WHO-ganaparisad-chief",
+          "href": "/projects/chanakya/who/ganaparisad-chief/"
+        },
+        {
+          "id": "WHO-hephaestion",
+          "href": "/projects/chanakya/who/hephaestion/"
+        },
+        {
+          "id": "WHO-kaikeyaraja",
+          "href": "/projects/chanakya/who/kaikeyaraja/"
+        },
+        {
+          "id": "WHO-kalashoka",
+          "href": "/projects/chanakya/who/kalashoka/"
+        },
+        {
+          "id": "WHO-kalpaka",
+          "href": "/projects/chanakya/who/kalpaka/"
+        },
+        {
+          "id": "WHO-khallataka-radhagupta",
+          "href": "/projects/chanakya/who/khallataka-radhagupta/"
+        },
+        {
+          "id": "WHO-king-ambhi",
+          "href": "/projects/chanakya/who/king-ambhi/"
+        },
+        {
+          "id": "WHO-king-of-nepala",
+          "href": "/projects/chanakya/who/king-of-nepala/"
+        },
+        {
+          "id": "WHO-king-purusottama",
+          "href": "/projects/chanakya/who/king-purusottama/"
+        },
+        {
+          "id": "WHO-leonnatus-peucestas",
+          "href": "/projects/chanakya/who/leonnatus-peucestas/"
+        },
+        {
+          "id": "WHO-mahamantri-vararuci",
+          "href": "/projects/chanakya/who/mahamantri-vararuci/"
+        },
+        {
+          "id": "WHO-mahanandin",
+          "href": "/projects/chanakya/who/mahanandin/"
+        },
+        {
+          "id": "WHO-mahapadma-nanda",
+          "href": "/projects/chanakya/who/mahapadma-nanda/"
+        },
+        {
+          "id": "WHO-maharani",
+          "href": "/projects/chanakya/who/maharani/"
+        },
+        {
+          "id": "WHO-malayaketu",
+          "href": "/projects/chanakya/who/malayaketu/"
+        },
+        {
+          "id": "WHO-maniyatappo",
+          "href": "/projects/chanakya/who/maniyatappo/"
+        },
+        {
+          "id": "WHO-megasthenes",
+          "href": "/projects/chanakya/who/megasthenes/"
+        },
+        {
+          "id": "WHO-meghaksha",
+          "href": "/projects/chanakya/who/meghaksha/"
+        },
+        {
+          "id": "WHO-meleager-attalus-gorgias",
+          "href": "/projects/chanakya/who/meleager-attalus-gorgias/"
+        },
+        {
+          "id": "WHO-meroes-akuphis",
+          "href": "/projects/chanakya/who/meroes-akuphis/"
+        },
+        {
+          "id": "WHO-moeris-of-patala",
+          "href": "/projects/chanakya/who/moeris-of-patala/"
+        },
+        {
+          "id": "WHO-mura",
+          "href": "/projects/chanakya/who/mura/"
+        },
+        {
+          "id": "WHO-musicanus",
+          "href": "/projects/chanakya/who/musicanus/"
+        },
+        {
+          "id": "WHO-nearchus",
+          "href": "/projects/chanakya/who/nearchus/"
+        },
+        {
+          "id": "WHO-nicanor-oxyartes-sibyrtius",
+          "href": "/projects/chanakya/who/nicanor-oxyartes-sibyrtius/"
+        },
+        {
+          "id": "WHO-onesicritus",
+          "href": "/projects/chanakya/who/onesicritus/"
+        },
+        {
+          "id": "WHO-panini-vyadi-upavarsha",
+          "href": "/projects/chanakya/who/panini-vyadi-upavarsha/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-patrocles",
+          "href": "/projects/chanakya/who/patrocles/"
+        },
+        {
+          "id": "WHO-peithon",
+          "href": "/projects/chanakya/who/peithon/"
+        },
+        {
+          "id": "WHO-phegelas",
+          "href": "/projects/chanakya/who/phegelas/"
+        },
+        {
+          "id": "WHO-philippus",
+          "href": "/projects/chanakya/who/philippus/"
+        },
+        {
+          "id": "WHO-porus-the-younger",
+          "href": "/projects/chanakya/who/porus-the-younger/"
+        },
+        {
+          "id": "WHO-ptolemy-perdiccas",
+          "href": "/projects/chanakya/who/ptolemy-perdiccas/"
+        },
+        {
+          "id": "WHO-pushyagupta",
+          "href": "/projects/chanakya/who/pushyagupta/"
+        },
+        {
+          "id": "WHO-raja-ambhiraja",
+          "href": "/projects/chanakya/who/raja-ambhiraja/"
+        },
+        {
+          "id": "WHO-rajni-krpa",
+          "href": "/projects/chanakya/who/rajni-krpa/"
+        },
+        {
+          "id": "WHO-samaxus",
+          "href": "/projects/chanakya/who/samaxus/"
+        },
+        {
+          "id": "WHO-sambus-oxycanus",
+          "href": "/projects/chanakya/who/sambus-oxycanus/"
+        },
+        {
+          "id": "WHO-sarvarthasiddhi",
+          "href": "/projects/chanakya/who/sarvarthasiddhi/"
+        },
+        {
+          "id": "WHO-seleucus-nicator",
+          "href": "/projects/chanakya/who/seleucus-nicator/"
+        },
+        {
+          "id": "WHO-senapati-bhadrasala",
+          "href": "/projects/chanakya/who/senapati-bhadrasala/"
+        },
+        {
+          "id": "WHO-shaktar",
+          "href": "/projects/chanakya/who/shaktar/"
+        },
+        {
+          "id": "WHO-shashigupta",
+          "href": "/projects/chanakya/who/shashigupta/"
+        },
+        {
+          "id": "WHO-sindhusena",
+          "href": "/projects/chanakya/who/sindhusena/"
+        },
+        {
+          "id": "WHO-sophytes",
+          "href": "/projects/chanakya/who/sophytes/"
+        },
+        {
+          "id": "WHO-spitaces",
+          "href": "/projects/chanakya/who/spitaces/"
+        },
+        {
+          "id": "WHO-subandhu",
+          "href": "/projects/chanakya/who/subandhu/"
+        },
+        {
+          "id": "WHO-sukalpa",
+          "href": "/projects/chanakya/who/sukalpa/"
+        },
+        {
+          "id": "WHO-sveta",
+          "href": "/projects/chanakya/who/sveta/"
+        },
+        {
+          "id": "WHO-vairodhaka",
+          "href": "/projects/chanakya/who/vairodhaka/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-yogananda",
+          "href": "/projects/chanakya/who/yogananda/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-055",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "thapar_asoka_decline_of_mauryas",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF",
+        "TXT"
+      ],
+      "author": "Romila Thapar",
+      "year": "1961",
+      "title": "Asoka and the Decline of the Mauryas",
+      "publisher": "Oxford University Press / Internet Archive",
+      "url": "https://archive.org/details/asokaandthedeclineofthemauryasromiliatharparoup_372_b",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/thapar_asoka_decline_of_mauryas.pdf",
+          "bytes": 10407058,
+          "size_human": "9.9 MB"
+        },
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/thapar_asoka_decline_of_mauryas.txt",
+          "bytes": 1449164,
+          "size_human": "1.4 MB"
+        }
+      ],
+      "total_bytes": 11856222,
+      "size_human": "11.3 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "WHO-antiochus-i",
+          "href": "/projects/chanakya/who/antiochus-i/"
+        },
+        {
+          "id": "WHO-bhadrabahu",
+          "href": "/projects/chanakya/who/bhadrabahu/"
+        },
+        {
+          "id": "WHO-bindusara",
+          "href": "/projects/chanakya/who/bindusara/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-deimachus-dionysius",
+          "href": "/projects/chanakya/who/deimachus-dionysius/"
+        },
+        {
+          "id": "WHO-khallataka-radhagupta",
+          "href": "/projects/chanakya/who/khallataka-radhagupta/"
+        },
+        {
+          "id": "WHO-seleucus-nicator",
+          "href": "/projects/chanakya/who/seleucus-nicator/"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-056",
+      "section": "worldbuilding",
+      "section_num": "III",
+      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "original_folder": "03_narrative_worldbuilding",
+      "name": "deloche_1993_transport_communications_vol1.pdf",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Local Copy Available",
+      "formats": [
+        "PDF"
+      ],
+      "author": "Jean Deloche",
+      "year": "1993",
+      "title": "Transport and Communications in India Prior to Steam Locomotion, Vol. I: Land Transport",
+      "publisher": "Oxford University Press / Digital Library of India",
+      "url": "https://ia801504.us.archive.org/4/items/in.ernet.dli.2015.532792/2015.532792.transport-and_text.pdf",
+      "local_files": [
+        {
+          "path": "chanakya/research/inbox/03_narrative_worldbuilding/deloche_1993_transport_communications_vol1.pdf",
+          "bytes": 10964107,
+          "size_human": "10.5 MB"
+        }
+      ],
+      "total_bytes": 10964107,
+      "size_human": "10.5 MB",
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-040",
+          "href": "/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"
+        },
+        {
+          "id": "ANC-032",
+          "href": "/projects/chanakya/when/#ANC-032"
+        },
+        {
+          "id": "WHO-megasthenes",
+          "href": "/projects/chanakya/who/megasthenes/"
+        }
+      ],
+      "note": null
+    }
+  ]
+}
