@@ -109,15 +109,6 @@
       "sets": 0
     },
     {
-      "slug": "purushapura",
-      "name": "Purushapura",
-      "lat": 34.01,
-      "lng": 71.58,
-      "region": "Gandhara & Northwestern Frontier",
-      "realm": "Frontier garrison town guarding the Khyber approaches",
-      "sets": 0
-    },
-    {
       "slug": "masakavati",
       "name": "Masakavati",
       "lat": 34.72,
@@ -133,7 +124,7 @@
       "lng": 73.73,
       "region": "Punjab & Five Rivers",
       "realm": "River-fortified kingdom of King Purushottama (Porus)",
-      "sets": 2
+      "sets": 1
     },
     {
       "slug": "kekaya",
@@ -200,12 +191,12 @@
     },
     {
       "slug": "himalayan-foothills",
-      "name": "Himalayan Foothills",
+      "name": "Himavatkuta (Himalayan Foothills)",
       "lat": 29.8,
       "lng": 79.6,
       "region": "Himalayan Frontier",
       "realm": "Mountain confederacy staging grounds and covert trails",
-      "sets": 0
+      "sets": 1
     },
     {
       "slug": "nepala",
@@ -215,59 +206,168 @@
       "region": "Himalayan Frontier",
       "realm": "Cedar-and-stone Himalayan valley kingdom north of Magadha",
       "sets": 1
+    },
+    {
+      "slug": "abhisara",
+      "name": "Abhisara",
+      "lat": 33.77,
+      "lng": 74.09,
+      "region": "Northwest Frontier",
+      "realm": "Hill kingdom between Taxila and Kashmir",
+      "sets": 0
+    },
+    {
+      "slug": "aornos",
+      "name": "Aornos (Varana)",
+      "lat": 34.86,
+      "lng": 72.83,
+      "region": "Northwest Frontier",
+      "realm": "Granite cliff fortress above the Indus gorge",
+      "sets": 0
+    },
+    {
+      "slug": "sakala",
+      "name": "Sakala (Sagala)",
+      "lat": 32.49,
+      "lng": 74.53,
+      "region": "Punjab Plains",
+      "realm": "Fortified Madra capital on the Uttarapatha",
+      "sets": 0
+    },
+    {
+      "slug": "kapisi",
+      "name": "Kapisi (Kapisa)",
+      "lat": 34.99,
+      "lng": 69.29,
+      "region": "Northwest Frontier",
+      "realm": "Northwestern caravan terminus beneath the Hindu Kush",
+      "sets": 0
+    },
+    {
+      "slug": "sudarshana-girnar",
+      "name": "Sudarshana Tataka (Girinagara)",
+      "lat": 21.52,
+      "lng": 70.47,
+      "region": "Western India",
+      "realm": "Mauryan irrigation reservoir built by Pushyagupta",
+      "sets": 0
+    },
+    {
+      "slug": "tosali",
+      "name": "Tosali (Kalinga)",
+      "lat": 20.23,
+      "lng": 85.85,
+      "region": "Eastern Coast",
+      "realm": "Fortified eastern provincial capital of Kalinga",
+      "sets": 0
+    },
+    {
+      "slug": "sohgaura",
+      "name": "Sohgaura (Shravasti Granary)",
+      "lat": 26.52,
+      "lng": 83.49,
+      "region": "Gangetic Heartland",
+      "realm": "Mauryan famine-relief state granary (koshthagara)",
+      "sets": 0
+    },
+    {
+      "slug": "tamralipti",
+      "name": "Tamralipti",
+      "lat": 22.3,
+      "lng": 87.92,
+      "region": "Magadha & Eastern Plains",
+      "realm": "Premier eastern maritime port on the Bay of Bengal",
+      "sets": 0
+    },
+    {
+      "slug": "bharukaccha",
+      "name": "Bharukaccha (Bhrigukaccha)",
+      "lat": 21.7,
+      "lng": 72.99,
+      "region": "Western India",
+      "realm": "Premier western Arabian Sea port on the Narmada estuary",
+      "sets": 0
     }
   ],
   "highways": [
     {
       "id": "uttarapatha",
       "name": "Uttarapatha (Northern Royal Highway)",
-      "description": "The great continental trunk road linking Gandhara and Taxila across the Punjab rivers and Gangetic plains to Pataliputra and Champa.",
+      "description": "The great continental trunk road linking Kapisi, Gandhara, and Taxila across the Punjab rivers and Gangetic Doab to Pataliputra, Champa, and Tamralipti.",
       "stops": [
+        "kapisi",
         "pushkalavati-gandhara",
         "takshashila-taxila",
         "paurava-jhelum",
-        "vahika",
+        "sakala",
         "vipasa",
-        "shravasti-kosala",
         "kashi-varanasi",
         "pataliputra",
-        "champa-anga"
+        "champa-anga",
+        "tamralipti"
       ]
     },
     {
       "id": "ganga-river-corridor",
       "name": "Ganga River Corridor",
-      "description": "Magadha's commercial artery carrying grain barges, Kashi silk, and imperial tax patrols from Kashi through Vaishali and Pataliputra to Champa.",
+      "description": "Magadha's commercial artery carrying grain barges, Kashi silk, and imperial tax patrols from Kashi through Vaishali and Pataliputra to Champa and Tamralipti.",
       "stops": [
         "kashi-varanasi",
         "pataligrama",
         "pataliputra",
         "vaishali-vajji",
-        "champa-anga"
+        "champa-anga",
+        "tamralipti"
       ]
     },
     {
       "id": "himalayan-frontier-route",
-      "name": "Himalayan & Confederacy Trail",
-      "description": "High-altitude passes and foothill trails connecting Kasmira, Kuluta, the Himalayan Foothills, and Nepala down toward Magadha.",
+      "name": "Kashmir-Taxila Corridor & Haimavata Route",
+      "description": "Northern foothill and mountain trade passes linking Takshashila, Abhisara, Kasmira, Kuluta, Himavatkuta, and Nepala.",
       "stops": [
+        "takshashila-taxila",
+        "abhisara",
         "kasmira",
         "kuluta",
         "himalayan-foothills",
-        "nepala",
-        "vaishali-vajji",
-        "pataliputra"
+        "nepala"
       ]
     },
     {
       "id": "southern-avanti-route",
-      "name": "Vindhya & Avanti Trade Road",
-      "description": "Overland corridor linking Pataliputra and Kashi across the Vindhya forests to Ujjayini in western India.",
+      "name": "Dakshinapatha (Avanti-Bharukaccha Road)",
+      "description": "Overland corridor linking Pataliputra and Kashi across the Vindhya forests to Ujjayini and the Arabian Sea port of Bharukaccha.",
       "stops": [
         "pataliputra",
         "kashi-varanasi",
         "vindhya-forests",
-        "ujjayini-avanti"
+        "ujjayini-avanti",
+        "bharukaccha"
+      ]
+    },
+    {
+      "id": "sub-himalayan-northern-loop",
+      "name": "Sub-Himalayan Northern Loop",
+      "description": "Northern Gangetic caravan and monastic circuit linking Rajagriha and Pataliputra through Vaishali, Mallarajya (Kushinagar), Sohgaura, and Shravasti.",
+      "stops": [
+        "rajagriha-girivraja",
+        "pataliputra",
+        "vaishali-vajji",
+        "mallarajya",
+        "sohgaura",
+        "shravasti-kosala",
+        "kashi-varanasi"
+      ]
+    },
+    {
+      "id": "eastern-kalinga-road",
+      "name": "Eastern Kalinga & Coastal Branch",
+      "description": "Southeastern imperial road linking Pataliputra and Rajagriha to Tosali (Kalinga) and the eastern maritime port of Tamralipti.",
+      "stops": [
+        "pataliputra",
+        "rajagriha-girivraja",
+        "tosali",
+        "tamralipti"
       ]
     }
   ]

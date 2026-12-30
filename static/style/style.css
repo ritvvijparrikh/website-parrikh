@@ -1300,6 +1300,19 @@ body:not(.is-home) .doc-sticky-header {
   margin-bottom: 18px;
 }
 
+.doc-section blockquote:not(.twitter-tweet) > p:last-of-type {
+  margin-bottom: 0.45rem;
+}
+
+.doc-section blockquote:not(.twitter-tweet) footer {
+  font-family: var(--font-sans);
+  font-style: normal;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text-secondary, var(--ink-soft));
+  margin-top: 0.2rem;
+}
+
 .doc-section h2 {
   font-family: var(--font-display);
   font-optical-sizing: auto;
@@ -4108,6 +4121,9 @@ body.is-home .blog-title-h1 {
 .cw-crisis-group > h2,
 .cw-crisis-group > h3,
 .cw-crisis-group > p,
+.cw-crisis-group > ul,
+.cw-crisis-group > ol,
+.cw-crisis-group > blockquote,
 .cw-crisis-group > .cw-infobox {
   max-width: var(--prose-width);
   margin-left: auto;
@@ -6373,20 +6389,22 @@ p[id^="SRC-"] + blockquote {
   margin: 0.6rem 0 0.25rem;
   font-size: 0.9rem;
 }
+.doc-section .cwr-book-accordion blockquote:not(.twitter-tweet),
 .cwr-book-accordion blockquote {
   margin: 0.65rem 0 0.45rem;
-  padding: 0.55rem 0.85rem;
+  padding: 0.6rem 0.95rem;
   border-left: 3px solid var(--border-subtle, var(--line));
   background: var(--paper);
   border-radius: 0 4px 4px 0;
-  font-size: 0.9rem;
+  font-size: 0.94rem;
   line-height: 1.55;
   max-width: 100%;
   box-sizing: border-box;
 }
+.doc-section .cwr-book-accordion blockquote p,
 .cwr-book-accordion blockquote p {
   margin: 0 0 0.55rem;
-  font-size: 0.9rem;
+  font-size: 0.94rem;
 }
 .cwr-book-accordion blockquote p:last-child {
   margin-bottom: 0;
@@ -6502,6 +6520,30 @@ p[id^="SRC-"] + blockquote {
     min-width: 0;
     white-space: normal;
   }
+}
+.cwi-table--where {
+  table-layout: fixed;
+  width: 100%;
+  max-width: var(--prose-width);
+}
+.cwi-table--where th:first-child,
+.cwi-table--where td:first-child {
+  width: 34%;
+  white-space: normal;
+  color: inherit;
+}
+.cwi-table--where th:nth-child(2),
+.cwi-table--where td:nth-child(2) {
+  width: auto;
+  min-width: 0;
+  white-space: normal;
+}
+.cwi-table--where th:nth-child(3),
+.cwi-table--where td:nth-child(3) {
+  width: 4.5rem;
+  white-space: nowrap;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
 }
 .cwi-table td small {
   color: var(--ink-soft);
@@ -6945,5 +6987,326 @@ p[id^="SRC-"] + blockquote {
   }
   .cwa-card::before {
     left: -1.3rem;
+  }
+}
+
+/* World of Chanakya: Timeline Anecdote Accordions (when.html) */
+.cw-anecdotes-group {
+  width: 100%;
+  max-width: var(--prose-width);
+  margin: 1.5rem auto 0;
+  box-sizing: border-box;
+}
+.cw-anecdotes-group > h3 {
+  margin-bottom: 0.75rem;
+}
+.cw-anecdote-card {
+  background: var(--panel);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  margin-bottom: 0.6rem;
+  scroll-margin-top: 5rem;
+}
+.cw-anecdote-card:target {
+  border-color: var(--ink);
+  border-left: 3px solid var(--brand);
+}
+.cw-anecdote-card > summary {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.45rem 0.65rem;
+}
+.cw-anecdote-card > summary::-webkit-details-marker {
+  display: none;
+}
+.cw-anecdote-card > summary::before {
+  content: "+";
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--ink-soft);
+  width: 0.9rem;
+  display: inline-block;
+}
+.cw-anecdote-card[open] > summary::before {
+  content: "-";
+}
+.cw-anec-id {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 0.1rem 0.4rem;
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+}
+.cw-anec-title {
+  font-weight: 600;
+  color: var(--ink);
+  flex: 1 1 260px;
+}
+.cw-anec-meta {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+.cw-anec-body {
+  padding: 0.25rem 1rem 1rem 1.25rem;
+  border-top: 1px dashed var(--line-soft);
+  font-size: 0.94rem;
+}
+.cw-anec-sources blockquote {
+  margin: 0.6rem 0 0.25rem;
+  font-size: 0.9rem;
+}
+.cwa-excerpt-cite {
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+  margin: 0 0 0.75rem;
+}
+.cwa-ep-link {
+  font-size: 0.84rem;
+  color: var(--ink-soft);
+}
+
+/* World of Chanakya: Who <-> Where <-> When Event Cross-Links */
+.cw-events-xref,
+.cw-era-events {
+  width: 100%;
+  max-width: var(--prose-width);
+  margin: 1.75rem auto 1.5rem;
+  box-sizing: border-box;
+}
+.cw-era-events {
+  margin-top: 1.35rem;
+}
+.cw-events-intro {
+  margin: 0 0 0.85rem;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
+}
+.cw-events-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.cw-events-era-group {
+  margin: 0 0 1rem;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--paper);
+  padding: 0.45rem 0.65rem 0.65rem;
+  box-sizing: border-box;
+}
+.cw-events-era-group > summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.3rem 0.2rem 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.cw-events-era-group > summary::-webkit-details-marker {
+  display: none;
+}
+.cw-events-era-group > summary::before {
+  content: "+";
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--brand);
+  margin-right: 0.35rem;
+}
+.cw-events-era-group[open] > summary::before {
+  content: "-";
+}
+.cw-events-era-title {
+  flex: 1 1 auto;
+}
+.cw-events-era-count {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.cw-events-era-group > .cw-events-list {
+  margin-top: 0.35rem;
+}
+.cw-event-card {
+  background: var(--panel);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  padding: 0.9rem 1.05rem;
+  scroll-margin-top: 5rem;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+.cw-event-card:target {
+  border-color: var(--brand);
+  border-left: 3px solid var(--brand);
+}
+.cw-event-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.55rem;
+  margin-bottom: 0.42rem;
+}
+.cw-event-id {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 0.08rem 0.38rem;
+  border-radius: var(--radius-md);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  text-decoration: none;
+}
+.cw-event-id:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+.cw-event-date {
+  font-family: var(--font-mono);
+  font-size: 0.77rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.cw-event-badge {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  padding: 0.1rem 0.44rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-soft);
+  white-space: nowrap;
+}
+.cw-event-badge.is-primary {
+  background: var(--success-tint);
+  color: var(--success);
+  border-color: var(--success);
+}
+.cw-event-badge.is-literary {
+  background: var(--info-tint);
+  color: var(--info);
+  border-color: var(--info);
+}
+.cw-event-badge.is-dramatic {
+  background: var(--warning-tint);
+  color: var(--warning);
+  border-color: var(--warning);
+}
+.doc-section .cw-event-card .cw-event-title,
+:root[data-theme="dark"] .doc-section .cw-event-card .cw-event-title {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  width: auto;
+  max-width: none;
+}
+.cw-event-why {
+  margin: 0 0 0.48rem;
+  font-size: 0.91rem;
+  line-height: 1.56;
+  color: var(--ink);
+}
+.cw-event-story {
+  margin: 0 0 0.62rem;
+  padding: 0.48rem 0.72rem;
+  border-left: 2px solid var(--brand);
+  background: var(--paper);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-size: 0.87rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.cw-event-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.36rem;
+  padding-top: 0.58rem;
+  border-top: 1px dashed var(--line-soft);
+  font-size: 0.82rem;
+  color: var(--ink-soft);
+}
+.cw-event-row {
+  display: grid;
+  grid-template-columns: 4.8rem minmax(0, 1fr);
+  align-items: baseline;
+  gap: 0.25rem 0.5rem;
+}
+.cw-event-label {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+.cw-event-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.28rem 0.38rem;
+  min-width: 0;
+}
+.cw-event-chip {
+  display: inline-block;
+  padding: 0.09rem 0.44rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-soft);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.79rem;
+  line-height: 1.35;
+}
+.cw-event-chip:hover {
+  border-color: var(--brand);
+  text-decoration: underline;
+}
+.cw-event-chip.is-how {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+.cw-event-chip.is-cite {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+.cw-event-chip.is-series {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  background: var(--warning-tint);
+  color: var(--warning);
+  border-color: var(--warning);
+}
+@media (max-width: 540px) {
+  .cw-event-card {
+    padding: 0.8rem 0.85rem;
+  }
+  .cw-event-badge {
+    margin-left: 0;
+  }
+  .cw-event-row {
+    grid-template-columns: 1fr;
+    gap: 0.18rem;
   }
 }

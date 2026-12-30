@@ -7,8 +7,8 @@
 
   var NS = "http://www.w3.org/2000/svg";
   var W = 1000, H = 580;
-  var MIN_LNG = 69.8, MAX_LNG = 88.2;
-  var MIN_LAT = 21.8, MAX_LAT = 35.8;
+  var MIN_LNG = 68.5, MAX_LNG = 89.2;
+  var MIN_LAT = 19.4, MAX_LAT = 35.8;
 
   function project(lat, lng) {
     var x = 40 + ((lng - MIN_LNG) / (MAX_LNG - MIN_LNG)) * (W - 80);
@@ -124,6 +124,15 @@
     ];
 
     var MODERN_LOC_NAMES = {
+      "abhisara": "Poonch & Rajouri",
+      "aornos": "Pir-Sar (Shangla)",
+      "sakala": "Sialkot",
+      "kapisi": "Bagram",
+      "sudarshana-girnar": "Junagadh (Girnar)",
+      "tosali": "Bhubaneswar (Dhauli)",
+      "sohgaura": "Sohgaura (Gorakhpur)",
+      "tamralipti": "Tamluk",
+      "bharukaccha": "Bharuch",
       "pataliputra": "Patna",
       "rajagriha-girivraja": "Rajgir",
       "pataligrama": "Patna Riverfront",

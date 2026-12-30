@@ -9,7 +9,7 @@ aliases:
   - "/projects/chanakya/world/locations/"
   - "/projects/chanakya/world/cities/"
   - "/projects/chanakya/world/locations/uttarapatha-highway/"
-description: "Interactive map of 24 locations and 4 continental highways across 4th-century BCE Bharat, linking directly to the sets in Pataliputra, Taxila, Kashi, and beyond."
+description: "Interactive map of 32 locations and 6 continental highways across 4th-century BCE Bharat, linking directly to the sets in Pataliputra, Taxila, Kashi, and beyond."
 image: "/projects/chanakya/images/pataliputra/pataliputra-locations-collage.jpg"
 schema_type: "CollectionPage"
 doc_id: "chanakya-locations"
@@ -26,7 +26,7 @@ keywords:
   - "4th century BCE India map"
 faqs:
   - q: "How many locations and highways are mapped in the World of Chanakya?"
-    a: "The interactive map plots 24 historical locations across 4th-century BCE Bharat (from Takshashila and Gandhara to Pataliputra and Champa) connected by 4 ancient highways, including the Uttarapatha and Ganga River Corridor."
+    a: "The interactive map plots 24 historical locations across 4th-century BCE Bharat (from Takshashila and Gandhara to Pataliputra and Champa) connected by 6 ancient highways, including the Uttarapatha and Ganga River Corridor."
   - q: "Can you toggle between ancient and modern place names on the Chanakya map?"
     a: "Yes. The map toolbar includes an Ancient Names and Modern Names toggle that switches all 24 location labels and 9 major rivers between their 4th-century BCE names (such as Pataliputra, Takshashila, Vitasta, and Sindhu) and modern equivalents (Patna, Taxila, Jhelum, and Indus)."
   - q: "Which location has the most detailed set documentation?"
@@ -55,7 +55,7 @@ breadcrumbs:
 <script src="/scripts/chanakya-search.js" defer></script>
 <p class="cw-made-with"><strong>How it was made:</strong> Built with <a href="/projects/llama-drama/">Llama Drama</a>&#x27;s <a href="/projects/llama-drama/lore-researcher/">Lore Researcher</a> and <a href="/projects/llama-drama/production-designer/">Production Designer</a> agents.</p>
 
-<p class="doc-lead">Interactive geographic map of 24 locations and 4 ancient highways across 4th-century BCE Bharat. Click any pin or location below to open its sets.</p>
+<p class="doc-lead">Interactive geographic map of 32 locations and 6 ancient highways across 4th-century BCE Bharat. Click any pin or location below to open its sets.</p>
 
 <div class="cw-geo-map-wrap" data-chanakya-geo-map>
   <div class="cw-geo-map-toolbar">
@@ -63,7 +63,7 @@ breadcrumbs:
       <button type="button" class="cw-geo-toggle-btn is-active" data-geo-names="ancient">Ancient Names</button>
       <button type="button" class="cw-geo-toggle-btn" data-geo-names="modern">Modern Names</button>
     </div>
-    <span class="cw-geo-map-tooltip" data-geo-tooltip>24 Locations · 4 Highways</span>
+    <span class="cw-geo-map-tooltip" data-geo-tooltip>32 Locations · 6 Highways</span>
   </div>
   <div class="cw-geo-map-stage">
     <svg class="cw-geo-map-svg" viewBox="0 0 1000 580" role="img" aria-label="Interactive map of Chanakya locations and highways" data-geo-svg></svg>
@@ -75,219 +75,268 @@ breadcrumbs:
   </div>
 </div>
 
-<h2>Highways (4)</h2>
+<h2>Highways (6)</h2>
 <div class="cw-highways-list">
   <div class="cw-highway-row" data-highway-id="uttarapatha">
     <div class="cw-highway-head">
       <strong>Uttarapatha (Northern Royal Highway)</strong>
-      <p>The great continental trunk road linking Gandhara and Taxila across the Punjab rivers and Gangetic plains to Pataliputra and Champa.</p>
+      <p>The great continental trunk road linking Kapisi, Gandhara, and Taxila across the Punjab rivers and Gangetic Doab to Pataliputra, Champa, and Tamralipti.</p>
     </div>
-    <div class="cw-highway-stops"><a href="/projects/chanakya/where/pushkalavati-gandhara/">Pushkalavati (Gandhara)</a> &rarr; <a href="/projects/chanakya/where/takshashila-taxila/">Takshashila (Taxila)</a> &rarr; <a href="/projects/chanakya/where/paurava-jhelum/">Paurava (Vitasta / Jhelum)</a> &rarr; <a href="/projects/chanakya/where/vahika/">Vahika</a> &rarr; <a href="/projects/chanakya/where/vipasa/">Vipasa (Beas)</a> &rarr; <a href="/projects/chanakya/where/shravasti-kosala/">Shravasti (Kosala)</a> &rarr; <a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/champa-anga/">Champa (Anga)</a></div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/kapisi/">Kapisi (Kapisa)</a> &rarr; <a href="/projects/chanakya/where/pushkalavati-gandhara/">Pushkalavati (Gandhara)</a> &rarr; <a href="/projects/chanakya/where/takshashila-taxila/">Takshashila (Taxila)</a> &rarr; <a href="/projects/chanakya/where/paurava-jhelum/">Paurava (Vitasta / Jhelum)</a> &rarr; <a href="/projects/chanakya/where/sakala/">Sakala (Sagala)</a> &rarr; <a href="/projects/chanakya/where/vipasa/">Vipasa (Beas)</a> &rarr; <a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/champa-anga/">Champa (Anga)</a> &rarr; <a href="/projects/chanakya/where/tamralipti/">Tamralipti</a></div>
   </div>
   <div class="cw-highway-row" data-highway-id="ganga-river-corridor">
     <div class="cw-highway-head">
       <strong>Ganga River Corridor</strong>
-      <p>Magadha&#x27;s commercial artery carrying grain barges, Kashi silk, and imperial tax patrols from Kashi through Vaishali and Pataliputra to Champa.</p>
+      <p>Magadha&#x27;s commercial artery carrying grain barges, Kashi silk, and imperial tax patrols from Kashi through Vaishali and Pataliputra to Champa and Tamralipti.</p>
     </div>
-    <div class="cw-highway-stops"><a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/pataligrama/">Pataligrama</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/vaishali-vajji/">Vaishali (Vajji)</a> &rarr; <a href="/projects/chanakya/where/champa-anga/">Champa (Anga)</a></div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/pataligrama/">Pataligrama</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/vaishali-vajji/">Vaishali (Vajji)</a> &rarr; <a href="/projects/chanakya/where/champa-anga/">Champa (Anga)</a> &rarr; <a href="/projects/chanakya/where/tamralipti/">Tamralipti</a></div>
   </div>
   <div class="cw-highway-row" data-highway-id="himalayan-frontier-route">
     <div class="cw-highway-head">
-      <strong>Himalayan &amp; Confederacy Trail</strong>
-      <p>High-altitude passes and foothill trails connecting Kasmira, Kuluta, the Himalayan Foothills, and Nepala down toward Magadha.</p>
+      <strong>Kashmir-Taxila Corridor &amp; Haimavata Route</strong>
+      <p>Northern foothill and mountain trade passes linking Takshashila, Abhisara, Kasmira, Kuluta, Himavatkuta, and Nepala.</p>
     </div>
-    <div class="cw-highway-stops"><a href="/projects/chanakya/where/kasmira/">Kasmira</a> &rarr; <a href="/projects/chanakya/where/kuluta/">Kuluta</a> &rarr; <a href="/projects/chanakya/where/himalayan-foothills/">Himalayan Foothills</a> &rarr; <a href="/projects/chanakya/where/nepala/">Nepala</a> &rarr; <a href="/projects/chanakya/where/vaishali-vajji/">Vaishali (Vajji)</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/takshashila-taxila/">Takshashila (Taxila)</a> &rarr; <a href="/projects/chanakya/where/abhisara/">Abhisara</a> &rarr; <a href="/projects/chanakya/where/kasmira/">Kasmira</a> &rarr; <a href="/projects/chanakya/where/kuluta/">Kuluta</a> &rarr; <a href="/projects/chanakya/where/himalayan-foothills/">Himavatkuta (Himalayan Foothills)</a> &rarr; <a href="/projects/chanakya/where/nepala/">Nepala</a></div>
   </div>
   <div class="cw-highway-row" data-highway-id="southern-avanti-route">
     <div class="cw-highway-head">
-      <strong>Vindhya &amp; Avanti Trade Road</strong>
-      <p>Overland corridor linking Pataliputra and Kashi across the Vindhya forests to Ujjayini in western India.</p>
+      <strong>Dakshinapatha (Avanti-Bharukaccha Road)</strong>
+      <p>Overland corridor linking Pataliputra and Kashi across the Vindhya forests to Ujjayini and the Arabian Sea port of Bharukaccha.</p>
     </div>
-    <div class="cw-highway-stops"><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/vindhya-forests/">Vindhya Forests</a> &rarr; <a href="/projects/chanakya/where/ujjayini-avanti/">Ujjayini (Avanti)</a></div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a> &rarr; <a href="/projects/chanakya/where/vindhya-forests/">Vindhya Forests</a> &rarr; <a href="/projects/chanakya/where/ujjayini-avanti/">Ujjayini (Avanti)</a> &rarr; <a href="/projects/chanakya/where/bharukaccha/">Bharukaccha</a></div>
+  </div>
+  <div class="cw-highway-row" data-highway-id="sub-himalayan-northern-loop">
+    <div class="cw-highway-head">
+      <strong>Sub-Himalayan Northern Loop</strong>
+      <p>Northern Gangetic caravan and monastic circuit linking Rajagriha and Pataliputra through Vaishali, Mallarajya (Kushinagar), Sohgaura, and Shravasti.</p>
+    </div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/rajagriha-girivraja/">Rajagriha (Girivraja)</a> &rarr; <a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/vaishali-vajji/">Vaishali (Vajji)</a> &rarr; <a href="/projects/chanakya/where/mallarajya/">Mallarajya</a> &rarr; <a href="/projects/chanakya/where/sohgaura/">Sohgaura (Shravasti Granary)</a> &rarr; <a href="/projects/chanakya/where/shravasti-kosala/">Shravasti (Kosala)</a> &rarr; <a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a></div>
+  </div>
+  <div class="cw-highway-row" data-highway-id="eastern-kalinga-road">
+    <div class="cw-highway-head">
+      <strong>Eastern Kalinga &amp; Coastal Branch</strong>
+      <p>Southeastern imperial road linking Pataliputra and Rajagriha to Tosali (Kalinga) and the eastern maritime port of Tamralipti.</p>
+    </div>
+    <div class="cw-highway-stops"><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a> &rarr; <a href="/projects/chanakya/where/rajagriha-girivraja/">Rajagriha (Girivraja)</a> &rarr; <a href="/projects/chanakya/where/tosali/">Tosali (Kalinga)</a> &rarr; <a href="/projects/chanakya/where/tamralipti/">Tamralipti</a></div>
   </div>
 </div>
 
-<h2>Locations (24)</h2>
-<h3>Bihar, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/pataliputra/" data-loc-slug="pataliputra">
-    <div class="cw-loc-row-main">
-      <h3>Pataliputra</h3>
-      <p>Imperial Capital of Magadha at the Ganga-Son confluence</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">31 sets</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/rajagriha-girivraja/" data-loc-slug="rajagriha-girivraja">
-    <div class="cw-loc-row-main">
-      <h3>Rajagriha (Girivraja)</h3>
-      <p>Ancient hill-ringed former capital of Magadha</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/pataligrama/" data-loc-slug="pataligrama">
-    <div class="cw-loc-row-main">
-      <h3>Pataligrama</h3>
-      <p>Riverfront settlement and strategic crossing on the Ganga</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/vaishali-vajji/" data-loc-slug="vaishali-vajji">
-    <div class="cw-loc-row-main">
-      <h3>Vaishali (Vajji)</h3>
-      <p>Republican assembly capital north of the Ganga</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">1 set</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/champa-anga/" data-loc-slug="champa-anga">
-    <div class="cw-loc-row-main">
-      <h3>Champa (Anga)</h3>
-      <p>Eastern river port and trade hub of Anga</p>
-    </div>
-  </a>
-</div>
-<h3>Uttar Pradesh, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/kashi-varanasi/" data-loc-slug="kashi-varanasi">
-    <div class="cw-loc-row-main">
-      <h3>Kashi (Varanasi)</h3>
-      <p>Silk-guild powerhouse and sacred river city on the Ganga</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/shravasti-kosala/" data-loc-slug="shravasti-kosala">
-    <div class="cw-loc-row-main">
-      <h3>Shravasti (Kosala)</h3>
-      <p>Commercial crossroads and northern Kosala capital</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">1 set</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/mallarajya/" data-loc-slug="mallarajya">
-    <div class="cw-loc-row-main">
-      <h3>Mallarajya</h3>
-      <p>Oligarchic republic along the northern trade corridor</p>
-    </div>
-  </a>
-</div>
-<h3>Madhya Pradesh, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/ujjayini-avanti/" data-loc-slug="ujjayini-avanti">
-    <div class="cw-loc-row-main">
-      <h3>Ujjayini (Avanti)</h3>
-      <p>Western imperial trade and astronomical center</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/vindhya-forests/" data-loc-slug="vindhya-forests">
-    <div class="cw-loc-row-main">
-      <h3>Vindhya Forests</h3>
-      <p>Dense central forest belt sheltering exiles and couriers</p>
-    </div>
-  </a>
-</div>
-<h3>Jammu &amp; Kashmir, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/kasmira/" data-loc-slug="kasmira">
-    <div class="cw-loc-row-main">
-      <h3>Kasmira</h3>
-      <p>High valley realm overlooking the northwestern passes</p>
-    </div>
-  </a>
-</div>
-<h3>Himachal Pradesh, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/kuluta/" data-loc-slug="kuluta">
-    <div class="cw-loc-row-main">
-      <h3>Kuluta</h3>
-      <p>Cedar-and-stone mountain kingdom in the Beas headwaters</p>
-    </div>
-  </a>
-</div>
-<h3>Uttarakhand, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/himalayan-foothills/" data-loc-slug="himalayan-foothills">
-    <div class="cw-loc-row-main">
-      <h3>Himalayan Foothills</h3>
-      <p>Mountain confederacy staging grounds and covert trails</p>
-    </div>
-  </a>
-</div>
-<h3>Punjab, India</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/vipasa/" data-loc-slug="vipasa">
-    <div class="cw-loc-row-main">
-      <h3>Vipasa (Beas)</h3>
-      <p>Eastern limit of Alexander&#x27;s campaign on the Beas river</p>
-    </div>
-  </a>
-</div>
-<h3>Punjab, Pakistan</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/takshashila-taxila/" data-loc-slug="takshashila-taxila">
-    <div class="cw-loc-row-main">
-      <h3>Takshashila (Taxila)</h3>
-      <p>Dressed-stone university city and strategic gateway of Gandhara</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">2 sets</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/paurava-jhelum/" data-loc-slug="paurava-jhelum">
-    <div class="cw-loc-row-main">
-      <h3>Paurava (Vitasta / Jhelum)</h3>
-      <p>River-fortified kingdom of King Purushottama (Porus)</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">2 sets</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/kekaya/" data-loc-slug="kekaya">
-    <div class="cw-loc-row-main">
-      <h3>Kekaya</h3>
-      <p>Stone-court realm between the Jhelum and Chenab</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">1 set</span></div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/vahika/" data-loc-slug="vahika">
-    <div class="cw-loc-row-main">
-      <h3>Vahika</h3>
-      <p>Plains confederacy of the central Punjab rivers</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/malava-kshudraka/" data-loc-slug="malava-kshudraka">
-    <div class="cw-loc-row-main">
-      <h3>Malava-Kshudraka</h3>
-      <p>Allied warrior republics of the lower Punjab</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/sindhu-indus/" data-loc-slug="sindhu-indus">
-    <div class="cw-loc-row-main">
-      <h3>Sindhu (Indus Frontier)</h3>
-      <p>Indus river crossings and Macedonian military camps</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">1 set</span></div>
-  </a>
-</div>
-<h3>Khyber Pakhtunkhwa, Pakistan</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/pushkalavati-gandhara/" data-loc-slug="pushkalavati-gandhara">
-    <div class="cw-loc-row-main">
-      <h3>Pushkalavati (Gandhara)</h3>
-      <p>Western Gandharan citadel near the Kabul-Swat confluence</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/purushapura/" data-loc-slug="purushapura">
-    <div class="cw-loc-row-main">
-      <h3>Purushapura</h3>
-      <p>Frontier garrison town guarding the Khyber approaches</p>
-    </div>
-  </a>
-  <a class="cw-loc-row" href="/projects/chanakya/where/masakavati/" data-loc-slug="masakavati">
-    <div class="cw-loc-row-main">
-      <h3>Masakavati</h3>
-      <p>Mountain fortress of the Assakenoi in the Swat valley</p>
-    </div>
-  </a>
-</div>
-<h3>Bagmati, Nepal</h3>
-<div class="cw-loc-directory">
-  <a class="cw-loc-row" href="/projects/chanakya/where/nepala/" data-loc-slug="nepala">
-    <div class="cw-loc-row-main">
-      <h3>Nepala</h3>
-      <p>Cedar-and-stone Himalayan valley kingdom north of Magadha</p>
-    </div>
-    <div class="cw-loc-row-meta"><span class="cw-pill">1 set</span></div>
-  </a>
-</div>
+<h2 id="archaeological-material-record">Archaeological &amp; Material Record: The Uttarapatha (~1,800 km Highway Logistics)</h2>
+<p>Jean Deloche&#x27;s historical-geographical study of pre-steam Indian communications (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>) paired with Megasthenes&#x27; 10,000-stadia Royal Road measurements (<a href="/projects/chanakya/bibliography/#SRC-013"><code>SRC-013</code></a>; <a href="/projects/chanakya/bibliography/#SRC-053"><code>SRC-053</code></a>, p. 206) anchors the real physical constraints governing movement along the roughly 1,800-kilometer <strong>Uttarapatha</strong> spine from Gandhara to Pataliputra (codified in <a href="/projects/chanakya/how/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/"><code>INV-040</code></a> and policed at customs checkpoints in <a href="/projects/chanakya/how/inv-015-transit-passports-mudra-and-customs-flag/"><code>INV-015</code></a>).</p>
+<h3>Ancient Alignment &amp; Milestones</h3>
+<p>In the fourth century BCE, the northwestern corridor bypassed the Khyber Pass and the site of later Peshawar altogether: Deloche (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, pp. 31-32) demonstrates that travellers descended from Kapisi through Laghman to Pushkalavati, crossed the Indus at the traditional ferry and ford of Udabhanda (Ohind) rather than Attock, and ran east from Takshashila along the Shivalik border via Sakala across the dry-season fords of the five Punjab rivers before entering the Yamuna-Ganga Doab toward Hastinapura, Kanyakubja, Prayaga, and Pataliputra. Road demarcation with regular milestones already functioned under the Mauryas, attested both by Megasthenes&#x27; 10-stadia signposts and by Ashoka&#x27;s vertical Aramaic signpost inscription in the Laghman Valley (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, p. 151).</p>
+<blockquote>
+  <p>&ldquo;Purusapura was only to be founded four centuries subsequent to Alexander, and the destination was Puskaravati, then capital of Gandhara. The Indus crossing was not made at Atak, but somewhat farther upstream at Udabhanda or Und, traditional ferrying point during high-water periods... According to Buddhist sources, the royal road to the east of Taksasila followed the border of the Sivalak via Sakala, traversing in this zone where plain and mountain meet at a right angle the five rivers, yet fordable during the dry season.&rdquo;</p>
+  <footer>Jean Deloche (1993), <em>Transport and Communications in India Prior to Steam Locomotion, Vol. I</em>, <a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, pp. 31-32.</footer>
+</blockquote>
+<blockquote>
+  <p>&ldquo;The demarcation of roadways is not a Mughal innovation, having already existed under the Maurya. Megasthenes had made mention thereof. Archaeological studies provide confirmation: in the Laghman Valley of Afghanistan, 7 km from Alexander&#x27;s ancient Nicaea, an Asokan inscription was found on a vertical slab overlooking the old Indian route which had served as a signpost.&rdquo;</p>
+  <footer>Jean Deloche (1993), <em>Transport and Communications in India, Vol. I</em>, <a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, pp. 150-151.</footer>
+</blockquote>
+<h3>River Crossings, Seasonal Rhythm &amp; Travel Speeds</h3>
+<p>Across pre-modern northern India, rivers dictated strategic logistics (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, pp. 124-129, 274-286). Unbridged alluvial rivers were traversed via shallow winter fords, organized state-regulated ferry crossings, or temporary pontoon boat bridges (the rapid method Alexander deployed across the Indus). The monsoon effectively halted large-scale overland marches by turning alluvial plains into impassable mud and swelling river channels. Even in the dry season, Deloche&#x27;s comparative tables (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>, pp. 280-286) show stark velocity tiers: field armies typically covered only 12-14 km/day (rarely exceeding 18.7 km/day in ordinary marches), commercial goods conveyed by pack oxen, carts, or bearers averaged roughly 19-20 km/day (with long-distance trade caravans spanning 15-35 km/day depending on terrain), whereas express foot couriers achieved 60-84 km/day and state relay posts reached 112-260 km/day. Crossing the ~1,800 km corridor from Taxila to Pataliputra therefore meant roughly two to three months for an army or heavy caravan, versus two to three weeks for urgent royal dispatches.</p>
+<h3>Screen Compression vs. Historical Logistics (<a href="/projects/chanakya/bibliography/#SRC-094"><code>SRC-094</code></a>)</h3>
+<p>Doordarshan&#x27;s 1991-1992 series (<a href="/projects/chanakya/bibliography/#SRC-094"><code>SRC-094</code></a>) compresses these continental travel times between Taxila, Kekaya, and Pataliputra for dramatic momentum and routes the five-king confederacy across a high Himalayan corridor via Nepal; by contrast, Deloche (<a href="/projects/chanakya/bibliography/#SRC-056"><code>SRC-056</code></a>) and Balogh (<a href="/projects/chanakya/bibliography/#SRC-012"><code>SRC-012</code></a>) confirm that real armies moved along dry-season foothill fords, Gangetic plain roads, and riverine ferries controlled by state frontier officers (<em>antapalas</em>) and shipping controllers (<em>navadhyakshas</em>).</p>
+
+<h2>Locations (32)</h2>
+<p class="cw-who-meta-tags"><span><strong>Historical Primary:</strong> 27</span><span><strong>Classical Literary:</strong> 4</span><span><strong>Modern Literary:</strong> 1</span></p>
+
+<h3>Historical Primary (27)</h3>
+<table class="cwi-table cwi-table--where">
+  <thead>
+    <tr>
+      <th>Location</th>
+      <th>Modern Location</th>
+      <th>Sets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-loc-slug="pataliputra">
+      <td><a href="/projects/chanakya/where/pataliputra/">Pataliputra</a></td>
+      <td>Patna, Bihar, India</td>
+      <td>31</td>
+    </tr>
+    <tr data-loc-slug="pataligrama">
+      <td><a href="/projects/chanakya/where/pataligrama/">Pataligrama</a></td>
+      <td>Patna outskirts, Bihar, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="rajagriha-girivraja">
+      <td><a href="/projects/chanakya/where/rajagriha-girivraja/">Rajagriha (Girivraja)</a></td>
+      <td>Rajgir, Bihar, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="vaishali-vajji">
+      <td><a href="/projects/chanakya/where/vaishali-vajji/">Vaishali (Vajji)</a></td>
+      <td>Vaishali (Basarh), Bihar, India</td>
+      <td>1</td>
+    </tr>
+    <tr data-loc-slug="champa-anga">
+      <td><a href="/projects/chanakya/where/champa-anga/">Champa (Anga)</a></td>
+      <td>Bhagalpur, Bihar, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="kashi-varanasi">
+      <td><a href="/projects/chanakya/where/kashi-varanasi/">Kashi (Varanasi)</a></td>
+      <td>Varanasi, Uttar Pradesh, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="shravasti-kosala">
+      <td><a href="/projects/chanakya/where/shravasti-kosala/">Shravasti (Kosala)</a></td>
+      <td>Sahet-Mahet, Uttar Pradesh, India</td>
+      <td>1</td>
+    </tr>
+    <tr data-loc-slug="mallarajya">
+      <td><a href="/projects/chanakya/where/mallarajya/">Mallarajya</a></td>
+      <td>Kushinagar &amp; Pava, Eastern Uttar Pradesh, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="sohgaura">
+      <td><a href="/projects/chanakya/where/sohgaura/">Sohgaura (Shravasti Granary)</a></td>
+      <td>Sohgaura (Gorakhpur district), Uttar Pradesh, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="ujjayini-avanti">
+      <td><a href="/projects/chanakya/where/ujjayini-avanti/">Ujjayini (Avanti)</a></td>
+      <td>Ujjain, Madhya Pradesh, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="vindhya-forests">
+      <td><a href="/projects/chanakya/where/vindhya-forests/">Vindhya Forests</a></td>
+      <td>Vindhyachal range, MP / UP border, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="sudarshana-girnar">
+      <td><a href="/projects/chanakya/where/sudarshana-girnar/">Sudarshana Tataka (Girinagara)</a></td>
+      <td>Junagadh (Girnar hills), Gujarat, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="bharukaccha">
+      <td><a href="/projects/chanakya/where/bharukaccha/">Bharukaccha (Bhrigukaccha)</a></td>
+      <td>Bharuch (Narmada estuary), Gujarat, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="tosali">
+      <td><a href="/projects/chanakya/where/tosali/">Tosali (Kalinga)</a></td>
+      <td>Dhauli / Sisupalgarh (near Bhubaneswar), Odisha, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="tamralipti">
+      <td><a href="/projects/chanakya/where/tamralipti/">Tamralipti</a></td>
+      <td>Tamluk (Purba Medinipur), West Bengal, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="vipasa">
+      <td><a href="/projects/chanakya/where/vipasa/">Vipasa (Beas)</a></td>
+      <td>Beas River crossing (near Gurdaspur / Amritsar), Punjab, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="takshashila-taxila">
+      <td><a href="/projects/chanakya/where/takshashila-taxila/">Takshashila (Taxila)</a></td>
+      <td>Taxila (near Rawalpindi), Punjab, Pakistan</td>
+      <td>2</td>
+    </tr>
+    <tr data-loc-slug="paurava-jhelum">
+      <td><a href="/projects/chanakya/where/paurava-jhelum/">Paurava (Vitasta / Jhelum)</a></td>
+      <td>Jhelum, Punjab, Pakistan</td>
+      <td>1</td>
+    </tr>
+    <tr data-loc-slug="sakala">
+      <td><a href="/projects/chanakya/where/sakala/">Sakala (Sagala)</a></td>
+      <td>Sialkot, Punjab, Pakistan</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="vahika">
+      <td><a href="/projects/chanakya/where/vahika/">Vahika</a></td>
+      <td>Central Punjab plains (Lahore-Kasur-Amritsar belt), Pakistan / India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="malava-kshudraka">
+      <td><a href="/projects/chanakya/where/malava-kshudraka/">Malava-Kshudraka</a></td>
+      <td>Lower Ravi-Chenab doab (Multan-Sahiwal belt), Punjab, Pakistan</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="abhisara">
+      <td><a href="/projects/chanakya/where/abhisara/">Abhisara</a></td>
+      <td>Poonch &amp; Rajouri hills (Hazara-Kashmir foothills), Jammu &amp; Kashmir / KP</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="sindhu-indus">
+      <td><a href="/projects/chanakya/where/sindhu-indus/">Sindhu (Indus Frontier)</a></td>
+      <td>Hund (Ohind), Khyber Pakhtunkhwa, Pakistan</td>
+      <td>1</td>
+    </tr>
+    <tr data-loc-slug="pushkalavati-gandhara">
+      <td><a href="/projects/chanakya/where/pushkalavati-gandhara/">Pushkalavati (Gandhara)</a></td>
+      <td>Charsadda, Khyber Pakhtunkhwa, Pakistan</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="masakavati">
+      <td><a href="/projects/chanakya/where/masakavati/">Masakavati</a></td>
+      <td>Chakdara / Swat-Buner valley, Khyber Pakhtunkhwa, Pakistan</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="aornos">
+      <td><a href="/projects/chanakya/where/aornos/">Aornos (Varana)</a></td>
+      <td>Pir-Sar ridge (Shangla / Swat-Indus bend), Khyber Pakhtunkhwa, Pakistan</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="kapisi">
+      <td><a href="/projects/chanakya/where/kapisi/">Kapisi (Kapisa)</a></td>
+      <td>Bagram (Parwan), Afghanistan</td>
+      <td>&ndash;</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Classical Literary (4)</h3>
+<table class="cwi-table cwi-table--where">
+  <thead>
+    <tr>
+      <th>Location</th>
+      <th>Modern Location</th>
+      <th>Sets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-loc-slug="kasmira">
+      <td><a href="/projects/chanakya/where/kasmira/">Kasmira</a></td>
+      <td>Kashmir Valley, Jammu &amp; Kashmir, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="kuluta">
+      <td><a href="/projects/chanakya/where/kuluta/">Kuluta</a></td>
+      <td>Kullu Valley, Himachal Pradesh, India</td>
+      <td>&ndash;</td>
+    </tr>
+    <tr data-loc-slug="himalayan-foothills">
+      <td><a href="/projects/chanakya/where/himalayan-foothills/">Himavatkuta (Himalayan Foothills)</a></td>
+      <td>Dehradun &amp; Himachal foothills, Uttarakhand / Himachal Pradesh, India</td>
+      <td>1</td>
+    </tr>
+    <tr data-loc-slug="nepala">
+      <td><a href="/projects/chanakya/where/nepala/">Nepala</a></td>
+      <td>Kathmandu Valley, Nepal</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+<h3>Modern Literary (1)</h3>
+<table class="cwi-table cwi-table--where">
+  <thead>
+    <tr>
+      <th>Location</th>
+      <th>Modern Location</th>
+      <th>Sets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr data-loc-slug="kekaya">
+      <td><a href="/projects/chanakya/where/kekaya/">Kekaya</a></td>
+      <td>Chaj Doab (Sargodha-Shahpur region), Punjab, Pakistan</td>
+      <td>1</td>
+    </tr>
+  </tbody>
+</table>
 <script src="/scripts/chanakya-locations-map.js" defer></script>

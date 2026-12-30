@@ -1,14 +1,14 @@
 {
   "generated_from": "chanakya/research/inbox/download_report.json",
-  "total_sources": 31,
-  "downloaded_local_copies": 31,
+  "total_sources": 30,
+  "downloaded_local_copies": 30,
   "external_restricted": 0,
   "sources": [
     {
       "id": "SRC-006",
-      "section": "primary",
+      "section": "shastra",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Normative & Technical Treatises (Shastra)",
       "original_folder": "01_primary_texts",
       "name": "kangle_arthashastra_part2_fulltext.txt",
       "status": "ok",
@@ -420,83 +420,227 @@
         {
           "id": "WHO-vishnugupta",
           "href": "/projects/chanakya/who/vishnugupta/"
-        }
-      ],
-      "note": null
-    },
-    {
-      "id": "SRC-007",
-      "section": "primary",
-      "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
-      "original_folder": "01_primary_texts",
-      "name": "kangle_arthashastra_part1_1960",
-      "status": "ok",
-      "is_local": true,
-      "availability": "Local Copy Available",
-      "formats": [
-        "PDF",
-        "TXT"
-      ],
-      "author": "Kautilya (ed. R. P. Kangle)",
-      "year": "1960",
-      "title": "The Kautiliya Arthasastra, Part I: A Critical Edition with a Glossary",
-      "publisher": "University of Bombay / Digital Library of India",
-      "url": "https://archive.org/details/in.ernet.dli.2015.326578",
-      "local_files": [
-        {
-          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part1_1960.pdf",
-          "bytes": 43755664,
-          "size_human": "41.7 MB"
         },
         {
-          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part1_1960.txt",
-          "bytes": 1555348,
-          "size_human": "1.5 MB"
-        }
-      ],
-      "total_bytes": 45311012,
-      "size_human": "43.2 MB",
-      "mining_status": "Pending",
-      "cited_by": [],
-      "note": null
-    },
-    {
-      "id": "SRC-008",
-      "section": "primary",
-      "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
-      "original_folder": "01_primary_texts",
-      "name": "kangle_arthashastra_part3_study",
-      "status": "ok",
-      "is_local": true,
-      "availability": "Local Copy Available",
-      "formats": [
-        "TXT"
-      ],
-      "author": "R. P. Kangle",
-      "year": "1965",
-      "title": "The Kautiliya Arthasastra, Part III: A Study",
-      "publisher": "University of Bombay / Motilal Banarsidass (Internet Archive)",
-      "url": "https://archive.org/details/kautiliyaarthasastrakangaler.p.vol3mlbdms",
-      "local_files": [
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
         {
-          "path": "chanakya/research/inbox/01_primary_texts/kangle_arthashastra_part3_study.txt",
-          "bytes": 1574154,
-          "size_human": "1.5 MB"
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Where: Pataliputra (Archaeology)",
+          "href": "/projects/chanakya/where/pataliputra/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Abhigyana-patra",
+          "href": "/projects/chanakya/glossary/#abhijnana-patra"
+        },
+        {
+          "id": "Glossary: Antapala",
+          "href": "/projects/chanakya/glossary/#antapala"
+        },
+        {
+          "id": "Glossary: Ashvashala",
+          "href": "/projects/chanakya/glossary/#asvasala"
+        },
+        {
+          "id": "Glossary: Drona",
+          "href": "/projects/chanakya/glossary/#drona"
+        },
+        {
+          "id": "Glossary: Kapatika",
+          "href": "/projects/chanakya/glossary/#kapatika"
+        },
+        {
+          "id": "Glossary: Kantakashodhana",
+          "href": "/projects/chanakya/glossary/#kantakasodhana"
+        },
+        {
+          "id": "Glossary: Karshapana",
+          "href": "/projects/chanakya/glossary/#karsapana"
+        },
+        {
+          "id": "Glossary: Masha",
+          "href": "/projects/chanakya/glossary/#masha"
+        },
+        {
+          "id": "Glossary: Mudradhyaksha",
+          "href": "/projects/chanakya/glossary/#mudradhyaksha"
+        },
+        {
+          "id": "Glossary: Nalika",
+          "href": "/projects/chanakya/glossary/#nalika"
+        },
+        {
+          "id": "Glossary: Navadhyaksha",
+          "href": "/projects/chanakya/glossary/#navadhyaksha"
+        },
+        {
+          "id": "Glossary: Pana",
+          "href": "/projects/chanakya/glossary/#pana"
+        },
+        {
+          "id": "Glossary: Pradeshta",
+          "href": "/projects/chanakya/glossary/#pradeshta"
+        },
+        {
+          "id": "Glossary: Rasada",
+          "href": "/projects/chanakya/glossary/#rasada"
+        },
+        {
+          "id": "Glossary: Samaharta",
+          "href": "/projects/chanakya/glossary/#samaharta"
+        },
+        {
+          "id": "Glossary: Sannidhata",
+          "href": "/projects/chanakya/glossary/#sannidhata"
+        },
+        {
+          "id": "Glossary: Satri",
+          "href": "/projects/chanakya/glossary/#satri"
+        },
+        {
+          "id": "Glossary: Shreni",
+          "href": "/projects/chanakya/glossary/#shreni"
+        },
+        {
+          "id": "Glossary: Tikshna",
+          "href": "/projects/chanakya/glossary/#tikshna"
+        },
+        {
+          "id": "Glossary: Ubhayavetana",
+          "href": "/projects/chanakya/glossary/#ubhayavetana"
+        },
+        {
+          "id": "Glossary: Udasthita",
+          "href": "/projects/chanakya/glossary/#udasthita"
+        },
+        {
+          "id": "Glossary: Mudra (Signet Ring)",
+          "href": "/projects/chanakya/glossary/#mudra"
+        },
+        {
+          "id": "Glossary: Rajaniti",
+          "href": "/projects/chanakya/glossary/#rajaniti"
+        },
+        {
+          "id": "Glossary: Tantrayukti",
+          "href": "/projects/chanakya/glossary/#tantrayukti"
+        },
+        {
+          "id": "Glossary: Yuvaraja",
+          "href": "/projects/chanakya/glossary/#yuvaraja"
+        },
+        {
+          "id": "Glossary: Akshapatala",
+          "href": "/projects/chanakya/glossary/#akshapatala"
+        },
+        {
+          "id": "Glossary: Akshashala",
+          "href": "/projects/chanakya/glossary/#akshashala"
+        },
+        {
+          "id": "Glossary: Amatya",
+          "href": "/projects/chanakya/glossary/#amatya"
+        },
+        {
+          "id": "Glossary: Anvikshiki",
+          "href": "/projects/chanakya/glossary/#anvikshiki"
+        },
+        {
+          "id": "Glossary: Bheda",
+          "href": "/projects/chanakya/glossary/#bheda"
+        },
+        {
+          "id": "Glossary: Daha-kara",
+          "href": "/projects/chanakya/glossary/#daha-kara"
+        },
+        {
+          "id": "Glossary: Dharmasthiya",
+          "href": "/projects/chanakya/glossary/#dharmasthiya"
+        },
+        {
+          "id": "Glossary: Duta-dharma",
+          "href": "/projects/chanakya/glossary/#duta-dharma"
+        },
+        {
+          "id": "Glossary: Ganaparishad",
+          "href": "/projects/chanakya/glossary/#ganaparisad"
+        },
+        {
+          "id": "Glossary: Gudhapurusha",
+          "href": "/projects/chanakya/glossary/#gudhapurusha"
+        },
+        {
+          "id": "Glossary: Indriya-jaya",
+          "href": "/projects/chanakya/glossary/#indriya-jaya"
+        },
+        {
+          "id": "Glossary: Labdhaprashamana",
+          "href": "/projects/chanakya/glossary/#labdhaprashamana"
+        },
+        {
+          "id": "Glossary: Mandala (Rajamandala)",
+          "href": "/projects/chanakya/glossary/#mandala"
+        },
+        {
+          "id": "Glossary: Mantriparishad",
+          "href": "/projects/chanakya/glossary/#mantriparishad"
+        },
+        {
+          "id": "Glossary: Paura-sabha",
+          "href": "/projects/chanakya/glossary/#paura-sabha"
+        },
+        {
+          "id": "Glossary: Pranaya",
+          "href": "/projects/chanakya/glossary/#pranaya"
+        },
+        {
+          "id": "Glossary: Rajadharma",
+          "href": "/projects/chanakya/glossary/#rajadharma"
+        },
+        {
+          "id": "Glossary: Rupadarshaka",
+          "href": "/projects/chanakya/glossary/#rupadarshaka"
+        },
+        {
+          "id": "Glossary: Saptanga",
+          "href": "/projects/chanakya/glossary/#saptanga"
+        },
+        {
+          "id": "Glossary: Shadgunya",
+          "href": "/projects/chanakya/glossary/#shadgunya"
+        },
+        {
+          "id": "Glossary: Tushnim-Yuddha",
+          "href": "/projects/chanakya/glossary/#tushnim-yuddha"
+        },
+        {
+          "id": "Glossary: Upadha",
+          "href": "/projects/chanakya/glossary/#upadha"
+        },
+        {
+          "id": "Glossary: Uttarapatha",
+          "href": "/projects/chanakya/glossary/#uttarapatha"
+        },
+        {
+          "id": "Glossary: Vanaprastha",
+          "href": "/projects/chanakya/glossary/#vanaprastha"
         }
       ],
-      "total_bytes": 1574154,
-      "size_human": "1.5 MB",
-      "mining_status": "Pending",
-      "cited_by": [],
       "note": null
     },
     {
       "id": "SRC-010",
-      "section": "primary",
+      "section": "historical_drama",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Historical Drama & Literature",
       "original_folder": "01_primary_texts",
       "name": "mudrarakshasa_dhruva_1923_fulltext.txt",
       "status": "ok",
@@ -525,9 +669,9 @@
     },
     {
       "id": "SRC-011",
-      "section": "primary",
+      "section": "historical_drama",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Historical Drama & Literature",
       "original_folder": "01_primary_texts",
       "name": "mudrarakshasa_kale_1927.pdf",
       "status": "ok",
@@ -723,15 +867,51 @@
         {
           "id": "WHO-vishnugupta",
           "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "Glossary: Amatya",
+          "href": "/projects/chanakya/glossary/#amatya"
+        },
+        {
+          "id": "Glossary: Bheda",
+          "href": "/projects/chanakya/glossary/#bheda"
+        },
+        {
+          "id": "Glossary: Kaumudi Mahotsava",
+          "href": "/projects/chanakya/glossary/#kaumudi-mahotsava"
+        },
+        {
+          "id": "Glossary: Mahamatya / Mahamantri",
+          "href": "/projects/chanakya/glossary/#mahamatya"
+        },
+        {
+          "id": "Glossary: Mudradhyaksha",
+          "href": "/projects/chanakya/glossary/#mudradhyaksha"
+        },
+        {
+          "id": "Glossary: Shikha-Pratigya",
+          "href": "/projects/chanakya/glossary/#sikha-pratijna"
+        },
+        {
+          "id": "Glossary: Vishakanya",
+          "href": "/projects/chanakya/glossary/#vishakanya"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-012",
-      "section": "primary",
+      "section": "historical_drama",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Historical Drama & Literature",
       "original_folder": "01_primary_texts",
       "name": "balogh_2015_mudrarakshasa_dissertation.pdf",
       "status": "ok",
@@ -1007,15 +1187,83 @@
         {
           "id": "WHO-yogananda",
           "href": "/projects/chanakya/who/yogananda/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Kaumudi Consolidation)",
+          "href": "/projects/chanakya/when/#context-kaumudi-rupture"
+        },
+        {
+          "id": "When: Context (Guild & Ministerial Reconciliation)",
+          "href": "/projects/chanakya/when/#context-execution-ground"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "Where: Uttarapatha Logistics",
+          "href": "/projects/chanakya/where/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Shikha-Pratigya",
+          "href": "/projects/chanakya/glossary/#sikha-pratijna"
+        },
+        {
+          "id": "Glossary: Mudra (Signet Ring)",
+          "href": "/projects/chanakya/glossary/#mudra"
+        },
+        {
+          "id": "Glossary: Bheda",
+          "href": "/projects/chanakya/glossary/#bheda"
+        },
+        {
+          "id": "Glossary: Kaumudi Mahotsava",
+          "href": "/projects/chanakya/glossary/#kaumudi-mahotsava"
+        },
+        {
+          "id": "Glossary: Mahamatya / Mahamantri",
+          "href": "/projects/chanakya/glossary/#mahamatya"
+        },
+        {
+          "id": "Glossary: Mudradhyaksha",
+          "href": "/projects/chanakya/glossary/#mudradhyaksha"
+        },
+        {
+          "id": "Glossary: Vishakanya",
+          "href": "/projects/chanakya/glossary/#vishakanya"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-013",
-      "section": "primary",
+      "section": "eyewitness",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Contemporaneous Eyewitness Accounts",
       "original_folder": "01_primary_texts",
       "name": "megasthenes_arrian_mccrindle_1877.pdf",
       "status": "ok",
@@ -1123,15 +1371,75 @@
         {
           "id": "WHO-sonottara",
           "href": "/projects/chanakya/who/sonottara/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Prologue Magadha)",
+          "href": "/projects/chanakya/when/#context-prologue-foundations"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Where: Pataliputra (Archaeology)",
+          "href": "/projects/chanakya/where/pataliputra/#archaeological-material-record"
+        },
+        {
+          "id": "Where: Uttarapatha Logistics",
+          "href": "/projects/chanakya/where/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Jnana-sabha",
+          "href": "/projects/chanakya/glossary/#jnana-sabha"
+        },
+        {
+          "id": "Glossary: Uttarapatha",
+          "href": "/projects/chanakya/glossary/#uttarapatha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-015",
-      "section": "primary",
+      "section": "classical_historiography",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Secondary Classical Historiography",
       "original_folder": "01_primary_texts",
       "name": "justin_epitome_book15_attalus.html",
       "status": "ok",
@@ -1211,15 +1519,55 @@
         {
           "id": "WHO-seleucus-nicator",
           "href": "/projects/chanakya/who/seleucus-nicator/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Vitasta & Punjab Vacuum)",
+          "href": "/projects/chanakya/when/#context-vitasta-vacuum"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-018",
-      "section": "primary",
+      "section": "sectarian_chronicles",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Sectarian Chronicles & Dynastic Lists",
       "original_folder": "01_primary_texts",
       "name": "mahavamsa_geiger_1912.pdf",
       "status": "ok",
@@ -1271,15 +1619,51 @@
         {
           "id": "WHO-vishnugupta",
           "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Daha-kara Crisis)",
+          "href": "/projects/chanakya/when/#context-daha-kara-crisis"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "Glossary: Vanaprastha",
+          "href": "/projects/chanakya/glossary/#vanaprastha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-019",
-      "section": "primary",
+      "section": "sectarian_chronicles",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Sectarian Chronicles & Dynastic Lists",
       "original_folder": "01_primary_texts",
       "name": "hemachandra_parisistaparvan_jacobi_1932",
       "status": "ok",
@@ -1445,15 +1829,59 @@
         {
           "id": "WHO-vishnugupta",
           "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Himalayan Confederacy)",
+          "href": "/projects/chanakya/when/#context-himalayan-confederacy"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "Glossary: Mahamatya / Mahamantri",
+          "href": "/projects/chanakya/glossary/#mahamatya"
+        },
+        {
+          "id": "Glossary: Raja-kilaka",
+          "href": "/projects/chanakya/glossary/#raja-kilaka"
+        },
+        {
+          "id": "Glossary: Vanaprastha",
+          "href": "/projects/chanakya/glossary/#vanaprastha"
+        },
+        {
+          "id": "Glossary: Vishakanya",
+          "href": "/projects/chanakya/glossary/#vishakanya"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-020",
-      "section": "primary",
+      "section": "sectarian_chronicles",
       "section_num": "I",
-      "section_title": "Primary Texts & Classical Translations",
+      "section_title": "Sectarian Chronicles & Dynastic Lists",
       "original_folder": "01_primary_texts",
       "name": "pargiter_1913_purana_dynasties_kali_age",
       "status": "ok",
@@ -1511,15 +1939,51 @@
         {
           "id": "WHO-vishnugupta",
           "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "Glossary: Vanaprastha",
+          "href": "/projects/chanakya/glossary/#vanaprastha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-022",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "orf_2025_historical_roots_indian_intelligence.pdf",
       "status": "ok",
@@ -1567,15 +2031,23 @@
         {
           "id": "INV-008",
           "href": "/projects/chanakya/how/inv-008-calibrated-executive-councils-and-mantrashakti/"
+        },
+        {
+          "id": "Glossary: Gudhapurusha",
+          "href": "/projects/chanakya/glossary/#gudhapurusha"
+        },
+        {
+          "id": "Glossary: Upadha",
+          "href": "/projects/chanakya/glossary/#upadha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-025",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "oregan_2025_kautilya_modern_accounting_icai.html",
       "status": "ok",
@@ -1611,15 +2083,19 @@
         {
           "id": "INV-029",
           "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+        },
+        {
+          "id": "Glossary: Akshapatala",
+          "href": "/projects/chanakya/glossary/#akshapatala"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-026",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "kumar_babu_2012_cartels_arthasastra.pdf",
       "status": "ok",
@@ -1657,9 +2133,9 @@
     },
     {
       "id": "SRC-027",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "mehta_2018_economic_regulations_antitrust.pdf",
       "status": "ok",
@@ -1697,9 +2173,9 @@
     },
     {
       "id": "SRC-028",
-      "section": "statecraft",
+      "section": "modern_synthesis",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "02_systems_statecraft",
       "name": "ghoshal_1929_hindu_revenue_system",
       "status": "ok",
@@ -1727,15 +2203,71 @@
         {
           "id": "WHO-koshadhyaksha",
           "href": "/projects/chanakya/who/koshadhyaksha/"
+        },
+        {
+          "id": "When: Context (Prologue Magadha)",
+          "href": "/projects/chanakya/when/#context-prologue-foundations"
+        },
+        {
+          "id": "When: Context (Daha-kara Crisis)",
+          "href": "/projects/chanakya/when/#context-daha-kara-crisis"
+        },
+        {
+          "id": "When: Context (Shikha-Pratigya)",
+          "href": "/projects/chanakya/when/#context-sikha-pratijna"
+        },
+        {
+          "id": "When: Context (Royal Stables & Audit)",
+          "href": "/projects/chanakya/when/#context-royal-stables"
+        },
+        {
+          "id": "When: Context (Nanda-Maurya Transition)",
+          "href": "/projects/chanakya/when/#context-night-of-broken-crowns"
+        },
+        {
+          "id": "When: Context (Kaumudi Consolidation)",
+          "href": "/projects/chanakya/when/#context-kaumudi-rupture"
+        },
+        {
+          "id": "When: Context (Guild & Ministerial Reconciliation)",
+          "href": "/projects/chanakya/when/#context-execution-ground"
+        },
+        {
+          "id": "When: Context (Mauryan Imperial Scaling)",
+          "href": "/projects/chanakya/when/#context-mauryan-reign"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Glossary: Samaharta",
+          "href": "/projects/chanakya/glossary/#samaharta"
+        },
+        {
+          "id": "Glossary: Sannidhata",
+          "href": "/projects/chanakya/glossary/#sannidhata"
+        },
+        {
+          "id": "Glossary: Pranaya",
+          "href": "/projects/chanakya/glossary/#pranaya"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-029",
-      "section": "statecraft",
+      "section": "modern_synthesis",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "02_systems_statecraft",
       "name": "majumdar_1922_corporate_life_ancient_india",
       "status": "ok",
@@ -1781,15 +2313,35 @@
         {
           "id": "WHO-kaikeyaraja",
           "href": "/projects/chanakya/who/kaikeyaraja/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Glossary: Shreni",
+          "href": "/projects/chanakya/glossary/#shreni"
+        },
+        {
+          "id": "Glossary: Ganaparishad",
+          "href": "/projects/chanakya/glossary/#ganaparisad"
+        },
+        {
+          "id": "Glossary: Paura-sabha",
+          "href": "/projects/chanakya/glossary/#paura-sabha"
+        },
+        {
+          "id": "Glossary: Sabha & Samiti",
+          "href": "/projects/chanakya/glossary/#sabha-samiti"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-034",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "insa_srinivasan_rainfall_measurement.pdf",
       "status": "ok",
@@ -1823,9 +2375,9 @@
     },
     {
       "id": "SRC-035",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "insa_srinivasan_water_lifting_devices.pdf",
       "status": "ok",
@@ -1859,9 +2411,9 @@
     },
     {
       "id": "SRC-036",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "insa_sarma_1998_environment_arthasastra.pdf",
       "status": "ok",
@@ -1870,9 +2422,9 @@
       "formats": [
         "PDF"
       ],
-      "author": "S. S. Sarma",
+      "author": "Sunil Sen Sarma",
       "year": "1998",
-      "title": "Environmental Protection and Forest Administration in Kautilya's Arthasastra",
+      "title": "Contemporaneity of the Perception on Environment in Kautilya's Arthasastra",
       "publisher": "Indian Journal of History of Science, Vol. 33, No. 1 (INSA)",
       "url": "https://insa.nic.in/writereaddata/UpLoadedFiles/IJHS/Vol33_1_4_SSSarma.pdf",
       "local_files": [
@@ -1884,15 +2436,24 @@
       ],
       "total_bytes": 190432,
       "size_human": "186 KB",
-      "mining_status": "Pending",
-      "cited_by": [],
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "INV-030",
+          "href": "/projects/chanakya/how/inv-030-six-board-military-logistics-and-pastoral-complex/"
+        },
+        {
+          "id": "Where: Himalayan Foothills",
+          "href": "/projects/chanakya/where/himalayan-foothills/"
+        }
+      ],
       "note": null
     },
     {
       "id": "SRC-037",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "insa_singh_mining_metallurgy_officers.pdf",
       "status": "ok",
@@ -1920,15 +2481,19 @@
         {
           "id": "INV-029",
           "href": "/projects/chanakya/how/inv-029-high-security-goldsmith-akshashala-and-metallurgy/"
+        },
+        {
+          "id": "Glossary: Akshashala",
+          "href": "/projects/chanakya/glossary/#akshashala"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-038",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "insa_mainkar_metrology_arthasastra.pdf",
       "status": "ok",
@@ -1956,15 +2521,39 @@
         {
           "id": "INV-026",
           "href": "/projects/chanakya/how/inv-026-hardware-encoded-vyaji-scales-and-loss-benchmarks/"
+        },
+        {
+          "id": "Glossary: Drona",
+          "href": "/projects/chanakya/glossary/#drona"
+        },
+        {
+          "id": "Glossary: Karshapana",
+          "href": "/projects/chanakya/glossary/#karsapana"
+        },
+        {
+          "id": "Glossary: Masha",
+          "href": "/projects/chanakya/glossary/#masha"
+        },
+        {
+          "id": "Glossary: Nalika",
+          "href": "/projects/chanakya/glossary/#nalika"
+        },
+        {
+          "id": "Glossary: Pana",
+          "href": "/projects/chanakya/glossary/#pana"
+        },
+        {
+          "id": "Glossary: Rupadarshaka",
+          "href": "/projects/chanakya/glossary/#rupadarshaka"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-040",
-      "section": "statecraft",
+      "section": "applied_technical",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Applied Technical, Economic & Game-Theory Papers",
       "original_folder": "02_systems_statecraft",
       "name": "kamal_2025_idsa_tantrayukti_shang_yang.pdf",
       "status": "ok",
@@ -1992,15 +2581,19 @@
         {
           "id": "INV-041",
           "href": "/projects/chanakya/how/inv-041-thirty-two-tantrayukti-scientific-treatise-grammar/"
+        },
+        {
+          "id": "Glossary: Anvikshiki",
+          "href": "/projects/chanakya/glossary/#anvikshiki"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-044",
-      "section": "statecraft",
+      "section": "modern_synthesis",
       "section_num": "II",
-      "section_title": "Statecraft, Systems & Institutional Analyses",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "02_systems_statecraft",
       "name": "chakravarti_1941_art_of_war_ancient_india",
       "status": "ok",
@@ -2050,15 +2643,27 @@
         {
           "id": "WHO-king-purusottama",
           "href": "/projects/chanakya/who/king-purusottama/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Glossary: Tushnim-Yuddha",
+          "href": "/projects/chanakya/glossary/#tushnim-yuddha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-046",
-      "section": "worldbuilding",
+      "section": "archaeology",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Material Archaeology",
       "original_folder": "03_narrative_worldbuilding",
       "name": "waddell_1903_excavations_pataliputra",
       "status": "ok",
@@ -2108,15 +2713,23 @@
         {
           "id": "WHO-megasthenes",
           "href": "/projects/chanakya/who/megasthenes/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "Where: Pataliputra (Archaeology)",
+          "href": "/projects/chanakya/where/pataliputra/#archaeological-material-record"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-047",
-      "section": "worldbuilding",
+      "section": "archaeology",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Material Archaeology",
       "original_folder": "03_narrative_worldbuilding",
       "name": "altekar_1959_kumrahar_excavations",
       "status": "ok",
@@ -2162,15 +2775,23 @@
         {
           "id": "WHO-candragupta",
           "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "Where: Pataliputra (Archaeology)",
+          "href": "/projects/chanakya/where/pataliputra/#archaeological-material-record"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-051",
-      "section": "worldbuilding",
+      "section": "archaeology",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Material Archaeology",
       "original_folder": "03_narrative_worldbuilding",
       "name": "marshall_1951_taxila_vol1_fulltext.txt",
       "status": "ok",
@@ -2238,15 +2859,31 @@
         {
           "id": "WHO-raja-ambhiraja",
           "href": "/projects/chanakya/who/raja-ambhiraja/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "Where: Takshashila (Archaeology)",
+          "href": "/projects/chanakya/where/takshashila-taxila/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Karshapana",
+          "href": "/projects/chanakya/glossary/#karsapana"
+        },
+        {
+          "id": "Glossary: Samavartana",
+          "href": "/projects/chanakya/glossary/#samavartana"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-053",
-      "section": "worldbuilding",
+      "section": "modern_synthesis",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "03_narrative_worldbuilding",
       "name": "mookerji_1943_chandragupta_fulltext.txt",
       "status": "ok",
@@ -2454,15 +3091,115 @@
         {
           "id": "WHO-subandhu",
           "href": "/projects/chanakya/who/subandhu/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Context (Prologue Magadha)",
+          "href": "/projects/chanakya/when/#context-prologue-foundations"
+        },
+        {
+          "id": "When: Context (Vitasta & Punjab Vacuum)",
+          "href": "/projects/chanakya/when/#context-vitasta-vacuum"
+        },
+        {
+          "id": "When: Context (Royal Stables & Audit)",
+          "href": "/projects/chanakya/when/#context-royal-stables"
+        },
+        {
+          "id": "When: Context (Himalayan Confederacy)",
+          "href": "/projects/chanakya/when/#context-himalayan-confederacy"
+        },
+        {
+          "id": "When: Context (Mauryan Imperial Scaling)",
+          "href": "/projects/chanakya/when/#context-mauryan-reign"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Where: Uttarapatha Logistics",
+          "href": "/projects/chanakya/where/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Raja-kilaka",
+          "href": "/projects/chanakya/glossary/#raja-kilaka"
+        },
+        {
+          "id": "Glossary: Amatya",
+          "href": "/projects/chanakya/glossary/#amatya"
+        },
+        {
+          "id": "Glossary: Dharmasthiya",
+          "href": "/projects/chanakya/glossary/#dharmasthiya"
+        },
+        {
+          "id": "Glossary: Duta-dharma",
+          "href": "/projects/chanakya/glossary/#duta-dharma"
+        },
+        {
+          "id": "Glossary: Gudhapurusha",
+          "href": "/projects/chanakya/glossary/#gudhapurusha"
+        },
+        {
+          "id": "Glossary: Jnana-sabha",
+          "href": "/projects/chanakya/glossary/#jnana-sabha"
+        },
+        {
+          "id": "Glossary: Mandala (Rajamandala)",
+          "href": "/projects/chanakya/glossary/#mandala"
+        },
+        {
+          "id": "Glossary: Mantriparishad",
+          "href": "/projects/chanakya/glossary/#mantriparishad"
+        },
+        {
+          "id": "Glossary: Paura-sabha",
+          "href": "/projects/chanakya/glossary/#paura-sabha"
+        },
+        {
+          "id": "Glossary: Rajadharma",
+          "href": "/projects/chanakya/glossary/#rajadharma"
+        },
+        {
+          "id": "Glossary: Samavartana",
+          "href": "/projects/chanakya/glossary/#samavartana"
+        },
+        {
+          "id": "Glossary: Saptanga",
+          "href": "/projects/chanakya/glossary/#saptanga"
+        },
+        {
+          "id": "Glossary: Uttarapatha",
+          "href": "/projects/chanakya/glossary/#uttarapatha"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-054",
-      "section": "worldbuilding",
+      "section": "modern_synthesis",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "03_narrative_worldbuilding",
       "name": "sastri_1952_age_of_nandas_mauryas_ignca.pdf",
       "status": "ok",
@@ -2778,15 +3515,83 @@
         {
           "id": "WHO-yogananda",
           "href": "/projects/chanakya/who/yogananda/"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Prologue Magadha)",
+          "href": "/projects/chanakya/when/#context-prologue-foundations"
+        },
+        {
+          "id": "When: Context (Daha-kara Crisis)",
+          "href": "/projects/chanakya/when/#context-daha-kara-crisis"
+        },
+        {
+          "id": "When: Context (Shikha-Pratigya)",
+          "href": "/projects/chanakya/when/#context-sikha-pratijna"
+        },
+        {
+          "id": "When: Context (Vitasta & Punjab Vacuum)",
+          "href": "/projects/chanakya/when/#context-vitasta-vacuum"
+        },
+        {
+          "id": "When: Context (Royal Stables & Audit)",
+          "href": "/projects/chanakya/when/#context-royal-stables"
+        },
+        {
+          "id": "When: Context (Himalayan Confederacy)",
+          "href": "/projects/chanakya/when/#context-himalayan-confederacy"
+        },
+        {
+          "id": "When: Context (Nanda-Maurya Transition)",
+          "href": "/projects/chanakya/when/#context-night-of-broken-crowns"
+        },
+        {
+          "id": "When: Context (Kaumudi Consolidation)",
+          "href": "/projects/chanakya/when/#context-kaumudi-rupture"
+        },
+        {
+          "id": "When: Context (Guild & Ministerial Reconciliation)",
+          "href": "/projects/chanakya/when/#context-execution-ground"
+        },
+        {
+          "id": "When: Context (Mauryan Imperial Scaling)",
+          "href": "/projects/chanakya/when/#context-mauryan-reign"
+        },
+        {
+          "id": "Glossary: Daha-kara",
+          "href": "/projects/chanakya/glossary/#daha-kara"
+        },
+        {
+          "id": "Glossary: Ganaparishad",
+          "href": "/projects/chanakya/glossary/#ganaparisad"
+        },
+        {
+          "id": "Glossary: Jnana-sabha",
+          "href": "/projects/chanakya/glossary/#jnana-sabha"
+        },
+        {
+          "id": "Glossary: Mahamatya / Mahamantri",
+          "href": "/projects/chanakya/glossary/#mahamatya"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-055",
-      "section": "worldbuilding",
+      "section": "modern_synthesis",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "03_narrative_worldbuilding",
       "name": "thapar_asoka_decline_of_mauryas",
       "status": "ok",
@@ -2844,15 +3649,63 @@
         {
           "id": "WHO-seleucus-nicator",
           "href": "/projects/chanakya/who/seleucus-nicator/"
+        },
+        {
+          "id": "When: Context (Prologue Magadha)",
+          "href": "/projects/chanakya/when/#context-prologue-foundations"
+        },
+        {
+          "id": "When: Context (Daha-kara Crisis)",
+          "href": "/projects/chanakya/when/#context-daha-kara-crisis"
+        },
+        {
+          "id": "When: Context (Shikha-Pratigya)",
+          "href": "/projects/chanakya/when/#context-sikha-pratijna"
+        },
+        {
+          "id": "When: Context (Vitasta & Punjab Vacuum)",
+          "href": "/projects/chanakya/when/#context-vitasta-vacuum"
+        },
+        {
+          "id": "When: Context (Nanda-Maurya Transition)",
+          "href": "/projects/chanakya/when/#context-night-of-broken-crowns"
+        },
+        {
+          "id": "When: Context (Kaumudi Consolidation)",
+          "href": "/projects/chanakya/when/#context-kaumudi-rupture"
+        },
+        {
+          "id": "When: Context (Guild & Ministerial Reconciliation)",
+          "href": "/projects/chanakya/when/#context-execution-ground"
+        },
+        {
+          "id": "When: Context (Mauryan Imperial Scaling)",
+          "href": "/projects/chanakya/when/#context-mauryan-reign"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Glossary: Shreni",
+          "href": "/projects/chanakya/glossary/#shreni"
         }
       ],
       "note": null
     },
     {
       "id": "SRC-056",
-      "section": "worldbuilding",
+      "section": "modern_synthesis",
       "section_num": "III",
-      "section_title": "Historical, Archaeological & Worldbuilding Sources",
+      "section_title": "Modern Historical Synthesis",
       "original_folder": "03_narrative_worldbuilding",
       "name": "deloche_1993_transport_communications_vol1.pdf",
       "status": "ok",
@@ -2888,6 +3741,352 @@
         {
           "id": "WHO-megasthenes",
           "href": "/projects/chanakya/who/megasthenes/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Where: Uttarapatha Logistics",
+          "href": "/projects/chanakya/where/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Antapala",
+          "href": "/projects/chanakya/glossary/#antapala"
+        },
+        {
+          "id": "Glossary: Uttarapatha",
+          "href": "/projects/chanakya/glossary/#uttarapatha"
+        }
+      ],
+      "note": null
+    },
+    {
+      "id": "SRC-094",
+      "section": "modern_literary",
+      "section_num": "IV",
+      "section_title": "Modern Literary",
+      "original_folder": "modern_literary",
+      "name": "doordarshan_chanakya_1991",
+      "status": "ok",
+      "is_local": true,
+      "availability": "Modern Literary Reference",
+      "formats": [
+        "TV"
+      ],
+      "author": "Chandraprakash Dwivedi",
+      "year": "1991-1992",
+      "title": "Chanakya (Doordarshan Television Series, 47 Episodes)",
+      "publisher": "Doordarshan National / Prasar Bharati",
+      "url": "https://en.wikipedia.org/wiki/Chanakya_(TV_series)",
+      "local_files": [],
+      "total_bytes": 0,
+      "size_human": null,
+      "mining_status": "Mined",
+      "cited_by": [
+        {
+          "id": "Who: Acharya Ajaya",
+          "href": "/projects/chanakya/who/acarya-ajaya/"
+        },
+        {
+          "id": "Who: Agnivesha",
+          "href": "/projects/chanakya/who/agnivesa/"
+        },
+        {
+          "id": "Who: Akshaya",
+          "href": "/projects/chanakya/who/aksaya/"
+        },
+        {
+          "id": "Who: Angada's Mother",
+          "href": "/projects/chanakya/who/angadas-mother/"
+        },
+        {
+          "id": "Who: Bhamini",
+          "href": "/projects/chanakya/who/bhamini/"
+        },
+        {
+          "id": "Who: Princess Dharini",
+          "href": "/projects/chanakya/who/dharini/"
+        },
+        {
+          "id": "Who: Gautami",
+          "href": "/projects/chanakya/who/gautami/"
+        },
+        {
+          "id": "Who: Princess Kalyani",
+          "href": "/projects/chanakya/who/kalyani/"
+        },
+        {
+          "id": "Who: Laghurudra",
+          "href": "/projects/chanakya/who/laghurudra/"
+        },
+        {
+          "id": "Who: Maitreyi",
+          "href": "/projects/chanakya/who/maitreyi/"
+        },
+        {
+          "id": "Who: Paura-Milinda",
+          "href": "/projects/chanakya/who/paura-milinda/"
+        },
+        {
+          "id": "Who: Prince Sutanu",
+          "href": "/projects/chanakya/who/prince-sutanu/"
+        },
+        {
+          "id": "Who: Saudamini & Matula",
+          "href": "/projects/chanakya/who/saudamini/"
+        },
+        {
+          "id": "Who: Shishupala",
+          "href": "/projects/chanakya/who/shishupala/"
+        },
+        {
+          "id": "Who: Senapati Simharana",
+          "href": "/projects/chanakya/who/simharana/"
+        },
+        {
+          "id": "Who: Shreshthi Dushyanta",
+          "href": "/projects/chanakya/who/sresthi-dusyanta/"
+        },
+        {
+          "id": "Who: Shubhada",
+          "href": "/projects/chanakya/who/subhada/"
+        },
+        {
+          "id": "Who: Sutanu's Mother",
+          "href": "/projects/chanakya/who/sutanus-mother/"
+        },
+        {
+          "id": "Who: Suvasini",
+          "href": "/projects/chanakya/who/suvasini/"
+        },
+        {
+          "id": "Who: Udraka & Dai Ma",
+          "href": "/projects/chanakya/who/udraka/"
+        },
+        {
+          "id": "Who: Vasudha",
+          "href": "/projects/chanakya/who/vasudha/"
+        },
+        {
+          "id": "Who: Yuvaraja Sukesha",
+          "href": "/projects/chanakya/who/yuvaraja-sukesa/"
+        },
+        {
+          "id": "Where: vahika",
+          "href": "/projects/chanakya/where/vahika/"
+        },
+        {
+          "id": "When (Timeline)",
+          "href": "/projects/chanakya/when/"
+        },
+        {
+          "id": "When: Traditions (Chandragupta Lineage)",
+          "href": "/projects/chanakya/when/#traditions-chandragupta-lineage"
+        },
+        {
+          "id": "When: Traditions (Chanakya Origin & Vow)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-origin-vow"
+        },
+        {
+          "id": "When: Traditions (Fall of Dhanananda)",
+          "href": "/projects/chanakya/when/#traditions-fall-of-dhanananda"
+        },
+        {
+          "id": "When: Traditions (Death of Parvataka)",
+          "href": "/projects/chanakya/when/#traditions-death-of-parvataka"
+        },
+        {
+          "id": "When: Traditions (Chanakya Retirement & Subandhu)",
+          "href": "/projects/chanakya/when/#traditions-chanakya-retirement-subandhu"
+        },
+        {
+          "id": "When: Context (Daha-kara Crisis)",
+          "href": "/projects/chanakya/when/#context-daha-kara-crisis"
+        },
+        {
+          "id": "When: Context (Shikha-Pratigya)",
+          "href": "/projects/chanakya/when/#context-sikha-pratijna"
+        },
+        {
+          "id": "When: Context (Vitasta & Punjab Vacuum)",
+          "href": "/projects/chanakya/when/#context-vitasta-vacuum"
+        },
+        {
+          "id": "When: Context (Royal Stables & Audit)",
+          "href": "/projects/chanakya/when/#context-royal-stables"
+        },
+        {
+          "id": "When: Context (Himalayan Confederacy)",
+          "href": "/projects/chanakya/when/#context-himalayan-confederacy"
+        },
+        {
+          "id": "When: Context (Nanda-Maurya Transition)",
+          "href": "/projects/chanakya/when/#context-night-of-broken-crowns"
+        },
+        {
+          "id": "When: Context (Kaumudi Consolidation)",
+          "href": "/projects/chanakya/when/#context-kaumudi-rupture"
+        },
+        {
+          "id": "When: Context (Guild & Ministerial Reconciliation)",
+          "href": "/projects/chanakya/when/#context-execution-ground"
+        },
+        {
+          "id": "WHO-vishnugupta",
+          "href": "/projects/chanakya/who/vishnugupta/"
+        },
+        {
+          "id": "WHO-candragupta",
+          "href": "/projects/chanakya/who/candragupta/"
+        },
+        {
+          "id": "WHO-dhanananda",
+          "href": "/projects/chanakya/who/dhanananda/"
+        },
+        {
+          "id": "WHO-parvatesvara",
+          "href": "/projects/chanakya/who/parvatesvara/"
+        },
+        {
+          "id": "WHO-amatya-raksasa",
+          "href": "/projects/chanakya/who/amatya-raksasa/"
+        },
+        {
+          "id": "WHO-alaksendra",
+          "href": "/projects/chanakya/who/alaksendra/"
+        },
+        {
+          "id": "Where: Pataliputra (Archaeology)",
+          "href": "/projects/chanakya/where/pataliputra/#archaeological-material-record"
+        },
+        {
+          "id": "Where: Takshashila (Archaeology)",
+          "href": "/projects/chanakya/where/takshashila-taxila/#archaeological-material-record"
+        },
+        {
+          "id": "Where: Uttarapatha Logistics",
+          "href": "/projects/chanakya/where/#archaeological-material-record"
+        },
+        {
+          "id": "Glossary: Abhigyana-patra",
+          "href": "/projects/chanakya/glossary/#abhijnana-patra"
+        },
+        {
+          "id": "Glossary: Ashvashala",
+          "href": "/projects/chanakya/glossary/#asvasala"
+        },
+        {
+          "id": "Glossary: Daha-kara",
+          "href": "/projects/chanakya/glossary/#daha-kara"
+        },
+        {
+          "id": "Glossary: Kantakashodhana",
+          "href": "/projects/chanakya/glossary/#kantakasodhana"
+        },
+        {
+          "id": "Glossary: Karshapana",
+          "href": "/projects/chanakya/glossary/#karsapana"
+        },
+        {
+          "id": "Glossary: Mudradhyaksha",
+          "href": "/projects/chanakya/glossary/#mudradhyaksha"
+        },
+        {
+          "id": "Glossary: Raja-kilaka",
+          "href": "/projects/chanakya/glossary/#raja-kilaka"
+        },
+        {
+          "id": "Glossary: Samaharta",
+          "href": "/projects/chanakya/glossary/#samaharta"
+        },
+        {
+          "id": "Glossary: Shikha-Pratigya",
+          "href": "/projects/chanakya/glossary/#sikha-pratijna"
+        },
+        {
+          "id": "Glossary: Jnana-sabha",
+          "href": "/projects/chanakya/glossary/#jnana-sabha"
+        },
+        {
+          "id": "Glossary: Margadarshaka Samhita",
+          "href": "/projects/chanakya/glossary/#margadarshaka-samhita"
+        },
+        {
+          "id": "Glossary: Mudra (Signet Ring)",
+          "href": "/projects/chanakya/glossary/#mudra"
+        },
+        {
+          "id": "Glossary: Rajaniti",
+          "href": "/projects/chanakya/glossary/#rajaniti"
+        },
+        {
+          "id": "Glossary: Tantrayukti",
+          "href": "/projects/chanakya/glossary/#tantrayukti"
+        },
+        {
+          "id": "Glossary: Vanaprastha",
+          "href": "/projects/chanakya/glossary/#vanaprastha"
+        },
+        {
+          "id": "Glossary: Vidyapeetha",
+          "href": "/projects/chanakya/glossary/#vidyapitha"
+        },
+        {
+          "id": "Glossary: Yuvaraja",
+          "href": "/projects/chanakya/glossary/#yuvaraja"
+        },
+        {
+          "id": "Glossary: Bheda",
+          "href": "/projects/chanakya/glossary/#bheda"
+        },
+        {
+          "id": "Glossary: Duta-dharma",
+          "href": "/projects/chanakya/glossary/#duta-dharma"
+        },
+        {
+          "id": "Glossary: Gudhapurusha",
+          "href": "/projects/chanakya/glossary/#gudhapurusha"
+        },
+        {
+          "id": "Glossary: Indriya-jaya",
+          "href": "/projects/chanakya/glossary/#indriya-jaya"
+        },
+        {
+          "id": "Glossary: Kaumudi Mahotsava",
+          "href": "/projects/chanakya/glossary/#kaumudi-mahotsava"
+        },
+        {
+          "id": "Glossary: Mantriparishad",
+          "href": "/projects/chanakya/glossary/#mantriparishad"
+        },
+        {
+          "id": "Glossary: Paura-sabha",
+          "href": "/projects/chanakya/glossary/#paura-sabha"
+        },
+        {
+          "id": "Glossary: Rajadharma",
+          "href": "/projects/chanakya/glossary/#rajadharma"
+        },
+        {
+          "id": "Glossary: Sabha & Samiti",
+          "href": "/projects/chanakya/glossary/#sabha-samiti"
+        },
+        {
+          "id": "Glossary: Samavartana",
+          "href": "/projects/chanakya/glossary/#samavartana"
+        },
+        {
+          "id": "Glossary: Tushnim-Yuddha",
+          "href": "/projects/chanakya/glossary/#tushnim-yuddha"
+        },
+        {
+          "id": "Glossary: Vishakanya",
+          "href": "/projects/chanakya/glossary/#vishakanya"
         }
       ],
       "note": null

@@ -1,5 +1,5 @@
 /* City-Agnostic 16:9 Scientific MapLibre GL JS + Turf.js Controller
- * Loads ./pataliputra.geojson dynamically — zero hardcoded city coordinates or IDs. */
+ * Loads ./pataliputra.geojson dynamically, with zero hardcoded city coordinates or IDs. */
 (async function initCityMap() {
   const res = await fetch("./pataliputra.geojson");
   const geojson = await res.json();

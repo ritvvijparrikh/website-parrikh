@@ -47,15 +47,15 @@
 ### HawaKal (Delhi-NCR Air Quality Forecast)
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
 
-### Chanakya (4th-Century BCE Bharat Encyclopedia & Narrated Recap)
-- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): Features the 4:20 narrated interactive Chanakya Recap (20 geo-synced scenes, 4 Act chapters, and full timestamped transcript from 339 BCE to 321 BCE) plus a 132-page hyperlinked historical encyclopedia of Magadha, Pataliputra, Taxila, Gandhara, Alexander's invasion, and Chandragupta Maurya.
-- [Characters of Chanakya (68 Biographies)]({{ "projects/chanakya/world/characters/" | absURL }}): Biographies of Chanakya, Chandragupta, Samrat Dhanananda, Amatya Rakshasa, Mahamatya Shaktar, King Purushottama (Porus), Alexander, and 61 more figures.
-- [Major Events & Crises (339 BCE to 321 BCE)]({{ "projects/chanakya/world/events/" | absURL }}): Standalone accounts of the Daha-kara Crisis, Shikha-Pratigya, Jhelum campaign, Night of Broken Crowns, and the bloodless surrender of Amatya Rakshasa.
-- [Kingdoms & Geography (24 Regions)]({{ "projects/chanakya/world/kingdoms/" | absURL }}): Border-free 4K historical maps, distances from Pataliputra, modern equivalents, and ancient highways (Uttarapatha, Ganga-Sona, Dakshinapatha).
-- [Notable Locations (23 Sites)]({{ "projects/chanakya/world/locations/" | absURL }}): Suganga Palace, Taxila Gurukula, Royal Stables, Parishad Bhavana, Nepal Royal Palace, and frontier war camps.
-- [Factions & Realms (8 Powers)]({{ "projects/chanakya/world/factions/" | absURL }}): Nanda Empire, Chanakya's Movement, Institutional Old Guard, Northwestern Kingdoms, Himalayan Confederacy, Eastern Republics, and Macedonian command.
-- [Glossary of Statecraft & Culture]({{ "projects/chanakya/world/glossary/" | absURL }}): Sanskrit titles, Karshapana silver, Kantakashodhana, Abhigyana-patra, and diplomatic institutions.
-- [Master Chronology (528 BCE to 321 BCE)]({{ "projects/chanakya/world/timeline/" | absURL }}): Hyperlinked timeline from Bimbisara's Rajagriha to the Mauryan restoration.
+### Chanakya (4th-Century BCE Bharat World Encyclopedia & State-Architect Atlas)
+- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): 6-season, 32-episode historical world bible grounded in a 30-source Mandatory Canon, featuring 143 character profiles, 32 ancient kingdoms and locations, 41 Chanakya statecraft inventions, 42 Arthashastra verse commentaries, 36 primary historical anecdotes, and an interactive Chanakya Recap.
+- [Who: 143 Historical & Dramatic Profiles]({{ "projects/chanakya/who/" | absURL }}): Source-verified biographies with History vs. Drama audits across Chanakya, Chandragupta Maurya, Samrat Dhanananda, Amatya Rakshasa, Mahamatya Shaktar, King Purushottama (Porus), King Ambhi, Alexander, Seleucus, and 134 more figures.
+- [Where: 32 Kingdoms, Cities & Archaeological Sites]({{ "projects/chanakya/where/" | absURL }}): Pataliputra, Taxila (Takshashila), Magadha, Gandhara, Abhisara, Paurava, and the Uttarapatha highway backed by Waddell, Altekar & Mishra, Marshall, and Deloche.
+- [When: Chronology, Four-Act Arc & 36 Primary Anecdotes]({{ "projects/chanakya/when/" | absURL }}): Master timeline from 528 BCE to 297 BCE with Four-Act structural analysis, History vs. Drama crisis audits, and 36 cited primary anecdotes.
+- [How: 41 Systems & Institutional Inventions of Chanakya]({{ "projects/chanakya/how/" | absURL }}): State-architect blueprints grouped across 5 operational phases and 12 college specializations, from three-source spy corroboration and Upadha vetting to Samaharta/Sannidhata fiscal separation, punch-marked currency, rain gauges, and Tantrayukti logic.
+- [Episodes: 32 Continuity-Locked Episodes (Seasons 1 to 6)]({{ "projects/chanakya/episodes/" | absURL }}): Full episode dossiers mapping each episode's Statecraft Dilemma directly to Arthashastra resolutions and INV-XXX inventions.
+- [Glossary: Provenance-Tagged Statecraft & Cultural Lexicon]({{ "projects/chanakya/glossary/" | absURL }}): Sanskrit political offices, legal courts, metrology, currency, and rituals clearly tagged between Classically Attested Mandatory Canon sources and Modern Literary drama.
+- [Citations: 30-Source Mandatory Canon & 42 Arthashastra Verse Commentaries]({{ "projects/chanakya/bibliography/" | absURL }}): Locally verified primary texts (Kangle's Arthashastra, Mudrarakshasa, Megasthenes/McCrindle, Justin, Mahavamsa, Parishishtaparvan, Puranas), archaeology, technical papers, and Modern Literary attribution (SRC-094).
 
 ## Featured Essays
 - [Build the machine that builds the machine that builds the...]({{ "ritvvij-parrikh/blogs/build-the-machine/" | absURL }}): Six-layer AI product architecture separating four shared Left-Brain layers, one private Right-Brain studio layer, and human final craft.
@@ -75,7 +75,9 @@
 - Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
 - Vasu Releases JSON Feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}
 - Chanakya Recap Chronicle JSON (20 scenes, coordinates, spoken narration): {{ "projects/chanakya/story-data.json" | absURL }}
-- Chanakya Encyclopedia Index JSON (151 entities): {{ "projects/chanakya/search-index.json" | absURL }}
+- Chanakya Unified Search Index JSON (Characters, Locations, Events, Glossary, Inventions): {{ "projects/chanakya/search-index.json" | absURL }}
+- Chanakya Inventions & Arthashastra Matrix JSON (41 inventions, 42 verses): {{ "projects/chanakya/matrix.json" | absURL }}
+- Chanakya Mandatory Canon Bibliography JSON (30 verified sources): {{ "projects/chanakya/bibliography/sources.json" | absURL }}
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 
