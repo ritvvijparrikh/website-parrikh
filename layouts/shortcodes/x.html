@@ -1,0 +1,2 @@
+{{- $url := .Get "url" | default (.Get 0) -}}
+{{- with $url }}<p class="sabi-embed-link"><a href="{{ . }}" target="_blank" rel="noopener noreferrer">View post on X</a></p>{{ end }}

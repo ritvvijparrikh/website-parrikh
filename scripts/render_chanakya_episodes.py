@@ -130,32 +130,65 @@ def match_who_url(canonical: str, spoken: str, who_map: Dict[str, str]) -> Optio
     return None
 
 
+GEO_ATLAS_TO_WHERE_SLUG: Dict[str, str] = {
+    "pataliputra": "patna",
+    "pataligrama": "patna",
+    "rajagriha-girivraja": "rajgir",
+    "vaishali-vajji": "vaishali",
+    "champa-anga": "bhagalpur",
+    "kashi-varanasi": "kashi",
+    "shravasti-kosala": "shravasti",
+    "mallarajya": "kushinagar",
+    "sohgaura": "gorakhpur",
+    "ujjayini-avanti": "ujjain",
+    "sudarshana-girnar": "girnar",
+    "bharukaccha": "bharuch",
+    "tosali": "kalinga",
+    "tamralipti": "tamluk",
+    "vipasa": "beas-river",
+    "takshashila-taxila": "taxila",
+    "paurava-jhelum": "porus-kingdom",
+    "sakala": "sialkot",
+    "vahika": "central-punjab",
+    "malava-kshudraka": "multan-republics",
+    "abhisara": "poonch",
+    "sindhu-indus": "hund",
+    "pushkalavati-gandhara": "peshawar",
+    "masakavati": "swat-fort",
+    "aornos": "pir-sar-peak",
+    "kapisi": "kabul",
+    "kasmira": "kashmir",
+    "kuluta": "kullu",
+    "nepala": "nepal",
+}
+
+
 def geo_label(slug: str) -> str:
     labels = {
-        "Pataliputra": "Pataliputra (Patna)",
-        "Pataligrama": "Patna Ghat",
+        "Pataliputra": "Patna",
+        "Pataligrama": "Patna",
         "Takshashila_Taxila": "Taxila",
         "Ujjayini_Avanti": "Ujjain",
-        "Kashi_Varanasi": "Kashi (Varanasi)",
+        "Kashi_Varanasi": "Kashi",
         "Vaishali_Vajji": "Vaishali",
         "Shravasti_Kosala": "Shravasti",
-        "Sohgaura": "Gorakhpur (Sohgaura)",
-        "Tamralipti": "Tamluk (Bengal Port)",
+        "Sohgaura": "Gorakhpur",
+        "Tamralipti": "Tamluk",
         "Pushkalavati_Gandhara": "Peshawar",
         "Masakavati": "Swat Fort",
         "Aornos": "Pir-Sar Peak",
-        "Sindhu_Indus": "Hund (Indus Crossing)",
-        "Kapisi": "Kabul-Bagram",
-        "Abhisara": "Poonch-Kashmir Hills",
-        "Paurava_Jhelum": "Jhelum Riverbank",
+        "Sindhu_Indus": "Hund",
+        "Kapisi": "Kabul",
+        "Abhisara": "Poonch",
+        "Paurava_Jhelum": "Porus's Kingdom",
         "Vahika": "Central Punjab",
         "Sakala": "Sialkot",
-        "Vipasa": "Beas Riverbank",
+        "Vipasa": "Beas Mutiny Camp",
         "Malava_Kshudraka": "Multan Republics",
         "Himalayan_Foothills": "Himalayan Foothills",
         "Vindhya_Forests": "Vindhya Forests",
-        "Sudarshana_Girnar": "Girnar (Gujarat)",
-        "Bharukaccha": "Bharuch Port",
+        "Sudarshana_Girnar": "Girnar",
+        "Bharukaccha": "Bharuch",
         "Tosali": "Kalinga",
         "Kuluta": "Kullu",
         "Kasmira": "Kashmir",
@@ -333,10 +366,13 @@ faqs:
         seen_geo: set[str] = set()
         for b in ep["beats"]:
             g = b.get("geo_atlas_id")
-            if not g or g in seen_geo:
+            if not g:
                 continue
-            seen_geo.add(g)
-            gslug = g.lower().replace("_", "-")
+            raw_slug = g.lower().replace("_", "-")
+            gslug = GEO_ATLAS_TO_WHERE_SLUG.get(raw_slug, raw_slug)
+            if gslug in seen_geo:
+                continue
+            seen_geo.add(gslug)
             glabel = esc(geo_label(g))
             if gslug in where_map:
                 where_links.append(f'<a href="{where_map[gslug]}">{glabel}</a>')

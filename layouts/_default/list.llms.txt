@@ -16,7 +16,12 @@ This section is unlisted and excluded from search indexing and AI agent retrieva
 ## Pages in {{ .Title | htmlUnescape }}
 {{- range .Pages.ByWeight }}
 {{- if not .Params.noindex }}
-- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with .Description }}: {{ . | htmlUnescape }}{{ end }} | Plain text: {{ printf "%sllms.txt" .Permalink }}
+{{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
+{{- if $extCanon }}
+- [{{ .Title | htmlUnescape }}]({{ .Params.canonical_url }}){{ with (.Description | default .Params.excerpt) }}: {{ . | htmlUnescape }}{{ end }} (Canonical edition)
+{{- else }}
+- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with (.Description | default .Params.excerpt) }}: {{ . | htmlUnescape }}{{ end }} | Plain text: {{ printf "%sllms.txt" .Permalink }}
+{{- end }}
 {{- end }}
 {{- end }}
 {{- with .Params.faqs }}

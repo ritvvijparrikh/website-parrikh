@@ -21,7 +21,7 @@ backlink_aliases: []
 ---
 <p class="doc-lead">Published July 5, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">
-          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/cover.jpg" alt="Signal Movement: Data Engineering and Event Streaming">
+          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/cover.jpg" alt="Signal Movement: Data Engineering and Event Streaming" loading="lazy" decoding="async">
           <figcaption>** Movie: The Founder</figcaption>
         </figure>
 
@@ -38,13 +38,13 @@ backlink_aliases: []
 <h3>Batch Processing</h3>
 <p>At a 30,000-feet view, think of a commercial shipping port. Cargo (data) accumulates at the dock. The port authority (Apache Airflow) does not start loading a ship the moment one container arrives. It runs on a strict timetable (cron schedule). The arrival of cargo, customs clearance, docking, loading: a pre-planned network of dependencies (engineers call a Directed Acyclic Graph, or DAG). Each task has a clear start and a definite end. When the DAG completes, the workers shut down and the servers rest.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-01.jpg" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-01.jpg" loading="lazy" alt="Article content" decoding="async">
   <figcaption></figcaption>
 </figure>
 <h3>Event Streaming</h3>
 <p>A TV broadcast. The media company (Producer) broadcasts its channel (Topic). The medium remembers the order in which programming flows. A new family (Consumer) that subscribes via their set-top box tunes in immediately; nobody calls the network's production crew. And each household knows exactly how much of the broadcast it has watched, down to the minute (the offset).</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-02.jpg" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-02.jpg" loading="lazy" alt="Article content" decoding="async">
   <figcaption></figcaption>
 </figure>
 <p>Now imagine that architecture for data transfer across your organization. Kafka, AWS Kinesis, Google Pub/Sub, Apache Pulsar, Azure Event Hubs all sell versions of it.</p>
@@ -95,7 +95,7 @@ backlink_aliases: []
 <h3>Cost compounds when reliability meets speed</h3>
 <p>This lever is for when the PRD reads: "We need this data in real time, and we can never lose a single record." Here is what reality looks like:</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-03.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/signal-movement-data-engineering-and-event-streaming/img-03.png" loading="lazy" alt="Article content" decoding="async">
   <figcaption></figcaption>
 </figure>
 <p>Cost does not scale linearly across this grid. It multiplies in the bottom-right corner, and you are not paying for speed there, you are paying for speed multiplied by certainty. Architecturally and financially, "real time" and "10-minute delay" are different products.</p>

@@ -1,4 +1,4 @@
-{{- $baseTitle := .Params.seo_title | default .Title -}}
+{{- $baseTitle := (.Params.seo_title | default .Title) | replaceRE `\s*—\s*` ": " -}}
 {{- $title := $baseTitle -}}
 {{- if .IsHome -}}
   {{- $title = .Params.seo_title | default "Ritvvij Parrikh | Vasu, Cerebro, HawaKal & AI Writings" -}}
@@ -11,17 +11,39 @@
     {{- $title = printf "%s | %s" $baseTitle .Site.Title -}}
   {{- end -}}
 {{- end -}}
-{{- $desc := .Description | default .Site.Params.description -}}
+{{- if and (not .IsHome) (gt (len $title) 65) -}}
+  {{- $title = $title | truncate 65 -}}
+{{- end -}}
+{{- $rawDesc := .Description | default .Params.excerpt -}}
+{{- if not $rawDesc -}}
+  {{- $plainSum := .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+  {{- if gt (len $plainSum) 25 -}}
+    {{- $rawDesc = $plainSum | truncate 148 -}}
+  {{- else if and .Parent (not .Parent.IsHome) -}}
+    {{- $rawDesc = printf "%s, published in %s on %s." .Title .Parent.LinkTitle .Site.Title -}}
+  {{- else -}}
+    {{- $rawDesc = .Site.Params.description -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc := $rawDesc | replaceRE `\s*—\s*` ": " | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $metaDesc := $desc | replaceRE `["“”]` "'" -}}
+{{- if gt (len $metaDesc) 148 -}}
+  {{- $metaDesc = $metaDesc | truncate 148 -}}
+{{- end -}}
 {{- $canonical := .Params.canonical_url | default .Permalink -}}
+{{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
+{{- $pageAuthor := .Params.author_display | default .Site.Params.author -}}
+{{- $isBlogPage := and .IsPage (strings.Contains .RelPermalink "/blogs/") (not (strings.HasSuffix .RelPermalink "/blogs/")) -}}
+{{- $resolvedSchemaType := .Params.schema_type | default (cond $isBlogPage "BlogPosting" "WebPage") -}}
 {{- $ogType := "website" -}}
-{{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") .Params.schema_type }}{{ $ogType = "article" }}{{ end -}}
-{{- if eq .Params.schema_type "ProfilePage" }}{{ $ogType = "profile" }}{{ end -}}
+{{- if in (slice "BlogPosting" "Article" "NewsArticle" "TechArticle") $resolvedSchemaType }}{{ $ogType = "article" }}{{ end -}}
+{{- if eq $resolvedSchemaType "ProfilePage" }}{{ $ogType = "profile" }}{{ end -}}
 <title>{{ $title }}</title>
-<meta name="description" content="{{ $desc }}">
+<meta name="description" content="{{ $metaDesc }}">
 {{- with .Keywords }}
 <meta name="keywords" content="{{ delimit . ", " }}">
 {{- end }}
-<meta name="author" content="{{ .Site.Params.author }}">
+<meta name="author" content="{{ $pageAuthor }}">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1b26" media="(prefers-color-scheme: dark)">
 {{- $noIndex := or .Site.Params.noindex .Params.noindex -}}
@@ -51,7 +73,7 @@
 <meta property="og:site_name" content="{{ .Site.Title }}">
 <meta property="og:locale" content="en_US">
 <meta property="og:title" content="{{ $title }}">
-<meta property="og:description" content="{{ $desc }}">
+<meta property="og:description" content="{{ $metaDesc }}">
 <meta property="og:type" content="{{ $ogType }}">
 <meta property="og:url" content="{{ $canonical }}">
 {{- if eq $ogType "article" }}
@@ -63,7 +85,13 @@
 {{- if not $modTime.IsZero }}
 <meta property="article:modified_time" content="{{ $modTime.Format "2006-01-02T15:04:05Z07:00" }}">
 {{- end }}
+{{- if eq $pageAuthor .Site.Params.author }}
 <meta property="article:author" content="{{ printf "%sritvvij-parrikh/" .Site.BaseURL }}">
+{{- else if in (slice "Young Sabi" "Sabi Parikh") $pageAuthor }}
+<meta property="article:author" content="{{ printf "%ssabi/" .Site.BaseURL }}">
+{{- else }}
+<meta property="article:author" content="{{ $pageAuthor }}">
+{{- end }}
 {{- if and .Parent (not .Parent.IsHome) (ne .Parent.LinkTitle "Blogs") }}
 <meta property="article:section" content="{{ .Parent.LinkTitle }}">
 {{- end }}
@@ -88,7 +116,7 @@
 <meta name="twitter:site" content="@ritvvijparrikh">
 <meta name="twitter:creator" content="@ritvvijparrikh">
 <meta name="twitter:title" content="{{ $title }}">
-<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:description" content="{{ $metaDesc }}">
 <meta name="twitter:image" content="{{ $ogImage }}">
 <meta name="twitter:image:alt" content="{{ $title }}">
 
@@ -97,11 +125,12 @@
 <link rel="icon" href="/logo/Ritvvij-Parrikh_white_high-res.png" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="/logo/Ritvvij-Parrikh_black_high-res.png">
 
-<!-- Feeds & GEO (AI Agent Discovery) -->
+<!-- Feeds, Sitemap & GEO (AI Agent Discovery) -->
+<link rel="sitemap" type="application/xml" title="Sitemap" href="{{ "sitemap.xml" | absURL }}">
 {{- with .Site.Home.OutputFormats.Get "RSS" }}
 <link rel="alternate" type="application/rss+xml" title="{{ $.Site.Title }} RSS" href="{{ .Permalink }}">
 {{- end }}
-{{- if not $noIndex }}
+{{- if and (not $noIndex) (not $extCanon) }}
 {{- with .OutputFormats.Get "LLMS" }}
 {{- if not $.IsHome }}
 <link rel="alternate" type="text/plain" title="{{ $.Title }} (Plain Text for AI Agents)" href="{{ .Permalink }}">
@@ -113,6 +142,9 @@
 {{- end }}
 {{- with .Site.Home.OutputFormats.Get "LLMSFULL" }}
 <link rel="alternate" type="text/plain" title="LLMs Full Text (AI Agent Corpus)" href="{{ .Permalink }}">
+{{- end }}
+{{- with .Site.Home.OutputFormats.Get "JSON" }}
+<link rel="alternate" type="application/json" title="{{ $.Site.Title }} Structured Catalog (JSON)" href="{{ .Permalink }}">
 {{- end }}
 
 {{- if not $noIndex }}
@@ -140,6 +172,8 @@
     "Algorithmic distribution"
     "Newsroom workflows"
     "Air quality forecasting"
+    "Serialized audio drama production"
+    "4th-century BCE Indian history"
     "Product management"
   )
   "sameAs" (slice
@@ -172,7 +206,8 @@
     (dict "@type" "ListItem" "position" 8 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/vasu/features/researcher-agent/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 9 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 10 "name" "Chanakya: 4th-Century BCE Bharat World Encyclopedia" "url" (printf "%sprojects/chanakya/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 11 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 11 "name" "Llama Drama: Deterministic Audio-Drama Production Studio" "url" (printf "%sprojects/llama-drama/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 12 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
   -}}
   {{- $homePage := dict
     "@type" "WebPage"
@@ -191,7 +226,15 @@
   {{- end -}}
   {{- $graph = $graph | append $homePage -}}
 {{- else -}}
-  {{- $schemaType := .Params.schema_type | default "WebPage" -}}
+  {{- $schemaType := $resolvedSchemaType -}}
+  {{- $authorObj := dict "@id" $personId -}}
+  {{- if ne $pageAuthor .Site.Params.author -}}
+    {{- if in (slice "Young Sabi" "Sabi Parikh") $pageAuthor -}}
+      {{- $authorObj = dict "@type" "Person" "@id" (printf "%ssabi/#person" .Site.BaseURL) "name" $pageAuthor "url" (printf "%ssabi/" .Site.BaseURL) "sameAs" (slice "https://narishakti.in/sabi/") -}}
+    {{- else -}}
+      {{- $authorObj = dict "@type" "Person" "name" $pageAuthor -}}
+    {{- end -}}
+  {{- end -}}
   {{- $pubDate := "" -}}
   {{- $modDate := "" -}}
   {{- if .Params.changelog_year -}}
@@ -310,7 +353,7 @@
       "url" $canonical
       "inLanguage" "en-US"
       "isPartOf" (dict "@id" $websiteId)
-      "author" (dict "@id" $personId)
+      "author" $authorObj
       "publisher" (dict "@id" $personId)
       "image" $ogImage
       "mainEntityOfPage" (dict "@type" "WebPage" "@id" $canonical)
@@ -321,7 +364,16 @@
         {{- $pageSchema = merge $pageSchema (dict "articleSection" .Parent.LinkTitle) -}}
       {{- end -}}
     {{- end -}}
-    {{- if in (slice "WebPage" "CollectionPage" "CreativeWorkSeries" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
+    {{- if eq $schemaType "TVEpisode" -}}
+      {{- $epNumMatch := findRESubmatch `/ep-(\d+)/` .RelPermalink 1 -}}
+      {{- $seriesRef := dict "@type" "CreativeWorkSeries" "@id" (printf "%sprojects/chanakya/#main" .Site.BaseURL) "name" "Chanakya" "url" (printf "%sprojects/chanakya/" .Site.BaseURL) -}}
+      {{- $pageSchema = merge $pageSchema (dict "partOfSeries" $seriesRef) -}}
+      {{- if $epNumMatch -}}
+        {{- $epNum := int (strings.TrimLeft "0" (index (index $epNumMatch 0) 1)) -}}
+        {{- $pageSchema = merge $pageSchema (dict "episodeNumber" $epNum) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- if in (slice "WebPage" "CollectionPage" "CreativeWorkSeries" "TVEpisode" "BlogPosting" "Article" "NewsArticle" "TechArticle") $schemaType -}}
       {{- $pageSchema = merge $pageSchema (dict "speakable" $speakable) -}}
     {{- end -}}
     {{- with .Keywords -}}
@@ -331,7 +383,12 @@
       {{- $pageSchema = merge $pageSchema (dict "about" (dict "@type" "Place" "name" .name "geo" (dict "@type" "GeoCoordinates" "latitude" .latitude "longitude" .longitude))) -}}
     {{- end -}}
     {{- if eq $schemaType "ProfilePage" -}}
-      {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@id" $personId)) -}}
+      {{- if strings.HasPrefix .RelPermalink "/sabi/" -}}
+        {{- $sabiPerson := dict "@type" "Person" "@id" (printf "%ssabi/#person" .Site.BaseURL) "name" "Sabi Parikh" "url" (printf "%ssabi/" .Site.BaseURL) "description" $desc "sameAs" (slice "https://narishakti.in/sabi/") -}}
+        {{- $pageSchema = merge $pageSchema (dict "mainEntity" $sabiPerson) -}}
+      {{- else -}}
+        {{- $pageSchema = merge $pageSchema (dict "mainEntity" (dict "@id" $personId)) -}}
+      {{- end -}}
     {{- end -}}
     {{- if eq $schemaType "CollectionPage" -}}
       {{- $listItems := slice -}}

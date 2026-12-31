@@ -1,0 +1,4 @@
+{{- $title := .Get "title" -}}
+{{- if $title }}
+<p class="sabi-listing-note"><em>Related collection: {{ $title }}</em></p>
+{{- end }}

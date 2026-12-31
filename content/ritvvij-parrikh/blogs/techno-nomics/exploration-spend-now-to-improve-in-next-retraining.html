@@ -21,7 +21,7 @@ backlink_aliases: []
 ---
 <p class="doc-lead">Published July 18, 2026 in <a href="/ritvvij-parrikh/blogs/techno-nomics/">Techno-nomics</a>.</p>
         <figure class="doc-figure">
-          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/cover.png" alt="Exploration: Spend Now To Improve In Next Retraining">
+          <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/cover.png" alt="Exploration: Spend Now To Improve In Next Retraining" loading="lazy" decoding="async">
         </figure>
 
 <p>Earlier I argued that the feedback loop, not the model, is the compounding asset. But a perfectly closed loop can still starve. If the model only ever learns from what it already shows, the loop compounds a shrinking world. This piece is about the line item that keeps the world from shrinking: exploration.</p>
@@ -100,7 +100,7 @@ backlink_aliases: []
 <p>Leadership wants to increase exposure of items that the recommender is down-ranking? Then use <strong>Boltzmann/Softmax.</strong> It grows exposure proportional to the recommender's score, thus reducing junk. Two limits: it handles cold-start poorly, since exposure follows the model's existing score and a brand-new item has no history to earn one, and within the set it still favors the higher-scored items.</p>
 
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-01.png" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-01.png" alt="Article content" loading="lazy" decoding="async">
 </figure>
 
 <h3>Techniques That Handle Cold-Start</h3>
@@ -108,19 +108,19 @@ backlink_aliases: []
 <p>For real-time surfaces like push notifications, drive targeted exploration using <strong>Upper Confidence Bound (UCB)</strong>, combining the recommendation score with a dynamic uncertainty bonus that is largest when an item has little clickstream history and shrinks automatically as impressions accumulate. The limit: it isn't suitable for daily batch pipelines, since the uncertainty bonus needs impression counts updated in near real time.</p>
 
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-02.png" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-02.png" alt="Article content" loading="lazy" decoding="async">
 </figure>
 
 <p>For set-and-forget slots with simple item-level CTR tracking, <strong>Thompson Sampling</strong> drives automated exploration. Each item carries a CTR estimate with an uncertainty range around it. New items have wide ranges, so they get shown; as data narrows the range, the guesses converge to true CTR and exploration fades on its own. The trade-off: it is difficult to debug. When an incident review asks 'why did the model show this item,' the honest answer is 'a draw from a distribution,' which satisfies no postmortem and no stakeholder.</p>
 
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-03.png" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-03.png" alt="Article content" loading="lazy" decoding="async">
 </figure>
 
 <p>To systematically drive super app feature adoption, gate exposure via <strong>staged lookalike funnels</strong> to control infrastructure costs. First, test with 100 random users against a pre-declared click threshold. Clear it, and you expand to 1,000 lookalikes of the clickers, then 10,000 lookalikes of the next batch. Declare the thresholds before the test runs; a threshold set after seeing the data is not a gate, it is a justification. Costs scale only if the feature passes the stage gate. The trade-off: high engineering complexity.</p>
 
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-04.png" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/techno-nomics/assets/exploration-spend-now-to-improve-in-next-retraining/img-04.png" alt="Article content" loading="lazy" decoding="async">
 </figure>
 
 <h3>Explicit Signal</h3>

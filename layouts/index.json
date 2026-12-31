@@ -1,0 +1,51 @@
+{{- $pages := slice -}}
+{{- range .Site.Pages.ByWeight -}}
+  {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
+  {{- if and .Permalink (not .Params.noindex) (not .Params.changelog_year) (not $extCanon) (ne .Kind "404") -}}
+    {{- $desc := .Description | default .Params.excerpt | default "" | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- $lm := .Lastmod -}}
+    {{- if $lm.IsZero }}{{- $lm = .Date -}}{{- end -}}
+    {{- $entry := dict
+      "title" (.Title | htmlUnescape)
+      "url" .Permalink
+      "llms_url" (cond .IsHome ("llms.txt" | absURL) (printf "%sllms.txt" .Permalink))
+      "section" .Section
+      "kind" .Kind
+      "schema_type" (.Params.schema_type | default (cond (and .IsPage (strings.Contains .RelPermalink "/blogs/")) "BlogPosting" "WebPage"))
+      "description" ($desc | htmlUnescape)
+    -}}
+    {{- if not .Date.IsZero -}}
+      {{- $entry = merge $entry (dict "date" (.Date.Format "2006-01-02")) -}}
+    {{- end -}}
+    {{- if not $lm.IsZero -}}
+      {{- $entry = merge $entry (dict "lastmod" ($lm.Format "2006-01-02")) -}}
+    {{- end -}}
+    {{- with .Keywords -}}
+      {{- $entry = merge $entry (dict "keywords" .) -}}
+    {{- end -}}
+    {{- with .Params.geo_place -}}
+      {{- $entry = merge $entry (dict "geo" (dict "latitude" .latitude "longitude" .longitude)) -}}
+    {{- end -}}
+    {{- with .Params.faqs -}}
+      {{- $qas := slice -}}
+      {{- range . -}}
+        {{- $qas = $qas | append (dict "q" (.q | htmlUnescape) "a" (.a | htmlUnescape)) -}}
+      {{- end -}}
+      {{- $entry = merge $entry (dict "faqs" $qas) -}}
+    {{- end -}}
+    {{- $pages = $pages | append $entry -}}
+  {{- end -}}
+{{- end -}}
+{{- $payload := dict
+  "site" .Site.Title
+  "base_url" .Site.BaseURL
+  "author" .Site.Params.author
+  "description" .Site.Params.description
+  "llms_txt" ("llms.txt" | absURL)
+  "llms_full_txt" ("llms-full.txt" | absURL)
+  "sitemap" ("sitemap.xml" | absURL)
+  "rss" ("index.xml" | absURL)
+  "total_pages" (len $pages)
+  "pages" $pages
+-}}
+{{- $payload | jsonify (dict "indent" "  ") -}}

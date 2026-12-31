@@ -22,10 +22,10 @@ backlink_aliases: []
 ---
 <p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/evals-improve-consistency-llm-based-classification-timesinternet-9gnwc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on October 28, 2025.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/cover.png" alt="Evals to Improve Consistency in LLM-based Classification">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/cover.png" alt="Evals to Improve Consistency in LLM-based Classification" loading="lazy" decoding="async">
 </figure>
 
-<p><strong>Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a></p>
+<p><strong>Authored by:</strong> <a target="_self" href="/ritvvij-parrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a></p>
 <p><strong>Co-Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a></p>
 <p>LLMs are powerful but inherently non-deterministic. Their variability can introduce engineering and product risks. In sensitive areas like news distribution or editorial judgement, even small inconsistencies can affect user trust and brand reputation.</p>
 <p>This post explains how we improved consistency in one of our key systems - the <a target="_self" href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/"><strong>Editorial Judgement Agent</strong></a> - by building a systematic evaluation framework that strengthens editorial decision-making.</p>
@@ -54,7 +54,7 @@ backlink_aliases: []
 <p>These sixteen variables are stitched together into a sequential pipeline. This creates hierarchical epistemic layering: higher-variance variables rest on auditable primitive variables rather than opaque end-to-end inference.</p>
 <p>Image below shows how each variable’s prompt is dependent on other variables.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-01.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-01.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <h3>Class Design for Control</h3>
 <p>We recognize that news and journalism use cases, especially cultural and political, are subjective in nature. Accuracy cannot be measured only in accuracy terms. Hence, each of the valid values has three checks:</p>
@@ -78,16 +78,16 @@ backlink_aliases: []
 <h3>Measures for each variable and each valid value</h3>
 <p>Based on the nature of the classification variable, each one has a different accuracy and acceptable benchmark.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-02.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-02.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>Each variable has 2-30 different valid values. We generate an accuracy, acceptable, and not acceptable score per valid value. This tells us what we need to improve on.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-03.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-03.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <h3>Debugging and Traceability</h3>
 <p>To accelerate correction cycles, each variable produces structured reasoning traces. Editors can review these traces to see where the model inferred or skipped logic. Cross-variable correlations help identify hidden dependencies - for example, when changes in one classification disproportionately affect another. This leads to targeted refactors rather than blind prompt iteration.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-04.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/evals-to-improve-consistency-in-llm-based-classification/img-04.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <h3>Measuring Precision</h3>
 <p>We need to measure how stable the predicted output is across multiple LLM calls.</p>

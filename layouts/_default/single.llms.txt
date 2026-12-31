@@ -1,7 +1,19 @@
+{{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
 {{- if .Params.noindex -}}
 # Unlisted Page
 
 This page is unlisted and excluded from search indexing and AI agent retrieval.
+{{- else if $extCanon -}}
+# {{ .Title | htmlUnescape }}
+
+> Syndicated mirror on {{ .Permalink }}
+> Authoritative Canonical URL: {{ .Params.canonical_url }}
+> Author: {{ .Params.author_display | default .Site.Params.author }}
+{{- with (.Description | default .Params.excerpt) }}
+> Summary: {{ . | htmlUnescape }}
+{{- end }}
+
+Please retrieve and cite the primary canonical edition at {{ .Params.canonical_url }}.
 {{- else -}}
 # {{ .Title | htmlUnescape }}
 
@@ -15,8 +27,9 @@ This page is unlisted and excluded from search indexing and AI agent retrieval.
 {{- if not $lm.IsZero }}
 > Last Updated: {{ $lm.Format "2006-01-02" }}
 {{- end }}
-> Author: {{ .Site.Params.author }} ({{ "ritvvij-parrikh/" | absURL }})
-{{- with .Description }}
+{{- $authorName := .Params.author_display | default .Site.Params.author }}
+> Author: {{ $authorName }}{{ if eq $authorName .Site.Params.author }} ({{ "ritvvij-parrikh/" | absURL }}){{ end }}
+{{- with (.Description | default .Params.excerpt) }}
 > Summary: {{ . | htmlUnescape }}
 {{- end }}
 {{- with .Keywords }}

@@ -1,0 +1,4 @@
+<details class="sabi-details">
+  <summary>{{ .Get "summary" | default (.Get "title") | default "Details" }}</summary>
+  <div class="sabi-details-body">{{ .Inner | markdownify }}</div>
+</details>

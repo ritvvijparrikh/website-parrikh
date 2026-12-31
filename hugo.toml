@@ -11,7 +11,7 @@ disableKinds = ["taxonomy", "term"]
   noindex = false
 
 [security]
-  allowContent = ["^text/html$"]
+  allowContent = ["^text/html$", "^text/markdown$"]
 
 [markup.goldmark.renderer]
   unsafe = true
@@ -33,6 +33,6 @@ disableKinds = ["taxonomy", "term"]
     notAlternative = true
 
 [outputs]
-  home = ["HTML", "RSS", "LLMS", "LLMSFULL"]
+  home = ["HTML", "RSS", "LLMS", "LLMSFULL", "JSON"]
   section = ["HTML", "LLMS"]
   page = ["HTML", "LLMS"]

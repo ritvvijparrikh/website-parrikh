@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """
-Render website-parrikh/content/projects/chanakya/glossary.html with all 528
-entries from chanakya/rea/world/old_to_new_dictionary.json, preserving any
-existing rich hyperlinked definitions while adding modern spoken Indian English
-mappings, Devanagari, IAST, categories, and aliases.
-Strictly obeys website-parrikh/constitution.md (zero em-dashes, zero inline CSS).
+Render website-parrikh/content/projects/chanakya/glossary.html from the
+deduplicated, citation-backed `glossary_concordance` inside
+chanakya/rea/world/old_to_new_dictionary.json.
+
+Format:
+  - No A-Z jump nav; Types rendered as H2 sections with live search & jump pills
+  - 2-column table per Type H2:
+      Names in Citations (UL + Meaning) | Name used in script (+ Rationale)
+  - Everyday English Style Swaps H2 renders replaced words in UL with ZERO citations
+  - Preserves all legacy #anchor IDs so existing links across /projects/chanakya/ never break
+  - Strictly obeys website-parrikh/constitution.md (zero em-dashes, zero inline CSS, zero internal jargon)
 """
 
 from __future__ import annotations
@@ -18,31 +24,49 @@ from typing import Any, Dict, List
 
 ROOT = Path("/Users/ritvvijparrikh/dev/humane-apps")
 DICT_PATH = ROOT / "chanakya/rea/world/old_to_new_dictionary.json"
+SOURCES_PATH = ROOT / "website-parrikh/static/projects/chanakya/bibliography/sources.json"
 GLOSS_PATH = ROOT / "website-parrikh/content/projects/chanakya/glossary.html"
 
-TODAY = "2026-12-30"
+TODAY = "2026-12-31"
+MOVED_TO_WHERE_SECTIONS = {"Places", "Rivers & Routes"}
 
-CAT_LABELS = {
-    "character": "Character",
-    "place": "Place",
-    "location": "Place",
-    "river_or_route": "River & Route",
-    "cultural_term": "Statecraft & Culture",
-    "title_or_office": "Title & Office",
-    "faction": "Faction & Polity",
-    "unit_or_measure": "Currency & Measure",
-    "event": "Historical Event",
-    "institution": "Institution",
+SECTION_META: Dict[str, Dict[str, str]] = {
+    "Characters": {
+        "id": "type-characters",
+        "col2": "Names in Citations",
+        "note": "Historical figures, monarchs, ministers, scholars, and spies across Indian, Greek, Latin, and dramatic traditions, unified to one clear name.",
+    },
+    "Places": {
+        "id": "type-places",
+        "col2": "Names in Citations",
+        "note": "Ancient cities, palaces, forts, and regions anchored to recognizable modern Indian and South Asian geography.",
+    },
+    "Rivers & Routes": {
+        "id": "type-rivers-routes",
+        "col2": "Names in Citations",
+        "note": "Subcontinental highways and river crossings mapped from Vedic, Sanskrit, and Greek names to modern geography.",
+    },
+    "Titles & Offices": {
+        "id": "type-titles-offices",
+        "col2": "Names in Citations",
+        "note": "Court ranks, ministerial offices, and state superintendents translated from Sanskrit into clear everyday English titles.",
+    },
+    "Statecraft, Military & Culture": {
+        "id": "type-statecraft-culture",
+        "col2": "Names in Citations",
+        "note": "Governance doctrines, espionage systems, coinage, weapons, customs, and story props grounded in primary sources.",
+    },
+    "Everyday English Style Swaps": {
+        "id": "type-everyday-english",
+        "col2": "Replaced Word(s)",
+        "note": "Plain spoken-English replacements for bookish period-drama wording so eyes-closed listening stays natural and effortless.",
+    },
 }
 
 
 def strip_diacritics(s: str) -> str:
-    nfkd = unicodedata.normalize("NFKD", s)
+    nfkd = unicodedata.normalize("NFKD", str(s))
     return "".join(ch for ch in nfkd if not unicodedata.combining(ch))
-
-
-def slugify(s: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "-", strip_diacritics(s).lower()).strip("-")
 
 
 def no_emdash(text: str) -> str:
@@ -56,121 +80,139 @@ def esc(text: str) -> str:
     return html.escape(no_emdash(text), quote=True)
 
 
-def parse_existing_rich_defs(existing_html: str) -> Dict[str, str]:
-    """Keep any existing rich hyperlinked <p> definitions keyed by item id."""
-    out: Dict[str, str] = {}
-    for m in re.finditer(
-        r'<div class="cw-glossary-item" id="([^"]+)">\s*<h3>.*?</h3>\s*(<p>.*?</p>)\s*</div>',
-        existing_html,
-        re.DOTALL,
-    ):
-        item_id, p_html = m.group(1), m.group(2)
-        if "<a " in p_html:
-            out[item_id] = no_emdash(p_html)
-    return out
-
-
 def main() -> None:
     dic = json.loads(DICT_PATH.read_text(encoding="utf-8"))
-    entries: Dict[str, Dict[str, Any]] = dic["entries"]
-    existing_rich = parse_existing_rich_defs(GLOSS_PATH.read_text(encoding="utf-8")) if GLOSS_PATH.exists() else {}
+    concordance = dic.get("glossary_concordance")
+    if not concordance or not concordance.get("entries"):
+        raise RuntimeError("Missing glossary_concordance in old_to_new_dictionary.json")
 
-    # Prepare normalized items sorted alphabetically by display headword
-    items: List[Dict[str, Any]] = []
-    used_ids: set[str] = set()
+    sources_data = json.loads(SOURCES_PATH.read_text(encoding="utf-8"))
+    src_tooltips: Dict[str, str] = {}
+    for s in sources_data["sources"]:
+        src_tooltips[s["id"]] = no_emdash(f"{s['author']}: {s['title']}")
 
-    for key, e in entries.items():
-        head = (e.get("modern_spelling") or e.get("display_short") or strip_diacritics(key)).strip()
-        base_id = slugify(head) or slugify(key)
-        item_id = base_id
-        n = 2
-        while item_id in used_ids:
-            item_id = f"{base_id}-{n}"
-            n += 1
-        used_ids.add(item_id)
+    section_order: List[str] = [
+        s for s in concordance["section_order"] if s not in MOVED_TO_WHERE_SECTIONS
+    ]
+    entries: List[Dict[str, Any]] = [
+        row for row in concordance["entries"] if row["type_section"] not in MOVED_TO_WHERE_SECTIONS
+    ]
+    total = len(entries)
 
-        first_ch = strip_diacritics(head)[0].upper() if head else "A"
-        if not first_ch.isalpha():
-            first_ch = "A"
+    by_sec: Dict[str, List[Dict[str, Any]]] = {s: [] for s in section_order}
+    for row in entries:
+        by_sec[row["type_section"]].append(row)
 
-        items.append({
-            "id": item_id,
-            "letter": first_ch,
-            "sort_key": strip_diacritics(head).lower(),
-            "head": head,
-            "key": key,
-            "iast": (e.get("canonical_iast") or "").strip(),
-            "deva": (e.get("devanagari") or "").strip(),
-            "cat": CAT_LABELS.get((e.get("category") or "").strip(), "Statecraft & Culture"),
-            "spoken": (e.get("spoken_indian_english") or "").strip(),
-            "ref": (e.get("modern_reference") or "").strip(),
-            "aliases": [a.strip() for a in (e.get("textbook_aliases") or []) if a and a.strip()],
-        })
+    # Top jump pills for each H2 Type
+    jump_pills = []
+    for sec in section_order:
+        meta = SECTION_META[sec]
+        cnt = len(by_sec[sec])
+        jump_pills.append(
+            f'<a class="cw-glossary-jump" data-glossary-jump href="#{meta["id"]}">'
+            f'{esc(sec)} <span class="cw-glossary-pill-count" data-pill-count>{cnt}</span></a>'
+        )
+    jumps_html = '<nav class="cw-glossary-jumps" aria-label="Glossary categories">' + "".join(jump_pills) + "</nav>"
 
-    items.sort(key=lambda x: (x["letter"], x["sort_key"], x["id"]))
+    # Render each H2 Type section with a 4-column table
+    sections_html: List[str] = []
+    used_dom_ids: set[str] = set()
 
-    by_letter: Dict[str, List[Dict[str, Any]]] = {}
-    for it in items:
-        by_letter.setdefault(it["letter"], []).append(it)
+    for sec in section_order:
+        meta = SECTION_META[sec]
+        sec_rows = by_sec[sec]
+        is_style = (sec == "Everyday English Style Swaps")
+        col2_label = meta["col2"]
 
-    letters = sorted(by_letter.keys())
-    alpha_nav = '<nav class="cw-alpha-nav" aria-label="Glossary alphabetical index">' + "".join(
-        f'<a href="#letter-{L.lower()}">{L}</a>' for L in letters
-    ) + "</nav>"
+        tr_blocks: List[str] = []
+        for r in sec_rows:
+            slug = r["slug"]
+            row_id = slug
+            if row_id in used_dom_ids:
+                idx = 2
+                while f"{slug}-{idx}" in used_dom_ids:
+                    idx += 1
+                row_id = f"{slug}-{idx}"
+            used_dom_ids.add(row_id)
 
-    sections: List[str] = []
-    for L in letters:
-        blocks: List[str] = []
-        for it in by_letter[L]:
-            parts = [esc(it["head"])]
-            if it["deva"]:
-                parts.append(f'<span class="cw-glossary-deva">{esc(it["deva"])}</span>')
-            if it["iast"] and strip_diacritics(it["iast"]).lower() != strip_diacritics(it["head"]).lower():
-                parts.append(f'<span class="cw-tree-count">({esc(it["iast"])})</span>')
-            elif it["iast"] and it["iast"] != it["head"]:
-                parts.append(f'<span class="cw-tree-count">({esc(it["iast"])})</span>')
-            parts.append(f'<span class="cw-tree-badge is-season">{esc(it["cat"])}</span>')
-            if it["spoken"] and it["spoken"].lower() != it["head"].lower():
-                parts.append(f'<span class="cw-tree-badge is-ctx">Spoken: {esc(it["spoken"])}</span>')
+            # Invisible legacy anchor spans (zero duplicate DOM ids!)
+            legacy_spans = []
+            for anc in r.get("legacy_anchors") or []:
+                if anc and anc not in used_dom_ids:
+                    used_dom_ids.add(anc)
+                    legacy_spans.append(f'<span class="cw-legacy-anchor" id="{esc(anc)}" aria-hidden="true"></span>')
+            legacy_html = "".join(legacy_spans)
 
-            h3 = " ".join(parts)
-
-            # Prefer existing rich hyperlinked <p> if matched, else render modern_reference
-            if it["id"] in existing_rich:
-                body_p = existing_rich[it["id"]]
+            cons = r["consolidated_name"]
+            if r.get("detail_url"):
+                name_head = f'<div class="cw-cons-name"><a href="{esc(r["detail_url"])}">{esc(cons)}</a></div>'
             else:
-                desc = it["ref"] or it["spoken"] or it["head"]
-                extra_aliases = [
-                    a for a in it["aliases"]
-                    if strip_diacritics(a).lower() not in (strip_diacritics(it["head"]).lower(), strip_diacritics(it["spoken"]).lower())
-                ]
-                if extra_aliases:
-                    desc = f"{desc.rstrip('.')}. Also known as: {', '.join(extra_aliases[:6])}."
-                body_p = f"<p>{esc(desc)}</p>"
+                name_head = f'<div class="cw-cons-name">{esc(cons)}</div>'
+            rationale_p = f'<p class="cw-cons-rationale">{esc(r["rationale"])}</p>' if r.get("rationale") else ""
+            name_cell = f"{name_head}{rationale_p}"
 
-            blocks.append(
-                f'  <div class="cw-glossary-item" id="{it["id"]}">\n'
-                f'    <h3>{h3}</h3>\n'
-                f'    {body_p}\n'
-                f'  </div>'
+            # Build Names in Citations UL
+            li_items: List[str] = []
+            search_tokens: List[str] = [cons, sec, r["meaning"], r["rationale"], slug] + list(r.get("legacy_anchors") or [])
+            for v in r.get("citation_variants") or []:
+                vname = v["name"]
+                vdeva = (v.get("devanagari") or "").strip()
+                vsrcs = [] if is_style else (v.get("sources") or [])
+                search_tokens.append(vname)
+                if vdeva:
+                    search_tokens.append(vdeva)
+                search_tokens.extend(vsrcs)
+
+                parts = [f'<span class="cw-cite-name">{esc(vname)}</span>']
+                if vdeva and not is_style:
+                    parts.append(f'<span class="cw-glossary-deva">{esc(vdeva)}</span>')
+                if vsrcs and not is_style:
+                    chips = "".join(
+                        f'<a href="/projects/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
+                        for sid in vsrcs
+                    )
+                    parts.append(f'<span class="cw-cite-refs">{chips}</span>')
+                li_items.append("<li>" + " ".join(parts) + "</li>")
+
+            cite_ul = '<ul class="cw-cite-list">' + "".join(li_items) + "</ul>"
+            meaning_p = f'<p class="cw-cite-meaning">{esc(r["meaning"])}</p>' if r.get("meaning") else ""
+            search_hay = strip_diacritics(" ".join(search_tokens)).lower()
+            search_hay = re.sub(r"\s+", " ", search_hay).strip()
+
+            tr_blocks.append(
+                f'        <tr id="{esc(row_id)}" data-search="{esc(search_hay)}">\n'
+                f'          <td data-label="{esc(col2_label)}">{legacy_html}{cite_ul}{meaning_p}</td>\n'
+                f'          <td data-label="Name used in script">{name_cell}</td>\n'
+                f'        </tr>'
             )
 
-        sections.append(
-            f'<section class="cw-glossary-group" id="letter-{L.lower()}">\n'
-            f'  <h2>{L}</h2>\n'
-            + "\n".join(blocks) + "\n"
+        sections_html.append(
+            f'<section class="cw-glossary-section" id="{meta["id"]}" data-glossary-section>\n'
+            f'  <h2>{esc(sec)} <span class="cw-glossary-section-count" data-section-count>{len(sec_rows)}</span></h2>\n'
+            f'  <p class="cw-glossary-section-note">{esc(meta["note"])}</p>\n'
+            f'  <table class="cw-glossary-table">\n'
+            f'    <thead>\n'
+            f'      <tr>\n'
+            f'        <th scope="col">{esc(col2_label)}</th>\n'
+            f'        <th scope="col">Name used in script</th>\n'
+            f'      </tr>\n'
+            f'    </thead>\n'
+            f'    <tbody>\n'
+            + "\n".join(tr_blocks) + "\n"
+            f'    </tbody>\n'
+            f'  </table>\n'
             f'</section>'
         )
 
     out_html = f"""---
-title: "Glossary of Statecraft & Culture | World of Chanakya"
-seo_title: "Ancient Indian Statecraft Glossary (528 Entries) | World of Chanakya"
-heading: "Glossary of Statecraft & Culture"
+title: "Glossary & Naming Concordance | World of Chanakya"
+seo_title: "Chanakya Glossary & Citation Naming Concordance ({total} Entries) | World of Chanakya"
+heading: "Glossary & Naming Concordance"
 linkTitle: "Glossary"
 url: "/projects/chanakya/glossary/"
 aliases:
   - "/projects/chanakya/world/glossary/"
-description: "Complete 528-entry glossary of Sanskrit titles, Mauryan state offices, characters, ancient cities, coinage, spy bureaus, and modern Indian English spoken equivalents across 4th-century BCE Bharat."
+description: "Complete {total}-entry citation concordance mapping ancient Sanskrit, Pali, Greek, and dramatic names across 4th-century BCE India to one consolidated modern Indian English name, with meaning, source citations, and editorial rationale."
 image: "/projects/chanakya/images/chanakya-movement-style-guide.jpg"
 schema_type: "DefinedTermSet"
 doc_id: "chanakya-glossary"
@@ -178,19 +220,17 @@ collapsible: false
 date: 2026-12-27
 lastmod: {TODAY}
 keywords:
+  - "Chanakya glossary"
   - "Arthashastra glossary"
-  - "Karshapana"
-  - "Kantakashodhana"
-  - "Shikha-Pratigya"
-  - "Ganaparishad"
+  - "Sandrokottos Chandragupta"
   - "ancient Indian statecraft"
 faqs:
-  - q: "What was Karshapana in ancient Magadha?"
-    a: "Karshapana was the punch-marked silver coin standard across Magadha and the Uttarapatha trade network."
-  - q: "What was Kantakashodhana?"
-    a: "In Kautilya's classical Arthashastra (Book IV), Kantakashodhana ('Suppression of Criminals') was the criminal, anti-cartel, and forensic magistracy staffed by three ministerial Pradeshtas; Doordarshan's 1991-1992 series adapts it as Magadha's internal security and counter-espionage corps under Amatya Rakshasa."
-  - q: "What was the Shikha-Pratigya?"
-    a: "Shikha-Pratigya was Chanakya's solemn vow in Suganga Palace never to knot his shikha until the Nanda dynasty was uprooted and lawful rule restored."
+  - q: "Why does the series consolidate ancient Sanskrit and Greek names into modern Indian English?"
+    a: "Ancient Indian, Greek, Latin, and dramatic sources often give three or four different names to the same ruler, office, or concept (such as Chandragupta and Sandrokottos). Consolidating each entity to one clear modern name lets listeners follow complex politics eyes-closed while preserving every historical variant in citations."
+  - q: "Where can I find the old-to-new naming dictionary for places, rivers, and routes?"
+    a: "All places, rivers, and campaign routes live in the Old to New Dictionary section on the Map of Chanakya's World page alongside the interactive map."
+  - q: "Are archaic English script-style replacements also documented?"
+    a: "Yes. Everyday English replacements for bookish period-drama wording (such as white funeral cloth for shroud or ferry for barge) appear in a dedicated Everyday English Style Swaps section at the end without historical citations."
 breadcrumbs:
   - title: "Projects"
     url: "/ritvvij-parrikh/projects/"
@@ -213,22 +253,44 @@ breadcrumbs:
   </div>
 </nav>
 <script src="/scripts/chanakya-search.js" defer></script>
+<script src="/scripts/chanakya-glossary-filter.js" defer></script>
 <p class="cw-made-with"><strong>How it was made:</strong> Built with <a href="/projects/llama-drama/">Llama Drama</a>&#x27;s <a href="/projects/llama-drama/lore-researcher/">Lore Researcher</a> agent.</p>
-<p class="doc-lead">Complete 528-entry lexicon of Sanskrit titles, Mauryan state offices, characters, ancient cities, spy classes, coinage, legal customs, and modern Indian English spoken equivalents across 4th-century BCE Bharat. Institutional definitions cite the primary canon (<a href="/projects/chanakya/bibliography/#SRC-006"><code>SRC-006</code></a>, <a href="/projects/chanakya/bibliography/#SRC-029"><code>SRC-029</code></a>, <a href="/projects/chanakya/bibliography/#SRC-038"><code>SRC-038</code></a>); television-specific terms are attributed to Doordarshan&#x27;s 1991-1992 series (<a href="/projects/chanakya/bibliography/#SRC-094"><code>SRC-094</code></a>).</p>
-{alpha_nav}
+<p class="doc-lead">Complete {total}-entry naming concordance covering characters, court titles, statecraft concepts, and everyday English script swaps in the Chanakya series. Each historical entry maps classical Sanskrit, Pali, Greek, Latin, and dramatic variants directly to primary sources (<a href="/projects/chanakya/bibliography/">Bibliography</a>). For places, rivers, and campaign routes, see the <a href="/projects/chanakya/where/#old-to-new-dictionary">Old to New Dictionary on the Where page</a>.</p>
 
-""" + "\n\n".join(sections) + "\n"
+<div class="cw-glossary-controls">
+  <div class="cw-glossary-search-row">
+    <input type="search" class="cw-glossary-search-input" data-glossary-filter placeholder="Filter glossary live by modern name, classical spelling, citation (e.g. Sandrokottos, SRC-006, Amatya, ferry)..." aria-label="Filter glossary entries" autocomplete="off">
+    <button type="button" class="cw-glossary-clear" data-glossary-clear hidden>Clear</button>
+  </div>
+  <p class="cw-glossary-status" data-glossary-status>{total} consolidated entries across {len(section_order)} categories</p>
+  {jumps_html}
+</div>
+
+<div class="cw-glossary-empty" data-glossary-empty hidden>
+  No glossary entries match that search. Try a modern name, a Sanskrit or Greek spelling, or a citation code such as <code>SRC-006</code>.
+</div>
+
+""" + "\n\n".join(sections_html) + "\n"
 
     GLOSS_PATH.write_text(out_html, encoding="utf-8")
+
+    # Strict constitution verification
     em = any(tok in out_html for tok in ("—", "&mdash;", "&#8212;", "&#x2014;"))
-    st = bool(re.search(r'<style\b|\bstyle\s*=', out_html, re.I))
+    st = bool(re.search(r"<style\b|\bstyle\s*=", out_html, re.I))
+    style_sec_m = re.search(r'id="type-everyday-english".*?</section>', out_html, re.S)
+    style_has_cites = bool(re.search(r"SRC-\d+", style_sec_m.group(0))) if style_sec_m else True
+
     print(json.dumps({
-        "entries_rendered": len(items),
-        "letters": len(letters),
-        "rich_defs_preserved": sum(1 for it in items if it["id"] in existing_rich),
+        "entries_rendered": total,
+        "sections": {sec: len(by_sec[sec]) for sec in section_order},
+        "unique_dom_ids": len(used_dom_ids),
         "em_dash": em,
         "inline_style": st,
+        "style_swaps_has_citations": style_has_cites,
+        "output_bytes": len(out_html.encode("utf-8")),
     }, indent=2))
+    if em or st or style_has_cites:
+        raise SystemExit(1)
 
 
 if __name__ == "__main__":

@@ -48,14 +48,21 @@
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
 
 ### Chanakya (4th-Century BCE Bharat World Encyclopedia & State-Architect Atlas)
-- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): 6-season, 32-episode historical world bible grounded in a 30-source Mandatory Canon, featuring 143 character profiles, 32 ancient kingdoms and locations, 41 Chanakya statecraft inventions, 42 Arthashastra verse commentaries, 36 primary historical anecdotes, and an interactive Chanakya Recap.
-- [Who: 143 Historical & Dramatic Profiles]({{ "projects/chanakya/who/" | absURL }}): Source-verified biographies with History vs. Drama audits across Chanakya, Chandragupta Maurya, Samrat Dhanananda, Amatya Rakshasa, Mahamatya Shaktar, King Purushottama (Porus), King Ambhi, Alexander, Seleucus, and 134 more figures.
-- [Where: 32 Kingdoms, Cities & Archaeological Sites]({{ "projects/chanakya/where/" | absURL }}): Pataliputra, Taxila (Takshashila), Magadha, Gandhara, Abhisara, Paurava, and the Uttarapatha highway backed by Waddell, Altekar & Mishra, Marshall, and Deloche.
+- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): 7-season plus Season 0 prequel, 54-episode historical drama blueprint grounded in a 30-source Mandatory Canon, featuring 143 character profiles, an interactive continental map of 58 locations, 17 rivers, 9 corridors, and 25 interior city sites, 41 Chanakya statecraft inventions, 42 Arthashastra verse commentaries, and 36 primary historical anecdotes.
+- [Who: 143 Historical & Dramatic Profiles]({{ "projects/chanakya/who/" | absURL }}): Source-verified biographies with History vs. Drama audits across Chanakya, Chandragupta Maurya, Emperor Dhanananda, Minister Rakshasa, Prime Minister Shaktar, King Porus, Prince Ambhi, Alexander, Seleucus, and 134 more figures.
+- [Where: Map of Chanakya's World (58 Locations, 17 Rivers, 9 Corridors & 25 Interior City Sites)]({{ "projects/chanakya/where/" | absURL }}): Interactive Macedonia-to-Bengal map, searchable A-Z directory, and Old to New Dictionary for 105 places, rivers, and routes (Patna, Taxila, Magadh, Peshawar, Poonch, Porus's Kingdom, Grand Trunk Road, Beas Mutiny Camp, Tamra Stream) plus interactive 3D Patna city explorer.
 - [When: Chronology, Four-Act Arc & 36 Primary Anecdotes]({{ "projects/chanakya/when/" | absURL }}): Master timeline from 528 BCE to 297 BCE with Four-Act structural analysis, History vs. Drama crisis audits, and 36 cited primary anecdotes.
-- [How: 41 Systems & Institutional Inventions of Chanakya]({{ "projects/chanakya/how/" | absURL }}): State-architect blueprints grouped across 5 operational phases and 12 college specializations, from three-source spy corroboration and Upadha vetting to Samaharta/Sannidhata fiscal separation, punch-marked currency, rain gauges, and Tantrayukti logic.
-- [Episodes: 32 Continuity-Locked Episodes (Seasons 1 to 6)]({{ "projects/chanakya/episodes/" | absURL }}): Full episode dossiers mapping each episode's Statecraft Dilemma directly to Arthashastra resolutions and INV-XXX inventions.
-- [Glossary: Provenance-Tagged Statecraft & Cultural Lexicon]({{ "projects/chanakya/glossary/" | absURL }}): Sanskrit political offices, legal courts, metrology, currency, and rituals clearly tagged between Classically Attested Mandatory Canon sources and Modern Literary drama.
+- [How: 41 Systems & Institutional Inventions of Chanakya]({{ "projects/chanakya/how/" | absURL }}): State-architect blueprints grouped across 5 operational phases and 12 college specializations, from three-source spy corroboration and fourfold vetting to treasury separation, royal currency, rain gauges, and formal logic.
+- [Episodes: 54 Continuity-Locked Episodes (Season 0 to Season 7)]({{ "projects/chanakya/episodes/" | absURL }}): Full episode dossiers mapping every scene to locations, characters, citations, and Chanakya statecraft inventions.
+- [Glossary: Naming Concordance & Statecraft Lexicon (247 Entries)]({{ "projects/chanakya/glossary/" | absURL }}): Consolidated modern Indian English names mapped to ancient Sanskrit, Pali, and Greek citations across Characters, Titles & Offices, Statecraft & Culture, and Everyday English Style Swaps.
 - [Citations: 30-Source Mandatory Canon & 42 Arthashastra Verse Commentaries]({{ "projects/chanakya/bibliography/" | absURL }}): Locally verified primary texts (Kangle's Arthashastra, Mudrarakshasa, Megasthenes/McCrindle, Justin, Mahavamsa, Parishishtaparvan, Puranas), archaeology, technical papers, and Modern Literary attribution (SRC-094).
+
+### Llama Drama (Deterministic Audio-Drama Production Studio)
+- [Llama Drama]({{ "projects/llama-drama/" | absURL }}): Six-role deterministic drama studio (Lore Researcher, Character & Voice Designer, Production Designer, Showrunner, Screenwriter, Storyboard Director) built to turn primary-source research into continuity-locked serialized audio and visual drama.
+- [Llama Drama Changelog]({{ "projects/llama-drama/changelog/" | absURL }}): Development updates and milestones for Llama Drama.
+
+### Sabi Parikh (Archive Mirror; Primary Home on NariShakti.in)
+- [Sabi Parikh]({{ "sabi/" | absURL }}): Index to Parents' Log of Young Sabi and Young Sabi's Journal (all 98 individual posts are canonicalized to their primary editions at https://narishakti.in/).
 
 ## Featured Essays
 - [Build the machine that builds the machine that builds the...]({{ "ritvvij-parrikh/blogs/build-the-machine/" | absURL }}): Six-layer AI product architecture separating four shared Left-Brain layers, one private Right-Brain studio layer, and human final craft.
@@ -71,6 +78,7 @@
 - [Times Internet]({{ "ritvvij-parrikh/blogs/times-internet/" | absURL }}): Publicly published product, AI, and newsroom engineering work from The Times of India.
 
 ## AI Corpus & Feeds
+- Structured Site Catalog (JSON): {{ "index.json" | absURL }}
 - Full text corpus: {{ "llms-full.txt" | absURL }}
 - Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
 - Vasu Releases JSON Feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}
@@ -81,9 +89,10 @@
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 
-## All Pages
+## All Original Pages on Parrikh.com
 {{ range .Site.RegularPages.ByWeight }}
-{{- if not .Params.noindex }}
-- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with .Description }}: {{ . | htmlUnescape }}{{ end }}
+{{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
+{{- if and (not .Params.noindex) (not $extCanon) }}
+- [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with (.Description | default .Params.excerpt) }}: {{ . | htmlUnescape }}{{ end }}
 {{- end }}
 {{- end }}

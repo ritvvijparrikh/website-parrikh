@@ -3,14 +3,16 @@
 
 <section class="doc-section" id="{{ .Params.doc_id | default "section-index" }}">
   {{ .Content }}
-  {{- if or (eq .Params.doc_id "ritvvij-parrikh-intro") (eq .Params.doc_id "blogs-index") }}
-    {{- $blogsSection := site.GetPage "/ritvvij-parrikh/blogs" }}
+  {{- $isRitvvij := or (eq .Params.doc_id "ritvvij-parrikh-intro") (eq .Params.doc_id "blogs-index") }}
+  {{- $isSabi := or (eq .Params.doc_id "sabi-parikh-intro") (eq .Params.doc_id "sabi-blogs-index") }}
+  {{- if or $isRitvvij $isSabi }}
+    {{- $blogsPath := cond $isSabi "/sabi/blogs" "/ritvvij-parrikh/blogs" }}
+    {{- $blogsSection := site.GetPage $blogsPath }}
     {{- if $blogsSection }}
       {{- $posts := $blogsSection.RegularPagesRecursive }}
       {{- if $posts }}
-      {{- if eq .Params.doc_id "ritvvij-parrikh-intro" }}
+      {{- if or (eq .Params.doc_id "ritvvij-parrikh-intro") (eq .Params.doc_id "sabi-parikh-intro") }}
       <h2>Blogs</h2>
-      {{- end }}
       {{- range $posts.GroupByDate "2006" }}
       <h3>{{ .Key }}</h3>
       <ul class="blog-list">
@@ -19,11 +21,21 @@
         {{- end }}
       </ul>
       {{- end }}
+      {{- else }}
+      {{- range $posts.GroupByDate "2006" }}
+      <h2>{{ .Key }}</h2>
+      <ul class="blog-list">
+        {{- range .Pages.ByDate.Reverse }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> <a class="blog-pill" href="{{ .Parent.RelPermalink }}">{{ .Parent.LinkTitle }}</a></li>
+        {{- end }}
+      </ul>
+      {{- end }}
+      {{- end }}
       {{- end }}
     {{- end }}
   {{- else if .Pages }}
     {{- range .Pages.GroupByDate "2006" }}
-    <h3>{{ .Key }}</h3>
+    <h2>{{ .Key }}</h2>
     <ul class="blog-list">
       {{- range .Pages.ByDate.Reverse }}
       <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>

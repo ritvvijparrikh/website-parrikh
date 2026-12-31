@@ -22,10 +22,10 @@ backlink_aliases: []
 ---
 <p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/headline-writing-agent-timesinternet-40uec/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on March 16, 2026.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/cover.png" alt="Headline Writing Agent">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/cover.png" alt="Headline Writing Agent" loading="lazy" decoding="async">
 </figure>
 
-<p><strong>Authored By:</strong> <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a>, <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a>, <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a>, <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></p>
+<p><strong>Authored By:</strong> <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a>, <a target="_self" href="https://www.linkedin.com/in/devesh-gobind/">Devesh Gobind</a>, <a target="_self" href="https://www.linkedin.com/in/rbkarn/">Karn Bhushan</a>, <a target="_self" href="/ritvvij-parrikh/">Ritvvij Parrikh</a>, <a target="_self" href="https://www.linkedin.com/in/vishnupsharma/">Vishnu Sharma</a></p>
 <h2>The Problem</h2>
 <p>In the print desk, editors spend hours coming up with delightful headlines that readers really appreciate. Iconic examples include Vincent Musetto’s <strong>“</strong><a target="_self" href="https://www.nytimes.com/2015/06/10/business/media/vincent-musetto-74-author-of-headless-headline-of-ageless-fame.html"><strong>Headless body in topless bar</strong></a><strong>”</strong> and, more recently, the July 15, 2024, Times of India headline: <strong>“Donald Trump's Death.” </strong>That craft matters because headlines are not decoration. They are editorial judgments that use compression, accuracy, and tone in a single line.</p>
 <h3>The digital challenge</h3>
@@ -57,13 +57,13 @@ backlink_aliases: []
 <h3>Why scaling this craft is hard</h3>
 <p>Our CMS already suggests 4-5 options; editors use those as inspiration.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-01.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-01.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>The system is designed to independently generate a full headline draft from the article itself, without relying on the editor-written headline, while keeping final editorial approval and overrides mandatory. This reduces anchoring bias and keeps the draft tightly bound to the copy, while leaving the editor fully in charge of what ships.</p>
 <hr>
 <h2>UX: The Three-Body Headline</h2>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-02.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-02.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>We had to choose one consistent headline format. We chose the three-body headline:</p>
 <ul>
@@ -72,7 +72,7 @@ backlink_aliases: []
   <li><strong>C (“one last thing”):</strong> impact, reaction, stat, what-next, or who’s affected</li>
 </ul>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-03.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-03.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>Goal: <strong>what happened + why it matters + what changes</strong>.</p>
 <h3>Examples:</h3>
@@ -96,7 +96,7 @@ backlink_aliases: []
 <p>Our architecture optimizes for <strong>High-Precision Safety</strong>. We prefer a conservative, editorially vetted headline over an automated "creative" risk. We prefer to <strong>avoid false positives</strong> (shipping a risky/hallucinated headline). That means we optimize for <strong>high precision/safety</strong>, even if that means occasionally producing average, conservative headlines that editors might improve.</p>
 <p>The example below shows how even mighty Grok gets it wrong, which we are desperate to avoid. Grok confused Rahul Gandhi with Mahatma Gandhi, turning a story about Rahul Gandhi drawing inspiration from the 1942 Quit India movement into a false claim that he himself had launched Quit India in 2025.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-04.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-04.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <h3>Quality Categories</h3>
 <p>We track three output categories:</p>
@@ -190,7 +190,7 @@ backlink_aliases: []
 <p>No extra world knowledge. No geographic inference unless stated.</p>
 <p>Sensitive copies get extra caution: extractor still identifies universe/event/stakes, but is forbidden from manufacturing “cute intrigue” in stories about minors, sexual offences, serious illness, or hard crime. The extractor is deliberately constrained because trust is the point: it can tidy and select, not invent.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-05.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/headline-writing-agent/img-05.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <h3>3. ‘Headline Writing’ for Hard News</h3>
 <p>Only after (1) and (2) does the writer generate A/B/C.</p>

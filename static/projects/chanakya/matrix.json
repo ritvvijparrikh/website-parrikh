@@ -28,13 +28,13 @@
         "season": 1,
         "episode_id": "ep_004",
         "episode_num": 4,
-        "episode_title": "The Crucible of Takshashila",
+        "episode_title": "The Crucible of Taxila",
         "scene_leaf_id": "arc_01_s18_courtesan_shadows_in_takshashila",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "takshashila_assembly_hall",
-        "shot_beat": "Late-night palm-leaf cross-check in Takshashila's Rajaniti study as Vishnugupta separates directly observed facts from tavern rumors while three unacquainted informants converge on Subhada's Kekaya sleeper network.",
-        "when": "336 BCE (Exile & Takshashila Rajaniti Chair; codified Phase 2-3, c. 322-318 BCE)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "Late-night palm-leaf cross-check in Taxila's Rajaniti study as Vishnugupta separates directly observed facts from tavern rumors while three unacquainted informants converge on Subhada's Kekaya sleeper network.",
+        "when": "336 BCE (Exile & Taxila Rajaniti Chair; codified Phase 2-3, c. 322-318 BCE)",
+        "where": "Taxila",
         "characters": [
           "Acharya Vishnugupta",
           "King Ambhi",
@@ -42,8 +42,8 @@
           "Rājā Āmbhirāja"
         ],
         "factions": [
-          "Takshashila Rajaniti Chair",
-          "Gandhara Court",
+          "Taxila Rajaniti Chair",
+          "Peshawar Court",
           "Kekaya Sleeper Network"
         ]
       }
@@ -88,7 +88,7 @@
           "Kumāra Malayaketu"
         ],
         "factions": [
-          "Takshashila Underground Relay",
+          "Taxila Underground Relay",
           "Candragupta's Liberation Cadre",
           "Bhrtaka Mercenaries"
         ]
@@ -122,9 +122,9 @@
         "scene_leaf_id": "leaf_06_10_ep42_bangles_and_bathhouse_necklace",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_private_chamber",
-        "shot_beat": "Under heavy palace surveillance in Suganga, masseur-agent Susiddharthaka executes a physical dead-drop with Malayaketu's necklace in the bathhouse pool and routes coded rendezvous signals through blind cut-out Siddharthaka.",
+        "shot_beat": "Under heavy palace surveillance in Patna's Royal Palace, masseur-agent Susiddharthaka executes a physical dead-drop with Malayaketu's necklace in the bathhouse pool and routes coded rendezvous signals through blind cut-out Siddharthaka.",
         "when": "321 BCE (Post-Abdication Counter-Coup Shadow War; Phase 2-3, c. 322-316 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Amatya Rakshasa",
           "Bhagurayana",
@@ -168,9 +168,9 @@
         "scene_leaf_id": "leaf_06_05_ep41_wedge_and_double_agent_pact",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_stone_hall",
-        "shot_beat": "As Candragupta enters Suganga by a secret passage, Bhagurayana seals a dual-loyalty mole pact with Amatya Rakshasa, triggering the counter-bheda double-agent contest that Chanakya formalizes as ubhayavetana.",
+        "shot_beat": "As Candragupta enters Patna's Royal Palace by a secret passage, Bhagurayana seals a dual-loyalty mole pact with Amatya Rakshasa, triggering the counter-bheda double-agent contest that Chanakya formalizes as ubhayavetana.",
         "when": "321 BCE (Post-Abdication Consolidation; Phase 3, c. 321-315 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Candragupta",
@@ -215,8 +215,8 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "shaktar_house_interior",
         "shot_beat": "Walking unannounced into Kantakashodhana spymaster Bhagurayana's home at dawn, Chanakya stress-tests Bhagurayana's fear, ambition, and integrity face-to-face before later codifying empirical third-party upadha vetting for Chandragupta's bureaucracy.",
-        "when": "322 BCE (Pataliputra Infiltration; institutionalized Phase 3, c. 321-317 BCE)",
-        "where": "Pāṭaliputra",
+        "when": "322 BCE (Patna Infiltration; institutionalized Phase 3, c. 321-317 BCE)",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Bhagurayana"
@@ -294,20 +294,20 @@
         "season": 3,
         "episode_id": "ep_009",
         "episode_num": 9,
-        "episode_title": "Shattered Coalition and the Night of Masakavati",
+        "episode_title": "Shattered Coalition and the Night of Swat Fort",
         "scene_leaf_id": "b3_s03_vahika_republic_fracture",
         "geo_atlas_id": "Vahika",
         "room_tone_id": "takshashila_assembly_hall",
-        "shot_beat": "Inside Vahika's republican assembly, Vishnugupta watches Katha clan status pride shatter a united frontier coalition in minutes, revealing the exact oligarchic fault lines he later codifies in Book XI (Sangha-vritta).",
-        "when": "326 BCE (Vahika Assembly Fracture; later applied across Vaisali & NW sanghas, Phase 2-3)",
+        "shot_beat": "Inside Central Punjab's republican assembly, Vishnugupta watches Katha clan status pride shatter a united frontier coalition in minutes, revealing the exact oligarchic fault lines he later codifies in Book XI (Sangha-vritta).",
+        "when": "326 BCE (Central Punjab Assembly Fracture; later applied across Vaisali & NW sanghas, Phase 2-3)",
         "where": "Vāhīka (Punjab Plains Republics)",
         "characters": [
           "Acharya Vishnugupta",
           "Śārṅgarava"
         ],
         "factions": [
-          "Vahika Republics (Katha & Madraka Clans)",
-          "Takshashila Rajaniti Mission"
+          "Central Punjab Republics (Katha & Madraka Clans)",
+          "Taxila Rajaniti Mission"
         ]
       }
     },
@@ -336,18 +336,18 @@
         "season": 1,
         "episode_id": "ep_004",
         "episode_num": 4,
-        "episode_title": "The Crucible of Takshashila",
+        "episode_title": "The Crucible of Taxila",
         "scene_leaf_id": "arc_01_s16_arthashastra_council_debate",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "takshashila_assembly_hall",
         "shot_beat": "Pressed by skeptical peers citing Manu, Brhaspati, and Sukracharya on fixed council counts, young Vishnugupta refutes rigid hereditary quotas and lays out the capacity-calibrated cabinet principle.",
-        "when": "336 BCE (Takshashila Council Debate; operationalized Phase 3, c. 321-315 BCE in ep_032)",
-        "where": "Takṣaśilā (Taxila)",
+        "when": "336 BCE (Taxila Council Debate; operationalized Phase 3, c. 321-315 BCE in ep_032)",
+        "where": "Taxila",
         "characters": [
           "Acharya Vishnugupta"
         ],
         "factions": [
-          "Takshashila Gurukula Scholars",
+          "Taxila Gurukula Scholars",
           "Classical Rajaniti Schools"
         ]
       }
@@ -381,16 +381,16 @@
         "scene_leaf_id": "s02_04_wine_house_entrapment",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "tavern_interior",
-        "shot_beat": "Inside Subhada's wine house, drugged asava and arishta loosen Commander Simharana's tongue and collapse Takshashila's gate security, proving why Chanakya must nationalize taverns, dice halls, and courtesans as dual-use intelligence assets.",
-        "when": "335 BCE (Takshashila Wine-House Breach; institutionalized Phase 3-4, c. 320-310 BCE)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "Inside Subhada's wine house, drugged asava and arishta loosen Commander Simharana's tongue and collapse Taxila's gate security, proving why Chanakya must nationalize taverns, dice halls, and courtesans as dual-use intelligence assets.",
+        "when": "335 BCE (Taxila Wine-House Breach; institutionalized Phase 3-4, c. 320-310 BCE)",
+        "where": "Taxila",
         "characters": [
           "Simharana",
           "Narrator"
         ],
         "factions": [
           "Kekaya Sleeper Network (Subhada & Mrtyunjaya)",
-          "Takshashila City Garrison"
+          "Taxila City Garrison"
         ]
       }
     },
@@ -425,7 +425,7 @@
         "room_tone_id": "palace_stone_hall",
         "shot_beat": "Watching Dhanananda and Koshadhyaksha frame Mahamatya Sakatara over one missing silver pana while sixteen iron chests of state bullion lie buried by the Ganga sears into young Vishnugupta why assessment (Samaharta) and custody (Sannidhata) must be permanently split.",
         "when": "337 BCE (Origin Trauma in Nanda Council; institutionalized Phase 3-4, c. 320-312 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Dhanananda",
           "Śakaṭāra",
@@ -434,7 +434,7 @@
         ],
         "factions": [
           "Nanda Royal Treasury",
-          "Magadha Ministerial Council"
+          "Magadh Ministerial Council"
         ]
       }
     },
@@ -466,16 +466,16 @@
         "scene_leaf_id": "s02_17_arthashastra_initiation_takshashila",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "takshashila_stone_courtyard",
-        "shot_beat": "In Takshashila's stone courtyard, Vishnugupta initiates Young Candragupta into the four vidyas and timed martial-study cadence that evolves into the calibrated nalika and 16-block royal operating schedule.",
-        "when": "333 BCE (Takshashila Forging of Candragupta; institutionalized in Suganga Phase 3, c. 321-318 BCE)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "In Taxila's stone courtyard, Vishnugupta initiates Young Candragupta into the four vidyas and timed martial-study cadence that evolves into the calibrated nalika and 16-block royal operating schedule.",
+        "when": "333 BCE (Taxila Forging of Candragupta; institutionalized in Patna's Royal Palace Phase 3, c. 321-318 BCE)",
+        "where": "Taxila",
         "characters": [
           "Acharya Vishnugupta",
           "Young Chandragupta",
           "Narrator"
         ],
         "factions": [
-          "Takshashila Gurukula",
+          "Taxila Gurukula",
           "Mauryan Sovereign Training Cadre"
         ]
       }
@@ -510,7 +510,7 @@
         "room_tone_id": "palace_stone_hall",
         "shot_beat": "Exploiting scribal ambiguity to trick Sakatadasa into writing an unaddressed letter stamped with Rakshasa's signet ring proves why Chanakya subsequently locks down Mauryan chancery correspondence under the strict Shasanadhikara protocol.",
         "when": "320 BCE (Mudra Forgery Campaign; codified for imperial chancery in Phase 4, c. 315-305 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Nipunaka",
@@ -554,16 +554,16 @@
         "scene_leaf_id": "leaf_05_02_rakshasa_lockdown_and_prison_probe",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "pataliputra_streets_day",
-        "shot_beat": "Amatya Rakshasa's emergency sweep of Pataliputra's inns, taverns, and gates exposes the holes in reactive urban policing, motivating Chanakya's permanent 30-officer municipal boards, Gopa household censuses, and mandatory timber-city fire codes.",
-        "when": "322 BCE (Pataliputra Inn & Gate Sweeps; institutionalized Phase 3-4, c. 320-305 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Amatya Rakshasa's emergency sweep of Patna's inns, taverns, and gates exposes the holes in reactive urban policing, motivating Chanakya's permanent 30-officer municipal boards, Gopa household censuses, and mandatory timber-city fire codes.",
+        "when": "322 BCE (Patna Inn & Gate Sweeps; institutionalized Phase 3-4, c. 320-305 BCE)",
+        "where": "Patna",
         "characters": [
           "Amatya Rakshasa",
           "Dhanananda",
           "Chanakya"
         ],
         "factions": [
-          "Pataliputra Municipal Administration (Nagaraka)",
+          "Patna Municipal Administration (Nagaraka)",
           "Nanda Internal Security"
         ]
       }
@@ -592,19 +592,19 @@
         "season": 4,
         "episode_id": "ep_016",
         "episode_num": 16,
-        "episode_title": "Babylon's Shockwave and the Vahika Assembly",
+        "episode_title": "Babylon's Shockwave and the Central Punjab Assembly",
         "scene_leaf_id": "leaf_04_08_vahika_rashtra_assembly",
         "geo_atlas_id": "Vahika",
         "room_tone_id": "takshashila_assembly_hall",
-        "shot_beat": "Uniting Vahika's agrarian clans around shared prosperity rather than Nanda extortion plants the institutional seed for Janapada-nivesha: expanding the imperial tax base by financing planned mutual-defense villages across uncultivated tracts.",
-        "when": "323 BCE (Vahika Agrarian Mobilization; scaled across Gangetic frontiers Phase 4, c. 315-305 BCE)",
+        "shot_beat": "Uniting Central Punjab's agrarian clans around shared prosperity rather than Nanda extortion plants the institutional seed for Janapada-nivesha: expanding the imperial tax base by financing planned mutual-defense villages across uncultivated tracts.",
+        "when": "323 BCE (Central Punjab Agrarian Mobilization; scaled across Gangetic frontiers Phase 4, c. 315-305 BCE)",
         "where": "Vāhīka (Punjab Plains Republics)",
         "characters": [
           "Chanakya",
           "Kaikeyaraja"
         ],
         "factions": [
-          "Vahika & Aratta Agrarian Clans",
+          "Central Punjab & Aratta Agrarian Clans",
           "Mauryan State-Building Cadre"
         ]
       }
@@ -637,14 +637,14 @@
         "scene_leaf_id": "leaf_04_18_city_gate_kautilya_oath",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "pataliputra_streets_day",
-        "shot_beat": "Confronting Pataliputra's Mudradhyaksha at the city gate without disclosing his mission (and later weaponizing Bhagurayana's mudra-patra exit desk in ep_032) crystallizes Chanakya's unified passport, customs-flag, and frontier arms-interdiction architecture.",
-        "when": "323 BCE (Pataliputra Gate Entry; later weaponized at Vaisali Camp in ep_032; Phase 3-4, c. 320-308 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Confronting Patna's Mudradhyaksha at the city gate without disclosing his mission (and later weaponizing Bhagurayana's mudra-patra exit desk in ep_032) crystallizes Chanakya's unified passport, customs-flag, and frontier arms-interdiction architecture.",
+        "when": "323 BCE (Patna Gate Entry; later weaponized at Vaisali Camp in ep_032; Phase 3-4, c. 320-308 BCE)",
+        "where": "Patna",
         "characters": [
           "Chanakya"
         ],
         "factions": [
-          "Pataliputra Mudradhyaksha Gate Authority",
+          "Patna Mudradhyaksha Gate Authority",
           "Chanakya's Covert Infiltration Cadre"
         ]
       }
@@ -678,16 +678,16 @@
         "scene_leaf_id": "s02_16_harbor_reunion_and_departure",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "pataliputra_streets_day",
-        "shot_beat": "Meeting Acharya Ajaya at dawn along Pataliputra's busy eastern harbor ghat highlights how vital regulated riverine ports, fair shipping dues, and monitored ferry crossings are to holding an empire tied together by the Ganga and Sindhu.",
+        "shot_beat": "Meeting Acharya Ajaya at dawn along Patna's busy eastern harbor ghat highlights how vital regulated riverine ports, fair shipping dues, and monitored ferry crossings are to holding an empire tied together by the Ganga and Indus.",
         "when": "334 BCE (Eastern Harbor Ghat Departure; institutionalized across Ganga-Indus corridor Phase 4, c. 315-305 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Acharya Vishnugupta",
           "Young Chandragupta",
           "Ācārya Ajaya"
         ],
         "factions": [
-          "Pataliputra River Harbor Guilds",
+          "Patna River Harbor Guilds",
           "Mauryan Navadhyaksha & Naval Board"
         ]
       }
@@ -716,17 +716,17 @@
         "scene_leaf_id": "s02_10_agnivesha_salaried_king",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_stone_hall",
-        "shot_beat": "Watching Dhanananda rage at Takshashila graduate Agnivesa inside Pataliputra's Jnana-sabha shows the broken court-assembly baseline that Chanakya later rebuilds into Megasthenes' accountable Great Synod.",
+        "shot_beat": "Watching Dhanananda rage at Taxila graduate Agnivesa inside Patna's Jnana-sabha shows the broken court-assembly baseline that Chanakya later rebuilds into Megasthenes' accountable Great Synod.",
         "when": "334 BCE (Corrupt Nanda Jnana-sabha Contrast; Great Synod institutionalized Phase 4, c. 315-303 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Dhanananda",
           "Acharya Vishnugupta",
           "Amatya Rakshasa"
         ],
         "factions": [
-          "Pataliputra Jnana-sabha Scholars",
-          "Takshashila Graduates",
+          "Patna Jnana-sabha Scholars",
+          "Taxila Graduates",
           "Mauryan Royal Chancery"
         ]
       }
@@ -755,20 +755,20 @@
         "season": 3,
         "episode_id": "ep_011",
         "episode_num": 11,
-        "episode_title": "Monsoon Storm at the Vitasta",
+        "episode_title": "Monsoon Storm at the Jhelum",
         "scene_leaf_id": "b3_s11_vitasta_night_storm_crossing",
         "geo_atlas_id": "Paurava_Jhelum",
         "room_tone_id": "battlefield_military_camp",
-        "shot_beat": "Witnessing how a raging monsoon flood overwhelms unprepared riverbanks on the Vitasta (paired with the alluvial flood and famine dangers of the Ganga basin) drives Chanakya's pre-scripted Eight-Calamity contingency matrix.",
-        "when": "326 BCE (Vitasta Monsoon Flood Crisis; scaled across Gangetic plains Phase 4, c. 315-300 BCE)",
-        "where": "Paurava Kingdom (Vitastā / Jhelum: King Puruṣottama)",
+        "shot_beat": "Witnessing how a raging monsoon flood overwhelms unprepared riverbanks on the Jhelum (paired with the alluvial flood and famine dangers of the Ganga basin) drives Chanakya's pre-scripted Eight-Calamity contingency matrix.",
+        "when": "326 BCE (Jhelum Monsoon Flood Crisis; scaled across Gangetic plains Phase 4, c. 315-300 BCE)",
+        "where": "Porus's Kingdom (Jhelum: King Puruṣottama)",
         "characters": [
           "King Puruṣottama",
           "Alexander",
           "Chanakya"
         ],
         "factions": [
-          "Paurava River Defense",
+          "Porus's River Defense",
           "Mauryan Provincial Disaster Administration"
         ]
       }
@@ -802,8 +802,8 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "shaktar_house_interior",
         "shot_beat": "Simharana bluffs past a Kantakashodhana inquisitor upstairs at Vasudha's house, demonstrating the state-security tribunal track that Chanakya structurally separates from Dharmasthiya civil contract and credit courts.",
-        "when": "322 BCE (Kantakashodhana Interrogation in Pataliputra; codified across imperial districts Phase 3-4, c. 320-308 BCE)",
-        "where": "Pāṭaliputra",
+        "when": "322 BCE (Kantakashodhana Interrogation in Patna; codified across imperial districts Phase 3-4, c. 320-308 BCE)",
+        "where": "Patna",
         "characters": [
           "Simharana",
           "Amatya Rakshasa",
@@ -811,7 +811,7 @@
         ],
         "factions": [
           "Kantakashodhana Magistrates",
-          "Pataliputra Merchant Guilds"
+          "Patna Merchant Guilds"
         ]
       }
     },
@@ -842,9 +842,9 @@
         "scene_leaf_id": "leaf_06_02_ep40_bheda_inquiry_and_reinstatement",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_stone_hall",
-        "shot_beat": "Tasking Bhagurayana to run a formal forensic inquiry into the Suganga deaths amid escalating poison and assassination plots anchors Chanakya's systematic medicolegal autopsy and flame-toxicology code.",
-        "when": "321 BCE (Suganga Murder Inquiry; codified Phase 3, c. 321-315 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Tasking Bhagurayana to run a formal forensic inquiry into the Patna's Royal Palace deaths amid escalating poison and assassination plots anchors Chanakya's systematic medicolegal autopsy and flame-toxicology code.",
+        "when": "321 BCE (Patna's Royal Palace Murder Inquiry; codified Phase 3, c. 321-315 BCE)",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Bhagurayana",
@@ -887,16 +887,16 @@
         "scene_leaf_id": "s02_14_matula_five_thousand_ransom",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "angada_house_interior",
-        "shot_beat": "Matula demanding 5,000 karshapanas as young Candragupta's slave-price in Pataliputra supplies the visceral lived origin for Chanakya's civil-rights statute declaring 'there shall be no slavery for an Arya in any circumstances whatsoever.'",
+        "shot_beat": "Matula demanding 5,000 karshapanas as young Candragupta's slave-price in Patna supplies the visceral lived origin for Chanakya's civil-rights statute declaring 'there shall be no slavery for an Arya in any circumstances whatsoever.'",
         "when": "334 BCE (Matula's 5,000-Karshapana Ransom; tried in ep_029 and codified Phase 3-4, c. 320-305 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Acharya Vishnugupta",
           "Young Chandragupta",
           "Mātula"
         ],
         "factions": [
-          "Magadhan Peasant & Artisan Households",
+          "Magadh Peasant & Artisan Households",
           "Mauryan Dharmasthiya Civil Courts"
         ]
       }
@@ -929,14 +929,14 @@
         "scene_leaf_id": "arc_01_s12_empty_bowl_and_mothers_pyre",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "cremation_ground_day",
-        "shot_beat": "Watching his ostracized, secluded mother starve to death in Pataliputra for lack of dignified private income implants the personal wound that Chanakya later solves institutionally through the Sutradhyaksha home piecework network.",
-        "when": "337 BCE (Origin Trauma: Mother's Starvation in Pataliputra; scaled nationwide Phase 3-4, c. 320-310 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Watching his ostracized, secluded mother starve to death in Patna for lack of dignified private income implants the personal wound that Chanakya later solves institutionally through the Sutradhyaksha home piecework network.",
+        "when": "337 BCE (Origin Trauma: Mother's Starvation in Patna; scaled nationwide Phase 3-4, c. 320-310 BCE)",
+        "where": "Patna",
         "characters": [
           "Young Viṣṇugupta"
         ],
         "factions": [
-          "Pataliputra Widows & Secluded Households",
+          "Patna Widows & Secluded Households",
           "Mauryan Sutradhyaksha Textile Department"
         ]
       }
@@ -970,8 +970,8 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_stone_hall",
         "shot_beat": "Amatya Rakshasa and Sakatara's raid for three-year horse registers and six-year weapon-scrap ledgers exposes the exact accounting vacuum Chanakya cures with the Akshapatala's 354-day calendar, accrual categories, and six-horizon audit regime.",
-        "when": "323 BCE (Pataliputra Stables & Armory Audit Crisis; institutionalized Phase 3-4, c. 320-310 BCE)",
-        "where": "Pāṭaliputra",
+        "when": "323 BCE (Patna Stables & Armory Audit Crisis; institutionalized Phase 3-4, c. 320-310 BCE)",
+        "where": "Patna",
         "characters": [
           "Amatya Rakshasa",
           "Śakaṭāra",
@@ -1015,7 +1015,7 @@
         "room_tone_id": "palace_stone_hall",
         "shot_beat": "Mahamantri Vararuci confronting Senapati Bhadrasala with four separate military embezzlement ledgers crystallizes why Chanakya engineers the 40-mode audit taxonomy, mandatory officer rotation, and the 8x collusion multiplier.",
         "when": "323 BCE (Bhadrasala Military Fraud Confrontation; institutionalized nationwide Phase 4, c. 315-305 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Amatya Rakshasa",
@@ -1025,7 +1025,7 @@
         ],
         "factions": [
           "Nanda Military Command Clique",
-          "Magadha Reformist Ministers",
+          "Magadh Reformist Ministers",
           "Mauryan Anti-Corruption Directorate"
         ]
       }
@@ -1059,9 +1059,9 @@
         "scene_leaf_id": "leaf_04_23_fifty_thousand_karshapana_bid",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_stone_hall",
-        "shot_beat": "Accepting a 50,000-karshapana silver transaction right inside Pataliputra's Revenue Register highlights the liquid silver monetary standard that Chanakya scales empire-wide under separate Lakshanadhyaksha and Rupadarshaka offices.",
+        "shot_beat": "Accepting a 50,000-karshapana silver transaction right inside Patna's Revenue Register highlights the liquid silver monetary standard that Chanakya scales empire-wide under separate Lakshanadhyaksha and Rupadarshaka offices.",
         "when": "323 BCE (50,000-Karshapana Revenue Register Bid; imperial currency standardized Phase 3-4, c. 321-310 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Koshadhyaksha",
@@ -1069,7 +1069,7 @@
           "Śrīyaka"
         ],
         "factions": [
-          "Magadha Revenue Office",
+          "Magadh Revenue Office",
           "Mauryan Mint (Lakshanadhyaksha) & Assay Office (Rupadarshaka)"
         ]
       }
@@ -1103,15 +1103,15 @@
         "scene_leaf_id": "arc_01_s02_shroud_in_the_market",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "pataliputra_streets_day",
-        "shot_beat": "Walking Pataliputra's crowded market where Nanda taxation breeds distrust between citizens and royal officers plants the blueprint for removing clerk discretion through hardware-encoded vyaji dronas and audited artisanal loss tolerances.",
-        "when": "337 BCE (Pataliputra Market Baseline; engineered nationwide Phase 4, c. 315-305 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Walking Patna's crowded market where Nanda taxation breeds distrust between citizens and royal officers plants the blueprint for removing clerk discretion through hardware-encoded vyaji dronas and audited artisanal loss tolerances.",
+        "when": "337 BCE (Patna Market Baseline; engineered nationwide Phase 4, c. 315-305 BCE)",
+        "where": "Patna",
         "characters": [
           "Young Viṣṇugupta",
           "Śakaṭāra"
         ],
         "factions": [
-          "Pataliputra Market Guilds & Artisans",
+          "Patna Market Guilds & Artisans",
           "Mauryan Pautavadhyaksha Metrology Office"
         ]
       }
@@ -1147,7 +1147,7 @@
         "room_tone_id": "palace_garden_terrace",
         "shot_beat": "Kasi silk merchants freezing state credit as Dhanananda doubles river tolls exposes the broken market baseline that Chanakya replaces with hybrid mine leases, 1,000-pana cartel fines, 5%/10% profit caps, and thrice-proclaimed public auctions.",
         "when": "337 BCE (Vasantotsava Credit Freeze Crisis; mixed-economy antitrust scaled Phase 3-4, c. 320-305 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Dhanananda",
           "Koshadhyaksha",
@@ -1155,7 +1155,7 @@
           "Narrator"
         ],
         "factions": [
-          "Kasi Silk & Pataliputra Merchant Guilds (Shrenis)",
+          "Kasi Silk & Patna Merchant Guilds (Shrenis)",
           "Mauryan Superintendent of Commerce (Panyadhyaksha)"
         ]
       }
@@ -1184,20 +1184,20 @@
         "season": 3,
         "episode_id": "ep_012",
         "episode_num": 12,
-        "episode_title": "Mutiny at the Vipasa and the Southern Bloodbath",
+        "episode_title": "Mutiny at the Beas River and the Southern Bloodbath",
         "scene_leaf_id": "b3_s14_lakshmipati_yajna_pledge",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "shaktar_house_interior",
-        "shot_beat": "Sresthi Lakshmipati pledging his fortune to Chanakya's national yajna while Uttarapatha caravans stand frozen marks the insurgent birth of Chanakya's tiered crisis-finance playbook (Pranaya).",
+        "shot_beat": "Sresthi Lakshmipati pledging his fortune to Chanakya's national yajna while Grand Trunk Road caravans stand frozen marks the insurgent birth of Chanakya's tiered crisis-finance playbook (Pranaya).",
         "when": "326 BCE (Emergency Insurgent War-Chest Mobilization; codified Phase 4-5 for existential war/famine shocks)",
-        "where": "Takṣaśilā (Taxila)",
+        "where": "Taxila",
         "characters": [
           "Chanakya",
           "Indradatta",
           "Śārṅgarava"
         ],
         "factions": [
-          "Uttarapatha Merchant Guild (Sresthi Lakshmipati)",
+          "Grand Trunk Road Merchant Guild (Sresthi Lakshmipati)",
           "Mauryan Emergency Treasury Directorate"
         ]
       }
@@ -1232,15 +1232,15 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "shaktar_house_interior",
         "shot_beat": "Confronting incorruptible jeweler Sresthi Candandasa amid the royal-ornaments intrigue spotlights the bullion-custody world that Chanakya hardens into the single-door, touchstone-calibrated Akshashala workshop.",
-        "when": "320 BCE (Pataliputra Jeweler Quarter & Royal Ornaments Crisis; Akshashala built Phase 3-4, c. 320-308 BCE)",
-        "where": "Pāṭaliputra",
+        "when": "320 BCE (Patna Jeweler Quarter & Royal Ornaments Crisis; Akshashala built Phase 3-4, c. 320-308 BCE)",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Chandandasa",
           "Śārṅgarava"
         ],
         "factions": [
-          "Pataliputra Jewelers & Goldsmith Guild",
+          "Patna Jewelers & Goldsmith Guild",
           "Mauryan Suvarnadhyaksha & Akaradhyaksha Offices"
         ]
       }
@@ -1271,13 +1271,13 @@
         "season": 3,
         "episode_id": "ep_011",
         "episode_num": 11,
-        "episode_title": "Monsoon Storm at the Vitasta",
+        "episode_title": "Monsoon Storm at the Jhelum",
         "scene_leaf_id": "b3_s10_paurava_ultimatum_and_yajna",
         "geo_atlas_id": "Paurava_Jhelum",
         "room_tone_id": "battlefield_military_camp",
-        "shot_beat": "Watching King Purusottama array his war elephants along the Vitasta (paired later with Pataliputra's horse-supply breakdown in ep_020) drives Chanakya's industrial six-board military commissariat and crown elephant-forest conservation architecture.",
-        "when": "326 BCE (Vitasta Elephant Muster Observation; Six-Board War Office built Phase 3-4, c. 321-305 BCE)",
-        "where": "Paurava Kingdom (Vitastā / Jhelum: King Puruṣottama)",
+        "shot_beat": "Watching King Purusottama array his war elephants along the Jhelum (paired later with Patna's horse-supply breakdown in ep_020) drives Chanakya's industrial six-board military commissariat and crown elephant-forest conservation architecture.",
+        "when": "326 BCE (Jhelum Elephant Muster Observation; Six-Board War Office built Phase 3-4, c. 321-305 BCE)",
+        "where": "Porus's Kingdom (Jhelum: King Puruṣottama)",
         "characters": [
           "King Puruṣottama",
           "Chanakya",
@@ -1285,7 +1285,7 @@
           "Indradatta"
         ],
         "factions": [
-          "Paurava Elephant Corps",
+          "Porus's Kingdom Elephant Corps",
           "Mauryan Six-Board War Office & Elephant Forest Service"
         ]
       }
@@ -1318,7 +1318,7 @@
         "scene_leaf_id": "leaf_04_14_kekaya_trial_of_sovereignty",
         "geo_atlas_id": "Kekaya",
         "room_tone_id": "kekaya_palace_hall",
-        "shot_beat": "Integrating Kaikeyaraja's allied and mercenary armies with Vahika guild militias and Candragupta's core troops establishes the six-tier force portfolio, decimal command hierarchy, and royal decoy protocol codified in Books IX-X.",
+        "shot_beat": "Integrating Kaikeyaraja's allied and mercenary armies with Central Punjab guild militias and Candragupta's core troops establishes the six-tier force portfolio, decimal command hierarchy, and royal decoy protocol codified in Books IX-X.",
         "when": "323 BCE (Allied & Mercenary Force Integration in Kekaya; standardized empire-wide Phase 4)",
         "where": "Kekaya (Kaikeyarāja's Kingdom)",
         "characters": [
@@ -1331,7 +1331,7 @@
         ],
         "factions": [
           "Kekaya Allied & Mercenary Armies",
-          "Vahika Guild Militias",
+          "Central Punjab Guild Militias",
           "Candragupta's Core Cadre"
         ]
       }
@@ -1364,9 +1364,9 @@
         "scene_leaf_id": "leaf_04_04_hot_gruel_domino_plan",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "takshashila_stone_courtyard",
-        "shot_beat": "In Takshashila's courtyard, Chanakya unveils his Hot-Gruel Doctrine (igniting outer frontier republics from the rim inward before marching on Magadha's center), later paired with AS 13.5's bloodless pacification of Pataliputra.",
-        "when": "323 BCE (Hot-Gruel Doctrine Unveiled; Labdhaprashamana executed in Pataliputra in ep_026, 322 BCE)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "In Taxila's courtyard, Chanakya unveils his Hot-Gruel Doctrine (igniting outer frontier republics from the rim inward before marching on Magadh's center), later paired with AS 13.5's bloodless pacification of Patna.",
+        "when": "323 BCE (Hot-Gruel Doctrine Unveiled; Labdhaprashamana executed in Patna in ep_026, 322 BCE)",
+        "where": "Taxila",
         "characters": [
           "Chanakya",
           "Indradatta",
@@ -1404,11 +1404,11 @@
         "season": 5,
         "episode_id": "ep_024",
         "episode_num": 24,
-        "episode_title": "Bharatavarsha Declared and Half of Magadha",
+        "episode_title": "Bharatavarsha Declared and Half of Magadh",
         "scene_leaf_id": "leaf_05_23_five_kings_partition_extortion",
         "geo_atlas_id": "Mallarajya",
         "room_tone_id": "battlefield_military_camp",
-        "shot_beat": "Parvateshwara and the five allied kings extorting a 50-50 partition of Magadha mid-campaign in Mallarajya dramatizes the exact coalition time-inconsistency dilemma solved by Chanakya's Mandala, Shadgunya, and cost-bleeding bargaining.",
+        "shot_beat": "Parvateshwara and the five allied kings extorting a 50-50 partition of Magadh mid-campaign in Mallarajya dramatizes the exact coalition time-inconsistency dilemma solved by Chanakya's Mandala, Shadgunya, and cost-bleeding bargaining.",
         "when": "322 BCE (Five-King Coalition Partition Crisis; perfected in the c. 304-303 BCE Seleucid Treaty of the Indus)",
         "where": "Mallarājya (Malla Republic)",
         "characters": [
@@ -1454,9 +1454,9 @@
         "scene_leaf_id": "leaf_04_01_taksasila_camp_arson",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "takshashila_assembly_hall",
-        "shot_beat": "Urgent dispatches reaching Takshashila's hall that townspeople torched the occupying Yavana camp (followed by Sakatara's sulfur delivery in ep_019) anchor Kautilya's systematic incendiary and tactical-smoke siege doctrine.",
-        "when": "324 BCE (Takshashila Yavana Camp Arson; paired with Sakatara's sulfur in ep_019; codified Phase 2-5)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "Urgent dispatches reaching Taxila's hall that townspeople torched the occupying Yavana camp (followed by Sakatara's sulfur delivery in ep_019) anchor Kautilya's systematic incendiary and tactical-smoke siege doctrine.",
+        "when": "324 BCE (Taxila Yavana Camp Arson; paired with Sakatara's sulfur in ep_019; codified Phase 2-5)",
+        "where": "Taxila",
         "characters": [
           "King Ambhi",
           "Indradatta",
@@ -1464,7 +1464,7 @@
           "Chanakya"
         ],
         "factions": [
-          "Takshashila Insurgent Arson Cells",
+          "Taxila Insurgent Arson Cells",
           "Macedonian Garrison (Clitarchus)"
         ]
       }
@@ -1499,8 +1499,8 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "palace_private_chamber",
         "shot_beat": "After poison fails and Rakshasa's assassins ignite Candragupta's bedchamber from a subterranean vault, Chanakya seals them inside the fire and codifies the maze-palace, bio-sensor birds, and armed female guard ring of Atmarakshitaka.",
-        "when": "321 BCE (Suganga Bedchamber Poison & Subterranean Vault Ambush; codified Phase 3, c. 321-318 BCE)",
-        "where": "Pāṭaliputra",
+        "when": "321 BCE (Patna's Royal Palace Bedchamber Poison & Subterranean Vault Ambush; codified Phase 3, c. 321-318 BCE)",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Śārṅgarava",
@@ -1545,9 +1545,9 @@
         "scene_leaf_id": "arc_01_s07_soil_tilak_on_the_street",
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "pataliputra_streets_day",
-        "shot_beat": "Visnugupta's defense of honeybee taxation and reverence for Magadha's living soil establishes the empirical agrarian principle that later drives standardized 1-aratni kunda rain gauges and 50% rotating famine reserves across imperial storehouses.",
-        "when": "337 BCE (Formative honeybee-taxation ethic in Pataliputra; scaled to imperial granary rain gauges in Phase 4, c. 315-305 BCE)",
-        "where": "Pāṭaliputra",
+        "shot_beat": "Visnugupta's defense of honeybee taxation and reverence for Magadh's living soil establishes the empirical agrarian principle that later drives standardized 1-aratni kunda rain gauges and 50% rotating famine reserves across imperial storehouses.",
+        "when": "337 BCE (Formative honeybee-taxation ethic in Patna; scaled to imperial granary rain gauges in Phase 4, c. 315-305 BCE)",
+        "where": "Patna",
         "characters": [
           "Ācārya Caṇaka",
           "Young Viṣṇugupta",
@@ -1585,19 +1585,19 @@
         "season": 1,
         "episode_id": "ep_004",
         "episode_num": 4,
-        "episode_title": "The Crucible of Takshashila",
+        "episode_title": "The Crucible of Taxila",
         "scene_leaf_id": "arc_01_s19_kekaya_ultimatum_and_vitasta_pretext",
         "geo_atlas_id": "Takshashila_Taxila",
         "room_tone_id": "palace_stone_hall",
-        "shot_beat": "Ambhi fabricating a Vitasta water dispute to trigger war with Kekaya exposes why an enduring empire requires codified water rights, sluice regulation, and graduated hydraulic taxation (AS 2.24.18 & 3.9.32-38).",
-        "when": "336 BCE (Weaponized Vitasta water dispute in Gandhara-Kekaya; codified into imperial hydraulic law in Phase 4, c. 315-305 BCE)",
-        "where": "Takṣaśilā (Taxila)",
+        "shot_beat": "Ambhi fabricating a Jhelum water dispute to trigger war with Kekaya exposes why an enduring empire requires codified water rights, sluice regulation, and graduated hydraulic taxation (AS 2.24.18 & 3.9.32-38).",
+        "when": "336 BCE (Weaponized Jhelum water dispute in Peshawar-Kekaya; codified into imperial hydraulic law in Phase 4, c. 315-305 BCE)",
+        "where": "Taxila",
         "characters": [
           "King Ambhi",
           "Simharana"
         ],
         "factions": [
-          "Takshashila Royal Court",
+          "Taxila Royal Court",
           "Kekaya Kingdom"
         ]
       }
@@ -1631,15 +1631,15 @@
         "geo_atlas_id": "Pataliputra",
         "room_tone_id": "royal_stables_courtyard",
         "shot_beat": "Ashvadhyaksha Purusadatta's panic over swapped warhorses and severed Kamboja/Aratta caravans exposes the exact asset-fraud and mortality crisis solved by Kautilya's biometric studbooks, branding, rations, and malpractice-liable veterinary corps (AS 2.29-2.32).",
-        "when": "323 BCE (Exposed warhorse swapping & Kamboja/Aratta supply crisis in Pataliputra's stables; institutionalized empire-wide in Phase 4)",
-        "where": "Pāṭaliputra",
+        "when": "323 BCE (Exposed warhorse swapping & Kamboja/Aratta supply crisis in Patna's stables; institutionalized empire-wide in Phase 4)",
+        "where": "Patna",
         "characters": [
           "Puruṣadatta",
           "Śreṣṭhī Duṣyanta",
           "Attendant"
         ],
         "factions": [
-          "Magadha Royal Stables (Ashvadhyaksha)",
+          "Magadh Royal Stables (Ashvadhyaksha)",
           "Northwestern Horse-Trading Guilds"
         ]
       }
@@ -1669,18 +1669,18 @@
         "season": 3,
         "episode_id": "ep_009",
         "episode_num": 9,
-        "episode_title": "Shattered Coalition and the Night of Masakavati",
+        "episode_title": "Shattered Coalition and the Night of Swat Fort",
         "scene_leaf_id": "b3_s04_masakavati_ramparts_and_truce",
         "geo_atlas_id": "Masakavati",
         "room_tone_id": "battlefield_military_camp",
-        "shot_beat": "The fall of Masakavati's ramparts to Macedonian siege warfare teaches Chanakya why passive city walls fail without terrain-matched four-class forts, fixed sthirayantra artillery, and resilient alluvial fortifications (AS 2.3 & 2.18).",
-        "when": "326 BCE (Siege shock at Masakavati's mountain ramparts; institutionalized across Pataliputra and imperial frontiers in Phase 3-4, c. 321-305 BCE)",
+        "shot_beat": "The fall of Swat Fort's ramparts to Macedonian siege warfare teaches Chanakya why passive city walls fail without terrain-matched four-class forts, fixed sthirayantra artillery, and resilient alluvial fortifications (AS 2.3 & 2.18).",
+        "when": "326 BCE (Siege shock at Swat Fort's mountain ramparts; institutionalized across Patna and imperial frontiers in Phase 3-4, c. 321-305 BCE)",
         "where": "Masakāvatī (Aśvaka Stronghold)",
         "characters": [
           "Alakṣendra"
         ],
         "factions": [
-          "Asvaka Defenders of Masakavati",
+          "Asvaka Defenders of Swat Fort",
           "Macedonian Siege Force"
         ]
       }
@@ -1689,7 +1689,7 @@
       "invention_id": "INV-040",
       "compendium_ref": "38b",
       "invention_slug": "inv-040-milestone-marked-imperial-highway-spine-uttarapatha",
-      "invention_title": "Milestone-Marked Imperial Highway Spine (Uttarapatha), Standardized Road Widths & Engineered Crossings",
+      "invention_title": "Milestone-Marked Imperial Highway Spine (Grand Trunk Road), Standardized Road Widths & Engineered Crossings",
       "invention_url": "/projects/chanakya/inventions/inv-040-milestone-marked-imperial-highway-spine-uttarapatha/",
       "field": "Civil & Hydraulic",
       "type": "Infrastructural / Communications-Network Innovation",
@@ -1715,16 +1715,16 @@
         "scene_leaf_id": "arc_01_s14_uttarapatha_cow_plea_and_vow",
         "geo_atlas_id": "Pataligrama",
         "room_tone_id": "highway_uttarapatha_road",
-        "shot_beat": "Young Visnugupta departing Pataligrama along the 600-league Uttarapatha binds the entire series to the imperial highway spine later standardized into 8-danda royal roads (AS 2.4) and 10-stadia milestones.",
-        "when": "337 BCE (Visnugupta's 600-league exile walk along the Uttarapatha; standardized with 8-danda widths and 10-stadia pillars in Phase 3-4, c. 320-303 BCE)",
+        "shot_beat": "Young Visnugupta departing Patna along the 600-league Grand Trunk Road binds the entire series to the imperial highway spine later standardized into 8-danda royal roads (AS 2.4) and 10-stadia milestones.",
+        "when": "337 BCE (Visnugupta's 600-league exile walk along the Grand Trunk Road; standardized with 8-danda widths and 10-stadia pillars in Phase 3-4, c. 320-303 BCE)",
         "where": "Pāṭaligrāma",
         "characters": [
           "Young Viṣṇugupta",
           "Koṣādhyakṣa",
-          "Magadha Guard 1"
+          "Magadh Guard 1"
         ],
         "factions": [
-          "Magadha Imperial Revenue Guard",
+          "Magadh Imperial Revenue Guard",
           "Canaka's Exiled Household"
         ]
       }
@@ -1759,7 +1759,7 @@
         "room_tone_id": "sacred_yajna_ground",
         "shot_beat": "Binding his sikha and installing Amatya Raksasa as Mahamatya fulfills Chanakya's institutional handoff (foreshadowed in ep_019's 'small lamp' vow), freeing him to codify statecraft into the 32-device Tantrayukti scientific grammar (AS 15.1, 1.2, 9.4.26).",
         "when": "320 BCE (Handover of executive office to Mahamatya Raksasa & binding of the sikha; Phase 5 institutional codification of the 32 Tantrayukti, c. 303-297 BCE)",
-        "where": "Pāṭaliputra",
+        "where": "Patna",
         "characters": [
           "Chanakya",
           "Candragupta",
@@ -1771,7 +1771,7 @@
         "factions": [
           "Mauryan Imperial Crown",
           "Reconciled Ministerial Council",
-          "Takshashila & Pataliputra Scholarly Lineage"
+          "Taxila & Patna Scholarly Lineage"
         ]
       }
     }

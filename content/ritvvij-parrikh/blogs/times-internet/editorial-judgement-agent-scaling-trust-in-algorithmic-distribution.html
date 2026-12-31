@@ -22,10 +22,10 @@ backlink_aliases: []
 ---
 <p class="doc-lead">Originally published in <a href="https://www.linkedin.com/pulse/editorial-judgement-agent-scaling-trust-algorithmic-distribution-8dlgc/" target="_blank" rel="noopener">Times Internet on LinkedIn</a> on September 30, 2025.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/cover.png" alt="Editorial Judgement Agent: Scaling Trust in Algorithmic Distribution">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/cover.png" alt="Editorial Judgement Agent: Scaling Trust in Algorithmic Distribution" loading="lazy" decoding="async">
 </figure>
 
-<p><strong>Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/ritvvijparrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a></p>
+<p><strong>Authored by:</strong> <a target="_self" href="/ritvvij-parrikh/">Ritvvij Parrikh</a> and <a target="_self" href="https://www.linkedin.com/in/arghya-prasun-roychowdhury-51592b56/">Arghya Roychowdhury</a></p>
 <p><strong>Co-Authored by:</strong> <a target="_self" href="https://www.linkedin.com/in/jaiswalashish/">Ashish Jaiswal</a></p>
 <p>When scaling algorithmic distribution for mainstream news, it is safer to miss a good story than to amplify an inappropriate one. Traditional ML is not built for this trade-off. With this release, our <strong>Editorial Judgement Agent</strong> cuts down on false positives while ensuring human editorial oversight remains central.</p>
 <p><strong>Why it matters: </strong>When news distribution is automated, the risks are not symmetric.</p>
@@ -49,11 +49,11 @@ backlink_aliases: []
 <p><strong>CTR: </strong>In the app feed, algorithmic distribution CTR takes over manual editorial distribution, which had plateaued at 100%. By removing false positives, this release kick-started a new S-curve where we were able to grow CTR uptake from 100% to 200% on average.</p>
 <p><strong>Volatility: </strong>In the app feed, algorithmically distributed CTR has drastically lower volatility. This ensures that the feed is interesting even on days with a dull newscycle.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-01.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-01.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>Given the increase in trust, for the first time, we were able to <strong>fully automate all push notifications in the mobile apps with editors retaining oversight on critical or sensitive alerts.</strong> This frees up the team responsible for manual push notifications to focus on other critical tasks.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-02.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-02.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <hr>
 <h2>Design</h2>
@@ -93,7 +93,7 @@ backlink_aliases: []
 <h3>Content Lifecycle Management (Temporal Targeting)</h3>
 <p>News cycles differ by topic. Some rise steadily and fall sharply (elections); others spike rapidly and decay slowly (humanitarian crisis abroad).</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-03.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-03.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p><strong>Why it matters: </strong>Timing errors have consequences: a push alert about a player missing a game is useless after kickoff; stale alerts can mislead during crises.</p>
 <p><strong>Constraint: </strong>Most clickstream-driven systems react slowly - minutes to hours - because of processing latency.</p>
@@ -114,7 +114,7 @@ backlink_aliases: []
 <p>Combining Machine Learning and LLM is powerful but tricky. Machine Learning is narrow, optimized on one target. LLM is broad, predicting language with varying degrees of rationale.</p>
 <p>The personalization ML model itself was left unchanged; all adjustments occur before and after it. In this release, we have added guardrails / hard-filters after the personalization ML model.</p>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-04.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-04.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>Every 30 minutes when the model re-trains, the following stories are removed after collaborative filtering:</p>
 <ul>
@@ -126,7 +126,7 @@ backlink_aliases: []
   <li><strong>Lightly packed stories </strong>are removed.</li>
 </ul>
 <figure class="doc-figure">
-  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-05.png" loading="lazy" alt="Article content">
+  <img src="/ritvvij-parrikh/blogs/times-internet/assets/editorial-judgement-agent-scaling-trust-in-algorithmic-distribution/img-05.png" loading="lazy" alt="Article content" decoding="async">
 </figure>
 <p>The choice of which filter to use is personalized to each user. Hence, during inference, the following stories are removed:</p>
 <ul>

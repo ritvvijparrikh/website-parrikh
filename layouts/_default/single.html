@@ -1,9 +1,17 @@
 {{ define "main" }}
-{{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
+{{- $isEssay := or .Params.essay_layout (and .IsPage (or (strings.HasPrefix .RelPermalink "/ritvvij-parrikh/blogs/") (strings.HasPrefix .RelPermalink "/sabi/blogs/") (strings.HasPrefix .RelPermalink "/blog/"))) }}
 {{- $useCollapsible := and .Params.collapsible (not $isEssay) }}
 <article{{ if $isEssay }} class="essay-page"{{ end }}{{ if .Params.noindex }} data-nosnippet{{ end }}>
   {{- if not $useCollapsible }}
   <h1 class="blog-title-h1"{{ if .Params.logo }} class="single-header-icon-row"{{ end }}>{{ with .Params.logo }}<img src="{{ . }}" alt="{{ $.Params.logo_alt | default "Logo" }}" class="single-header-icon">{{ end }}<span>{{ .Params.heading | default .Title }}</span></h1>
+  {{- $isSabiBlog := strings.HasPrefix .RelPermalink "/sabi/blogs/" }}
+  {{- if or .Params.author_display (and $isSabiBlog (not .Date.IsZero)) }}
+  <p class="blog-author-byline">
+    {{- with .Params.author_display }}By {{ . }}{{ end -}}
+    {{- if and .Params.author_display (and $isSabiBlog (not .Date.IsZero)) }} &middot; {{ end -}}
+    {{- if and $isSabiBlog (not .Date.IsZero) }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 Jan 2006" }}</time>{{ end -}}
+  </p>
+  {{- end }}
   {{- else }}
   <div class="doc-sticky-header">
     <h1 class="doc-title-h1">

@@ -1,0 +1,3 @@
+{{- $href := .Get "href" | default (.Get "src") | default (.Get 0) -}}
+{{- $label := .Get "title" | default (.Get "label") | default "Download file" -}}
+<p><a class="sabi-file-link" href="{{ $href }}">{{ $label }}</a></p>

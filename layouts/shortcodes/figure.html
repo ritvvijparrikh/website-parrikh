@@ -1,0 +1,7 @@
+{{- $src := .Get "src" | default (.Get 0) -}}
+{{- $alt := .Get "alt" | default (.Get "caption") | default "" -}}
+{{- $cap := .Get "caption" -}}
+<figure class="doc-figure sabi-figure">
+  {{- with $src }}<img src="{{ . }}" alt="{{ $alt }}" loading="lazy">{{ end }}
+  {{- with $cap }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+</figure>
