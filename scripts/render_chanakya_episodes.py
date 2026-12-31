@@ -154,6 +154,7 @@ GEO_ATLAS_TO_WHERE_SLUG: Dict[str, str] = {
     "abhisara": "poonch",
     "sindhu-indus": "hund",
     "pushkalavati-gandhara": "peshawar",
+    "purushapura": "peshawar",
     "masakavati": "swat-fort",
     "aornos": "pir-sar-peak",
     "kapisi": "kabul",
@@ -175,6 +176,7 @@ def geo_label(slug: str) -> str:
         "Sohgaura": "Gorakhpur",
         "Tamralipti": "Tamluk",
         "Pushkalavati_Gandhara": "Peshawar",
+        "Purushapura": "Peshawar",
         "Masakavati": "Swat Fort",
         "Aornos": "Pir-Sar Peak",
         "Sindhu_Indus": "Hund",
@@ -421,7 +423,8 @@ faqs:
 
             # Beat Where
             bg = b.get("geo_atlas_id") or ""
-            bg_slug = bg.lower().replace("_", "-")
+            bg_raw = bg.lower().replace("_", "-")
+            bg_slug = GEO_ATLAS_TO_WHERE_SLUG.get(bg_raw, bg_raw)
             bg_html = f'<a href="{where_map[bg_slug]}">{esc(geo_label(bg))}</a>' if bg_slug in where_map else esc(geo_label(bg))
 
             # Scene-level Invention link (INV-XXX)
@@ -558,40 +561,65 @@ keywords:
 """
         (EP_DIR / f"ep-{ep_num:02d}.html").write_text(ep_html, encoding="utf-8")
 
-    # 3. Sync reverse backlinks on /projects/chanakya/how/inv-*.html
+    # 3. Sync reverse backlinks and Geo-Atlas Location links on /projects/chanakya/how/inv-*.html
     how_updated = 0
+    how_geo_updated = 0
     for f in sorted(HOW_DIR.glob("inv-*.html")):
         m = re.match(r"^(inv-\d{3})-", f.stem)
         if not m:
             continue
         iid = m.group(1).upper()
-        eps_for_inv = inv_to_eps.get(iid, [])
-        if not eps_for_inv:
-            continue
-        # Deduplicate by ep_num preserving order
-        dedup_eps: List[Tuple[int, str, str]] = []
-        seen_en: set[int] = set()
-        for en, ceid, et in eps_for_inv:
-            if en not in seen_en:
-                seen_en.add(en)
-                dedup_eps.append((en, ceid, et))
-        links = [
-            f'<a href="/projects/chanakya/episodes/ep-{en:02d}/">Episode {en}: <em>{esc(et)}</em></a>'
-            for en, _ceid, et in dedup_eps
-        ]
-        label = "Episodes" if len(links) > 1 else "Episode"
-        new_li = f'  <li><strong>{label}:</strong> {", ".join(links)}</li>'
         txt = f.read_text(encoding="utf-8")
-        new_txt, n = re.subn(
-            r'^\s*<li><strong>Episodes?:</strong>\s*<a href="/projects/chanakya/episodes/.*?</li>',
-            new_li,
-            txt,
+        new_txt = txt
+
+        # 3a. Sync Episode(s) reverse backlinks
+        eps_for_inv = inv_to_eps.get(iid, [])
+        if eps_for_inv:
+            dedup_eps: List[Tuple[int, str, str]] = []
+            seen_en: set[int] = set()
+            for en, ceid, et in eps_for_inv:
+                if en not in seen_en:
+                    seen_en.add(en)
+                    dedup_eps.append((en, ceid, et))
+            links = [
+                f'<a href="/projects/chanakya/episodes/ep-{en:02d}/">Episode {en}: <em>{esc(et)}</em></a>'
+                for en, _ceid, et in dedup_eps
+            ]
+            label = "Episodes" if len(links) > 1 else "Episode"
+            new_li = f'  <li><strong>{label}:</strong> {", ".join(links)}</li>'
+            new_txt, n = re.subn(
+                r'^\s*<li><strong>Episodes?:</strong>\s*<a href="/projects/chanakya/episodes/.*?</li>',
+                new_li,
+                new_txt,
+                count=1,
+                flags=re.MULTILINE,
+            )
+            if n > 0 and new_txt != txt:
+                how_updated += 1
+
+        # 3b. Link Geo-Atlas Location to canonical /projects/chanakya/where/<slug>/ subpage
+        def _link_geo(gm: re.Match[str]) -> str:
+            prefix, gid, rest = gm.group(1), gm.group(2), gm.group(3)
+            g_raw = gid.lower().replace("_", "-")
+            g_slug = GEO_ATLAS_TO_WHERE_SLUG.get(g_raw, g_raw)
+            g_name = esc(geo_label(gid))
+            if g_slug in where_map:
+                return f'{prefix}<a href="{where_map[g_slug]}">{g_name}</a> (<code>{gid}</code>{rest})</li>'
+            return gm.group(0)
+
+        geo_txt, gn = re.subn(
+            r'^(\s*<li><strong>Geo-Atlas Location:</strong>\s*).*?\(<code>([^<]+)</code>(;[^<\n]*)\)</li>$',
+            _link_geo,
+            new_txt,
             count=1,
             flags=re.MULTILINE,
         )
-        if n > 0 and new_txt != txt:
+        if gn > 0 and geo_txt != new_txt:
+            new_txt = geo_txt
+            how_geo_updated += 1
+
+        if new_txt != txt:
             f.write_text(new_txt, encoding="utf-8")
-            how_updated += 1
 
     # Verify zero em-dashes and zero inline styles across all 55 files
     em_hits = 0
@@ -606,6 +634,7 @@ keywords:
         "rendered_index": str(EP_DIR / "_index.html"),
         "rendered_episodes": len(list(EP_DIR.glob("ep-*.html"))),
         "how_backlinks_updated": how_updated,
+        "how_geo_links_updated": how_geo_updated,
         "em_dash_files": em_hits,
         "inline_style_files": style_hits,
     }, indent=2))
