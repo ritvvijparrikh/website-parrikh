@@ -12,16 +12,19 @@
     {{- with .OutputFormats.Get "RSS" }}
     {{ printf "<atom:link href=%q rel=\"self\" type=%q />" .Permalink .MediaType | safeHTML }}
     {{- end }}
-    {{- $pages := where .Site.RegularPages "Params.noindex" "ne" true }}
-    {{- range first 50 $pages.ByDate.Reverse }}
-    {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) }}
-    {{- if and (not .Params.changelog_year) (not $extCanon) }}
+    {{- $candidates := slice }}
+    {{- range .Site.Pages }}
+      {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) }}
+      {{- $isDeepWiki := or (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/who/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/where/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/episodes/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/how/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/bibliography/") (eq .RelPermalink "/sabi/blogs/") }}
+      {{- if and .Permalink (not .IsHome) (ne .Kind "404") (not .Date.IsZero) (not .Params.noindex) (not .Params.sitemap_exclude) (not .Params.changelog_year) (not $extCanon) (not $isDeepWiki) }}
+        {{- $candidates = $candidates | append . }}
+      {{- end }}
+    {{- end }}
+    {{- range first 50 (sort $candidates "Date" "desc") }}
     <item>
       <title>{{ .Title | htmlUnescape }}</title>
       <link>{{ .Permalink }}</link>
-      {{- if not .Date.IsZero }}
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
-      {{- end }}
       <dc:creator>{{ $.Site.Params.author }}</dc:creator>
       {{- if and .Parent (not .Parent.IsHome) }}
       <category>{{ .Parent.LinkTitle | htmlUnescape }}</category>
@@ -29,7 +32,6 @@
       <guid isPermaLink="true">{{ .Permalink }}</guid>
       <description>{{ (.Description | default (.Summary | plainify)) | htmlUnescape }}</description>
     </item>
-    {{- end }}
     {{- end }}
   </channel>
 </rss>

@@ -42,10 +42,51 @@ Plain Text: {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
 {{- end }}
 {{- end }}
 {{- end }}
+{{- with site.GetPage "/projects/starkodds" }}
+---
+## {{ .Title | htmlUnescape }} (Animated Historical Drama Studio)
+URL: {{ .Permalink }}
+Plain Text: {{ printf "%sllms.txt" .Permalink }}
+{{- with .Description }}
+Summary: {{ . | htmlUnescape }}
+{{- end }}
+{{- with .Params.same_as }}
+Official Channels: {{ delimit . " | " }}
+{{- end }}
+
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
+{{- with .Params.faqs }}
+
+### Key Questions & Answers
+{{- range . }}
+- Q: {{ .q | htmlUnescape }}
+  A: {{ .a | htmlUnescape }}
+{{- end }}
+{{- end }}
+{{- end }}
+{{- with site.GetPage "/projects/llama-drama" }}
+---
+## {{ .Title | htmlUnescape }} (AI-Native Drama Production Harness)
+URL: {{ .Permalink }}
+Plain Text: {{ printf "%sllms.txt" .Permalink }}
+{{- with .Description }}
+Summary: {{ . | htmlUnescape }}
+{{- end }}
+
+{{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
+{{- with .Params.faqs }}
+
+### Key Questions & Answers
+{{- range . }}
+- Q: {{ .q | htmlUnescape }}
+  A: {{ .a | htmlUnescape }}
+{{- end }}
+{{- end }}
+{{- end }}
 {{ range .Site.RegularPages.ByWeight }}
 {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
-{{- if and (not .Params.noindex) (not .Params.changelog_year) (not $extCanon) }}
-{{- $isDeepChanakyaDossier := or (strings.HasPrefix .RelPermalink "/projects/chanakya/who/") (strings.HasPrefix .RelPermalink "/projects/chanakya/where/") (strings.HasPrefix .RelPermalink "/projects/chanakya/episodes/") (strings.HasPrefix .RelPermalink "/projects/chanakya/how/") (strings.HasPrefix .RelPermalink "/projects/chanakya/bibliography/") (eq .RelPermalink "/projects/chanakya/when/") (eq .RelPermalink "/projects/chanakya/glossary/") -}}
+{{- if and (not .Params.noindex) (not .Params.sitemap_exclude) (not .Params.changelog_year) (not $extCanon) }}
+{{- $isDeepChanakyaDossier := or (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/who/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/where/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/episodes/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/how/") (strings.HasPrefix .RelPermalink "/projects/starkodds/chanakya/bibliography/") (eq .RelPermalink "/projects/starkodds/chanakya/when/") (eq .RelPermalink "/projects/starkodds/chanakya/glossary/") -}}
 ---
 ## {{ .Title | htmlUnescape }}
 URL: {{ .Permalink }}
@@ -69,7 +110,7 @@ Topics: {{ delimit . ", " }}
 {{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
 {{- else }}
 
-Full dossier text and primary-source excerpts are available at {{ printf "%sllms.txt" .Permalink }} (see also {{ "projects/chanakya/search-index.json" | absURL }}).
+Full dossier text and primary-source excerpts are available at {{ printf "%sllms.txt" .Permalink }} (see also {{ "projects/starkodds/chanakya/search-index.json" | absURL }}).
 {{- end }}
 {{- with .Params.faqs }}
 

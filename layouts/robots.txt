@@ -101,5 +101,7 @@ Allow: /
 
 # AI Agent Index: {{ "llms.txt" | absURL }}
 # AI Full Text Corpus: {{ "llms-full.txt" | absURL }}
+# Structured Site Catalog (JSON): {{ "index.json" | absURL }}
 # Public Shipping Changelog (Plain Text): {{ "ritvvij-parrikh/changelog/llms.txt" | absURL }}
+# RSS Feed: {{ "index.xml" | absURL }}
 Sitemap: {{ "sitemap.xml" | absURL }}

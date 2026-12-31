@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   {{- range .Data.Pages }}
   {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) }}
-  {{- if and .Permalink (not .Params.noindex) (not $extCanon) }}
+  {{- if and .Permalink (not .Params.noindex) (not .Params.sitemap_exclude) (not $extCanon) }}
   <url>
     <loc>{{ .Permalink }}</loc>
     {{- $lm := .Lastmod }}

@@ -223,7 +223,7 @@ def extract_vasu_changelog_events() -> list[dict]:
 
 
 def extract_chanakya_changelog_events() -> list[dict]:
-    blogs_dir = CONTENT_DIR / "projects" / "chanakya" / "changelog"
+    blogs_dir = CONTENT_DIR / "projects" / "starkodds" / "chanakya" / "changelog"
     if not blogs_dir.exists():
         return []
     events: list[dict] = []
@@ -243,7 +243,7 @@ def extract_chanakya_changelog_events() -> list[dict]:
                 "cat_label": CAT_LABELS["milestone"],
                 "series": "Chanakya Changelog",
                 "title": sanitize_text(title),
-                "url": f"/projects/chanakya/changelog/{path.stem}/",
+                "url": f"/projects/starkodds/chanakya/changelog/{path.stem}/",
             }
         )
     return events

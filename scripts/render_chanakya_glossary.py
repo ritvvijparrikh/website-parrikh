@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Render website-parrikh/content/projects/chanakya/glossary.html from the
+Render website-parrikh/content/projects/starkodds/chanakya/glossary.html from the
 deduplicated, citation-backed `glossary_concordance` inside
 chanakya/rea/world/old_to_new_dictionary.json.
 
@@ -9,7 +9,7 @@ Format:
   - 2-column table per Type H2:
       Names in Citations (UL + Meaning) | Name used in script (+ Rationale)
   - Everyday English Style Swaps H2 renders replaced words in UL with ZERO citations
-  - Preserves all legacy #anchor IDs so existing links across /projects/chanakya/ never break
+  - Preserves all legacy #anchor IDs so existing links across /projects/starkodds/chanakya/ never break
   - Strictly obeys website-parrikh/constitution.md (zero em-dashes, zero inline CSS, zero internal jargon)
 """
 
@@ -24,11 +24,11 @@ from typing import Any, Dict, List
 
 ROOT = Path("/Users/ritvvijparrikh/dev/humane-apps")
 DICT_PATH = ROOT / "chanakya/rea/world/old_to_new_dictionary.json"
-SOURCES_PATH = ROOT / "website-parrikh/static/projects/chanakya/bibliography/sources.json"
-GLOSS_PATH = ROOT / "website-parrikh/content/projects/chanakya/glossary.html"
+SOURCES_PATH = ROOT / "website-parrikh/static/projects/starkodds/chanakya/bibliography/sources.json"
+GLOSS_PATH = ROOT / "website-parrikh/content/projects/starkodds/chanakya/glossary.html"
 
 TODAY = "2026-12-31"
-MOVED_TO_WHERE_SECTIONS = {"Places", "Rivers & Routes"}
+MOVED_OUT_SECTIONS = {"Characters", "Places", "Rivers & Routes"}
 
 SECTION_META: Dict[str, Dict[str, str]] = {
     "Characters": {
@@ -92,10 +92,10 @@ def main() -> None:
         src_tooltips[s["id"]] = no_emdash(f"{s['author']}: {s['title']}")
 
     section_order: List[str] = [
-        s for s in concordance["section_order"] if s not in MOVED_TO_WHERE_SECTIONS
+        s for s in concordance["section_order"] if s not in MOVED_OUT_SECTIONS
     ]
     entries: List[Dict[str, Any]] = [
-        row for row in concordance["entries"] if row["type_section"] not in MOVED_TO_WHERE_SECTIONS
+        row for row in concordance["entries"] if row["type_section"] not in MOVED_OUT_SECTIONS
     ]
     total = len(entries)
 
@@ -168,7 +168,7 @@ def main() -> None:
                     parts.append(f'<span class="cw-glossary-deva">{esc(vdeva)}</span>')
                 if vsrcs and not is_style:
                     chips = "".join(
-                        f'<a href="/projects/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
+                        f'<a href="/projects/starkodds/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
                         for sid in vsrcs
                     )
                     parts.append(f'<span class="cw-cite-refs">{chips}</span>')
@@ -209,11 +209,12 @@ title: "Glossary & Naming Concordance | World of Chanakya"
 seo_title: "Chanakya Glossary & Citation Naming Concordance ({total} Entries) | World of Chanakya"
 heading: "Glossary & Naming Concordance"
 linkTitle: "Glossary"
-url: "/projects/chanakya/glossary/"
+url: "/projects/starkodds/chanakya/glossary/"
 aliases:
+  - "/projects/chanakya/glossary/"
   - "/projects/chanakya/world/glossary/"
 description: "Complete {total}-entry citation concordance mapping ancient Sanskrit, Pali, Greek, and dramatic names across 4th-century BCE India to one consolidated modern Indian English name, with meaning, source citations, and editorial rationale."
-image: "/projects/chanakya/images/chanakya-movement-style-guide.jpg"
+image: "/projects/starkodds/chanakya/images/chanakya-movement-style-guide.jpg"
 schema_type: "DefinedTermSet"
 doc_id: "chanakya-glossary"
 collapsible: false
@@ -227,26 +228,28 @@ keywords:
 faqs:
   - q: "Why does the series consolidate ancient Sanskrit and Greek names into modern Indian English?"
     a: "Ancient Indian, Greek, Latin, and dramatic sources often give three or four different names to the same ruler, office, or concept (such as Chandragupta and Sandrokottos). Consolidating each entity to one clear modern name lets listeners follow complex politics eyes-closed while preserving every historical variant in citations."
-  - q: "Where can I find the old-to-new naming dictionary for places, rivers, and routes?"
-    a: "All places, rivers, and campaign routes live in the Old to New Dictionary section on the Map of Chanakya's World page alongside the interactive map."
+  - q: "Where can I find the old-to-new naming dictionaries for characters and places?"
+    a: "All character naming concordances live in the Old to New Dictionary section on the Who page, and all places, rivers, and campaign routes live in the Old to New Dictionary section on the Where page."
   - q: "Are archaic English script-style replacements also documented?"
     a: "Yes. Everyday English replacements for bookish period-drama wording (such as white funeral cloth for shroud or ferry for barge) appear in a dedicated Everyday English Style Swaps section at the end without historical citations."
 breadcrumbs:
   - title: "Projects"
     url: "/ritvvij-parrikh/projects/"
+  - title: "StarkOdds"
+    url: "/projects/starkodds/"
   - title: "Chanakya"
-    url: "/projects/chanakya/"
+    url: "/projects/starkodds/chanakya/"
 ---
 <nav class="cw-nav" aria-label="Chanakya World Navigation">
-  <a href="/projects/chanakya/">Overview</a>
-  <a href="/projects/chanakya/who/">Who</a>
-  <a href="/projects/chanakya/where/">Where</a>
-  <a href="/projects/chanakya/when/">When</a>
-  <a href="/projects/chanakya/how/">How</a>
-  <a href="/projects/chanakya/episodes/">Episodes</a>
-  <a href="/projects/chanakya/glossary/" class="is-active">Glossary</a>
-  <a href="/projects/chanakya/bibliography/">Citations</a>
-  <a href="/projects/chanakya/changelog/">Changelog</a>
+  <a href="/projects/starkodds/chanakya/">Overview</a>
+  <a href="/projects/starkodds/chanakya/who/">Who</a>
+  <a href="/projects/starkodds/chanakya/where/">Where</a>
+  <a href="/projects/starkodds/chanakya/when/">When</a>
+  <a href="/projects/starkodds/chanakya/how/">How</a>
+  <a href="/projects/starkodds/chanakya/episodes/">Episodes</a>
+  <a href="/projects/starkodds/chanakya/glossary/" class="is-active">Glossary</a>
+  <a href="/projects/starkodds/chanakya/bibliography/">Citations</a>
+  <a href="/projects/starkodds/chanakya/changelog/">Changelog</a>
   <div class="cw-search" data-cw-search>
     <input type="search" placeholder="Search people, places, terms..." aria-label="Search World of Chanakya" autocomplete="off">
     <div class="cw-search-results" data-cw-results hidden></div>
@@ -255,7 +258,7 @@ breadcrumbs:
 <script src="/scripts/chanakya-search.js" defer></script>
 <script src="/scripts/chanakya-glossary-filter.js" defer></script>
 <p class="cw-made-with"><strong>How it was made:</strong> Built with <a href="/projects/llama-drama/">Llama Drama</a>&#x27;s <a href="/projects/llama-drama/lore-researcher/">Lore Researcher</a> agent.</p>
-<p class="doc-lead">Complete {total}-entry naming concordance covering characters, court titles, statecraft concepts, and everyday English script swaps in the Chanakya series. Each historical entry maps classical Sanskrit, Pali, Greek, Latin, and dramatic variants directly to primary sources (<a href="/projects/chanakya/bibliography/">Bibliography</a>). For places, rivers, and campaign routes, see the <a href="/projects/chanakya/where/#old-to-new-dictionary">Old to New Dictionary on the Where page</a>.</p>
+<p class="doc-lead">Complete {total}-entry naming concordance covering court titles, statecraft concepts, and everyday English script swaps in the Chanakya series. Each historical entry maps classical Sanskrit, Pali, Greek, Latin, and dramatic variants directly to primary sources (<a href="/projects/starkodds/chanakya/bibliography/">Bibliography</a>). For characters, see the <a href="/projects/starkodds/chanakya/who/#old-to-new-dictionary">Old to New Dictionary on the Who page</a>; for places, rivers, and campaign routes, see the <a href="/projects/starkodds/chanakya/where/#old-to-new-dictionary">Old to New Dictionary on the Where page</a>.</p>
 
 <div class="cw-glossary-controls">
   <div class="cw-glossary-search-row">

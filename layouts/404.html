@@ -1,0 +1,23 @@
+{{ define "main" }}
+<script>
+  (function () {
+    var p = window.location.pathname;
+    if (/^\/projects\/chanakya(\/|$)/.test(p)) {
+      var target = p.replace(/^\/projects\/chanakya(?=\/|$)/, "/projects/starkodds/chanakya");
+      window.location.replace(target + window.location.search + window.location.hash);
+    }
+  })();
+</script>
+<article>
+  <h1 class="blog-title-h1">Page Not Found</h1>
+  <section class="doc-section" id="not-found">
+    <p class="doc-lead">The page you requested could not be found. If you followed an older Chanakya link, Chanakya now lives under StarkOdds.</p>
+    <ul>
+      <li><a href="/projects/starkodds/chanakya/">Chanakya: World Encyclopedia</a></li>
+      <li><a href="/projects/starkodds/">StarkOdds</a></li>
+      <li><a href="/ritvvij-parrikh/projects/">All Projects</a></li>
+      <li><a href="/">Home</a></li>
+    </ul>
+  </section>
+</article>
+{{ end }}

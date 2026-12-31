@@ -18,7 +18,7 @@
 
   const loadIndex = () => {
     if (!indexPromise) {
-      indexPromise = fetch("/projects/chanakya/search-index.json")
+      indexPromise = fetch("/projects/starkodds/chanakya/search-index.json")
         .then((r) => (r.ok ? r.json() : []))
         .catch(() => []);
     }

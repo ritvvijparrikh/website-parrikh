@@ -38,8 +38,8 @@
   const SVG_NS = "http://www.w3.org/2000/svg";
   const SPEEDS = [1, 1.5, 2];
   const BREATH_GAP_MS = 550;
-  const IMG_ACHARYA = "/projects/chanakya/images/acharya-vishnugupta-character-design.jpg";
-  const IMG_CANAKYA = "/projects/chanakya/images/canakya-stage3-character-design.jpg";
+  const IMG_ACHARYA = "/projects/starkodds/chanakya/images/acharya-vishnugupta-character-design.jpg";
+  const IMG_CANAKYA = "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg";
 
   let data = null;
   let playing = false;

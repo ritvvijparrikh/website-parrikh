@@ -1,0 +1,3060 @@
+{
+  "title": "How Chanakya United Bharat",
+  "subtitle": "339 BCE to 321 BCE · 20 Macro-Scenes · 4:20",
+  "map_image": "/projects/starkodds/chanakya/images/ancient-india-macro-map.jpg",
+  "total_duration_ms": 259741,
+  "acts": [
+    {
+      "act": 1,
+      "title": "The Rot of Magadh",
+      "start_index": 0,
+      "start_ms": 0
+    },
+    {
+      "act": 2,
+      "title": "The Northwestern Liberation",
+      "start_index": 5,
+      "start_ms": 66283
+    },
+    {
+      "act": 3,
+      "title": "The Shadow War in Patna",
+      "start_index": 10,
+      "start_ms": 128316
+    },
+    {
+      "act": 4,
+      "title": "The Bloodless Conquest",
+      "start_index": 15,
+      "start_ms": 193483
+    }
+  ],
+  "pins": [
+    {
+      "slug": "Pataliputra",
+      "name": "Patna",
+      "modern_ref": "Patna, modern-day Bihar, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+      "x": 58.66,
+      "y": 38.98
+    },
+    {
+      "slug": "Takshashila_Taxila",
+      "name": "Taxila",
+      "modern_ref": "Taxila (near Rawalpindi), modern-day Punjab, Pakistan",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/",
+      "x": 37.92,
+      "y": 12.33
+    },
+    {
+      "slug": "Pushkalavati_Gandhara",
+      "name": "Peshawar",
+      "modern_ref": "Charsadda, modern-day Khyber Pakhtunkhwa, Pakistan",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/pushkalavati-gandhara/",
+      "x": 36.08,
+      "y": 10.98
+    },
+    {
+      "slug": "Paurava_Jhelum",
+      "name": "Porus's Kingdom",
+      "modern_ref": "Jhelum, modern-day Punjab, Pakistan",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/paurava-jhelum/",
+      "x": 39.22,
+      "y": 15.9
+    },
+    {
+      "slug": "Kekaya",
+      "name": "Kekaya Kingdom",
+      "modern_ref": "Chaj Doab (Sargodha-Shahpur region), modern-day Punjab, Pakistan",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/kekaya/",
+      "x": 38.54,
+      "y": 17.38
+    },
+    {
+      "slug": "Vipasa",
+      "name": "Beas River Frontier",
+      "modern_ref": "Beas River crossing (near Gurdaspur / Amritsar), modern-day Punjab, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/vipasa/",
+      "x": 42.08,
+      "y": 19.67
+    },
+    {
+      "slug": "Sindhu_Indus",
+      "name": "Indus Crossing",
+      "modern_ref": "Hund (Ohind), modern-day Khyber Pakhtunkhwa, Pakistan",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/",
+      "x": 37.14,
+      "y": 11.77
+    },
+    {
+      "slug": "Himalayan_Foothills",
+      "name": "Himalayan Foothills",
+      "modern_ref": "Dehradun & Himachal foothills region, modern-day Uttarakhand / Himachal Pradesh, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/himalayan-foothills/",
+      "x": 46.68,
+      "y": 23.54
+    },
+    {
+      "slug": "Nepala",
+      "name": "Nepal",
+      "modern_ref": "Kathmandu Valley, Nepal",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/nepala/",
+      "x": 58.96,
+      "y": 32.1
+    },
+    {
+      "slug": "Vaishali_Vajji",
+      "name": "Vaishali",
+      "modern_ref": "Vaishali, modern-day Bihar, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/vaishali-vajji/",
+      "x": 58.64,
+      "y": 37.74
+    },
+    {
+      "slug": "Kashi_Varanasi",
+      "name": "Kashi",
+      "modern_ref": "Kashi, modern-day Uttar Pradesh, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/kashi-varanasi/",
+      "x": 55.07,
+      "y": 39.97
+    },
+    {
+      "slug": "Shravasti_Kosala",
+      "name": "Shravasti",
+      "modern_ref": "Sahet-Mahet, modern-day Uttar Pradesh, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/shravasti-kosala/",
+      "x": 53.4,
+      "y": 32.75
+    },
+    {
+      "slug": "Ujjayini_Avanti",
+      "name": "Ujjain",
+      "modern_ref": "Ujjain, modern-day Madhya Pradesh, India",
+      "url": "/projects/starkodds/chanakya/world/kingdoms/ujjayini-avanti/",
+      "x": 42.87,
+      "y": 46.95
+    }
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "id": "b01",
+      "act": 1,
+      "act_title": "The Rot of Magadh",
+      "year": "339 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 0,
+      "duration_ms": 11266,
+      "audio_url": "/projects/starkodds/chanakya/audio/b01.mp3",
+      "headline": "Taxes Drain Magadh",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.35
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-royal-palace",
+        "label": "Patna's Royal Palace · Royal Court",
+        "plate": "/projects/starkodds/chanakya/images/magadha-royal-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-royal-palace/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> taxes even the wood for funeral pyres through the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/glossary/#daha-kara\">Daha-kara</a> levy. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/shaktar/\">Prime Minister Shaktar</a> objects in open court, and loses his office.",
+      "commentary_plain": "Dhanananda taxes even the wood for funeral pyres through the Daha-kara levy. Prime Minister Shaktar objects in open court, and loses his office.",
+      "spoken_html": "In 339 BC, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> drains Magadha so ruthlessly that he taxes even the wood for funeral pyres. Prime Minister <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/shaktar/\">Shaktar</a> speaks up in open court, and loses everything.",
+      "spoken_narration": "In 339 BC, Dhanananda drains Magadh so ruthlessly that he taxes even the wood for funeral pyres. Prime Minister Shaktar speaks up in open court, and loses everything.",
+      "cast": [
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "shaktar",
+          "name": "Prime Minister Shaktar",
+          "role": "Former Prime Minister of Magadh",
+          "faction": "old-guard",
+          "image": "/projects/starkodds/chanakya/images/shaktar-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/shaktar/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Young Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "shishupala",
+          "name": "The Boatman",
+          "role": "Early Rebel Commander of Magadh",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/shishupala-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/shishupala/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "paura-milinda",
+          "name": "Paura-Milinda",
+          "role": "Citizen Watch Officer & Confidant",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/paura-milinda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/paura-milinda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Daha-kara Crisis",
+          "url": "/projects/starkodds/chanakya/world/events/daha-kara-crisis/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Nanda Empire",
+          "url": "/projects/starkodds/chanakya/world/factions/#nanda-empire"
+        },
+        {
+          "kind": "Faction",
+          "label": "Institutional Old Guard",
+          "url": "/projects/starkodds/chanakya/world/factions/#institutional-old-guard"
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "b02",
+      "act": 1,
+      "act_title": "The Rot of Magadh",
+      "year": "339 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 11266,
+      "duration_ms": 12534,
+      "audio_url": "/projects/starkodds/chanakya/audio/b02.mp3",
+      "headline": "Dissent Goes Underground",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.5,
+        "y": 43.5,
+        "zoom": 2.55
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-streets",
+        "label": "Patna · Streets & Alleys",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-streets-location.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-streets/"
+      },
+      "commentary_html": "Nanda enforcers silence <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Young Chanakya</a>&#x27;s father, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/acarya-canaka/\">Teacher Chanak</a>, pays with his life, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/shishupala/\">The Boatman</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/paura-milinda/\">Paura-Milinda</a> take the resistance underground.",
+      "commentary_plain": "Nanda enforcers silence Patna. Young Chanakya's father, Teacher Chanak, pays with his life, while The Boatman and Paura-Milinda take the resistance underground.",
+      "spoken_html": "Royal enforcers silence the capital. A young scholar&#x27;s father, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/acarya-canaka/\">Teacher Chanak</a>, is executed for standing by the law, while rebels <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/shishupala/\">The Boatman</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/paura-milinda/\">Paura-Milinda</a> take the fight underground.",
+      "spoken_narration": "Royal enforcers silence the capital. A young scholar's father, Teacher Chanak, is executed for standing by the law, while rebels The Boatman and Paura-Milinda take the fight underground.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Young Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "shishupala",
+          "name": "The Boatman",
+          "role": "Early Rebel Commander of Magadh",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/shishupala-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/shishupala/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "paura-milinda",
+          "name": "Paura-Milinda",
+          "role": "Citizen Watch Officer & Confidant",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/paura-milinda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/paura-milinda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "shaktar",
+          "name": "Prime Minister Shaktar",
+          "role": "Former Prime Minister of Magadh",
+          "faction": "old-guard",
+          "image": "/projects/starkodds/chanakya/images/shaktar-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/shaktar/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "fallen"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Character",
+          "label": "Teacher Chanak",
+          "url": "/projects/starkodds/chanakya/world/characters/acarya-canaka/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Magadh Underground",
+          "url": "/projects/starkodds/chanakya/world/factions/#magadha-underground"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "b03",
+      "act": 1,
+      "act_title": "The Rot of Magadh",
+      "year": "338 BCE",
+      "season": "Summer",
+      "mood": "summer",
+      "start_ms": 23800,
+      "duration_ms": 13585,
+      "audio_url": "/projects/starkodds/chanakya/audio/b03.mp3",
+      "headline": "The Road to Taxila",
+      "focus": {
+        "slug": "Takshashila_Taxila",
+        "name": "Taxila",
+        "modern_ref": "Taxila (near Rawalpindi), modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/",
+        "x": 37.92,
+        "y": 12.33
+      },
+      "camera": {
+        "x": 49.0,
+        "y": 29.0,
+        "zoom": 1.65
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "uttarapatha-highway",
+        "label": "Northern Highway Highway → Taxila",
+        "plate": "/projects/starkodds/chanakya/images/taksasila-gurukula-courtyard.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/uttarapatha-highway/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Young Chanakya</a> leaves his ruined home behind and travels 1,800 kilometers northwest along the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/locations/uttarapatha-highway/\">Uttarapatha</a> to the stone university of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>.",
+      "commentary_plain": "Young Chanakya leaves his ruined home behind and travels 1,800 kilometers northwest along the Northern Highway to the stone university of Taxila.",
+      "spoken_html": "That summer, the dead scholar&#x27;s son, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a>, leaves his ruined home behind. He walks eighteen hundred kilometers northwest along the grand highway to the stone university of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>.",
+      "spoken_narration": "That summer, the dead scholar's son, Chanakya, leaves his ruined home behind. He walks eighteen hundred kilometers northwest along the grand highway to the stone university of Taxila.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Young Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "moving"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "acarya-indradatta",
+          "name": "Teacher Indradatta",
+          "role": "Senior Taxila Scholar & Covert Strategist",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/acarya-indradatta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/acarya-indradatta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "vishnugupta",
+          "name": "Young Chanakya",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "from": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "to": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "style": "journey"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "Northern Highway Highway",
+          "url": "/projects/starkodds/chanakya/world/locations/uttarapatha-highway/"
+        },
+        {
+          "kind": "Kingdom",
+          "label": "Taxila",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "b04",
+      "act": 1,
+      "act_title": "The Rot of Magadh",
+      "year": "332 BCE",
+      "season": "Autumn",
+      "mood": "autumn",
+      "start_ms": 37385,
+      "duration_ms": 13727,
+      "audio_url": "/projects/starkodds/chanakya/audio/b04.mp3",
+      "headline": "A Scholar Trains a Future King",
+      "focus": {
+        "slug": "Takshashila_Taxila",
+        "name": "Taxila",
+        "modern_ref": "Taxila (near Rawalpindi), modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/",
+        "x": 37.92,
+        "y": 12.33
+      },
+      "camera": {
+        "x": 36.0,
+        "y": 17.5,
+        "zoom": 2.45
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "taksasila-gurukula",
+        "label": "Taxila Gurukula · Kanjur-Stone Courtyard",
+        "plate": "/projects/starkodds/chanakya/images/taksasila-gurukula-courtyard.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/taksasila-gurukula/"
+      },
+      "commentary_html": "Six years later, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> teaches statecraft beside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/acarya-indradatta/\">Teacher Indradatta</a>. He spots a fierce young warrior named <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> as Macedonian armies gather to the west.",
+      "commentary_plain": "Six years later, Chanakya teaches statecraft beside Teacher Indradatta. He spots a fierce young warrior named Chandragupta as Macedonian armies gather to the west.",
+      "spoken_html": "Six years later, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> is a senior teacher at <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a> alongside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/acarya-indradatta/\">Teacher Indradatta</a>. There he finds a fierce young student named <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a>, just as Macedonian armies gather to the west.",
+      "spoken_narration": "Six years later, Chanakya is a senior teacher at Taxila alongside Teacher Indradatta. There he finds a fierce young student named Chandragupta, just as Macedonian armies gather to the west.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/acharya-vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "acarya-indradatta",
+          "name": "Teacher Indradatta",
+          "role": "Senior Taxila Scholar & Covert Strategist",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/acarya-indradatta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/acarya-indradatta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        },
+        {
+          "slug": "king-ambhi",
+          "name": "Ambhi",
+          "role": "King of Taxila",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-ambhi-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-ambhi/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 6,
+          "ry": 5,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "Taxila Gurukula",
+          "url": "/projects/starkodds/chanakya/world/locations/taksasila-gurukula/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Chanakya's Movement",
+          "url": "/projects/starkodds/chanakya/world/factions/#chanakya-movement"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "b05",
+      "act": 1,
+      "act_title": "The Rot of Magadh",
+      "year": "327 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 51112,
+      "duration_ms": 15171,
+      "audio_url": "/projects/starkodds/chanakya/audio/b05.mp3",
+      "headline": "The Untied Hair Vow",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.45
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-royal-palace",
+        "label": "Patna's Royal Palace · Vasantotsava Courtyard",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-vasantotsava-courtyard.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-royal-palace/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> rides back to warn <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> of invasion. The emperor mocks him in court. Chanakya unties his shikha in the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/glossary/#sikha-pratijna\">Shikha-Pratigya</a>, and vows the Nanda throne will fall.",
+      "commentary_plain": "Chanakya rides back to warn Dhanananda of invasion. The emperor mocks him in court. Chanakya unties his shikha in the Shikha-Pratigya, and vows the Nanda throne will fall.",
+      "spoken_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> rides back to <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> to warn the emperor of invasion. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> laughs him out of court. Right there on the palace floor, Chanakya unties his hair, and swears he will not knot it again until the Nanda throne falls.",
+      "spoken_narration": "Chanakya rides back to Patna to warn the emperor of invasion. Dhanananda laughs him out of court. Right there on the palace floor, Chanakya unties his hair, and swears he will not knot it again until the Nanda throne falls.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        },
+        {
+          "slug": "king-ambhi",
+          "name": "Ambhi",
+          "role": "King of Taxila",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-ambhi-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-ambhi/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "from": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "to": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "style": "journey"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Glossary",
+          "label": "Shikha-Pratigya",
+          "url": "/projects/starkodds/chanakya/world/glossary/"
+        },
+        {
+          "kind": "Location",
+          "label": "Patna's Royal Palace",
+          "url": "/projects/starkodds/chanakya/world/locations/pataliputra-royal-palace/"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "b06",
+      "act": 2,
+      "act_title": "The Northwestern Liberation",
+      "year": "326 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 66283,
+      "duration_ms": 11802,
+      "audio_url": "/projects/starkodds/chanakya/audio/b06.mp3",
+      "headline": "Alexander Crosses the Indus",
+      "focus": {
+        "slug": "Takshashila_Taxila",
+        "name": "Taxila",
+        "modern_ref": "Taxila (near Rawalpindi), modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/",
+        "x": 37.92,
+        "y": 12.33
+      },
+      "camera": {
+        "x": 35.0,
+        "y": 17.5,
+        "zoom": 2.35
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "taksasila-palace-dungeon",
+        "label": "Peshawar · Taxila Frontier Gates",
+        "plate": "/projects/starkodds/chanakya/images/taksasila-gurukula-courtyard.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/taksasila-palace-dungeon/"
+      },
+      "commentary_html": "One year later, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/alaksendra/\">Alexander</a> crosses the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/\">Indus</a> from <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pushkalavati-gandhara/\">Pushkalavati</a>. Rather than fight, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/king-ambhi/\">Ambhi</a> opens <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>&#x27;s gates to the invaders, splitting the frontier in two.",
+      "commentary_plain": "One year later, Alexander crosses the Indus from Peshawar. Rather than fight, Ambhi opens Taxila's gates to the invaders, splitting the frontier in two.",
+      "spoken_html": "One year later, his warning comes true. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/alaksendra/\">Alexander</a> crosses the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/\">Indus</a>. Instead of fighting, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/king-ambhi/\">Ambhi</a> opens <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/\">Taxila</a>&#x27;s gates to the invaders, splitting the frontier wide open.",
+      "spoken_narration": "One year later, his warning comes true. Alexander crosses the Indus. Instead of fighting, Ambhi opens Taxila's gates to the invaders, splitting the frontier wide open.",
+      "cast": [
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "role": "King of Macedon & Western Conqueror",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "moving"
+        },
+        {
+          "slug": "king-ambhi",
+          "name": "Ambhi",
+          "role": "King of Taxila",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-ambhi-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-ambhi/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "background"
+        },
+        {
+          "slug": "king-purusottama",
+          "name": "King Porus",
+          "role": "Sovereign of the Porus's Kingdom",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-purusottama-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-purusottama/",
+          "at": "Paurava_Jhelum",
+          "at_name": "Porus's Kingdom",
+          "x": 39.22,
+          "y": 15.9,
+          "state": "background"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "from": {
+            "slug": "Pushkalavati_Gandhara",
+            "name": "Peshawar",
+            "x": 36.08,
+            "y": 10.98
+          },
+          "to": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 36.08,
+          "y": 10.98,
+          "rx": 9,
+          "ry": 6,
+          "faction": "yavana"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Faction",
+          "label": "Yavana Empire",
+          "url": "/projects/starkodds/chanakya/world/factions/#yavana-empire"
+        },
+        {
+          "kind": "Kingdom",
+          "label": "Peshawar",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/pushkalavati-gandhara/"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "id": "b07",
+      "act": 2,
+      "act_title": "The Northwestern Liberation",
+      "year": "326 BCE",
+      "season": "Monsoon",
+      "mood": "monsoon",
+      "start_ms": 78085,
+      "duration_ms": 13926,
+      "audio_url": "/projects/starkodds/chanakya/audio/b07.mp3",
+      "headline": "Stand on the Jhelum",
+      "focus": {
+        "slug": "Paurava_Jhelum",
+        "name": "Porus's Kingdom",
+        "modern_ref": "Jhelum, modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/paurava-jhelum/",
+        "x": 39.22,
+        "y": 15.9
+      },
+      "camera": {
+        "x": 37.0,
+        "y": 21.0,
+        "zoom": 2.5
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "paurava-vitasta-court",
+        "label": "Porus's Kingdom · Flooded Jhelum Riverbank",
+        "plate": "/projects/starkodds/chanakya/images/paurava-vitasta-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/paurava-vitasta-court/"
+      },
+      "commentary_html": "Monsoon rains swell the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/paurava-jhelum/\">Jhelum</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/king-purusottama/\">King Porus</a> holds the flooded riverbank alone against Macedonian phalanxes, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> refuses to send a single soldier.",
+      "commentary_plain": "Monsoon rains swell the Jhelum. King Porus holds the flooded riverbank alone against Macedonian phalanxes, while Dhanananda refuses to send a single soldier.",
+      "spoken_html": "Then the monsoon hits, swelling the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/paurava-jhelum/\">Jhelum</a> river. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/king-purusottama/\">King Porus</a> stands alone on the flooded bank against <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/alaksendra/\">Alexander</a>&#x27;s phalanxes, while <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> sits safe in Magadha and sends not a single soldier.",
+      "spoken_narration": "Then the monsoon hits, swelling the Jhelum river. King Porus stands alone on the flooded bank against Alexander's phalanxes, while Dhanananda sits safe in Magadh and sends not a single soldier.",
+      "cast": [
+        {
+          "slug": "king-purusottama",
+          "name": "King Porus",
+          "role": "Sovereign of the Porus's Kingdom",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-purusottama-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-purusottama/",
+          "at": "Paurava_Jhelum",
+          "at_name": "Porus's Kingdom",
+          "x": 39.22,
+          "y": 15.9,
+          "state": "active"
+        },
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "role": "King of Macedon & Western Conqueror",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "at": "Paurava_Jhelum",
+          "at_name": "Porus's Kingdom",
+          "x": 39.22,
+          "y": 15.9,
+          "state": "moving"
+        },
+        {
+          "slug": "king-ambhi",
+          "name": "Ambhi",
+          "role": "King of Taxila",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-ambhi-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-ambhi/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "background"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "from": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "to": {
+            "slug": "Paurava_Jhelum",
+            "name": "Porus's Kingdom",
+            "x": 39.22,
+            "y": 15.9
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 39.22,
+          "y": 15.9,
+          "rx": 10,
+          "ry": 7,
+          "faction": "yavana"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Jhelum Campaign",
+          "url": "/projects/starkodds/chanakya/world/events/vitasta-and-fall-of-philippus/"
+        },
+        {
+          "kind": "Kingdom",
+          "label": "Porus's Kingdom",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/paurava-jhelum/"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "id": "b08",
+      "act": 2,
+      "act_title": "The Northwestern Liberation",
+      "year": "326 BCE",
+      "season": "Autumn",
+      "mood": "autumn",
+      "start_ms": 92011,
+      "duration_ms": 12409,
+      "audio_url": "/projects/starkodds/chanakya/audio/b08.mp3",
+      "headline": "Kekaya Joins the Front",
+      "focus": {
+        "slug": "Kekaya",
+        "name": "Kekaya Kingdom",
+        "modern_ref": "Chaj Doab (Sargodha-Shahpur region), modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/kekaya/",
+        "x": 38.54,
+        "y": 17.38
+      },
+      "camera": {
+        "x": 38.5,
+        "y": 23.0,
+        "zoom": 2.45
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "kekaya-royal-court",
+        "label": "Kekaya · Royal Stone Court",
+        "plate": "/projects/starkodds/chanakya/images/kekaya-royal-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/kekaya-royal-court/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> moves into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/kekaya/\">Kekaya</a>. Alongside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/kaikeyaraja/\">King of Kekaya</a> and commander <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/simharana/\">General Simharana</a>, he turns fractured local pride into one disciplined liberation front.",
+      "commentary_plain": "Chanakya moves into Kekaya. Alongside King of Kekaya and General Simharana, he turns fractured local pride into one disciplined liberation front.",
+      "spoken_html": "Now known as <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a>, the scholar moves into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/kekaya/\">Kekaya</a>. Working with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/kaikeyaraja/\">King of Kekaya</a> and commander <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/simharana/\">Simharana</a>, he turns proud, divided border kingdoms into one disciplined liberation army.",
+      "spoken_narration": "Now known as Chanakya, the scholar moves into Kekaya. Working with King of Kekaya and commander Simharana, he turns proud, divided border kingdoms into one disciplined liberation army.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "active"
+        },
+        {
+          "slug": "kaikeyaraja",
+          "name": "King of Kekaya",
+          "role": "King of Kekaya",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/kaikeyaraja-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/kaikeyaraja/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "active"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "active"
+        },
+        {
+          "slug": "king-purusottama",
+          "name": "King Porus",
+          "role": "Sovereign of the Porus's Kingdom",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-purusottama-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-purusottama/",
+          "at": "Paurava_Jhelum",
+          "at_name": "Porus's Kingdom",
+          "x": 39.22,
+          "y": 15.9,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "from": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "to": {
+            "slug": "Kekaya",
+            "name": "Kekaya Kingdom",
+            "x": 38.54,
+            "y": 17.38
+          },
+          "style": "covert"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 39.22,
+          "y": 15.9,
+          "rx": 10,
+          "ry": 7,
+          "faction": "yavana"
+        },
+        {
+          "x": 38.54,
+          "y": 17.38,
+          "rx": 7,
+          "ry": 5,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "Kekaya Royal Court",
+          "url": "/projects/starkodds/chanakya/world/locations/kekaya-royal-court/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Northwestern Kingdoms",
+          "url": "/projects/starkodds/chanakya/world/factions/#northwestern-kingdoms"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "id": "b09",
+      "act": 2,
+      "act_title": "The Northwestern Liberation",
+      "year": "325 BCE",
+      "season": "Winter",
+      "mood": "winter",
+      "start_ms": 104420,
+      "duration_ms": 12501,
+      "audio_url": "/projects/starkodds/chanakya/audio/b09.mp3",
+      "headline": "Mutiny on the Beas",
+      "focus": {
+        "slug": "Vipasa",
+        "name": "Beas River Frontier",
+        "modern_ref": "Beas River crossing (near Gurdaspur / Amritsar), modern-day Punjab, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/vipasa/",
+        "x": 42.08,
+        "y": 19.67
+      },
+      "camera": {
+        "x": 40.5,
+        "y": 24.5,
+        "zoom": 2.3
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "yavana-military-camps",
+        "label": "Beas River · Macedonian Camp",
+        "plate": "/projects/starkodds/chanakya/images/paurava-vitasta-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/yavana-military-camps/"
+      },
+      "commentary_html": "Exhausted Macedonian troops refuse to cross the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/vipasa/\">Beas</a> toward Magadha. As <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/alaksendra/\">Alexander</a> retreats down the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/\">Indus</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/simharana/\">Simharana</a> strike his garrisons.",
+      "commentary_plain": "Exhausted Macedonian troops refuse to cross the Beas toward Magadh. As Alexander retreats down the Indus, Chandragupta and Simharana strike his garrisons.",
+      "spoken_html": "By winter, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/alaksendra/\">Alexander</a>&#x27;s exhausted soldiers mutiny at the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/vipasa/\">Beas</a> river and refuse to march further. The moment Alexander turns back down the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/\">Indus</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/simharana/\">Simharana</a> strike his garrisons.",
+      "spoken_narration": "By winter, Alexander's exhausted soldiers mutiny at the Beas river and refuse to march further. The moment Alexander turns back down the Indus, Chandragupta and Simharana strike his garrisons.",
+      "cast": [
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "role": "King of Macedon & Western Conqueror",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "at": "Sindhu_Indus",
+          "at_name": "Indus Crossing",
+          "x": 37.14,
+          "y": 11.77,
+          "state": "moving"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Beas River",
+          "at_name": "Beas River Frontier",
+          "x": 42.08,
+          "y": 19.67,
+          "state": "active"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Beas River",
+          "at_name": "Beas River Frontier",
+          "x": 42.08,
+          "y": 19.67,
+          "state": "active"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "background"
+        },
+        {
+          "slug": "kaikeyaraja",
+          "name": "King of Kekaya",
+          "role": "King of Kekaya",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/kaikeyaraja-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/kaikeyaraja/",
+          "at": "Kekaya",
+          "at_name": "Kekaya Kingdom",
+          "x": 38.54,
+          "y": 17.38,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "from": {
+            "slug": "Vipasa",
+            "name": "Beas River Frontier",
+            "x": 42.08,
+            "y": 19.67
+          },
+          "to": {
+            "slug": "Sindhu_Indus",
+            "name": "Indus Crossing",
+            "x": 37.14,
+            "y": 11.77
+          },
+          "style": "march"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "from": {
+            "slug": "Kekaya",
+            "name": "Kekaya Kingdom",
+            "x": 38.54,
+            "y": 17.38
+          },
+          "to": {
+            "slug": "Vipasa",
+            "name": "Beas River Frontier",
+            "x": 42.08,
+            "y": 19.67
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.14,
+          "y": 11.77,
+          "rx": 6,
+          "ry": 5,
+          "faction": "yavana"
+        },
+        {
+          "x": 38.54,
+          "y": 17.38,
+          "rx": 9,
+          "ry": 6,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Kingdom",
+          "label": "Beas",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/vipasa/"
+        },
+        {
+          "kind": "Kingdom",
+          "label": "Indus",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "id": "b10",
+      "act": 2,
+      "act_title": "The Northwestern Liberation",
+      "year": "324 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 116921,
+      "duration_ms": 11395,
+      "audio_url": "/projects/starkodds/chanakya/audio/b10.mp3",
+      "headline": "The Northwest Is Freed",
+      "focus": {
+        "slug": "Takshashila_Taxila",
+        "name": "Taxila",
+        "modern_ref": "Taxila (near Rawalpindi), modern-day Punjab, Pakistan",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/takshashila-taxila/",
+        "x": 37.92,
+        "y": 12.33
+      },
+      "camera": {
+        "x": 38.0,
+        "y": 20.0,
+        "zoom": 2.2
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "taksasila-gurukula",
+        "label": "Taxila · Liberated Frontier",
+        "plate": "/projects/starkodds/chanakya/images/taksasila-gurukula-courtyard.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/taksasila-gurukula/"
+      },
+      "commentary_html": "Macedonian satrap <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/philippus/\">Governor Philip</a> falls. Foreign rule collapses across <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pushkalavati-gandhara/\">Gandhara</a>, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> turns <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s battle-hardened army east toward <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>.",
+      "commentary_plain": "Macedonian satrap Governor Philip falls. Foreign rule collapses across Peshawar, and Chanakya turns Chandragupta's battle-hardened army east toward Patna.",
+      "spoken_html": "Macedonian governor <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/philippus/\">Governor Philip</a> falls, and foreign control collapses across the northwest. With the frontier finally free, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> turns <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s battle-hardened army east toward <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>.",
+      "spoken_narration": "Macedonian Governor Philip falls, and foreign control collapses across the northwest. With the frontier finally free, Chanakya turns Chandragupta's battle-hardened army east toward Patna.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "active"
+        },
+        {
+          "slug": "king-purusottama",
+          "name": "King Porus",
+          "role": "Sovereign of the Porus's Kingdom",
+          "faction": "nw",
+          "image": "/projects/starkodds/chanakya/images/king-purusottama-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/king-purusottama/",
+          "at": "Paurava_Jhelum",
+          "at_name": "Porus's Kingdom",
+          "x": 39.22,
+          "y": 15.9,
+          "state": "background"
+        },
+        {
+          "slug": "alaksendra",
+          "name": "Alexander",
+          "role": "King of Macedon & Western Conqueror",
+          "faction": "yavana",
+          "image": "/projects/starkodds/chanakya/images/alaksendra-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/alaksendra/",
+          "at": "Sindhu_Indus",
+          "at_name": "Indus Crossing",
+          "x": 37.14,
+          "y": 11.77,
+          "state": "fallen"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "from": {
+            "slug": "Vipasa",
+            "name": "Beas River Frontier",
+            "x": 42.08,
+            "y": 19.67
+          },
+          "to": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 11,
+          "ry": 7,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Fall of Governor Philip",
+          "url": "/projects/starkodds/chanakya/world/events/vitasta-and-fall-of-philippus/"
+        },
+        {
+          "kind": "Character",
+          "label": "Chandragupta",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "id": "b11",
+      "act": 3,
+      "act_title": "The Shadow War in Patna",
+      "year": "323 BCE",
+      "season": "Summer",
+      "mood": "summer",
+      "start_ms": 128316,
+      "duration_ms": 14400,
+      "audio_url": "/projects/starkodds/chanakya/audio/b11.mp3",
+      "headline": "Minister Rakshasa Takes Command",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.45
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-parisad-bhavana",
+        "label": "Patna · Ministerial Council Chamber",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-council-chamber.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-parisad-bhavana/"
+      },
+      "commentary_html": "In <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/mahamantri-vararuci/\">Minister Varun</a> steps aside. A formidable rival steps forward: master strategist <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>, the one mind in Magadha sharp enough to match <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a>.",
+      "commentary_plain": "In Patna, Minister Varun steps aside. A formidable rival steps forward: master strategist Minister Rakshasa, the one mind in Magadh sharp enough to match Chanakya.",
+      "spoken_html": "Inside <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>, Minister Varun steps aside, and a formidable new rival takes charge: <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>, the one mind in Magadha sharp enough to match <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> move for move.",
+      "spoken_narration": "Inside Patna, Minister Varun steps aside, and a formidable new rival takes charge: Minister Rakshasa, the one mind in Magadh sharp enough to match Chanakya move for move.",
+      "cast": [
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "mahamantri-vararuci",
+          "name": "Minister Varun",
+          "role": "Prime Minister of Late-Nanda Magadh",
+          "faction": "old-guard",
+          "image": "/projects/starkodds/chanakya/images/mahamantri-vararuci-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/mahamantri-vararuci/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "bhagurayana",
+          "name": "Bhaguray",
+          "role": "Chief of Magadh Intelligence & Double Agent",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/bhagurayana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/bhagurayana/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "senapati-bhadrasala",
+          "name": "General Bhadrasala",
+          "role": "Commander-in-Chief of the Nanda Army",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/senapati-bhadrasala-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/senapati-bhadrasala/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 11,
+          "ry": 7,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Character",
+          "label": "Minister Rakshasa",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/"
+        },
+        {
+          "kind": "Character",
+          "label": "Minister Varun",
+          "url": "/projects/starkodds/chanakya/world/characters/mahamantri-vararuci/"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "id": "b12",
+      "act": 3,
+      "act_title": "The Shadow War in Patna",
+      "year": "323 BCE",
+      "season": "Autumn",
+      "mood": "autumn",
+      "start_ms": 142716,
+      "duration_ms": 15242,
+      "audio_url": "/projects/starkodds/chanakya/audio/b12.mp3",
+      "headline": "Infiltrating the Capital",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.55
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "shishupalas-hideout",
+        "label": "Patna · Underground Safe-House",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-underground-vault.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/shishupalas-hideout/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> does not lead with swords. He slips into <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>, planting spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> and monk <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/bhante-jivasiddhi/\">Bhikshu Jiva</a> inside the royal stables and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s own spy web.",
+      "commentary_plain": "Chanakya does not lead with swords. He slips into Patna, planting spy Susiddharthaka and monk Bhikshu Jiva inside the royal stables and Minister Rakshasa's own spy web.",
+      "spoken_html": "So <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> does not lead with swords. He slips into the capital ahead of his army, planting covert spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> and Buddhist monk <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/bhante-jivasiddhi/\">Bhikshu Jiva</a> inside the royal stables and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s own spy ring.",
+      "spoken_narration": "So Chanakya does not lead with swords. He slips into the capital ahead of his army, planting covert spy Susiddharthaka and Buddhist monk Bhikshu Jiva inside the royal stables and Minister Rakshasa's own spy ring.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "moving"
+        },
+        {
+          "slug": "susiddharthaka",
+          "name": "Susiddharthaka",
+          "role": "Deep-Cover Spy & Double Agent",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/susiddharthaka-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/susiddharthaka/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "bhante-jivasiddhi",
+          "name": "Bhikshu Jiva",
+          "role": "Buddhist Monk & Spiritual Counselor",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/bhante-jivasiddhi-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/bhante-jivasiddhi/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        },
+        {
+          "slug": "bhagurayana",
+          "name": "Bhaguray",
+          "role": "Chief of Magadh Intelligence & Double Agent",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/bhagurayana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/bhagurayana/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "from": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "to": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "style": "covert"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 12,
+          "ry": 8,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 11,
+          "ry": 7,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Royal Stables Infiltration",
+          "url": "/projects/starkodds/chanakya/world/events/royal-stables-infiltration/"
+        },
+        {
+          "kind": "Character",
+          "label": "Susiddharthaka",
+          "url": "/projects/starkodds/chanakya/world/characters/susiddharthaka/"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "id": "b13",
+      "act": 3,
+      "act_title": "The Shadow War in Patna",
+      "year": "322 BCE",
+      "season": "Winter",
+      "mood": "winter",
+      "start_ms": 157958,
+      "duration_ms": 11197,
+      "audio_url": "/projects/starkodds/chanakya/audio/b13.mp3",
+      "headline": "The Himalayan Pact of Nepal",
+      "focus": {
+        "slug": "Nepala",
+        "name": "Nepal",
+        "modern_ref": "Kathmandu Valley, Nepal",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/nepala/",
+        "x": 58.96,
+        "y": 32.1
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 35.5,
+        "zoom": 2.45
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "nepala-royal-palace",
+        "label": "Nepal · Cedar Mountain Palace",
+        "plate": "/projects/starkodds/chanakya/images/nepala-royal-palace.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/nepala-royal-palace/"
+      },
+      "commentary_html": "In the snowbound cedar halls of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/nepala/\">Nepal</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> signs a written sovereignty pact with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/parvatesvara/\">King Parvatak</a>, bringing the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/factions/#himalayan-confederacy\">Himalayan Confederacy</a> into the war.",
+      "commentary_plain": "In the snowbound cedar halls of Nepal, Chanakya signs a written sovereignty pact with King Parvatak, bringing the Himalayan Confederacy into the war.",
+      "spoken_html": "That winter, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> climbs into the snowbound cedar halls of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/nepala/\">Nepal</a>. There he signs a written pact with mountain king <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/parvatesvara/\">King Parvatak</a>, doubling the size of the coalition overnight.",
+      "spoken_narration": "That winter, Chanakya climbs into the snowbound cedar halls of Nepal. There he signs a written pact with mountain King Parvatak, doubling the size of the coalition overnight.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Nepala",
+          "at_name": "Nepal",
+          "x": 58.96,
+          "y": 32.1,
+          "state": "moving"
+        },
+        {
+          "slug": "parvatesvara",
+          "name": "King Parvatak",
+          "role": "King of the Himalayan Foothills & Head of the Five-King Coalition",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/parvatesvara-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/parvatesvara/",
+          "at": "Nepala",
+          "at_name": "Nepal",
+          "x": 58.96,
+          "y": 32.1,
+          "state": "active"
+        },
+        {
+          "slug": "malayaketu",
+          "name": "Prince Malay",
+          "role": "Prince of the Himalayan Foothills & Coalition Heir",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/malayaketu-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/malayaketu/",
+          "at": "Nepala",
+          "at_name": "Nepal",
+          "x": 58.96,
+          "y": 32.1,
+          "state": "background"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Takshashila_Taxila",
+          "at_name": "Taxila",
+          "x": 37.92,
+          "y": 12.33,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "from": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "to": {
+            "slug": "Nepala",
+            "name": "Nepal",
+            "x": 58.96,
+            "y": 32.1
+          },
+          "style": "covert"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 11,
+          "ry": 7,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 11,
+          "ry": 7,
+          "faction": "chanakya"
+        },
+        {
+          "x": 58.96,
+          "y": 32.1,
+          "rx": 8,
+          "ry": 5,
+          "faction": "himalayan"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Treaty of Nepal",
+          "url": "/projects/starkodds/chanakya/world/events/himalayan-confederacy-and-treaty-of-nepala/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Himalayan Confederacy",
+          "url": "/projects/starkodds/chanakya/world/factions/#himalayan-confederacy"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "id": "b14",
+      "act": 3,
+      "act_title": "The Shadow War in Patna",
+      "year": "322 BCE",
+      "season": "Spring",
+      "mood": "spring",
+      "start_ms": 169155,
+      "duration_ms": 12524,
+      "audio_url": "/projects/starkodds/chanakya/audio/b14.mp3",
+      "headline": "Vaishali Opens the North",
+      "focus": {
+        "slug": "Vaishali_Vajji",
+        "name": "Vaishali",
+        "modern_ref": "Vaishali, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/vaishali-vajji/",
+        "x": 58.64,
+        "y": 37.74
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 41.5,
+        "zoom": 2.55
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "vaisali-ganaparisad-hall",
+        "label": "Vaishali · Ganaparishad Assembly Hall",
+        "plate": "/projects/starkodds/chanakya/images/vaisali-ganaparisad-hall.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/vaisali-ganaparisad-hall/"
+      },
+      "commentary_html": "Across the Ganga, the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/locations/vaisali-ganaparisad-hall/\">Vaishali Ganaparishad</a> votes to back <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a>. Northern river crossings open as northwestern and mountain armies close in on the capital.",
+      "commentary_plain": "Across the Ganga, the Vaishali Ganaparishad votes to back Chandragupta. Northern river crossings open as northwestern and mountain armies close in on the capital.",
+      "spoken_html": "In spring, the eastern republic of <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/vaishali-vajji/\">Vaishali</a> votes to join the march. The northern river crossings swing open, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a>&#x27;s northwestern and mountain armies close in on <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>.",
+      "spoken_narration": "In spring, the eastern republic of Vaishali votes to join the march. The northern river crossings swing open, and Chandragupta's northwestern and mountain armies close in on Patna.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Vaishali_Vajji",
+          "at_name": "Vaishali",
+          "x": 58.64,
+          "y": 37.74,
+          "state": "moving"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Vaishali_Vajji",
+          "at_name": "Vaishali",
+          "x": 58.64,
+          "y": 37.74,
+          "state": "moving"
+        },
+        {
+          "slug": "parvatesvara",
+          "name": "King Parvatak",
+          "role": "King of the Himalayan Foothills & Head of the Five-King Coalition",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/parvatesvara-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/parvatesvara/",
+          "at": "Vaishali_Vajji",
+          "at_name": "Vaishali",
+          "x": 58.64,
+          "y": 37.74,
+          "state": "moving"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Vaishali_Vajji",
+          "at_name": "Vaishali",
+          "x": 58.64,
+          "y": 37.74,
+          "state": "active"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "from": {
+            "slug": "Takshashila_Taxila",
+            "name": "Taxila",
+            "x": 37.92,
+            "y": 12.33
+          },
+          "to": {
+            "slug": "Vaishali_Vajji",
+            "name": "Vaishali",
+            "x": 58.64,
+            "y": 37.74
+          },
+          "style": "march"
+        },
+        {
+          "slug": "parvatesvara",
+          "name": "King Parvatak",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/parvatesvara-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/parvatesvara/",
+          "from": {
+            "slug": "Nepala",
+            "name": "Nepal",
+            "x": 58.96,
+            "y": 32.1
+          },
+          "to": {
+            "slug": "Vaishali_Vajji",
+            "name": "Vaishali",
+            "x": 58.64,
+            "y": 37.74
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 9,
+          "ry": 6,
+          "faction": "nanda"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 12,
+          "ry": 7,
+          "faction": "chanakya"
+        },
+        {
+          "x": 58.64,
+          "y": 37.74,
+          "rx": 8,
+          "ry": 5,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "Vaishali Ganaparishad",
+          "url": "/projects/starkodds/chanakya/world/locations/vaisali-ganaparisad-hall/"
+        },
+        {
+          "kind": "Faction",
+          "label": "Eastern Republics",
+          "url": "/projects/starkodds/chanakya/world/factions/#eastern-republics"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "id": "b15",
+      "act": 3,
+      "act_title": "The Shadow War in Patna",
+      "year": "322 BCE",
+      "season": "Monsoon",
+      "mood": "monsoon",
+      "start_ms": 181679,
+      "duration_ms": 11804,
+      "audio_url": "/projects/starkodds/chanakya/audio/b15.mp3",
+      "headline": "Fall of the Nanda Throne",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.5
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-royal-palace",
+        "label": "Patna · Breach of Patna's Royal Palace",
+        "plate": "/projects/starkodds/chanakya/images/magadha-royal-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-royal-palace/"
+      },
+      "commentary_html": "The allied army breaches <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a>. Nanda general <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/senapati-bhadrasala/\">General Bhadrasala</a> falls defending the gates, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> loses the crown, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> takes the throne.",
+      "commentary_plain": "The allied army breaches Patna. Nanda General Bhadrasala falls defending the gates, Dhanananda loses the crown, and Chandragupta takes the throne.",
+      "spoken_html": "When the monsoon breaks, the coalition breaches the capital. Nanda commander <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/senapati-bhadrasala/\">Bhadrasala</a> falls defending the gates, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/dhanananda/\">Dhanananda</a> loses his crown, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> takes the throne of Magadha.",
+      "spoken_narration": "When the monsoon breaks, the coalition breaches the capital. Nanda commander Bhadrasala falls defending the gates, Dhanananda loses his crown, and Chandragupta takes the throne of Magadh.",
+      "cast": [
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "moving"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "senapati-bhadrasala",
+          "name": "General Bhadrasala",
+          "role": "Commander-in-Chief of the Nanda Army",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/senapati-bhadrasala-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/senapati-bhadrasala/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "fallen"
+        },
+        {
+          "slug": "dhanananda",
+          "name": "Dhanananda",
+          "role": "Last Nanda Emperor of Magadh",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/dhanananda-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/dhanananda/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "fallen"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "from": {
+            "slug": "Vaishali_Vajji",
+            "name": "Vaishali",
+            "x": 58.64,
+            "y": 37.74
+          },
+          "to": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "style": "march"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 13,
+          "ry": 8,
+          "faction": "chanakya"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 12,
+          "ry": 7,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Night of Broken Crowns",
+          "url": "/projects/starkodds/chanakya/world/events/night-of-broken-crowns/"
+        },
+        {
+          "kind": "Character",
+          "label": "General Bhadrasala",
+          "url": "/projects/starkodds/chanakya/world/characters/senapati-bhadrasala/"
+        }
+      ]
+    },
+    {
+      "index": 15,
+      "id": "b16",
+      "act": 4,
+      "act_title": "The Bloodless Conquest",
+      "year": "321 BCE",
+      "season": "Late Monsoon",
+      "mood": "monsoon",
+      "start_ms": 193483,
+      "duration_ms": 12301,
+      "audio_url": "/projects/starkodds/chanakya/audio/b16.mp3",
+      "headline": "A Counter-Army in the Hills",
+      "focus": {
+        "slug": "Himalayan_Foothills",
+        "name": "Himalayan Foothills",
+        "modern_ref": "Dehradun & Himachal foothills region, modern-day Uttarakhand / Himachal Pradesh, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/himalayan-foothills/",
+        "x": 46.68,
+        "y": 23.54
+      },
+      "camera": {
+        "x": 50.0,
+        "y": 24.0,
+        "zoom": 2.1
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "parvatesvara-camp-pavilion",
+        "label": "Himalayan Foothills · Allied War Camp",
+        "plate": "/projects/starkodds/chanakya/images/parvatesvara-camp-pavilion.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/parvatesvara-camp-pavilion/"
+      },
+      "commentary_html": "Yet the war is not over. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a> escapes to the hills to build a counter-invasion; when <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/parvatesvara/\">King Parvatak</a> dies, his fiery son <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/malayaketu/\">Prince Malay</a> takes command.",
+      "commentary_plain": "Yet the war is not over. Minister Rakshasa escapes to the hills to build a counter-invasion; when King Parvatak dies, his fiery son Prince Malay takes command.",
+      "spoken_html": "Yet the war is not over. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a> escapes into the hills to build a massive counter-invasion. When King <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/parvatesvara/\">King Parvatak</a> dies, his fiery young son, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/malayaketu/\">Prince Malay</a>, takes command of the mountain army.",
+      "spoken_narration": "Yet the war is not over. Minister Rakshasa escapes into the hills to build a massive counter-invasion. When King Parvatak dies, his fiery young son, Prince Malay, takes command of the mountain army.",
+      "cast": [
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "moving"
+        },
+        {
+          "slug": "malayaketu",
+          "name": "Prince Malay",
+          "role": "Prince of the Himalayan Foothills & Coalition Heir",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/malayaketu-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/malayaketu/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "active"
+        },
+        {
+          "slug": "parvatesvara",
+          "name": "King Parvatak",
+          "role": "King of the Himalayan Foothills & Head of the Five-King Coalition",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/parvatesvara-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/parvatesvara/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "fallen"
+        },
+        {
+          "slug": "bhagurayana",
+          "name": "Bhaguray",
+          "role": "Chief of Magadh Intelligence & Double Agent",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/bhagurayana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/bhagurayana/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "from": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "to": {
+            "slug": "Himalayan_Foothills",
+            "name": "Himalayan Foothills",
+            "x": 46.68,
+            "y": 23.54
+          },
+          "style": "covert"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 13,
+          "ry": 8,
+          "faction": "chanakya"
+        },
+        {
+          "x": 46.68,
+          "y": 23.54,
+          "rx": 10,
+          "ry": 6,
+          "faction": "himalayan"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "War Camp Pavilion",
+          "url": "/projects/starkodds/chanakya/world/locations/parvatesvara-camp-pavilion/"
+        },
+        {
+          "kind": "Character",
+          "label": "Prince Malay",
+          "url": "/projects/starkodds/chanakya/world/characters/malayaketu/"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "id": "b17",
+      "act": 4,
+      "act_title": "The Bloodless Conquest",
+      "year": "321 BCE",
+      "season": "Autumn",
+      "mood": "autumn",
+      "start_ms": 205784,
+      "duration_ms": 13039,
+      "audio_url": "/projects/starkodds/chanakya/audio/b17.mp3",
+      "headline": "The Staged Rift",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.5
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-canakya-mud-hut",
+        "label": "Patna · Chanakya's Doorless Mud Hut",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-canakya-mud-hut.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-canakya-mud-hut/"
+      },
+      "commentary_html": "Governing from a <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/locations/pataliputra-canakya-mud-hut/\">doorless mud hut</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> stages a public quarrel with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Chandragupta</a> over the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/events/kaumudi-rupture-and-signet-ring-plot/\">Kaumudi Mahotsava</a>. <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s spies in <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/pataliputra/\">Pataliputra</a> take the bait.",
+      "commentary_plain": "Governing from a doorless mud hut, Chanakya stages a public quarrel with Chandragupta over the Kaumudi Mahotsava. Minister Rakshasa's spies in Patna take the bait.",
+      "spoken_html": "Governing from a <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/locations/pataliputra-canakya-mud-hut/\">doorless mud hut</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> springs his boldest trap. He stages a bitter public quarrel with <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Emperor Chandragupta</a> over the autumn festival, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s spies swallow the bait.",
+      "spoken_narration": "Governing from a doorless mud hut, Chanakya springs his boldest trap. He stages a bitter public quarrel with Emperor Chandragupta over the autumn festival, and Minister Rakshasa's spies swallow the bait.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "susiddharthaka",
+          "name": "Susiddharthaka",
+          "role": "Deep-Cover Spy & Double Agent",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/susiddharthaka-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/susiddharthaka/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "background"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 13,
+          "ry": 8,
+          "faction": "chanakya"
+        },
+        {
+          "x": 46.68,
+          "y": 23.54,
+          "rx": 10,
+          "ry": 6,
+          "faction": "himalayan"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Location",
+          "label": "Doorless Mud Hut",
+          "url": "/projects/starkodds/chanakya/world/locations/pataliputra-canakya-mud-hut/"
+        },
+        {
+          "kind": "Event",
+          "label": "Kaumudi Rupture & Signet Ring Plot",
+          "url": "/projects/starkodds/chanakya/world/events/kaumudi-rupture-and-signet-ring-plot/"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "id": "b18",
+      "act": 4,
+      "act_title": "The Bloodless Conquest",
+      "year": "321 BCE",
+      "season": "Autumn",
+      "mood": "autumn",
+      "start_ms": 218823,
+      "duration_ms": 13205,
+      "audio_url": "/projects/starkodds/chanakya/audio/b18.mp3",
+      "headline": "One Ring Shatters an Army",
+      "focus": {
+        "slug": "Himalayan_Foothills",
+        "name": "Himalayan Foothills",
+        "modern_ref": "Dehradun & Himachal foothills region, modern-day Uttarakhand / Himachal Pradesh, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/himalayan-foothills/",
+        "x": 46.68,
+        "y": 23.54
+      },
+      "camera": {
+        "x": 50.0,
+        "y": 24.0,
+        "zoom": 2.3
+      },
+      "inset_side": "right",
+      "room": {
+        "slug": "parvatesvara-camp-pavilion",
+        "label": "Himalayan Foothills · Prince Malay's Camp",
+        "plate": "/projects/starkodds/chanakya/images/parvatesvara-camp-pavilion.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/parvatesvara-camp-pavilion/"
+      },
+      "commentary_html": "One lost signet ring. One forged letter. Spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> slips it into the camp with double agent <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/bhagurayana/\">Bhaguray</a>&#x27;s help, and <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/malayaketu/\">Prince Malay</a>&#x27;s army breaks apart without a battle.",
+      "commentary_plain": "One lost signet ring. One forged letter. Spy Susiddharthaka slips it into the camp with double agent Bhaguray's help, and Prince Malay's army breaks apart without a battle.",
+      "spoken_html": "One lost signet ring. One forged letter. Spy <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/susiddharthaka/\">Susiddharthaka</a> slips it into the mountain camp with double agent <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/bhagurayana/\">Bhaguray</a>&#x27;s help. Convinced of betrayal, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/malayaketu/\">Prince Malay</a> turns on <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>, and the invading army shatters without a single battle.",
+      "spoken_narration": "One lost signet ring. One forged letter. Spy Susiddharthaka slips it into the mountain camp with double agent Bhaguray's help. Convinced of betrayal, Prince Malay turns on Minister Rakshasa, and the invading army shatters without a single battle.",
+      "cast": [
+        {
+          "slug": "susiddharthaka",
+          "name": "Susiddharthaka",
+          "role": "Deep-Cover Spy & Double Agent",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/susiddharthaka-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/susiddharthaka/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "moving"
+        },
+        {
+          "slug": "bhagurayana",
+          "name": "Bhaguray",
+          "role": "Chief of Magadh Intelligence & Double Agent",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/bhagurayana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/bhagurayana/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "active"
+        },
+        {
+          "slug": "malayaketu",
+          "name": "Prince Malay",
+          "role": "Prince of the Himalayan Foothills & Coalition Heir",
+          "faction": "himalayan",
+          "image": "/projects/starkodds/chanakya/images/malayaketu-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/malayaketu/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "active"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Himalayan_Foothills",
+          "at_name": "Himalayan Foothills",
+          "x": 46.68,
+          "y": 23.54,
+          "state": "active"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "susiddharthaka",
+          "name": "Susiddharthaka",
+          "faction": "underground",
+          "image": "/projects/starkodds/chanakya/images/susiddharthaka-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/susiddharthaka/",
+          "from": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "to": {
+            "slug": "Himalayan_Foothills",
+            "name": "Himalayan Foothills",
+            "x": 46.68,
+            "y": 23.54
+          },
+          "style": "covert"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 14,
+          "ry": 8,
+          "faction": "chanakya"
+        },
+        {
+          "x": 46.68,
+          "y": 23.54,
+          "rx": 8,
+          "ry": 5,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Signet Ring Plot",
+          "url": "/projects/starkodds/chanakya/world/events/kaumudi-rupture-and-signet-ring-plot/"
+        },
+        {
+          "kind": "Character",
+          "label": "Bhaguray",
+          "url": "/projects/starkodds/chanakya/world/characters/bhagurayana/"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "id": "b19",
+      "act": 4,
+      "act_title": "The Bloodless Conquest",
+      "year": "321 BCE",
+      "season": "Winter",
+      "mood": "winter",
+      "start_ms": 232028,
+      "duration_ms": 12714,
+      "audio_url": "/projects/starkodds/chanakya/audio/b19.mp3",
+      "headline": "Loyalty Brings Minister Rakshasa Home",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 63.0,
+        "y": 43.0,
+        "zoom": 2.5
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-streets",
+        "label": "Patna · Execution Ground",
+        "plate": "/projects/starkodds/chanakya/images/pataliputra-streets-location.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-streets/"
+      },
+      "commentary_html": "Only one move remains. Loyal guild jeweler <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candandasa/\">Seth Chandan</a> faces execution for sheltering <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s family. Refusing to let his friend die, Minister Rakshasa walks out of hiding.",
+      "commentary_plain": "Only one move remains. Loyal guild jeweler Seth Chandan faces execution for sheltering Minister Rakshasa's family. Refusing to let his friend die, Minister Rakshasa walks out of hiding.",
+      "spoken_html": "Only one move remains. Loyal jeweler <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candandasa/\">Seth Chandan</a> is led to the execution ground for sheltering <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a>&#x27;s family. Refusing to let his friend die, Minister Rakshasa walks out of hiding and surrenders.",
+      "spoken_narration": "Only one move remains. Loyal jeweler Seth Chandan is led to the execution ground for sheltering Minister Rakshasa's family. Refusing to let his friend die, Minister Rakshasa walks out of hiding and surrenders.",
+      "cast": [
+        {
+          "slug": "candandasa",
+          "name": "Seth Chandan",
+          "role": "Guild Jeweler & Confidant of Minister Rakshasa",
+          "faction": "old-guard",
+          "image": "/projects/starkodds/chanakya/images/candandasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candandasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "moving"
+        },
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/canakya-stage3-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "from": {
+            "slug": "Himalayan_Foothills",
+            "name": "Himalayan Foothills",
+            "x": 46.68,
+            "y": 23.54
+          },
+          "to": {
+            "slug": "Pataliputra",
+            "name": "Patna",
+            "x": 58.66,
+            "y": 38.98
+          },
+          "style": "journey"
+        }
+      ],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 16,
+          "ry": 9,
+          "faction": "chanakya"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 13,
+          "ry": 8,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Execution Ground of Seth Chandan",
+          "url": "/projects/starkodds/chanakya/world/events/execution-ground-of-candandasa/"
+        },
+        {
+          "kind": "Character",
+          "label": "Seth Chandan",
+          "url": "/projects/starkodds/chanakya/world/characters/candandasa/"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "id": "b20",
+      "act": 4,
+      "act_title": "The Bloodless Conquest",
+      "year": "321 BCE",
+      "season": "Winter",
+      "mood": "winter",
+      "start_ms": 244742,
+      "duration_ms": 14999,
+      "audio_url": "/projects/starkodds/chanakya/audio/b20.mp3",
+      "headline": "Bharat United",
+      "focus": {
+        "slug": "Pataliputra",
+        "name": "Patna",
+        "modern_ref": "Patna, modern-day Bihar, India",
+        "url": "/projects/starkodds/chanakya/world/kingdoms/pataliputra/",
+        "x": 58.66,
+        "y": 38.98
+      },
+      "camera": {
+        "x": 50.0,
+        "y": 33.0,
+        "zoom": 1.25
+      },
+      "inset_side": "left",
+      "room": {
+        "slug": "pataliputra-royal-palace",
+        "label": "Patna's Royal Palace · Mauryan Restoration",
+        "plate": "/projects/starkodds/chanakya/images/magadha-royal-court.jpg",
+        "url": "/projects/starkodds/chanakya/world/locations/pataliputra-royal-palace/"
+      },
+      "commentary_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> wins his greatest enemy onto his own side: to save <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candandasa/\">Seth Chandan</a>, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a> accepts the Prime Minister&#x27;s seal under <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Emperor Chandragupta</a>. Chanakya ties his shikha. Bharat stands united.",
+      "commentary_plain": "Chanakya wins his greatest enemy onto his own side: to save Seth Chandan, Minister Rakshasa accepts the Prime Minister's seal under Emperor Chandragupta. Chanakya ties his shikha. Bharat stands united.",
+      "spoken_html": "<a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/vishnugupta/\">Chanakya</a> wins his greatest rival onto his own side. To save his friend, <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/amatya-raksasa/\">Minister Rakshasa</a> accepts the Prime Minister&#x27;s seal under <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/characters/candragupta/\">Emperor Chandragupta</a>. At last, Chanakya ties his hair. From the <a target=\"_blank\" rel=\"noopener\" href=\"/projects/starkodds/chanakya/world/kingdoms/sindhu-indus/\">Indus</a> to the Ganga, Bharat stands united.",
+      "spoken_narration": "Chanakya wins his greatest rival onto his own side. To save his friend, Minister Rakshasa accepts the Prime Minister's seal under Emperor Chandragupta. At last, Chanakya ties his hair. From the Indus to the Ganga, Bharat stands united.",
+      "cast": [
+        {
+          "slug": "vishnugupta",
+          "name": "Chanakya",
+          "role": "Acharya of Rajaniti & Chief Strategist of the Mauryan Restoration",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/acharya-vishnugupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/vishnugupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "candragupta",
+          "name": "Chandragupta",
+          "role": "Liberation Commander & Emperor of Magadh",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/candragupta-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candragupta/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "amatya-raksasa",
+          "name": "Minister Rakshasa",
+          "role": "Nanda Minister of State & Later Prime Minister of Emperor Chandragupta",
+          "faction": "nanda",
+          "image": "/projects/starkodds/chanakya/images/amatya-raksasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/amatya-raksasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "candandasa",
+          "name": "Seth Chandan",
+          "role": "Guild Jeweler & Confidant of Minister Rakshasa",
+          "faction": "old-guard",
+          "image": "/projects/starkodds/chanakya/images/candandasa-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/candandasa/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "active"
+        },
+        {
+          "slug": "simharana",
+          "name": "General Simharana",
+          "role": "Former Commander of Taxila & Liberation General",
+          "faction": "chanakya",
+          "image": "/projects/starkodds/chanakya/images/simharana-character-design.jpg",
+          "url": "/projects/starkodds/chanakya/world/characters/simharana/",
+          "at": "Patna",
+          "at_name": "Patna",
+          "x": 58.66,
+          "y": 38.98,
+          "state": "background"
+        }
+      ],
+      "movements": [],
+      "washes": [
+        {
+          "x": 58.66,
+          "y": 38.98,
+          "rx": 18,
+          "ry": 10,
+          "faction": "chanakya"
+        },
+        {
+          "x": 37.92,
+          "y": 12.33,
+          "rx": 15,
+          "ry": 9,
+          "faction": "chanakya"
+        },
+        {
+          "x": 53.4,
+          "y": 32.75,
+          "rx": 14,
+          "ry": 8,
+          "faction": "chanakya"
+        }
+      ],
+      "explore": [
+        {
+          "kind": "Event",
+          "label": "Mauryan Restoration",
+          "url": "/projects/starkodds/chanakya/world/events/execution-ground-of-candandasa/"
+        },
+        {
+          "kind": "Hub",
+          "label": "Explore All 68 Characters",
+          "url": "/projects/starkodds/chanakya/world/characters/"
+        },
+        {
+          "kind": "Hub",
+          "label": "Explore All 24 Kingdoms",
+          "url": "/projects/starkodds/chanakya/world/kingdoms/"
+        }
+      ]
+    }
+  ]
+}

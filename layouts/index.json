@@ -1,7 +1,7 @@
 {{- $pages := slice -}}
 {{- range .Site.Pages.ByWeight -}}
   {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
-  {{- if and .Permalink (not .Params.noindex) (not .Params.changelog_year) (not $extCanon) (ne .Kind "404") -}}
+  {{- if and .Permalink (not .Params.noindex) (not .Params.sitemap_exclude) (not .Params.changelog_year) (not $extCanon) (ne .Kind "404") -}}
     {{- $desc := .Description | default .Params.excerpt | default "" | replaceRE `\s+` " " | strings.TrimSpace -}}
     {{- $lm := .Lastmod -}}
     {{- if $lm.IsZero }}{{- $lm = .Date -}}{{- end -}}
@@ -19,6 +19,16 @@
     {{- end -}}
     {{- if not $lm.IsZero -}}
       {{- $entry = merge $entry (dict "lastmod" ($lm.Format "2006-01-02")) -}}
+    {{- end -}}
+    {{- with .Params.image -}}
+      {{- $entry = merge $entry (dict "image" (. | absURL)) -}}
+    {{- else -}}
+      {{- with .Params.logo -}}
+        {{- $entry = merge $entry (dict "image" (. | absURL)) -}}
+      {{- end -}}
+    {{- end -}}
+    {{- with .Params.same_as -}}
+      {{- $entry = merge $entry (dict "same_as" .) -}}
     {{- end -}}
     {{- with .Keywords -}}
       {{- $entry = merge $entry (dict "keywords" .) -}}

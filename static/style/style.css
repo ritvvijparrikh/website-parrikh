@@ -3060,18 +3060,46 @@ body.is-home .blog-title-h1 {
   background: var(--panel);
   border: var(--border-hair) solid var(--line-soft);
   border-radius: var(--radius-media);
-  padding: 1.25rem 1.5rem;
+  padding: 0.9rem 1.25rem;
 }
 
-.backlinks-box h2,
-.backlinks-box h3 {
+.backlinks-summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
   font-size: 1.05rem;
-  margin-top: 0;
-  margin-bottom: 0.65rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.backlinks-summary::-webkit-details-marker {
+  display: none;
+}
+
+.backlinks-summary::before {
+  content: "\25B8";
+  font-size: 0.85em;
+  color: var(--muted);
+  transition: transform 0.15s ease;
+}
+
+.backlinks-box[open] > .backlinks-summary::before {
+  transform: rotate(90deg);
+}
+
+.backlinks-count {
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--muted);
 }
 
 .backlinks-box ul {
-  margin: 0;
+  margin: 0.75rem 0 0;
   padding-left: 1.25rem;
 }
 
@@ -3422,15 +3450,22 @@ body.is-home .blog-title-h1 {
 .single-header-icon-row {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
+  gap: var(--space-3, 14px);
 }
 
 .single-header-icon {
-  width: 40px;
-  height: 40px;
+  width: 72px;
+  height: 72px;
   border-radius: var(--radius-lg);
   object-fit: contain;
   flex-shrink: 0;
+}
+
+@media (max-width: 680px) {
+  .single-header-icon {
+    width: 56px;
+    height: 56px;
+  }
 }
 
 .single-title-icon {
@@ -5651,7 +5686,7 @@ a.cw-cast-tag:hover {
   line-height: 1.4;
 }
 
-/* Interactive Story Chronicle (/projects/chanakya/story/) - Zero hardcoded hex */
+/* Interactive Story Chronicle (/projects/starkodds/chanakya/story/) - Zero hardcoded hex */
 .cw-story-cta {
   display: inline-flex;
   align-items: center;
@@ -8516,4 +8551,340 @@ p.entry-date {
 
 .sabi-column > :last-child {
   margin-bottom: 0;
+}
+
+.doc-cta-row {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 14px;
+  max-width: var(--prose-width);
+  margin: var(--space-5) auto var(--space-6);
+  box-sizing: border-box;
+}
+
+.doc-cta-row .cw-story-cta {
+  margin-bottom: 0;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.doc-cta-note {
+  font-size: 0.92rem;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+@media (max-width: 680px) {
+  .doc-cta-row {
+    flex-wrap: wrap;
+  }
+  .doc-cta-note {
+    white-space: normal;
+  }
+}
+
+.doc-show-card,
+a.doc-show-card,
+a.doc-show-card:visited {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 1fr);
+  align-items: stretch;
+  max-width: var(--prose-width);
+  margin: var(--space-4) auto var(--space-6);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: inherit;
+  text-decoration: none;
+  overflow: hidden;
+  box-sizing: border-box;
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+a.doc-show-card:hover {
+  border-color: var(--hover-border);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.doc-show-card-thumb {
+  display: block;
+  aspect-ratio: 1 / 1;
+  background: var(--track);
+  border-right: var(--border-hair, 1px) solid var(--line-soft);
+  overflow: hidden;
+}
+
+.doc-show-card-thumb img {
+  width: 100%;
+  height: 100%;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.2s ease;
+}
+
+a.doc-show-card:hover .doc-show-card-thumb img {
+  transform: scale(1.02);
+}
+
+.doc-show-card-body {
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.doc-show-card-body h3 {
+  margin: 0;
+  font-size: 1.3rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.doc-show-card-body p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 680px) {
+  .doc-show-card {
+    grid-template-columns: 1fr;
+  }
+  .doc-show-card-thumb {
+    border-right: none;
+    border-bottom: var(--border-hair, 1px) solid var(--line-soft);
+  }
+}
+
+/* --- Chanakya Who Interactive Explorer (/projects/starkodds/chanakya/who/) --- */
+.cw-who-controls {
+  margin: var(--space-4, 16px) 0 var(--space-5, 20px);
+  padding: var(--space-4, 16px);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-sizing: border-box;
+}
+
+.cw-who-top-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.cw-who-search-wrap {
+  position: relative;
+  flex: 1 1 260px;
+  display: flex;
+  align-items: center;
+}
+
+.cw-who-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 32px 8px 12px;
+  border-radius: var(--radius-sm, 6px);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  background: var(--paper);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.cw-who-search-input:focus {
+  border-color: var(--brand);
+  outline: none;
+}
+
+.cw-who-search-clear {
+  position: absolute;
+  right: 8px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 5px;
+}
+
+.cw-who-view-toggle {
+  display: inline-flex;
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-sm, 6px);
+  overflow: hidden;
+  background: var(--paper);
+  flex-shrink: 0;
+}
+
+.cw-who-view-btn {
+  border: none;
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 7px 12px;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cw-who-view-btn.is-active {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.cw-who-filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.cw-who-filter-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 10px;
+  border-radius: var(--radius-sm, 6px);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  background: var(--paper);
+  color: var(--ink-soft);
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cw-who-filter-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand-text);
+}
+
+.cw-who-filter-btn.is-active {
+  border-color: var(--brand);
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.cw-who-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.cw-who-status-row p {
+  margin: 0;
+}
+
+.cw-who-reset-btn {
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  background: var(--paper);
+  color: var(--brand-text);
+  border-radius: var(--radius-sm, 6px);
+  padding: 3px 10px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.cw-who-empty {
+  padding: var(--space-5, 20px);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: var(--space-5, 20px);
+}
+
+.cw-who-az-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-6, 24px);
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-lg);
+  background: var(--panel);
+  overflow: hidden;
+}
+
+.cw-who-az-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6px 14px;
+  padding: 9px 14px;
+  border-bottom: var(--border-hair, 1px) solid var(--line-soft);
+}
+
+.cw-who-az-row:last-child {
+  border-bottom: none;
+}
+
+.cw-who-az-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.cw-who-az-name {
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.cw-who-az-name:hover {
+  color: var(--brand-text);
+  text-decoration: underline;
+}
+
+.cw-who-az-role {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.cw-who-ep-badge {
+  font-size: 0.78rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.cw-who-episodes-list {
+  list-style: none;
+  padding: 0;
+  margin: var(--space-3, 12px) 0 var(--space-5, 20px);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cw-who-episodes-list li {
+  padding: 10px 14px;
+  border: var(--border-hair, 1px) solid var(--line-soft);
+  border-radius: var(--radius-md, 6px);
+  background: var(--panel);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.cw-who-ep-scenes {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.83rem;
+  color: var(--muted);
 }

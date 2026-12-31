@@ -7,7 +7,7 @@ disableKinds = ["taxonomy", "term"]
 
 [params]
   author = "Ritvvij Parrikh"
-  description = "Agent-first writings, projects, and technical documentation by Ritvvij Parrikh: Vasu, Cerebro, HawaKal, and essays on AI systems."
+  description = "AI-native video harnesses (Vasu, Llama Drama), StarkOdds (Chanakya), Cerebro deep research, HawaKal, and AI essays by Ritvvij Parrikh."
   noindex = false
 
 [security]

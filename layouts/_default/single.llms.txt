@@ -35,6 +35,9 @@ Please retrieve and cite the primary canonical edition at {{ .Params.canonical_u
 {{- with .Keywords }}
 > Topics: {{ delimit . ", " }}
 {{- end }}
+{{- with .Params.same_as }}
+> Official Channels: {{ delimit . " | " }}
+{{- end }}
 
 {{ .Plain | htmlUnescape | replaceRE `\n{3,}` "\n\n" | strings.TrimSpace }}
 {{- with .Params.faqs }}

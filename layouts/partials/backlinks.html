@@ -56,14 +56,14 @@
 
     {{- if gt (len $backlinks) 0 -}}
 <aside class="backlinks" aria-label="Links to this page">
-  <div class="backlinks-box">
-    <h2>Links to this page</h2>
+  <details class="backlinks-box">
+    <summary class="backlinks-summary">Links to this page <span class="backlinks-count">({{ len $backlinks }})</span></summary>
     <ul>
       {{- range $backlinks }}
       <li><a href="{{ .RelPermalink }}">{{ .Params.heading | default .Title }}</a></li>
       {{- end }}
     </ul>
-  </div>
+  </details>
 </aside>
     {{- end -}}
 {{- end -}}

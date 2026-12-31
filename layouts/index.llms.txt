@@ -47,18 +47,25 @@
 ### HawaKal (Delhi-NCR Air Quality Forecast)
 - [Delhi AQI Forecast Tomorrow & Next 7 Days | HawaKal]({{ "projects/hawa-kal/" | absURL }}): Live Delhi-NCR 7-day air quality forecast with kids park-time Go/No Go guidance, cleanest afternoon hours, and a locked public day-on-day accuracy audit.
 
-### Chanakya (4th-Century BCE Bharat World Encyclopedia & State-Architect Atlas)
-- [Chanakya: World Encyclopedia & Chanakya Recap]({{ "projects/chanakya/" | absURL }}): 7-season plus Season 0 prequel, 54-episode historical drama blueprint grounded in a 30-source Mandatory Canon, featuring 143 character profiles, an interactive continental map of 58 locations, 17 rivers, 9 corridors, and 25 interior city sites, 41 Chanakya statecraft inventions, 42 Arthashastra verse commentaries, and 36 primary historical anecdotes.
-- [Who: 143 Historical & Dramatic Profiles]({{ "projects/chanakya/who/" | absURL }}): Source-verified biographies with History vs. Drama audits across Chanakya, Chandragupta Maurya, Emperor Dhanananda, Minister Rakshasa, Prime Minister Shaktar, King Porus, Prince Ambhi, Alexander, Seleucus, and 134 more figures.
-- [Where: Map of Chanakya's World (58 Locations, 17 Rivers, 9 Corridors & 25 Interior City Sites)]({{ "projects/chanakya/where/" | absURL }}): Interactive Macedonia-to-Bengal map, searchable A-Z directory, and Old to New Dictionary for 105 places, rivers, and routes (Patna, Taxila, Magadh, Peshawar, Poonch, Porus's Kingdom, Grand Trunk Road, Beas Mutiny Camp, Tamra Stream) plus interactive 3D Patna city explorer.
-- [When: Chronology, Four-Act Arc & 36 Primary Anecdotes]({{ "projects/chanakya/when/" | absURL }}): Master timeline from 528 BCE to 297 BCE with Four-Act structural analysis, History vs. Drama crisis audits, and 36 cited primary anecdotes.
-- [How: 41 Systems & Institutional Inventions of Chanakya]({{ "projects/chanakya/how/" | absURL }}): State-architect blueprints grouped across 5 operational phases and 12 college specializations, from three-source spy corroboration and fourfold vetting to treasury separation, royal currency, rain gauges, and formal logic.
-- [Episodes: 54 Continuity-Locked Episodes (Season 0 to Season 7)]({{ "projects/chanakya/episodes/" | absURL }}): Full episode dossiers mapping every scene to locations, characters, citations, and Chanakya statecraft inventions.
-- [Glossary: Naming Concordance & Statecraft Lexicon (247 Entries)]({{ "projects/chanakya/glossary/" | absURL }}): Consolidated modern Indian English names mapped to ancient Sanskrit, Pali, and Greek citations across Characters, Titles & Offices, Statecraft & Culture, and Everyday English Style Swaps.
-- [Citations: 30-Source Mandatory Canon & 42 Arthashastra Verse Commentaries]({{ "projects/chanakya/bibliography/" | absURL }}): Locally verified primary texts (Kangle's Arthashastra, Mudrarakshasa, Megasthenes/McCrindle, Justin, Mahavamsa, Parishishtaparvan, Puranas), archaeology, technical papers, and Modern Literary attribution (SRC-094).
+### StarkOdds (Animated Historical Drama Studio)
+- [StarkOdds]({{ "projects/starkodds/" | absURL }}): Animated historical drama studio built with Llama Drama, telling the detailed craft of history's greatest underdogs who beat impossible odds, beginning with Chanakya.
+- **YouTube:** https://www.youtube.com/@StarkOdds
+- **X:** https://x.com/StarkOdds
+- **Instagram:** https://www.instagram.com/starkodds
 
-### Llama Drama (Deterministic Audio-Drama Production Studio)
+#### Chanakya (4th-Century BCE Bharat World Encyclopedia & State-Architect Atlas)
+- [Chanakya: World Encyclopedia & First Look]({{ "projects/starkodds/chanakya/" | absURL }}): 8-season (Season 0 prequel plus 7 main seasons), 54-episode historical drama blueprint grounded in a 30-source Mandatory Canon, featuring 143 character profiles, an interactive continental map of 58 locations, 16 rivers, 9 corridors, and 31 Patna 3D sets, 41 Chanakya statecraft inventions, 42 Arthashastra verse commentaries, and 36 primary historical anecdotes.
+- [Who: 143 Historical & Dramatic Profiles]({{ "projects/starkodds/chanakya/who/" | absURL }}): Interactive directory and Old to New Character Dictionary with History vs. Drama audits across Chanakya, Chandragupta, Dhanananda, Minister Rakshasa, Prime Minister Shaktar, King Porus, Ambhi, Alexander, Seleucus, and 134 more figures.
+- [Where: Map of Chanakya's World (58 Locations, 16 Rivers, 9 Corridors & 31 Patna 3D Sets)]({{ "projects/starkodds/chanakya/where/" | absURL }}): Interactive Macedonia-to-Bengal map, searchable A-Z directory, and Old to New Dictionary for places, rivers, and routes (Patna, Taxila, Magadh, Peshawar, Poonch, Porus's Kingdom, Grand Trunk Road, Beas Mutiny Camp, Tamra Stream) plus interactive 3D Patna city explorer.
+- [When: Chronology, Four-Act Arc & 36 Primary Anecdotes]({{ "projects/starkodds/chanakya/when/" | absURL }}): Master timeline from 528 BCE to 297 BCE with Four-Act structural analysis, History vs. Drama crisis audits, and 36 cited primary anecdotes.
+- [How: 41 Systems & Institutional Inventions of Chanakya]({{ "projects/starkodds/chanakya/how/" | absURL }}): State-architect blueprints grouped across 5 operational phases and 12 college specializations, from three-source spy corroboration and fourfold vetting to treasury separation, royal currency, rain gauges, and formal logic.
+- [Episodes: 54 Continuity-Locked Episodes (Season 0 to Season 7)]({{ "projects/starkodds/chanakya/episodes/" | absURL }}): Full episode dossiers mapping every scene to locations, characters, citations, and Chanakya statecraft inventions.
+- [Glossary: Statecraft Lexicon & Titles Concordance (147 Entries)]({{ "projects/starkodds/chanakya/glossary/" | absURL }}): Consolidated modern Indian English terms mapped to ancient Sanskrit, Pali, and Greek citations across Titles & Offices, Statecraft & Culture, and Everyday English Style Swaps (character and place dictionaries live on Who and Where).
+- [Citations: 30-Source Mandatory Canon & 42 Arthashastra Verse Commentaries]({{ "projects/starkodds/chanakya/bibliography/" | absURL }}): Locally verified primary texts (Kangle's Arthashastra, Mudrarakshasa, Megasthenes/McCrindle, Justin, Mahavamsa, Parishishtaparvan, Puranas), archaeology, technical papers, and Modern Literary attribution (SRC-094).
+
+### Llama Drama (Deterministic Animation & Drama Series Harness)
 - [Llama Drama]({{ "projects/llama-drama/" | absURL }}): Six-role deterministic drama studio (Lore Researcher, Character & Voice Designer, Production Designer, Showrunner, Screenwriter, Storyboard Director) built to turn primary-source research into continuity-locked serialized audio and visual drama.
+- [Lore Researcher]({{ "projects/llama-drama/lore-researcher/" | absURL }}) | [Character & Voice Designer]({{ "projects/llama-drama/character-and-voice-designer/" | absURL }}) | [Production Designer]({{ "projects/llama-drama/production-designer/" | absURL }}) | [Showrunner]({{ "projects/llama-drama/showrunner/" | absURL }}) | [Screenwriter]({{ "projects/llama-drama/screenwriter/" | absURL }}) | [Storyboard Director]({{ "projects/llama-drama/storyboard-director/" | absURL }})
 - [Llama Drama Changelog]({{ "projects/llama-drama/changelog/" | absURL }}): Development updates and milestones for Llama Drama.
 
 ### Sabi Parikh (Archive Mirror; Primary Home on NariShakti.in)
@@ -82,17 +89,17 @@
 - Full text corpus: {{ "llms-full.txt" | absURL }}
 - Per-page plain text: append `llms.txt` to any indexable page URL (e.g., {{ "projects/vasu/llms.txt" | absURL }})
 - Vasu Releases JSON Feed: {{ "projects/vasu/changelog/changelog.json" | absURL }}
-- Chanakya Recap Chronicle JSON (20 scenes, coordinates, spoken narration): {{ "projects/chanakya/story-data.json" | absURL }}
-- Chanakya Unified Search Index JSON (Characters, Locations, Events, Glossary, Inventions): {{ "projects/chanakya/search-index.json" | absURL }}
-- Chanakya Inventions & Arthashastra Matrix JSON (41 inventions, 42 verses): {{ "projects/chanakya/matrix.json" | absURL }}
-- Chanakya Mandatory Canon Bibliography JSON (30 verified sources): {{ "projects/chanakya/bibliography/sources.json" | absURL }}
+- Chanakya Recap Chronicle JSON (20 scenes, coordinates, spoken narration): {{ "projects/starkodds/chanakya/story-data.json" | absURL }}
+- Chanakya Unified Search Index JSON (490 entries: Characters, Episodes, Locations, Events, Glossary, Inventions): {{ "projects/starkodds/chanakya/search-index.json" | absURL }}
+- Chanakya Inventions & Arthashastra Matrix JSON (41 inventions, 42 verses): {{ "projects/starkodds/chanakya/matrix.json" | absURL }}
+- Chanakya Mandatory Canon Bibliography JSON (30 verified sources): {{ "projects/starkodds/chanakya/bibliography/sources.json" | absURL }}
 - RSS Feed: {{ "index.xml" | absURL }}
 - Sitemap: {{ "sitemap.xml" | absURL }}
 
 ## All Original Pages on Parrikh.com
 {{ range .Site.RegularPages.ByWeight }}
 {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
-{{- if and (not .Params.noindex) (not $extCanon) }}
+{{- if and (not .Params.noindex) (not .Params.sitemap_exclude) (not $extCanon) }}
 - [{{ .Title | htmlUnescape }}]({{ .Permalink }}){{ with (.Description | default .Params.excerpt) }}: {{ . | htmlUnescape }}{{ end }}
 {{- end }}
 {{- end }}

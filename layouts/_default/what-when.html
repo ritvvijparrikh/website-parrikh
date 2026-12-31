@@ -110,7 +110,7 @@
                   {{- range $col.items }}
                   {{- $proj := "" -}}
                   {{- $projLabel := "" -}}
-                  {{- if strings.HasPrefix .url "/projects/chanakya/" -}}
+                  {{- if strings.HasPrefix .url "/projects/starkodds/chanakya/" -}}
                     {{- $proj = "chanakya" -}}{{- $projLabel = "Chanakya" -}}
                   {{- else if strings.HasPrefix .url "/projects/llama-drama/" -}}
                     {{- $proj = "llama-drama" -}}{{- $projLabel = "Llama Drama" -}}
@@ -133,7 +133,7 @@
                   {{- range $col.overflow_items }}
                   {{- $proj := "" -}}
                   {{- $projLabel := "" -}}
-                  {{- if strings.HasPrefix .url "/projects/chanakya/" -}}
+                  {{- if strings.HasPrefix .url "/projects/starkodds/chanakya/" -}}
                     {{- $proj = "chanakya" -}}{{- $projLabel = "Chanakya" -}}
                   {{- else if strings.HasPrefix .url "/projects/llama-drama/" -}}
                     {{- $proj = "llama-drama" -}}{{- $projLabel = "Llama Drama" -}}

@@ -1,7 +1,7 @@
 {{- $baseTitle := (.Params.seo_title | default .Title) | replaceRE `\s*—\s*` ": " -}}
 {{- $title := $baseTitle -}}
 {{- if .IsHome -}}
-  {{- $title = .Params.seo_title | default "Ritvvij Parrikh | Vasu, Cerebro, HawaKal & AI Writings" -}}
+  {{- $title = .Params.seo_title | default "Ritvvij Parrikh | Vasu, StarkOdds, Llama Drama & AI" -}}
 {{- else if not (strings.Contains $baseTitle (printf "| %s" .Site.Title)) -}}
   {{- if strings.Contains $baseTitle "|" -}}
     {{- if le (len $baseTitle) 52 -}}
@@ -27,8 +27,8 @@
 {{- end -}}
 {{- $desc := $rawDesc | replaceRE `\s*—\s*` ": " | replaceRE `\s+` " " | strings.TrimSpace -}}
 {{- $metaDesc := $desc | replaceRE `["“”]` "'" -}}
-{{- if gt (len $metaDesc) 148 -}}
-  {{- $metaDesc = $metaDesc | truncate 148 -}}
+{{- if gt (len $metaDesc) 155 -}}
+  {{- $metaDesc = $metaDesc | truncate 155 -}}
 {{- end -}}
 {{- $canonical := .Params.canonical_url | default .Permalink -}}
 {{- $extCanon := and .Params.canonical_url (not (strings.HasPrefix .Params.canonical_url .Site.BaseURL)) -}}
@@ -46,7 +46,7 @@
 <meta name="author" content="{{ $pageAuthor }}">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#1a1b26" media="(prefers-color-scheme: dark)">
-{{- $noIndex := or .Site.Params.noindex .Params.noindex -}}
+{{- $noIndex := or .Site.Params.noindex .Params.noindex (eq .Kind "404") -}}
 {{- if $noIndex }}
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noai, noimageai">
 <meta name="googlebot" content="noindex, nofollow, noarchive, nosnippet">
@@ -68,6 +68,11 @@
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 {{- end }}
 <link rel="canonical" href="{{ $canonical }}">
+{{- with .Params.same_as }}
+{{- range . }}
+<link rel="me" href="{{ . }}">
+{{- end }}
+{{- end }}
 
 <!-- Open Graph (SEO / Social) -->
 <meta property="og:site_name" content="{{ .Site.Title }}">
@@ -76,6 +81,11 @@
 <meta property="og:description" content="{{ $metaDesc }}">
 <meta property="og:type" content="{{ $ogType }}">
 <meta property="og:url" content="{{ $canonical }}">
+{{- $modTimeTop := .Lastmod -}}
+{{- if $modTimeTop.IsZero }}{{- $modTimeTop = .Date -}}{{- end -}}
+{{- if not $modTimeTop.IsZero }}
+<meta property="og:updated_time" content="{{ $modTimeTop.Format "2006-01-02T15:04:05Z07:00" }}">
+{{- end }}
 {{- if eq $ogType "article" }}
 {{- if not .Date.IsZero }}
 <meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
@@ -151,13 +161,14 @@
 <!-- AEO / GEO: JSON-LD Entity Graph -->
 {{- $personId := printf "%s#person" .Site.BaseURL -}}
 {{- $websiteId := printf "%s#website" .Site.BaseURL -}}
-{{- $speakable := dict "@type" "SpeakableSpecification" "cssSelector" (slice "h1" ".doc-title-h1" ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type" ".cw-yt-caption-line" ".cw-yt-tr-body p") -}}
+{{- $starkOddsOrgId := printf "%sprojects/starkodds/#organization" .Site.BaseURL -}}
+{{- $speakable := dict "@type" "SpeakableSpecification" "cssSelector" (slice "h1" ".doc-title-h1" ".blog-title-h1" ".doc-lead" ".doc-section > p:first-of-type" ".doc-show-card-body p" ".cw-yt-caption-line" ".cw-yt-tr-body p") -}}
 {{- $person := dict
   "@type" "Person"
   "@id" $personId
   "name" .Site.Params.author
   "jobTitle" "Founder & Product Builder"
-  "description" "Founder and product builder working across deterministic AI harnesses, AI-native video production, deep research systems, and digital media strategy."
+  "description" "Founder and product builder working across deterministic AI harnesses (Vasu, Llama Drama), animated historical drama (StarkOdds, Chanakya), deep research systems, and digital media strategy."
   "url" (printf "%sritvvij-parrikh/" .Site.BaseURL)
   "image" (printf "%sritvvij-parrikh/assets/ritvvij-parrikh.jpg" .Site.BaseURL)
   "knowsAbout" (slice
@@ -172,14 +183,31 @@
     "Algorithmic distribution"
     "Newsroom workflows"
     "Air quality forecasting"
+    "Animated historical drama"
     "Serialized audio drama production"
     "4th-century BCE Indian history"
+    "StarkOdds"
+    "Llama Drama"
     "Product management"
   )
   "sameAs" (slice
     "https://x.com/ritvvijparrikh"
     "https://www.linkedin.com/in/ritvvijparrikh/"
     "https://www.instagram.com/ritvvijparrikh_/"
+  )
+-}}
+{{- $starkOddsOrg := dict
+  "@type" "Organization"
+  "@id" $starkOddsOrgId
+  "name" "StarkOdds"
+  "url" (printf "%sprojects/starkodds/" .Site.BaseURL)
+  "description" "StarkOdds tells the detailed craft of history's greatest underdogs who beat impossible odds, beginning with Chanakya."
+  "logo" (dict "@type" "ImageObject" "url" (printf "%slogo/starkodds-logo.png" .Site.BaseURL))
+  "founder" (dict "@id" $personId)
+  "sameAs" (slice
+    "https://www.youtube.com/@StarkOdds"
+    "https://x.com/StarkOdds"
+    "https://www.instagram.com/starkodds"
   )
 -}}
 {{- $website := dict
@@ -205,9 +233,10 @@
     (dict "@type" "ListItem" "position" 7 "name" "Vasu's Motion Graphics: Deterministic Visuals & Charting for Video" "url" (printf "%sprojects/vasu/features/motion-graphics/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 8 "name" "Cerebro: Always-on, customizable Deep Research" "url" (printf "%sprojects/vasu/features/researcher-agent/" .Site.BaseURL))
     (dict "@type" "ListItem" "position" 9 "name" "HawaKal: Delhi AQI Forecast Tomorrow & Next 7 Days" "url" (printf "%sprojects/hawa-kal/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 10 "name" "Chanakya: 4th-Century BCE Bharat World Encyclopedia" "url" (printf "%sprojects/chanakya/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 11 "name" "Llama Drama: Deterministic Audio-Drama Production Studio" "url" (printf "%sprojects/llama-drama/" .Site.BaseURL))
-    (dict "@type" "ListItem" "position" 12 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 10 "name" "StarkOdds: Animated Historical Drama Studio" "url" (printf "%sprojects/starkodds/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 11 "name" "Chanakya: 4th-Century BCE Bharat World Encyclopedia" "url" (printf "%sprojects/starkodds/chanakya/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 12 "name" "Llama Drama: Deterministic Audio-Drama Production Studio" "url" (printf "%sprojects/llama-drama/" .Site.BaseURL))
+    (dict "@type" "ListItem" "position" 13 "name" "Public Shipping Changelog (Week by Week)" "url" (printf "%sritvvij-parrikh/changelog/" .Site.BaseURL))
   -}}
   {{- $homePage := dict
     "@type" "WebPage"
@@ -336,6 +365,9 @@
       "image" $ogImage
       "mainEntityOfPage" (dict "@id" (printf "%s#main" $canonical))
     -}}
+    {{- with .Params.alternate_names -}}
+      {{- $entity = merge $entity (dict "alternateName" .) -}}
+    {{- end -}}
     {{- with .Params.geo_place -}}
       {{- if eq $schemaType "Place" -}}
         {{- $entity = merge $entity (dict "geo" (dict "@type" "GeoCoordinates" "latitude" .latitude "longitude" .longitude)) -}}
@@ -364,10 +396,16 @@
         {{- $pageSchema = merge $pageSchema (dict "articleSection" .Parent.LinkTitle) -}}
       {{- end -}}
     {{- end -}}
+    {{- if eq $schemaType "CreativeWorkSeries" -}}
+      {{- if strings.HasPrefix .RelPermalink "/projects/starkodds/" -}}
+        {{- $graph = $graph | append $starkOddsOrg -}}
+        {{- $pageSchema = merge $pageSchema (dict "productionCompany" (dict "@id" $starkOddsOrgId) "publisher" (dict "@id" $starkOddsOrgId)) -}}
+      {{- end -}}
+    {{- end -}}
     {{- if eq $schemaType "TVEpisode" -}}
       {{- $epNumMatch := findRESubmatch `/ep-(\d+)/` .RelPermalink 1 -}}
-      {{- $seriesRef := dict "@type" "CreativeWorkSeries" "@id" (printf "%sprojects/chanakya/#main" .Site.BaseURL) "name" "Chanakya" "url" (printf "%sprojects/chanakya/" .Site.BaseURL) -}}
-      {{- $pageSchema = merge $pageSchema (dict "partOfSeries" $seriesRef) -}}
+      {{- $seriesRef := dict "@type" "CreativeWorkSeries" "@id" (printf "%sprojects/starkodds/chanakya/#main" .Site.BaseURL) "name" "Chanakya" "url" (printf "%sprojects/starkodds/chanakya/" .Site.BaseURL) -}}
+      {{- $pageSchema = merge $pageSchema (dict "partOfSeries" $seriesRef "productionCompany" (dict "@id" $starkOddsOrgId)) -}}
       {{- if $epNumMatch -}}
         {{- $epNum := int (strings.TrimLeft "0" (index (index $epNumMatch 0) 1)) -}}
         {{- $pageSchema = merge $pageSchema (dict "episodeNumber" $epNum) -}}
@@ -436,6 +474,13 @@
         {{- end -}}
       {{- end -}}
     {{- end -}}
+    {{- if eq .RelPermalink "/projects/starkodds/" -}}
+      {{- $graph = $graph | append $starkOddsOrg -}}
+      {{- $pageSchema = merge $pageSchema (dict "about" (dict "@id" $starkOddsOrgId) "publisher" (dict "@id" $starkOddsOrgId)) -}}
+    {{- end -}}
+    {{- with .Params.same_as -}}
+      {{- $pageSchema = merge $pageSchema (dict "sameAs" .) -}}
+    {{- end -}}
     {{- if $pubDate -}}{{- $pageSchema = merge $pageSchema (dict "datePublished" $pubDate) -}}{{- end -}}
     {{- if $modDate -}}{{- $pageSchema = merge $pageSchema (dict "dateModified" $modDate) -}}{{- end -}}
     {{- $graph = $graph | append $pageSchema -}}
@@ -460,6 +505,26 @@
   {{- end -}}
   {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $pos "name" .Title "item" $canonical) -}}
   {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
+{{- with .Params.video_embed -}}
+  {{- $videoPublisher := dict "@id" $personId -}}
+  {{- if strings.HasPrefix $.RelPermalink "/projects/starkodds/" -}}
+    {{- $videoPublisher = dict "@id" $starkOddsOrgId -}}
+  {{- end -}}
+  {{- $videoObj := dict
+    "@type" "VideoObject"
+    "@id" (printf "%s#video" $canonical)
+    "name" .name
+    "description" .description
+    "thumbnailUrl" (.thumbnail | absURL)
+    "embedUrl" .embed_url
+    "contentUrl" .content_url
+    "uploadDate" .upload_date
+    "inLanguage" "en-US"
+    "publisher" $videoPublisher
+    "isPartOf" (dict "@id" (printf "%s#main" $canonical))
+  -}}
+  {{- $graph = $graph | append $videoObj -}}
 {{- end -}}
 {{- with .Params.recap_media -}}
   {{- $clips := slice -}}

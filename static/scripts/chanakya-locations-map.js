@@ -100,9 +100,9 @@
   }
 
   Promise.all([
-    fetch("/projects/chanakya/data/subcontinent-land.json").then(function (r) { return r.json(); }),
-    fetch("/projects/chanakya/data/subcontinent-borders.json").then(function (r) { return r.json(); }),
-    fetch("/projects/chanakya/data/locations.json").then(function (r) { return r.json(); })
+    fetch("/projects/starkodds/chanakya/data/subcontinent-land.json").then(function (r) { return r.json(); }),
+    fetch("/projects/starkodds/chanakya/data/subcontinent-borders.json").then(function (r) { return r.json(); }),
+    fetch("/projects/starkodds/chanakya/data/locations.json").then(function (r) { return r.json(); })
   ]).then(function (results) {
     var land = results[0];
     var borders = results[1];
@@ -321,7 +321,7 @@
 
     (data.locations || []).forEach(function (loc) {
       var a = el("a", {
-        href: "/projects/chanakya/where/" + loc.slug + "/",
+        href: "/projects/starkodds/chanakya/where/" + loc.slug + "/",
         class: "cw-geo-pin-link",
         "data-pin-slug": loc.slug
       });

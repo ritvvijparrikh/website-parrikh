@@ -157,12 +157,12 @@
           "items": [
             {
               "title": "Pataliputra 3D Atlas, 32-Episode Arc & Cast Voices",
-              "url": "/projects/chanakya/changelog/2026-12-28-4-self-healing-agents/",
+              "url": "/projects/starkodds/chanakya/changelog/2026-12-28-4-self-healing-agents/",
               "cat": "milestone",
               "cat_label": "Code",
               "series": "Chanakya Changelog",
               "date": "2026-12-28",
-              "circled": false
+              "circled": true
             },
             {
               "title": "Six Studio Agents: Research to Storyboarding",
@@ -171,7 +171,7 @@
               "cat_label": "Code",
               "series": "Llama Drama Changelog",
               "date": "2026-12-28",
-              "circled": true
+              "circled": false
             }
           ],
           "overflow_items": []
@@ -183,7 +183,7 @@
           "is_latest": false,
           "is_quiet": true,
           "day_label": "",
-          "committed_code": false,
+          "committed_code": true,
           "items": [],
           "overflow_items": []
         },
@@ -194,7 +194,7 @@
           "is_latest": false,
           "is_quiet": true,
           "day_label": "",
-          "committed_code": false,
+          "committed_code": true,
           "items": [],
           "overflow_items": []
         },
@@ -205,7 +205,7 @@
           "is_latest": false,
           "is_quiet": true,
           "day_label": "",
-          "committed_code": false,
+          "committed_code": true,
           "items": [],
           "overflow_items": []
         },
@@ -374,7 +374,7 @@
           "items": [
             {
               "title": "Chanakya World Building",
-              "url": "/projects/chanakya/changelog/2026-12-27-world-building/",
+              "url": "/projects/starkodds/chanakya/changelog/2026-12-27-world-building/",
               "cat": "milestone",
               "cat_label": "Code",
               "series": "Chanakya Changelog",
@@ -27228,7 +27228,7 @@
       "cat_label": "Code",
       "series": "Chanakya Changelog",
       "title": "Pataliputra 3D Atlas, 32-Episode Arc & Cast Voices",
-      "url": "/projects/chanakya/changelog/2026-12-28-4-self-healing-agents/"
+      "url": "/projects/starkodds/chanakya/changelog/2026-12-28-4-self-healing-agents/"
     },
     {
       "date": "2026-12-28",
@@ -27246,7 +27246,7 @@
       "cat_label": "Code",
       "series": "Chanakya Changelog",
       "title": "Chanakya World Building",
-      "url": "/projects/chanakya/changelog/2026-12-27-world-building/"
+      "url": "/projects/starkodds/chanakya/changelog/2026-12-27-world-building/"
     },
     {
       "date": "2026-12-26",

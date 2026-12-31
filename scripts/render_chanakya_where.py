@@ -16,7 +16,7 @@ Responsibilities:
 4. Writes expanded locations.json (58 locations, 17 rivers, 9 corridors), rebuilds
    /where/_index.html (Script Names only + City Interiors table + Macro Realms table),
    updates search-index.json, and rewrites /where/<old>/ cross-links across non-/who/
-   content files (STRICTLY never touching content/projects/chanakya/who/).
+   content files (STRICTLY never touching content/projects/starkodds/chanakya/who/).
 """
 
 from __future__ import annotations
@@ -32,12 +32,12 @@ from typing import Any, Dict, List, Optional, Tuple
 
 ROOT = Path("/Users/ritvvijparrikh/dev/humane-apps")
 SITE = ROOT / "website-parrikh"
-WHERE_DIR = SITE / "content/projects/chanakya/where"
-DATA_DIR = SITE / "static/projects/chanakya/data"
+WHERE_DIR = SITE / "content/projects/starkodds/chanakya/where"
+DATA_DIR = SITE / "static/projects/starkodds/chanakya/data"
 LOCATIONS_JSON = DATA_DIR / "locations.json"
-SOURCES_JSON = SITE / "static/projects/chanakya/bibliography/sources.json"
-SEARCH_INDEX_JSON = SITE / "static/projects/chanakya/search-index.json"
-HOW_DIR = SITE / "content/projects/chanakya/how"
+SOURCES_JSON = SITE / "static/projects/starkodds/chanakya/bibliography/sources.json"
+SEARCH_INDEX_JSON = SITE / "static/projects/starkodds/chanakya/search-index.json"
+HOW_DIR = SITE / "content/projects/starkodds/chanakya/how"
 
 DICT_JSON = ROOT / "chanakya/rea/world/old_to_new_dictionary.json"
 WWW_JSON = ROOT / "chanakya/research/who_where_when_graph.json"
@@ -431,7 +431,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "region": "Western India",
         "group": "subcontinent",
         "provenance": "Historical Primary",
-        "realm": "Western Mauryan maritime province governed by Rashtriya Pushyagupta",
+        "realm": "Western Mauryan maritime province governed by Governor Pushya",
         "lead": "Coastal western peninsula of Gujarat famed in the Arthashastra for warrior-merchant guilds and governed under Chandragupta Maurya by provincial viceroy Pushyagupta, builder of the Girnar reservoir.",
         "provenance_note": "Kautilya, Arthashastra KA 11.1.4 (SRC-006); Majumdar (SRC-029); Junagadh Rock Inscription in Mookerji (SRC-053) and Sastri (SRC-054).",
         "sources": ["SRC-006", "SRC-029", "SRC-053", "SRC-054"],
@@ -559,7 +559,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "group": "western",
         "provenance": "Historical Primary",
         "realm": "Arid coastal desert of Alexander's 325 BCE disaster and the 305 BCE Mauryan cession",
-        "lead": "Scorched coastal desert stretching along the Makran shoreline of modern Balochistan, where Alexander's retreating army suffered catastrophic dehydration losses in 325 BCE and which Seleucus I Nicator later ceded to Chandragupta Maurya.",
+        "lead": "Scorched coastal desert stretching along the Makran shoreline of modern Balochistan, where Alexander's retreating army suffered catastrophic dehydration losses in 325 BCE and which Seleucus later ceded to Chandragupta Maurya.",
         "provenance_note": "Arrian, Anabasis VI.22-26 (SRC-013); Strabo & Justin (SRC-015); Sastri (SRC-054).",
         "sources": ["SRC-013", "SRC-015", "SRC-053", "SRC-054"],
         "architecture": "Sparse mud-brick oasis outposts, brackish stone-lined cisterns, and wind-scoured coastal fishing hamlets.",
@@ -642,7 +642,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "region": "Western Corridor (Indus to Macedonia)",
         "group": "western",
         "provenance": "Historical Primary",
-        "realm": "Southern Iranian regrouping ground where Alexander learned of Satrap Philippus's murder",
+        "realm": "Southern Iranian regrouping ground where Alexander learned of Governor Philip's murder",
         "lead": "Fertile southern Iranian province where Alexander reunited his battered Balochistan marchers with Craterus's column and Admiral Nearchus in late 325 BCE, and where urgent dispatches arrived announcing the assassination of Taxila's Greek governor Philippus.",
         "provenance_note": "Arrian, Anabasis VI.27-28 (McCrindle SRC-013); Sastri (SRC-054).",
         "sources": ["SRC-013", "SRC-054"],
@@ -664,7 +664,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "group": "western",
         "provenance": "Historical Primary",
         "realm": "Heartland of the former Achaemenid Empire linking Babylon to the Indus frontier",
-        "lead": "Imperial heartland of the fallen Achaemenid Empire, whose captured bullion at Susa and Persepolis financed Alexander's march to India and whose satrapies later anchored Seleucus I Nicator's eastern empire.",
+        "lead": "Imperial heartland of the fallen Achaemenid Empire, whose captured bullion at Susa and Persepolis financed Alexander's march to India and whose satrapies later anchored Seleucus's eastern empire.",
         "provenance_note": "Kautilya, Arthashastra (SRC-006); Arrian (SRC-013); Justin (SRC-015); Sastri (SRC-054).",
         "sources": ["SRC-006", "SRC-013", "SRC-015", "SRC-054"],
         "architecture": "Monumental stone-columned terrace palaces, royal treasury vaults, and imperial stone-paved post roads.",
@@ -685,7 +685,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "group": "western",
         "provenance": "Historical Primary",
         "realm": "Imperial Mesopotamian capital where Alexander died (323 BCE) and Seleucus built his dynasty",
-        "lead": "Great mud-brick metropolis on the Euphrates where Alexander died in June 323 BCE, triggering the Partition of Babylon that fractured Greek authority over India and later became Seleucus I Nicator's launching pad toward the Indus.",
+        "lead": "Great mud-brick metropolis on the Euphrates where Alexander died in June 323 BCE, triggering the Partition of Babylon that fractured Greek authority over India and later became Seleucus's launching pad toward the Indus.",
         "provenance_note": "Justin XIII.4 & XV.4 (SRC-015); Arrian (SRC-013); Mookerji (SRC-053); Sastri (SRC-054).",
         "sources": ["SRC-013", "SRC-015", "SRC-053", "SRC-054"],
         "architecture": "Glazed-brick processional avenues, colossal stepped mud-brick palaces, river bridges across the Euphrates, and cuneiform archive halls.",
@@ -727,7 +727,7 @@ GENERATED_27_LOCATIONS: List[Dict[str, Any]] = [
         "group": "western",
         "provenance": "Historical Primary",
         "realm": "Anatolian battlefield (301 BCE) decided by Chandragupta's 500 treaty war elephants",
-        "lead": "Central Anatolian plain where, in 301 BCE, Seleucus I Nicator deployed the 500 war elephants obtained from Chandragupta Maurya to cut off Demetrius's cavalry and crush Antigonus Monophthalmus, reshaping the Mediterranean world.",
+        "lead": "Central Anatolian plain where, in 301 BCE, Seleucus deployed the 500 war elephants obtained from Chandragupta Maurya to cut off Demetrius's cavalry and crush Antigonus Monophthalmus, reshaping the Mediterranean world.",
         "provenance_note": "Plutarch, Demetrius & Justin (SRC-015); Sastri (SRC-054); Thapar (SRC-055).",
         "sources": ["SRC-015", "SRC-054", "SRC-055"],
         "architecture": "Open Anatolian military staging roads, fortified Phrygian hill citadels, and coalition camp palisades.",
@@ -766,7 +766,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Ganga",
         "citations": "Gaṅgā (गङ्गा); Ganges (Greek & Latin)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#ganga",
+        "where_url": "/projects/starkodds/chanakya/where/#ganga",
         "summary": "Primary northern Indian river highway carrying grain barges, Kashi silk, and Magadh river patrols from the Himalayas past Prayagraj, Kashi, Patna, and Bhagalpur to Bengal.",
         "labelAt": [26.15, 81.20],
         "pts": [[30.9, 78.9], [29.9, 78.2], [29.17, 78.02], [28.3, 78.6], [27.05, 79.92], [26.4, 80.5], [25.44, 81.85], [25.32, 83.01], [25.61, 85.14], [25.24, 86.96], [24.8, 87.9], [23.8, 88.6], [22.3, 88.2]],
@@ -776,7 +776,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Yamuna",
         "citations": "Yamunā (यमुना); Jomanes (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#yamuna",
+        "where_url": "/projects/starkodds/chanakya/where/#yamuna",
         "summary": "Great western tributary of the Ganga flowing south past Mathura to meet the Ganga at Prayagraj.",
         "labelAt": [26.75, 78.15],
         "pts": [[31.0, 78.4], [29.8, 77.5], [28.6, 77.2], [27.49, 77.67], [26.8, 78.6], [26.1, 79.8], [25.44, 81.85]],
@@ -786,7 +786,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Son River",
         "citations": "Śoṇa / Hiraṇyavāha (शोण); Erannoboas (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#son-river",
+        "where_url": "/projects/starkodds/chanakya/where/#son-river",
         "summary": "Major southern tributary that met the Ganga right beside ancient Patna, forming the capital's natural western moat.",
         "labelAt": [24.65, 83.75],
         "pts": [[22.7, 81.7], [23.6, 81.3], [24.4, 82.6], [24.8, 84.1], [25.58, 85.08]],
@@ -796,7 +796,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Ghaghara",
         "citations": "Sarayū (सरयू)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#ghaghara",
+        "where_url": "/projects/starkodds/chanakya/where/#ghaghara",
         "summary": "Northern Himalayan tributary draining Awadh and eastern Uttar Pradesh into the Ganga west of Patna.",
         "labelAt": [27.35, 81.35],
         "pts": [[29.2, 81.1], [28.2, 81.3], [27.4, 81.6], [26.7, 82.6], [26.25, 83.75], [25.75, 84.7]],
@@ -806,7 +806,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Rapti River",
         "citations": "Aciravatī (अचिरवती)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#rapti-river",
+        "where_url": "/projects/starkodds/chanakya/where/#rapti-river",
         "summary": "River flowing directly past Shravasti and the Mauryan famine-relief granary at Gorakhpur into the Ghaghara.",
         "labelAt": [27.15, 82.95],
         "pts": [[28.1, 81.85], [27.51, 82.05], [27.15, 82.75], [26.75, 83.35], [26.52, 83.49], [26.25, 83.75]],
@@ -816,7 +816,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Gandak River",
         "citations": "Gaṇḍakī / Sadānīrā (गण्डकी); Kondochates (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#gandak-river",
+        "where_url": "/projects/starkodds/chanakya/where/#gandak-river",
         "summary": "Perennial Himalayan river flowing past Kushinagar and Vaishali to join the Ganga directly opposite Patna.",
         "labelAt": [26.95, 84.65],
         "pts": [[28.1, 83.85], [27.45, 83.95], [26.85, 84.25], [26.3, 84.85], [25.99, 85.13], [25.67, 85.18]],
@@ -826,7 +826,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Indus",
         "citations": "Sindhu (सिन्धु); Indos (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/hund/",
+        "where_url": "/projects/starkodds/chanakya/where/hund/",
         "summary": "Great western frontier river crossed by Alexander's pontoon bridge at Hund in 326 BCE and sailed down to the delta in Sindh in 325 BCE.",
         "labelAt": [29.40, 70.15],
         "pts": [[34.9, 75.5], [35.4, 74.6], [34.86, 72.83], [34.25, 72.70], [33.90, 72.24], [32.9, 71.5], [31.8, 70.9], [30.5, 70.8], [29.2, 70.6], [27.7, 68.85], [26.4, 68.0], [25.39, 68.37], [24.0, 67.5]],
@@ -836,7 +836,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Kabul River",
         "citations": "Kubhā (कुभा); Kophes (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#kabul-river",
+        "where_url": "/projects/starkodds/chanakya/where/#kabul-river",
         "summary": "Northwestern invasion corridor flowing from the Kabul basin past Bajaur and Peshawar into the Indus near Hund.",
         "labelAt": [34.28, 70.10],
         "pts": [[34.55, 69.20], [34.50, 69.85], [34.43, 70.45], [34.25, 71.25], [34.15, 71.74], [33.90, 72.24]],
@@ -846,7 +846,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Swat River",
         "citations": "Suvāstu (सुवास्तु); Soastos (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#swat-river",
+        "where_url": "/projects/starkodds/chanakya/where/#swat-river",
         "summary": "Mountain river draining the Swat valley past Queen Cleophis's stronghold at Swat Fort into the Kabul River near Peshawar.",
         "labelAt": [34.95, 72.28],
         "pts": [[35.30, 72.55], [34.95, 72.35], [34.72, 72.10], [34.42, 71.85], [34.15, 71.74]],
@@ -856,7 +856,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Jhelum River",
         "citations": "Vitastā (वितस्ता); Hydaspes (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/porus-kingdom/",
+        "where_url": "/projects/starkodds/chanakya/where/porus-kingdom/",
         "summary": "First of the Five Rivers, flowing from Kashmir past Porus's Kingdom and its monsoon battleground into the Chenab.",
         "labelAt": [32.95, 73.15],
         "pts": [[34.08, 74.79], [34.2, 73.8], [33.5, 73.6], [32.93, 73.73], [32.2, 72.9], [31.2, 72.15]],
@@ -866,7 +866,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Chenab River",
         "citations": "Asiknī (असिक्नी); Acesines (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#chenab-river",
+        "where_url": "/projects/starkodds/chanakya/where/#chenab-river",
         "summary": "Second of the Five Rivers, surging past Sialkot and collecting the Jhelum, Ravi, and Sutlej before joining the Indus.",
         "labelAt": [32.15, 73.85],
         "pts": [[32.9, 76.4], [32.7, 74.8], [32.2, 73.9], [31.2, 72.15], [29.9, 71.2], [29.2, 70.6]],
@@ -876,7 +876,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Ravi River",
         "citations": "Paruṣṇī / Irāvatī (परुष्णी); Hydraotes (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#ravi-river",
+        "where_url": "/projects/starkodds/chanakya/where/#ravi-river",
         "summary": "Central Punjab river flowing past the Lahore plains and Multan Republics into the Chenab.",
         "labelAt": [31.38, 73.85],
         "pts": [[32.55, 76.12], [32.35, 75.55], [31.90, 74.95], [31.55, 74.35], [31.05, 73.15], [30.60, 71.85]],
@@ -886,7 +886,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Beas River",
         "citations": "Vipāśā (विपाशा); Hyphasis (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/beas-river/",
+        "where_url": "/projects/starkodds/chanakya/where/beas-river/",
         "summary": "Fourth of the Five Rivers, descending from Kullu to the famous 326 BCE mutiny camp where Alexander's army refused to march east against Magadh.",
         "labelAt": [31.55, 75.75],
         "pts": [[32.2, 77.1], [31.96, 77.11], [31.9, 76.0], [31.70, 75.50], [31.1, 74.9]],
@@ -896,7 +896,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Sutlej River",
         "citations": "Śutudrī (शुतुद्री); Hesidrus (Greek)",
         "theater": "subcontinent",
-        "where_url": "/projects/chanakya/where/#sutlej-river",
+        "where_url": "/projects/starkodds/chanakya/where/#sutlej-river",
         "summary": "Easternmost of the Five Rivers, meeting the Beas and sweeping southwest toward Multan and the Indus confluence.",
         "labelAt": [30.65, 75.45],
         "pts": [[31.8, 78.5], [31.3, 77.2], [31.0, 76.2], [31.1, 74.9], [30.2, 73.6], [29.4, 71.5]],
@@ -906,7 +906,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Euphrates",
         "citations": "Euphrates (Greek & Classical)",
         "theater": "western",
-        "where_url": "/projects/chanakya/where/babylon/",
+        "where_url": "/projects/starkodds/chanakya/where/babylon/",
         "summary": "Great Mesopotamian river running from northern Syria directly through Babylon to the Persian Gulf.",
         "labelAt": [33.8, 41.8],
         "pts": [[37.2, 38.0], [36.0, 38.6], [35.2, 40.3], [34.2, 42.3], [33.3, 43.8], [32.54, 44.42], [31.2, 46.1], [30.0, 48.4]],
@@ -916,7 +916,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Tigris",
         "citations": "Tigris (Greek & Classical)",
         "theater": "western",
-        "where_url": "/projects/chanakya/where/babylon/",
+        "where_url": "/projects/starkodds/chanakya/where/babylon/",
         "summary": "Twin river of Mesopotamia running parallel to the Euphrates past the royal roads connecting Babylon and Persia.",
         "labelAt": [34.6, 44.5],
         "pts": [[37.4, 40.2], [36.3, 43.1], [34.8, 43.7], [33.3, 44.4], [32.2, 46.1], [31.0, 47.4], [30.0, 48.4]],
@@ -926,7 +926,7 @@ RIVERS_DATA: List[Dict[str, Any]] = [
         "name": "Tamra Stream",
         "citations": "Tamrā / Tamra Nala",
         "theater": "local",
-        "where_url": "/projects/chanakya/where/taxila/#taxila-tamra-stream",
+        "where_url": "/projects/starkodds/chanakya/where/taxila/#taxila-tamra-stream",
         "summary": "Small perennial stream skirting Taxila's ancient city mound, used as a water source and landmark in Taxila scenes (highlighted at Taxila).",
         "highlight_slug": "taxila",
         "labelAt": None,
@@ -1523,19 +1523,19 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
 
     # 1. Rename the shortened Script Names & merge Abhisara Kingdom + Poonch, Kashmir -> Poonch
     renames: Dict[str, Tuple[str, str, str]] = {
-        "king-porus-s-kingdom-on-the-jhelum": ("Porus's Kingdom", "porus-kingdom", "/projects/chanakya/where/porus-kingdom/"),
-        "the-punjab-republics-near-multan": ("Multan Republics", "multan-republics", "/projects/chanakya/where/multan-republics/"),
-        "the-indus-river-delta-in-sindh": ("Sindh", "sindh", "/projects/chanakya/where/sindh/"),
-        "the-balochistan-desert": ("Balochistan", "balochistan", "/projects/chanakya/where/balochistan/"),
-        "the-himalayan-foothills": ("Himalayan Foothills", "himalayan-foothills", "/projects/chanakya/where/himalayan-foothills/"),
-        "the-plains-between-the-ravi-and-chenab": ("Ravi-Chenab Plains", "ravi-chenab-plains", "/projects/chanakya/where/ravi-chenab-plains/"),
-        "western-punjab-horse-plains": ("Western Punjab Plains", "western-punjab-plains", "/projects/chanakya/where/western-punjab-plains/"),
-        "the-northern-hill-state": ("Northern Hill State", "northern-hill-state", "/projects/chanakya/where/northern-hill-state/"),
-        "a-frontier-mountain-town-near-kabul": ("Bajaur", "bajaur", "/projects/chanakya/where/bajaur/"),
-        "the-river-supply-town-below-pir-sar": ("Tarbela", "tarbela", "/projects/chanakya/where/tarbela/"),
-        "kosala": ("Awadh", "awadh", "/projects/chanakya/where/awadh/"),
-        "poonch-kashmir": ("Poonch", "poonch", "/projects/chanakya/where/poonch/"),
-        "tamra-nadi": ("Tamra Stream", "tamra-stream", "/projects/chanakya/where/taxila/#taxila-tamra-stream"),
+        "king-porus-s-kingdom-on-the-jhelum": ("Porus's Kingdom", "porus-kingdom", "/projects/starkodds/chanakya/where/porus-kingdom/"),
+        "the-punjab-republics-near-multan": ("Multan Republics", "multan-republics", "/projects/starkodds/chanakya/where/multan-republics/"),
+        "the-indus-river-delta-in-sindh": ("Sindh", "sindh", "/projects/starkodds/chanakya/where/sindh/"),
+        "the-balochistan-desert": ("Balochistan", "balochistan", "/projects/starkodds/chanakya/where/balochistan/"),
+        "the-himalayan-foothills": ("Himalayan Foothills", "himalayan-foothills", "/projects/starkodds/chanakya/where/himalayan-foothills/"),
+        "the-plains-between-the-ravi-and-chenab": ("Ravi-Chenab Plains", "ravi-chenab-plains", "/projects/starkodds/chanakya/where/ravi-chenab-plains/"),
+        "western-punjab-horse-plains": ("Western Punjab Plains", "western-punjab-plains", "/projects/starkodds/chanakya/where/western-punjab-plains/"),
+        "the-northern-hill-state": ("Northern Hill State", "northern-hill-state", "/projects/starkodds/chanakya/where/northern-hill-state/"),
+        "a-frontier-mountain-town-near-kabul": ("Bajaur", "bajaur", "/projects/starkodds/chanakya/where/bajaur/"),
+        "the-river-supply-town-below-pir-sar": ("Tarbela", "tarbela", "/projects/starkodds/chanakya/where/tarbela/"),
+        "kosala": ("Awadh", "awadh", "/projects/starkodds/chanakya/where/awadh/"),
+        "poonch-kashmir": ("Poonch", "poonch", "/projects/starkodds/chanakya/where/poonch/"),
+        "tamra-nadi": ("Tamra Stream", "tamra-stream", "/projects/starkodds/chanakya/where/taxila/#taxila-tamra-stream"),
     }
 
     # Drop duplicate Abhisara Kingdom entry (merging its legacy anchors into Poonch)
@@ -1586,11 +1586,11 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
 
         # Keep Beas River cleanly pointed to the Rivers filter (Beas Mutiny Camp owns /where/beas-river/)
         if e.get("slug") == "beas-river" and e.get("type_section") == "Rivers & Routes":
-            e["detail_url"] = "/projects/chanakya/where/#rivers"
+            e["detail_url"] = "/projects/starkodds/chanakya/where/#rivers"
         # Ensure already-renamed tamra-stream keeps its exact anchor URL and rationale
         if e.get("slug") == "tamra-stream":
             e["consolidated_name"] = "Tamra Stream"
-            e["detail_url"] = "/projects/chanakya/where/taxila/#taxila-tamra-stream"
+            e["detail_url"] = "/projects/starkodds/chanakya/where/taxila/#taxila-tamra-stream"
             e["meaning"] = "Small perennial stream flowing beside ancient Taxila (Bhir Mound) in northern Punjab, Pakistan."
             e["rationale"] = "Pairs authentic Tamra with plain English Stream so listeners immediately picture Taxila's local stream."
             la_ts = list(e.get("legacy_anchors", []))
@@ -1600,10 +1600,10 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
 
         # Rewrite ANY old /where/<old>/ URL inside detail_url to /where/<new>/
         du = e.get("detail_url") or ""
-        if "/projects/chanakya/where/" in du and not du.endswith("/where/") and "#" not in du:
+        if "/projects/starkodds/chanakya/where/" in du and not du.endswith("/where/") and "#" not in du:
             tail = du.rstrip("/").split("/")[-1]
             if tail in OLD_TO_NEW_SLUG:
-                e["detail_url"] = f"/projects/chanakya/where/{OLD_TO_NEW_SLUG[tail]}/"
+                e["detail_url"] = f"/projects/starkodds/chanakya/where/{OLD_TO_NEW_SLUG[tail]}/"
 
     # 2. Add the 6 new travel hubs (Places) & 4 extra map rivers (Rivers & Routes) if absent
     existing_slugs = {e["slug"] for e in entries}
@@ -1613,7 +1613,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "macedonia",
             "legacy_anchors": ["macedonia-pella", "pella"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/macedonia/",
+            "detail_url": "/projects/starkodds/chanakya/where/macedonia/",
             "citation_variants": [
                 {"name": "Macedonia / Pella (Greek)", "devanagari": "", "sources": ["SRC-013", "SRC-015", "SRC-053", "SRC-054"]},
             ],
@@ -1625,7 +1625,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "ipsus",
             "legacy_anchors": ["ipsus-anatolia", "phrygia"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/ipsus/",
+            "detail_url": "/projects/starkodds/chanakya/where/ipsus/",
             "citation_variants": [
                 {"name": "Ipsus / Phrygia (Greek)", "devanagari": "", "sources": ["SRC-015", "SRC-054", "SRC-055"]},
             ],
@@ -1637,11 +1637,11 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "syria",
             "legacy_anchors": ["syria-antioch", "triparadisus", "antioch"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/syria/",
+            "detail_url": "/projects/starkodds/chanakya/where/syria/",
             "citation_variants": [
                 {"name": "Syria / Triparadisus / Antioch (Greek)", "devanagari": "", "sources": ["SRC-015", "SRC-054", "SRC-055"]},
             ],
-            "meaning": "Eastern Mediterranean theatre of the 321 BCE Partition of Triparadisus and Seleucus I Nicator's later western capital.",
+            "meaning": "Eastern Mediterranean theatre of the 321 BCE Partition of Triparadisus and Seleucus's later western capital.",
             "rationale": "Explains the two-front western pressure that forced Seleucus to settle with Chandragupta.",
         },
         {
@@ -1649,7 +1649,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "babylon",
             "legacy_anchors": ["babylonia"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/babylon/",
+            "detail_url": "/projects/starkodds/chanakya/where/babylon/",
             "citation_variants": [
                 {"name": "Babylon (Greek & Classical)", "devanagari": "", "sources": ["SRC-013", "SRC-015", "SRC-053", "SRC-054"]},
             ],
@@ -1661,7 +1661,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "herat",
             "legacy_anchors": ["aria", "aria-herat", "artacoana"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/herat/",
+            "detail_url": "/projects/starkodds/chanakya/where/herat/",
             "citation_variants": [
                 {"name": "Aria / Artacoana (Greek)", "devanagari": "", "sources": ["SRC-013", "SRC-054", "SRC-055"]},
             ],
@@ -1673,7 +1673,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "shravanabelagola",
             "legacy_anchors": ["sravanabelagola", "chandragiri"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/shravanabelagola/",
+            "detail_url": "/projects/starkodds/chanakya/where/shravanabelagola/",
             "citation_variants": [
                 {"name": "Śravaṇabeḷagoḷa / Chandragiri", "devanagari": "श्रवणबेलगोला", "sources": ["SRC-019", "SRC-053", "SRC-054"]},
             ],
@@ -1685,7 +1685,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "yamuna",
             "legacy_anchors": ["jomanes"],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#rivers",
+            "detail_url": "/projects/starkodds/chanakya/where/#rivers",
             "citation_variants": [
                 {"name": "Yamunā", "devanagari": "यमुना", "sources": ["SRC-053", "SRC-056"]},
                 {"name": "Jomanes (Greek)", "devanagari": "", "sources": ["SRC-013"]},
@@ -1698,7 +1698,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "ghaghara",
             "legacy_anchors": ["sarayu"],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#rivers",
+            "detail_url": "/projects/starkodds/chanakya/where/#rivers",
             "citation_variants": [
                 {"name": "Sarayū", "devanagari": "सरयू", "sources": ["SRC-053", "SRC-056"]},
             ],
@@ -1710,7 +1710,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "euphrates",
             "legacy_anchors": [],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#rivers",
+            "detail_url": "/projects/starkodds/chanakya/where/#rivers",
             "citation_variants": [
                 {"name": "Euphrates (Greek & Classical)", "devanagari": "", "sources": ["SRC-013", "SRC-015"]},
             ],
@@ -1722,7 +1722,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "tigris",
             "legacy_anchors": [],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#rivers",
+            "detail_url": "/projects/starkodds/chanakya/where/#rivers",
             "citation_variants": [
                 {"name": "Tigris (Greek & Classical)", "devanagari": "", "sources": ["SRC-013", "SRC-015"]},
             ],
@@ -1734,7 +1734,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "beas-mutiny-camp",
             "legacy_anchors": ["beas-camp", "hyphasis-camp", "vipasa-camp"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/beas-river/",
+            "detail_url": "/projects/starkodds/chanakya/where/beas-river/",
             "citation_variants": [
                 {"name": "Vipāśā / Hyphasis Mutiny Camp", "devanagari": "विपाशा", "sources": ["SRC-013", "SRC-029", "SRC-053", "SRC-054"]},
             ],
@@ -1746,7 +1746,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "kekaya",
             "legacy_anchors": ["kaikeya"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/kekaya/",
+            "detail_url": "/projects/starkodds/chanakya/where/kekaya/",
             "citation_variants": [
                 {"name": "Kekaya (Doordarshan 1991 TV adaptation)", "devanagari": "केकय", "sources": ["SRC-094"]},
                 {"name": "Kekaya (Vedic & Epic Punjab tribe)", "devanagari": "केकय", "sources": ["SRC-053"]},
@@ -1759,7 +1759,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "southern-trade-road",
             "legacy_anchors": ["dakshinapatha", "daksinapatha"],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#highways",
+            "detail_url": "/projects/starkodds/chanakya/where/#highways",
             "citation_variants": [
                 {"name": "Dakṣiṇāpatha", "devanagari": "दक्षिणापथ", "sources": ["SRC-006", "SRC-053", "SRC-054"]},
             ],
@@ -1771,7 +1771,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "western-imperial-road",
             "legacy_anchors": ["achaemenid-royal-road", "persian-royal-road"],
             "type_section": "Rivers & Routes",
-            "detail_url": "/projects/chanakya/where/#highways",
+            "detail_url": "/projects/starkodds/chanakya/where/#highways",
             "citation_variants": [
                 {"name": "Achaemenid Royal Road (Greek & Classical)", "devanagari": "", "sources": ["SRC-013", "SRC-015", "SRC-054"]},
             ],
@@ -1783,7 +1783,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "dhanananda-s-private-chambers",
             "legacy_anchors": ["antahpura"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-nandas-chambers",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-nandas-chambers",
             "citation_variants": [
                 {"name": "Antaḥpura", "devanagari": "अन्तःपुर", "sources": ["SRC-006", "SRC-053"]},
             ],
@@ -1798,7 +1798,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "war-chamber-armory",
             "legacy_anchors": ["ayudhagara"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-senapati-chamber",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-senapati-chamber",
             "citation_variants": [
                 {"name": "Āyudhāgāra", "devanagari": "आयुधागार", "sources": ["SRC-006", "SRC-053"]},
             ],
@@ -1813,7 +1813,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "dance-hall-courtesan-quarter",
             "legacy_anchors": ["natyashala", "ganika-vata"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-ajaya-residence",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-ajaya-residence",
             "citation_variants": [
                 {"name": "Nāṭyaśālā / Gaṇikā-vāṭa", "devanagari": "नाट्यशाला", "sources": ["SRC-006", "SRC-019"]},
             ],
@@ -1828,7 +1828,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "western-trade-gate",
             "legacy_anchors": ["pascima-dvara", "pashchima-dwara"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-western-son-gate",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-western-son-gate",
             "citation_variants": [
                 {"name": "Paścima Dvāra", "devanagari": "पश्चिम द्वार", "sources": ["SRC-006", "SRC-053"]},
             ],
@@ -1843,7 +1843,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "southern-highway-gate",
             "legacy_anchors": ["dakshina-dvara", "daksina-dvara"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-southern-highway-gate",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-southern-highway-gate",
             "citation_variants": [
                 {"name": "Dakṣiṇa Dvāra", "devanagari": "दक्षिण द्वार", "sources": ["SRC-006", "SRC-053"]},
             ],
@@ -1858,7 +1858,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "patna-tavern",
             "legacy_anchors": ["patna-madhushala", "pataliputra-tavern"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-tavern-exterior",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-tavern-exterior",
             "citation_variants": [
                 {"name": "Madhuśālā (Patna riverfront tavern)", "devanagari": "मधुशाला", "sources": ["SRC-006", "SRC-019"]},
             ],
@@ -1873,7 +1873,7 @@ def sync_glossary_concordance() -> Dict[str, Dict[str, Any]]:
             "slug": "cremation-grounds",
             "legacy_anchors": ["shmashana", "smasana"],
             "type_section": "Places",
-            "detail_url": "/projects/chanakya/where/patna/#pataliputra-cremation-grounds",
+            "detail_url": "/projects/starkodds/chanakya/where/patna/#pataliputra-cremation-grounds",
             "citation_variants": [
                 {"name": "Śmaśāna", "devanagari": "श्मशान", "sources": ["SRC-006", "SRC-053"]},
             ],
@@ -1921,7 +1921,7 @@ def render_names_in_citations_html(entry: Optional[Dict[str, Any]], fallback_ite
         cites_html = ""
         if srcs:
             badges = "".join(
-                f'<a class="cw-cite-badge" href="/projects/chanakya/bibliography/#{esc(sid)}">{esc(sid)}</a>'
+                f'<a class="cw-cite-badge" href="/projects/starkodds/chanakya/bibliography/#{esc(sid)}">{esc(sid)}</a>'
                 for sid in srcs
             )
             cites_html = f' <span class="cw-glossary-cites">{badges}</span>'
@@ -1942,9 +1942,9 @@ def rewrite_where_urls_in_text(text: str) -> str:
     def repl(m: re.Match[str]) -> str:
         old = m.group(1)
         new = OLD_TO_NEW_SLUG.get(old, old)
-        return f"/projects/chanakya/where/{new}/"
+        return f"/projects/starkodds/chanakya/where/{new}/"
 
-    return re.sub(r"/projects/chanakya/where/([a-z0-9-]+)/", repl, text)
+    return re.sub(r"/projects/starkodds/chanakya/where/([a-z0-9-]+)/", repl, text)
 
 
 def migrate_kept_page(
@@ -1965,7 +1965,7 @@ def migrate_kept_page(
     raw = src_path.read_text(encoding="utf-8")
     if re.search(r"^(?:aliases|keywords|faqs|breadcrumbs):\s+-\s+", raw, flags=re.M):
         raw = subprocess.check_output(
-            ["git", "-C", str(SITE), "show", f"HEAD:content/projects/chanakya/where/{old_slug}.html"],
+            ["git", "-C", str(SITE), "show", f"HEAD:content/projects/starkodds/chanakya/where/{old_slug}.html"],
             text=True,
         )
 
@@ -2023,14 +2023,14 @@ def migrate_kept_page(
     )
 
     # Update url
-    new_url = f"/projects/chanakya/where/{new_slug}/"
+    new_url = f"/projects/starkodds/chanakya/where/{new_slug}/"
     if re.search(r'^url:\s*"[^"]*"', fm, flags=re.M):
         fm = re.sub(r'^url:\s*"[^"]*"', f'url: "{new_url}"', fm, count=1, flags=re.M)
     else:
         fm += f'\nurl: "{new_url}"'
 
-    # Collect required redirect aliases (old URL + any extra aliases like pataligrama)
-    needed_aliases: List[str] = []
+    # Collect required redirect aliases (old /projects/chanakya/ URLs + any extra aliases like pataligrama)
+    needed_aliases: List[str] = [f"/projects/chanakya/where/{new_slug}/"]
     if old_slug != new_slug:
         needed_aliases.append(f"/projects/chanakya/where/{old_slug}/")
     for ea in loc.get("extra_aliases", []):
@@ -2125,12 +2125,12 @@ def load_how_map() -> Dict[str, Tuple[str, str]]:
             txt = f.read_text(encoding="utf-8")
             tm = re.search(r'^title:\s*"([^"]+)"', txt, re.M)
             title = tm.group(1) if tm else inv_id
-            out[inv_id] = (f"/projects/chanakya/how/{f.stem}/", no_emdash(title))
+            out[inv_id] = (f"/projects/starkodds/chanakya/how/{f.stem}/", no_emdash(title))
     return out
 
 
 def build_who_titles() -> Dict[str, str]:
-    who_dir = SITE / "content/projects/chanakya/who"
+    who_dir = SITE / "content/projects/starkodds/chanakya/who"
     out: Dict[str, str] = {}
     for f in who_dir.glob("*.html"):
         if f.name == "_index.html":
@@ -2196,7 +2196,7 @@ def build_episode_blobs() -> List[Dict[str, Any]]:
         for ep in s["episodes"]:
             eid = ep["episode_id"]
             ep_num = int(eid.split("_")[1])
-            ep_url = f"/projects/chanakya/episodes/ep-{ep_num:02d}/"
+            ep_url = f"/projects/starkodds/chanakya/episodes/ep-{ep_num:02d}/"
             blob = (
                 json.dumps(ep).lower()
                 + "\n"
@@ -2255,7 +2255,7 @@ def render_generated_location_page(
     matched_eps = [ep for ep in episodes_data if any(pat.search(ep["blob"]) for pat in pats)]
 
     src_links = ", ".join(
-        f'<a href="/projects/chanakya/bibliography/#{sid}"><code>{sid}</code></a>'
+        f'<a href="/projects/starkodds/chanakya/bibliography/#{sid}"><code>{sid}</code></a>'
         for sid in src_ids
     )
 
@@ -2274,9 +2274,10 @@ def render_generated_location_page(
     parts.append("---")
     parts.append(f'title: "{yaml_esc(title)}"')
     parts.append(f'description: "{yaml_esc(desc)}"')
-    parts.append(f'url: "/projects/chanakya/where/{slug}/"')
+    parts.append(f'url: "/projects/starkodds/chanakya/where/{slug}/"')
+    parts.append("aliases:")
+    parts.append(f'  - "/projects/chanakya/where/{slug}/"')
     if old_slug and old_slug != slug:
-        parts.append("aliases:")
         parts.append(f'  - "/projects/chanakya/where/{old_slug}/"')
     parts.append('layout: "single"')
     parts.append("keywords:")
@@ -2291,22 +2292,24 @@ def render_generated_location_page(
     parts.append("breadcrumbs:")
     parts.append('  - title: "Projects"')
     parts.append('    url: "/ritvvij-parrikh/projects/"')
+    parts.append('  - title: "StarkOdds"')
+    parts.append('    url: "/projects/starkodds/"')
     parts.append('  - title: "Chanakya"')
-    parts.append('    url: "/projects/chanakya/"')
+    parts.append('    url: "/projects/starkodds/chanakya/"')
     parts.append('  - title: "Where"')
-    parts.append('    url: "/projects/chanakya/where/"')
+    parts.append('    url: "/projects/starkodds/chanakya/where/"')
     parts.append(f"lastmod: {TODAY}")
     parts.append("---")
     parts.append('<nav class="cw-nav" aria-label="Chanakya World Navigation">')
-    parts.append('  <a href="/projects/chanakya/">Overview</a>')
-    parts.append('  <a href="/projects/chanakya/who/">Who</a>')
-    parts.append('  <a href="/projects/chanakya/where/" class="is-active">Where</a>')
-    parts.append('  <a href="/projects/chanakya/when/">When</a>')
-    parts.append('  <a href="/projects/chanakya/how/">How</a>')
-    parts.append('  <a href="/projects/chanakya/episodes/">Episodes</a>')
-    parts.append('  <a href="/projects/chanakya/glossary/">Glossary</a>')
-    parts.append('  <a href="/projects/chanakya/bibliography/">Citations</a>')
-    parts.append('  <a href="/projects/chanakya/changelog/">Changelog</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/">Overview</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/who/">Who</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/where/" class="is-active">Where</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/when/">When</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/how/">How</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/episodes/">Episodes</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/glossary/">Glossary</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/bibliography/">Citations</a>')
+    parts.append('  <a href="/projects/starkodds/chanakya/changelog/">Changelog</a>')
     parts.append('  <div class="cw-search" data-cw-search>')
     parts.append('    <input type="search" placeholder="Search people, places, terms..." aria-label="Search World of Chanakya" autocomplete="off">')
     parts.append('    <div class="cw-search-results" data-cw-results hidden></div>')
@@ -2356,7 +2359,7 @@ def render_generated_location_page(
             prov, badge_cls = format_provenance_badge(ev.get("provenance_tag", "HISTORICAL_PRIMARY"))
             ev_srcs = ev.get("src_ids", [])
             ev_src_inline = ", ".join(
-                f'<a href="/projects/chanakya/bibliography/#{sid}"><code>{sid}</code></a>'
+                f'<a href="/projects/starkodds/chanakya/bibliography/#{sid}"><code>{sid}</code></a>'
                 for sid in ev_srcs
             )
             why = esc(ev.get("why_there", ""))
@@ -2368,7 +2371,7 @@ def render_generated_location_page(
 
             parts.append('    <article class="cw-event-card">')
             parts.append('      <div class="cw-event-head">')
-            parts.append(f'        <a class="cw-event-id" href="/projects/chanakya/when/#{esc(ev_id)}">{esc(ev_id)}</a>')
+            parts.append(f'        <a class="cw-event-id" href="/projects/starkodds/chanakya/when/#{esc(ev_id)}">{esc(ev_id)}</a>')
             parts.append(f'        <span class="cw-event-date">{esc(ev_date)}</span>')
             parts.append(f'        <span class="cw-event-badge {badge_cls}">{esc(prov)}</span>')
             parts.append("      </div>")
@@ -2379,12 +2382,12 @@ def render_generated_location_page(
             parts.append('      <div class="cw-event-meta">')
             if era_id:
                 parts.append(
-                    f'        <div class="cw-event-row"><span class="cw-event-label">When</span><div class="cw-event-chips"><a class="cw-event-chip" href="/projects/chanakya/when/#{esc(era_id)}">{esc(ev_date)} &middot; {esc(era_title)}</a></div></div>'
+                    f'        <div class="cw-event-row"><span class="cw-event-label">When</span><div class="cw-event-chips"><a class="cw-event-chip" href="/projects/starkodds/chanakya/when/#{esc(era_id)}">{esc(ev_date)} &middot; {esc(era_title)}</a></div></div>'
                 )
             char_slugs = [c for c in ev.get("character_slugs", []) if c in who_titles]
             if char_slugs:
                 chips = "".join(
-                    f'<a class="cw-event-chip" href="/projects/chanakya/who/{c}/">{esc(who_titles[c])}</a>'
+                    f'<a class="cw-event-chip" href="/projects/starkodds/chanakya/who/{c}/">{esc(who_titles[c])}</a>'
                     for c in char_slugs
                 )
                 parts.append(
@@ -2401,7 +2404,7 @@ def render_generated_location_page(
                 )
             if ev_srcs:
                 chips = "".join(
-                    f'<a class="cw-event-chip is-cite" href="/projects/chanakya/bibliography/#{sid}">{sid}</a>'
+                    f'<a class="cw-event-chip is-cite" href="/projects/starkodds/chanakya/bibliography/#{sid}">{sid}</a>'
                     for sid in ev_srcs
                 )
                 parts.append(
@@ -2418,7 +2421,7 @@ def render_generated_location_page(
         parts.append('<div class="doc-section" id="primary-source-excerpts">')
         parts.append("  <h2>Primary Source Excerpts (Mandatory Canon)</h2>")
         parts.append(
-            f'  <p>Verbatim passages extracted from the <a href="/projects/chanakya/bibliography/">World of Chanakya Mandatory Canon</a> ({len(matched_passages)} verified passages). Expand any accordion below to read the full text.</p>'
+            f'  <p>Verbatim passages extracted from the <a href="/projects/starkodds/chanakya/bibliography/">World of Chanakya Mandatory Canon</a> ({len(matched_passages)} verified passages). Expand any accordion below to read the full text.</p>'
         )
         parts.append('  <div class="cwr-book-list" aria-label="Primary Source Excerpts">')
         for p in matched_passages:
@@ -2436,7 +2439,7 @@ def render_generated_location_page(
             parts.append("  </blockquote>")
             cite_detail = f"{sname} ({locator})" if locator and locator not in sname else sname
             parts.append(
-                f'  <p class="cwr-excerpt-cite"><strong>Citation:</strong> <a href="/projects/chanakya/bibliography/#{esc(sid)}"><code>{esc(sid)}</code></a> &middot; {esc(cite_detail)}.</p>'
+                f'  <p class="cwr-excerpt-cite"><strong>Citation:</strong> <a href="/projects/starkodds/chanakya/bibliography/#{esc(sid)}"><code>{esc(sid)}</code></a> &middot; {esc(cite_detail)}.</p>'
             )
             parts.append("</details>")
         parts.append("  </div>")
@@ -2445,10 +2448,10 @@ def render_generated_location_page(
     gslug = loc.get("glossary_slug") or ""
     if gslug:
         parts.append(
-            f'<p><a href="/projects/chanakya/where/">&larr; All Places</a> &middot; <a href="/projects/chanakya/where/#{esc(gslug)}">View in Old to New Dictionary &rarr;</a></p>'
+            f'<p><a href="/projects/starkodds/chanakya/where/">&larr; All Places</a> &middot; <a href="/projects/starkodds/chanakya/where/#{esc(gslug)}">View in Old to New Dictionary &rarr;</a></p>'
         )
     else:
-        parts.append('<p><a href="/projects/chanakya/where/">&larr; All Places</a></p>')
+        parts.append('<p><a href="/projects/starkodds/chanakya/where/">&larr; All Places</a></p>')
 
     return "\n".join(parts) + "\n"
 
@@ -2540,9 +2543,9 @@ def render_where_dictionary_html(
                 parent_badge = f' <span class="cw-inside-city-pill">Inside {esc(p_label)}</span>'
 
             durl = (r.get("detail_url") or "").strip()
-            if durl == "/projects/chanakya/where/":
+            if durl == "/projects/starkodds/chanakya/where/":
                 durl = ""
-            elif durl.startswith("/projects/chanakya/where/#"):
+            elif durl.startswith("/projects/starkodds/chanakya/where/#"):
                 durl = "#" + durl.split("#", 1)[1]
             if durl:
                 name_head = f'<div class="cw-cons-name"><a href="{esc(durl)}">{esc(cons)}</a>{parent_badge}</div>'
@@ -2569,7 +2572,7 @@ def render_where_dictionary_html(
                     parts.append(f'<span class="cw-glossary-deva">{esc(vdeva)}</span>')
                 if vsrcs:
                     chips = "".join(
-                        f'<a href="/projects/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
+                        f'<a href="/projects/starkodds/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
                         for sid in vsrcs
                     )
                     parts.append(f'<span class="cw-cite-refs">{chips}</span>')
@@ -2964,7 +2967,7 @@ def render_where_index(
             "location",
             slug.replace("-", " "),
         ]
-        url_key = f"/projects/chanakya/where/{slug}/"
+        url_key = f"/projects/starkodds/chanakya/where/{slug}/"
         seen_ge: set[str] = set()
         for ge in glossary_by_url.get(url_key, []) + ([glossary_by_slug[slug]] if slug in glossary_by_slug else []):
             gslug = ge.get("slug", "")
@@ -2985,7 +2988,7 @@ def render_where_index(
                 ch_slug = ch["slug"]
                 ch_name = no_emdash(ch["consolidated_name"])
                 ch_anchor = ch.get("set_anchor")
-                ch_href = f"/projects/chanakya/where/{slug}/#{ch_anchor}" if ch_anchor else f"/projects/chanakya/where/{slug}/#old-to-new-dictionary"
+                ch_href = f"/projects/starkodds/chanakya/where/{slug}/#{ch_anchor}" if ch_anchor else f"/projects/starkodds/chanakya/where/{slug}/#old-to-new-dictionary"
                 ch_ep, ch_sc = interior_counts.get(ch_slug, (0, 0))
                 ch_stats = f"{fmt_plural(ch_ep, 'episode', 'episodes')}, {fmt_plural(ch_sc, 'scene', 'scenes')}"
                 ch_tokens = [ch_name, name, state_lbl, ch_slug.replace("-", " "), ch.get("district", ""), ch.get("meaning", "")]
@@ -3011,7 +3014,7 @@ def render_where_index(
             item_html = (
                 f'      <li class="cw-where-item has-children" data-item-kind="location" data-loc-slug="{slug}" data-loc-group="{esc(l.get("group", ""))}" data-search="{esc(search_hay)}">\n'
                 f'        <div class="cw-where-item-row">\n'
-                f'          <a class="cw-where-item-link" href="/projects/chanakya/where/{slug}/">'
+                f'          <a class="cw-where-item-link" href="/projects/starkodds/chanakya/where/{slug}/">'
                 f'<span class="cw-where-item-top"><span class="cw-where-item-name">{esc(name)}{state_html}</span> '
                 f'<span class="cw-where-child-pill">{len(city_children)} inside</span></span>'
                 f'<span class="cw-where-item-sets{sets_cls}">({stats_label})</span>'
@@ -3025,7 +3028,7 @@ def render_where_index(
             item_html = (
                 f'      <li class="cw-where-item" data-item-kind="location" data-loc-slug="{slug}" data-loc-group="{esc(l.get("group", ""))}" data-search="{esc(search_hay)}">\n'
                 f'        <div class="cw-where-item-row">\n'
-                f'          <a class="cw-where-item-link" href="/projects/chanakya/where/{slug}/">'
+                f'          <a class="cw-where-item-link" href="/projects/starkodds/chanakya/where/{slug}/">'
                 f'<span class="cw-where-item-top"><span class="cw-where-item-name">{esc(name)}{state_html}</span></span>'
                 f'<span class="cw-where-item-sets{sets_cls}">({stats_label})</span>'
                 f"</a>\n"
@@ -3039,7 +3042,7 @@ def render_where_index(
         rid = riv["id"]
         rname = no_emdash(riv["name"])
         rhref = riv["where_url"]
-        if rhref.startswith("/projects/chanakya/where/#"):
+        if rhref.startswith("/projects/starkodds/chanakya/where/#"):
             rhref = "#" + rhref.split("#", 1)[1]
         ep_n, sc_n = river_counts.get(rid, (0, 0))
         r_stats = f"0 sets, {fmt_plural(ep_n, 'episode', 'episodes')}, {fmt_plural(sc_n, 'scene', 'scenes')}"
@@ -3106,14 +3109,15 @@ title: "Map of Chanakya's World"
 seo_title: "Map of Chanakya's World: Ancient India (364-297 BCE) | Interactive Atlas"
 heading: "Map of Chanakya's World"
 linkTitle: "Where"
-url: "/projects/chanakya/where/"
+url: "/projects/starkodds/chanakya/where/"
 aliases:
+  - "/projects/chanakya/where/"
   - "/projects/chanakya/world/kingdoms/"
   - "/projects/chanakya/world/locations/"
   - "/projects/chanakya/world/cities/"
   - "/projects/chanakya/world/locations/uttarapatha-highway/"
 description: "Interactive Macedonia-to-Bengal map of {total_locs} locations, {mapped_rivers} major rivers, and {total_hw} ancient corridors across Chanakya's 4th-century BCE world."
-image: "/projects/chanakya/images/pataliputra/pataliputra-locations-collage.jpg"
+image: "/projects/starkodds/chanakya/images/pataliputra/pataliputra-locations-collage.jpg"
 schema_type: "CollectionPage"
 doc_id: "chanakya-locations"
 collapsible: false
@@ -3138,19 +3142,21 @@ faqs:
 breadcrumbs:
   - title: "Projects"
     url: "/ritvvij-parrikh/projects/"
+  - title: "StarkOdds"
+    url: "/projects/starkodds/"
   - title: "Chanakya"
-    url: "/projects/chanakya/"
+    url: "/projects/starkodds/chanakya/"
 ---
 <nav class="cw-nav" aria-label="Chanakya World Navigation">
-  <a href="/projects/chanakya/">Overview</a>
-  <a href="/projects/chanakya/who/">Who</a>
-  <a href="/projects/chanakya/where/" class="is-active">Where</a>
-  <a href="/projects/chanakya/when/">When</a>
-  <a href="/projects/chanakya/how/">How</a>
-  <a href="/projects/chanakya/episodes/">Episodes</a>
-  <a href="/projects/chanakya/glossary/">Glossary</a>
-  <a href="/projects/chanakya/bibliography/">Citations</a>
-  <a href="/projects/chanakya/changelog/">Changelog</a>
+  <a href="/projects/starkodds/chanakya/">Overview</a>
+  <a href="/projects/starkodds/chanakya/who/">Who</a>
+  <a href="/projects/starkodds/chanakya/where/" class="is-active">Where</a>
+  <a href="/projects/starkodds/chanakya/when/">When</a>
+  <a href="/projects/starkodds/chanakya/how/">How</a>
+  <a href="/projects/starkodds/chanakya/episodes/">Episodes</a>
+  <a href="/projects/starkodds/chanakya/glossary/">Glossary</a>
+  <a href="/projects/starkodds/chanakya/bibliography/">Citations</a>
+  <a href="/projects/starkodds/chanakya/changelog/">Changelog</a>
   <div class="cw-search" data-cw-search>
     <input type="search" placeholder="Search people, places, terms..." aria-label="Search World of Chanakya" autocomplete="off">
     <div class="cw-search-results" data-cw-results hidden></div>
@@ -3216,7 +3222,7 @@ breadcrumbs:
 
 
 def rewrite_non_who_cross_links() -> int:
-    chanakya_root = SITE / "content/projects/chanakya"
+    chanakya_root = SITE / "content/projects/starkodds/chanakya"
     updated = 0
     for fp in chanakya_root.rglob("*.html"):
         rel = fp.relative_to(chanakya_root)
@@ -3239,17 +3245,17 @@ def sync_search_index(all_locations: List[Dict[str, Any]]) -> int:
 
     for item in sidx:
         url = item.get("url", "")
-        if "/projects/chanakya/where/" in url:
+        if "/projects/starkodds/chanakya/where/" in url:
             # Rewrite URL to new slug
             new_url = rewrite_where_urls_in_text(url)
             item["url"] = new_url
             # If it's a top-level location page (no fragment), drop old duplicate and re-add cleanly below
-            if "#" not in new_url and new_url != "/projects/chanakya/where/":
+            if "#" not in new_url and new_url != "/projects/starkodds/chanakya/where/":
                 continue
         new_sidx.append(item)
 
     for loc in all_locations:
-        url = f"/projects/chanakya/where/{loc['slug']}/"
+        url = f"/projects/starkodds/chanakya/where/{loc['slug']}/"
         if url in seen_where_urls:
             continue
         seen_where_urls.add(url)
@@ -3293,7 +3299,7 @@ def render_subloc_dict_rows(
                 parts.append(f'<span class="cw-glossary-deva">{esc(vdeva)}</span>')
             if vsrcs:
                 chips = "".join(
-                    f'<a href="/projects/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
+                    f'<a href="/projects/starkodds/chanakya/bibliography/#{esc(sid)}" title="{esc(src_tooltips.get(sid, sid))}">{esc(sid)}</a>'
                     for sid in vsrcs
                 )
                 parts.append(f'<span class="cw-cite-refs">{chips}</span>')
@@ -3430,7 +3436,7 @@ def build_patna_city_explorer_block(
         "<!-- CITY_EXPLORER_START -->\n"
         '<div class="cw-city-explorer" data-city-explorer>\n'
         '  <div class="cw-city-map-pane">\n'
-        '    <iframe src="/projects/chanakya/maps/pataliputra/pataliputra-map.html" title="Patna Interactive 3D Map" loading="lazy"></iframe>\n'
+        '    <iframe src="/projects/starkodds/chanakya/maps/pataliputra/pataliputra-map.html" title="Patna Interactive 3D Map" loading="lazy"></iframe>\n'
         "  </div>\n"
         '  <aside class="cw-city-list-pane" aria-label="Places inside Patna A to Z">\n'
         '    <div class="cw-where-list-head">\n'
